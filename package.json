@@ -14,6 +14,8 @@
     "migrate:create": "node-pg-migrate create -m migrations --migration-file-language sql"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1183.0",
+    "@aws-sdk/s3-request-presigner": "^3.1183.0",
     "@clerk/nextjs": "^6",
     "@neondatabase/serverless": "^0.10.4",
     "@sentry/nextjs": "^9.47.2",
@@ -26,7 +28,8 @@
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1",
     "svix": "^1.21.0",
-    "tailwind-merge": "^2.3.0"
+    "tailwind-merge": "^2.3.0",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@types/node": "^20",
