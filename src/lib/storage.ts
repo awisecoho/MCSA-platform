@@ -11,7 +11,7 @@
  *   STORAGE_BUCKET            bucket name
  *   STORAGE_ACCESS_KEY_ID     credential
  *   STORAGE_SECRET_ACCESS_KEY credential
- *   STORAGE_REGION            optional, defaults to "auto"
+ *   STORAGE_REGION            the branch's storage region (us-east-1 for MCSA)
  */
 import { S3Client, PutObjectCommand, DeleteObjectCommand, GetObjectCommand } from '@aws-sdk/client-s3'
 import { getSignedUrl } from '@aws-sdk/s3-request-presigner'
@@ -42,6 +42,8 @@ function config() {
       region: process.env.STORAGE_REGION || 'auto',
       credentials: { accessKeyId, secretAccessKey },
       forcePathStyle: true,
+      // Neon's documented setting: only send checksums when the operation requires them.
+      requestChecksumCalculation: 'WHEN_REQUIRED',
     })
   }
   return { client, bucket }

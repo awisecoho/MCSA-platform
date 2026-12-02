@@ -48,7 +48,7 @@ Every change to an item's content creates a new version. If two people edit the 
 
 1. In the Neon console, open the MCSA project → Storage, and create a **private** bucket (e.g. `mcsa-library`).
 2. Create an access key for it.
-3. In Vercel, add `STORAGE_ENDPOINT`, `STORAGE_BUCKET`, `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY` (and `STORAGE_REGION` if Neon gives one).
+3. In Vercel, add `STORAGE_ENDPOINT`, `STORAGE_BUCKET`, `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY` and `STORAGE_REGION` (`us-east-1`).
 
 Until these are set, everything except uploads and downloads works; those return "File storage is not set up yet."
 
