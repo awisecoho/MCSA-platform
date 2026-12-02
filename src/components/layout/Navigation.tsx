@@ -29,6 +29,8 @@ export default function Navigation() {
   const role = meta?.role as string | undefined
   const badge = role ? ROLE_BADGE[role] : null
   const isAdmin = role === 'admin'
+  const staffFlag = (user?.publicMetadata as Record<string, unknown> | undefined)?.staff
+  const isLibraryTeam = isAdmin || staffFlag === true || staffFlag === 'true'
 
   return (
     <nav className="bg-white border-b border-gray-200 sticky top-0 z-50">
@@ -74,6 +76,11 @@ export default function Navigation() {
             <Link href="/membership" className={`px-3 py-2 text-sm rounded-lg transition-colors ${pathname === '/membership' ? 'text-[#07061f] bg-gray-100' : 'text-gray-600 hover:text-[#07061f] hover:bg-gray-50'}`}>
               Membership
             </Link>
+            {isLibraryTeam && (
+              <Link href="/library" className={`px-3 py-2 text-sm rounded-lg transition-colors ${pathname.startsWith('/library') ? 'text-[#07061f] bg-amber-50' : 'text-amber-700 hover:text-[#07061f] hover:bg-amber-50'}`}>
+                Library
+              </Link>
+            )}
             {isAdmin && (
               <Link href="/admin/invite-tester" className={`px-3 py-2 text-sm rounded-lg transition-colors ${pathname.startsWith('/admin') ? 'text-red-700 bg-red-50' : 'text-red-600 hover:text-red-700 hover:bg-red-50'}`}>
                 Admin
@@ -115,6 +122,7 @@ export default function Navigation() {
           <Link href="/accreditation" className="block px-3 py-2 text-sm text-gray-700 rounded-lg hover:bg-gray-50" onClick={() => setMobileOpen(false)}>Certification</Link>
           <Link href="/resources" className="block px-3 py-2 text-sm text-gray-700 rounded-lg hover:bg-gray-50" onClick={() => setMobileOpen(false)}>Resources</Link>
           <Link href="/membership" className="block px-3 py-2 text-sm text-gray-700 rounded-lg hover:bg-gray-50" onClick={() => setMobileOpen(false)}>Membership</Link>
+          {isLibraryTeam && <Link href="/library" className="block px-3 py-2 text-sm text-amber-700 rounded-lg hover:bg-amber-50" onClick={() => setMobileOpen(false)}>Library</Link>}
           {isAdmin && <Link href="/admin/invite-tester" className="block px-3 py-2 text-sm text-red-600 rounded-lg hover:bg-red-50" onClick={() => setMobileOpen(false)}>Admin</Link>}
           <div className="pt-2 border-t border-gray-100 flex items-center gap-2">
             <SignedOut>
