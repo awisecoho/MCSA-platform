@@ -1,17 +1,18 @@
 import Link from 'next/link'
-import { Plus, Inbox } from 'lucide-react'
+import { Plus, Inbox, Users } from 'lucide-react'
 import LibraryFilters from '@/components/library/LibraryFilters'
 import LibraryTable from '@/components/library/LibraryTable'
 import { listQuerySchema } from '@/lib/library/schemas'
 import { listItems, reviewQueue, PAGE_SIZE } from '@/lib/library/repo'
 import { displayNames } from '@/lib/library/people'
+import { getUserAccess } from '@/lib/auth'
 
 export const metadata = { title: 'Library · MCSA' }
 
 export default async function LibraryPage({ searchParams }: { searchParams: Record<string, string | undefined> }) {
   const parsed = listQuerySchema.safeParse(searchParams)
   const filters = parsed.success ? parsed.data : { page: 1 }
-  const [{ items, total }, queue] = await Promise.all([listItems(filters), reviewQueue()])
+  const [{ items, total }, queue, access] = await Promise.all([listItems(filters), reviewQueue(), getUserAccess()])
   const owners = await displayNames(items.map(i => i.owner_clerk_id))
   const pages = Math.max(1, Math.ceil(total / PAGE_SIZE))
   const page = filters.page
@@ -30,6 +31,11 @@ export default async function LibraryPage({ searchParams }: { searchParams: Reco
           <p className="text-sm text-gray-500">{total} item{total === 1 ? '' : 's'}</p>
         </div>
         <div className="flex gap-2">
+          {access.role === 'admin' && (
+            <Link href="/admin/library-team" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-200 bg-white text-sm text-gray-700 hover:bg-gray-50">
+              <Users className="w-4 h-4" /> Team
+            </Link>
+          )}
           <Link href="/library/review" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-200 bg-white text-sm text-gray-700 hover:bg-gray-50">
             <Inbox className="w-4 h-4" /> Review queue
             {queue.length > 0 && <span className="bg-amber-100 text-amber-800 text-xs font-semibold px-1.5 rounded-full">{queue.length}</span>}
