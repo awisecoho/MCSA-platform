@@ -17,6 +17,32 @@ export interface UserAccess {
   canExportCSV: boolean
   canAccessAdmin: boolean
   canUseCPBFull: boolean   // Claim Package Builder full workflow
+  library: LibraryAccess   // Content Library (team workspace)
+}
+
+/**
+ * Content Library permissions. The library is a team workspace:
+ * admins and users flagged `staff: true` in Clerk publicMetadata can
+ * view, write and submit; only admins publish, archive, restore or delete.
+ */
+export interface LibraryAccess {
+  canView: boolean
+  canEdit: boolean
+  canSubmit: boolean
+  canPublish: boolean
+  canDelete: boolean
+}
+
+export function libraryAccess(isAdmin: boolean, isStaff: boolean): LibraryAccess {
+  const team = isAdmin || isStaff
+  return { canView: team, canEdit: team, canSubmit: team, canPublish: isAdmin, canDelete: isAdmin }
+}
+
+/** True when Clerk publicMetadata marks the user as library staff. */
+export function isStaffMetadata(meta: unknown): boolean {
+  if (!meta || typeof meta !== 'object') return false
+  const staff = (meta as Record<string, unknown>).staff
+  return staff === true || staff === 'true'
 }
 
 export async function getUserAccess(): Promise<UserAccess> {
@@ -27,15 +53,16 @@ export async function getUserAccess(): Promise<UserAccess> {
   const meta = user?.publicMetadata as Record<string, string> | undefined
   const role = (meta?.role as Role) || 'member'
 
-  return buildAccess(userId, role)
+  return buildAccess(userId, role, isStaffMetadata(user?.publicMetadata))
 }
 
-export function buildAccess(userId: string, role: Role): UserAccess {
+export function buildAccess(userId: string, role: Role, isStaff = false): UserAccess {
   const base = {
     userId,
     canViewCourses: true,
     canEnroll: true,
     canViewContent: true,
+    library: libraryAccess(role === 'admin', isStaff),
   }
 
   switch (role) {
@@ -56,6 +83,7 @@ function publicAccess(): UserAccess {
     canViewCourses: true, canEnroll: false, canViewContent: false,
     canDownloadResources: false, canExportCleanPDF: false, canExportCSV: false,
     canAccessAdmin: false, canUseCPBFull: false,
+    library: libraryAccess(false, false),
   }
 }
 
