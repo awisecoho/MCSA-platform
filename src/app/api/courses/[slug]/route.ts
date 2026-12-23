@@ -3,11 +3,15 @@ export const dynamic = 'force-dynamic'
 
 import { NextResponse } from 'next/server'
 import { sql } from '@/lib/db'
+import { isHiddenCourse } from '@/lib/hidden-courses'
 
 export async function GET(
   req: Request,
   { params }: { params: { slug: string } }
 ) {
+  if (isHiddenCourse(params.slug)) {
+    return NextResponse.json({ error: 'Not found' }, { status: 404 })
+  }
   try {
     const courses = await sql`
       SELECT * FROM mcsa_courses

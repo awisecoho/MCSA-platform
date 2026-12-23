@@ -6,13 +6,12 @@ import { useRouter } from 'next/navigation'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import Link from 'next/link'
-import { BookOpen, Award, ArrowRight, Clock, FileText, Plus, Wrench, Loader2 } from 'lucide-react'
+import { BookOpen, CheckCircle, ArrowRight, Clock, Loader2 } from 'lucide-react'
 
 export default function Dashboard() {
   const { user, isLoaded } = useUser()
   const router = useRouter()
   const [enrollments, setEnrollments] = useState<any[]>([])
-  const [certs, setCerts] = useState<any[]>([])
   const [dataLoaded, setDataLoaded] = useState(false)
 
   useEffect(() => {
@@ -38,6 +37,7 @@ export default function Dashboard() {
 
   const firstName = user.firstName || user.lastName || user.emailAddresses?.[0]?.emailAddress?.split('@')[0] || 'there'
   const inProgress = enrollments.filter(e => e.progress_percent > 0 && e.progress_percent < 100)
+  const completed = enrollments.filter(e => e.progress_percent >= 100)
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -55,7 +55,7 @@ export default function Dashboard() {
           {[
             { icon: BookOpen, color: 'bg-blue-100 text-blue-600', value: enrollments.length, label: 'Courses enrolled' },
             { icon: Clock,     color: 'bg-amber-100 text-amber-600', value: inProgress.length, label: 'In progress' },
-            { icon: Award,     color: 'bg-emerald-100 text-emerald-600', value: certs.length, label: 'Certifications' },
+            { icon: CheckCircle, color: 'bg-emerald-100 text-emerald-600', value: completed.length, label: 'Courses completed' },
           ].map(({ icon: Icon, color, value, label }) => (
             <div key={label} className="bg-white rounded-xl border border-gray-200 p-5">
               <div className="flex items-center gap-3">
@@ -69,39 +69,6 @@ export default function Dashboard() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* ── TOOLS ─────────────────────────────────────────────────────── */}
-        <div className="mb-8">
-          <div className="flex items-center gap-2 mb-3">
-            <Wrench className="w-4 h-4 text-gray-400" />
-            <h2 className="font-semibold text-gray-700 text-sm uppercase tracking-wide">Tools</h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <Link href="/tools/claim-package-builder"
-              className="bg-[#07061f] rounded-xl p-5 flex items-center gap-4 hover:bg-[#1e1b4b] transition-colors group">
-              <div className="w-12 h-12 bg-amber-400 rounded-xl flex items-center justify-center flex-shrink-0">
-                <FileText className="w-6 h-6 text-[#07061f]" />
-              </div>
-              <div className="flex-1">
-                <div className="font-semibold text-white">Claim Package Builder</div>
-                <div className="text-xs text-gray-400 mt-0.5">Build a complete MCSA-standard claim file</div>
-              </div>
-              <Plus className="w-5 h-5 text-amber-400 flex-shrink-0 group-hover:rotate-90 transition-transform duration-200" />
-            </Link>
-
-            <Link href="/tools/saved-packages"
-              className="bg-white border-2 border-gray-200 rounded-xl p-5 flex items-center gap-4 hover:border-amber-300 hover:shadow-sm transition-all group">
-              <div className="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:bg-amber-50 transition-colors">
-                <FileText className="w-6 h-6 text-gray-500 group-hover:text-amber-600 transition-colors" />
-              </div>
-              <div className="flex-1">
-                <div className="font-semibold text-gray-900">Saved Claim Packages</div>
-                <div className="text-xs text-gray-500 mt-0.5">View, reopen, and export saved packages</div>
-              </div>
-              <ArrowRight className="w-5 h-5 text-gray-400 flex-shrink-0 group-hover:text-amber-500 transition-colors" />
-            </Link>
-          </div>
         </div>
 
         {/* ── TRAINING ──────────────────────────────────────────────────── */}
@@ -182,8 +149,6 @@ export default function Dashboard() {
         <div className="border-t border-gray-200 pt-6 flex flex-wrap gap-4 text-sm">
           <Link href="/resources" className="text-gray-500 hover:text-amber-600 transition-colors">Resource Library</Link>
           <Link href="/training" className="text-gray-500 hover:text-amber-600 transition-colors">All Courses</Link>
-          <Link href="/accreditation" className="text-gray-500 hover:text-amber-600 transition-colors">CMCA Certification</Link>
-          <Link href="/membership" className="text-gray-500 hover:text-amber-600 transition-colors">Membership</Link>
         </div>
 
       </div>

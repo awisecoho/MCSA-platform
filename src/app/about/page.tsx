@@ -89,8 +89,8 @@ export default function AboutPage() {
             "We don't just teach municipal claims — we define how they are properly handled from intake through settlement."
           </p>
           <p className="text-slate-400 text-sm mb-8">MCSA is the standards authority, not a training company. Training is how we deliver the standards.</p>
-          <Link href="/membership" className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-xl transition-colors">
-            Join the Association <ArrowRight className="w-4 h-4" />
+          <Link href="/training" className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-xl transition-colors">
+            Browse Training <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
       </div>

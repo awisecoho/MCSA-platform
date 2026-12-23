@@ -1,12 +1,12 @@
 import Link from 'next/link'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
-import { Shield, Award, BookOpen, Users, CheckCircle, ArrowRight, TrendingDown, Clock, FileCheck, Truck, Zap, Star } from 'lucide-react'
+import { Shield, BookOpen, Users, CheckCircle, ArrowRight, TrendingDown, Clock, FileCheck, Truck, Zap, Star } from 'lucide-react'
 
 const stats = [
-  { value: '12', label: 'Certification Courses', sub: 'MCSA-101 through 301' },
-  { value: '3', label: 'Membership Tiers', sub: 'Adjuster to Carrier' },
-  { value: '1', label: 'Credential', sub: 'CMCA Designation' },
+  { value: '10', label: 'Vehicle Categories', sub: 'Passenger auto to heavy equipment' },
+  { value: '11', label: 'Training Courses', sub: 'MCSA-101 through 301' },
+  { value: '1', label: 'Reference Library', sub: 'Briefings, guides, diagrams' },
   { value: '0', label: 'Published Standards', sub: 'Before MCSA' },
 ]
 
@@ -19,7 +19,7 @@ const problems = [
 
 const features = [
   { icon: BookOpen, title: 'Structured Training', desc: '12 courses from foundational concepts through advanced apparatus claims. Every module built from real-world failure patterns.' },
-  { icon: Award, title: 'CMCA Certification', desc: 'The Certified Municipal Claims Adjuster designation. Tested, credentialed, listed — the standard carriers and municipalities can rely on.' },
+  { icon: Truck, title: 'Pre-Inspection Briefings', desc: 'What to know before you inspect fire apparatus, EVs, buses, RVs, heavy equipment and more, with source links and the date each was checked.' },
   { icon: Shield, title: 'Standards & SOPs', desc: 'Photo checklists, labor matrices, valuation bands, vendor reference library. Tools that replace guesswork with documented methodology.' },
   { icon: Users, title: 'Association Network', desc: 'Connect with adjusters, carriers, TPAs, and municipal risk managers working to the same standard.' },
   { icon: Zap, title: 'Labor Control System', desc: 'Task-level labor logic with reasonableness bands for emergency lighting, sirens, push bumpers, apparatus systems, and more.' },
@@ -32,14 +32,12 @@ const courses = [
   { code: 'MCSA-104', title: 'Labor Control Without Labor Guides', level: 'Intermediate', slug: 'mcsa-104-labor-control' },
   { code: 'MCSA-107', title: 'Police & Law Enforcement Vehicles', level: 'Intermediate', slug: 'mcsa-107-police-vehicles' },
   { code: 'MCSA-109', title: 'Fire Apparatus Claims', level: 'Advanced', slug: 'mcsa-109-fire-apparatus' },
-  { code: 'MCSA-201', title: 'CMCA Certification Exam', level: 'Certification', slug: 'mcsa-201-cmca-certification' },
 ]
 
 const levelColor: Record<string, string> = {
   'Beginner': 'bg-emerald-100 text-emerald-700',
   'Intermediate': 'bg-blue-100 text-blue-700',
   'Advanced': 'bg-purple-100 text-purple-700',
-  'Certification': 'bg-gold-100 text-yellow-700',
 }
 
 export default function HomePage() {
@@ -56,9 +54,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 relative z-10">
           <div className="max-w-4xl">
             {/* Badge */}
-            <Link href="/founding" className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-8 animate-fade-in-up hover:bg-white/20 hover:border-white/30 transition-all group">
+            <Link href="/resources" className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-8 animate-fade-in-up hover:bg-white/20 hover:border-white/30 transition-all group">
               <Star className="w-3.5 h-3.5 text-gold-400" />
-              <span className="text-white/80 text-xs font-medium tracking-wide uppercase group-hover:text-white transition-colors">Now Enrolling — Founding Members</span>
+              <span className="text-white/80 text-xs font-medium tracking-wide uppercase group-hover:text-white transition-colors">National Reference Library for Appraisers</span>
               <span className="text-white/40 text-xs group-hover:text-white/60 transition-colors">→</span>
             </Link>
 
@@ -73,9 +71,9 @@ export default function HomePage() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up delay-300">
-              <Link href="/membership"
+              <Link href="/resources"
                 className="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-8 py-4 rounded-xl text-base transition-all shadow-lg shadow-gold-500/20 hover:shadow-gold-400/30">
-                Join MCSA Today <ArrowRight className="w-5 h-5" />
+                Browse Resources <ArrowRight className="w-5 h-5" />
               </Link>
               <Link href="/training"
                 className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-xl text-base border border-white/20 transition-all">
@@ -85,7 +83,7 @@ export default function HomePage() {
 
             {/* Trust indicators */}
             <div className="flex flex-wrap gap-6 mt-10 animate-fade-in-up delay-400">
-              {['Adjuster-Built Standards', 'Field-Tested SOPs', 'Carrier-Ready Credentials'].map(t => (
+              {['Adjuster-Built Standards', 'Field-Tested SOPs', 'Source-Cited References'].map(t => (
                 <div key={t} className="flex items-center gap-2 text-slate-300 text-sm">
                   <CheckCircle className="w-4 h-4 text-gold-400" />
                   {t}
@@ -222,7 +220,7 @@ export default function HomePage() {
               <h2 className="text-4xl font-bold text-navy-900" style={{fontFamily:'var(--font-playfair)'}}>Courses built from the field up.</h2>
             </div>
             <Link href="/training" className="hidden md:flex items-center gap-1 text-navy-700 font-semibold text-sm hover:text-navy-900">
-              All 12 Courses <ArrowRight className="w-4 h-4" />
+              All Courses <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -242,64 +240,54 @@ export default function HomePage() {
           </div>
           <div className="text-center mt-8 md:hidden">
             <Link href="/training" className="inline-flex items-center gap-1 text-navy-700 font-semibold">
-              View All 12 Courses <ArrowRight className="w-4 h-4" />
+              View All Courses <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* CMCA CERTIFICATION CALLOUT */}
+      {/* REFERENCE LIBRARY CALLOUT */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-gradient-to-br from-navy-900 to-navy-800 rounded-3xl p-10 md:p-16 flex flex-col md:flex-row items-center gap-10">
-            <div className="flex-1">
-              <div className="inline-block bg-gold-500/20 text-gold-400 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Accreditation</div>
+          <div className="bg-gradient-to-br from-navy-900 to-navy-800 rounded-3xl p-10 md:p-16">
+            <div className="max-w-3xl">
+              <div className="inline-block bg-gold-500/20 text-gold-400 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Reference Library</div>
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-playfair)'}}>
-                Earn the CMCA Designation.
+                Know the unit before you inspect it.
               </h2>
               <p className="text-slate-300 leading-relaxed mb-6">
-                The Certified Municipal Claims Adjuster (CMCA) is the MCSA's flagship credential. Complete the full training curriculum, pass the CMCA examination, and earn a designation that tells carriers and municipalities you've been trained and tested to the MCSA standard.
+                MCSA is building its reference library around ten vehicle categories, from passenger autos and EVs to fire apparatus, school buses and heavy equipment. Every entry will cite its sources and show the date they were checked.
               </p>
               <ul className="space-y-2 mb-8">
-                {['Complete MCSA-101 through MCSA-110', 'Pass the CMCA exam (80% required)', 'Submit a compliant sample file', 'Receive digital certificate and credential listing'].map(item => (
+                {['Pre-inspection briefings', 'Repair guides and procedures from public manufacturer sources', 'Diagrams and manufacturer resources', 'Safety and special operations notes'].map(item => (
                   <li key={item} className="flex items-center gap-2 text-slate-300 text-sm">
                     <CheckCircle className="w-4 h-4 text-gold-400 flex-shrink-0" />
                     {item}
                   </li>
                 ))}
               </ul>
-              <Link href="/accreditation"
+              <Link href="/resources"
                 className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-xl transition-colors">
-                Learn About CMCA <ArrowRight className="w-4 h-4" />
+                Browse Resources <ArrowRight className="w-4 h-4" />
               </Link>
-            </div>
-            <div className="flex-shrink-0">
-              <div className="w-48 h-48 border-4 border-gold-400/30 rounded-full flex items-center justify-center relative">
-                <div className="w-36 h-36 bg-gradient-to-br from-gold-400 to-gold-600 rounded-full flex flex-col items-center justify-center text-navy-900 text-center shadow-2xl shadow-gold-500/30">
-                  <Award className="w-10 h-10 mb-1" />
-                  <div className="font-bold text-lg leading-none" style={{fontFamily:'var(--font-playfair)'}}>CMCA</div>
-                  <div className="text-xs font-medium opacity-80 mt-0.5">Certified</div>
-                </div>
-                <div className="absolute inset-0 border-4 border-gold-400/10 rounded-full animate-ping" style={{animationDuration:'3s'}} />
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* MEMBERSHIP CTA */}
+      {/* CLOSING CTA */}
       <section className="py-24 bg-slate-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-playfair)'}}>
             Ready to work to the standard?
           </h2>
           <p className="text-slate-600 mb-10 text-lg">
-            Professional membership includes all training, the complete resource library, SOPs, labor matrices, and your path to CMCA certification.
+            Training, the reference library, SOPs and labor matrices in one place.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/membership"
+            <Link href="/resources"
               className="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold px-8 py-4 rounded-xl text-base transition-colors">
-              View Membership Options <ArrowRight className="w-5 h-5" />
+              Browse Resources <ArrowRight className="w-5 h-5" />
             </Link>
             <Link href="/training"
               className="inline-flex items-center justify-center gap-2 border border-navy-300 text-navy-700 hover:bg-navy-50 font-semibold px-8 py-4 rounded-xl text-base transition-colors">

@@ -1,12 +1,12 @@
 /**
- * Seeds the Content Library with starter Drafts, one or two per category,
- * so the team fills them in through the UI. Safe to re-run: existing slugs
+ * Seeds the Content Library with the first ten pre-inspection briefings
+ * from the MCSA Content Plan, as Drafts to fill in through the UI. Safe to re-run: existing slugs
  * are skipped.
  *
  *   DATABASE_URL=... OWNER_CLERK_ID=user_xxx node scripts/seed-library.mjs
  *
- * Bodies are outlines only. Anything with a legal deadline must get a cited
- * source and a review date before it is published.
+ * Bodies are outlines only. Every fact needs a source link and the date it
+ * was checked before it is published.
  */
 import pg from 'pg'
 
@@ -16,40 +16,53 @@ if (!DATABASE_URL || !OWNER_CLERK_ID) {
   process.exit(1)
 }
 
-const SOURCE_NOTE = '> Before publishing: cite the source for every deadline or rule, and add the date it was checked.'
+const SOURCE_NOTE = '> Before publishing: OEM procedures come only from public manufacturer sources (otherwise link to the source), every fact gets a source link and the date it was checked, and field advice stays under "Field tip / best practice".'
 
+/** Outline for a pre-inspection briefing. Headings only; nothing is filled in. */
+const briefing = (unit) => `${SOURCE_NOTE}
+
+## What this unit is
+${unit}
+
+## Before you inspect
+
+## Safety and special operations
+
+## What to document
+
+## Repair guides and procedures (public OEM sources)
+
+## Diagrams
+
+## Manufacturer resources
+
+## Field tip / best practice
+
+## Sources (link and date checked)
+`
+
+/** The first ten briefings from the MCSA Content Plan. */
 const ITEMS = [
-  ['photo-standards', 'Photo standards', 'checklist', 'vehicle-damage-appraisal', 'ALL', ['photos'],
-    'Required photos for every vehicle inspection.',
-    '## Required photos\n\n- [ ] Four corners\n- [ ] VIN plate\n- [ ] Odometer / hour meter\n- [ ] Each damaged area: wide, mid, close-up\n- [ ] Unit number and department markings\n\n## Notes\n'],
-  ['supplement-request-guide', 'Supplement request guide', 'guide', 'vehicle-damage-appraisal', 'ALL', ['supplements'],
-    'When and how to request a supplement.', '## When a supplement is needed\n\n## What to include\n\n## Turnaround expectations\n'],
-  ['acv-worksheet', 'ACV worksheet with comparables', 'tool', 'total-loss-valuation', 'ALL', ['total loss', 'valuation'],
-    'Actual cash value worksheet using comparable vehicles.', '## Subject vehicle\n\n## Comparables\n\n| # | Source | Year/Make/Model | Miles | Price | Adjustments |\n| --- | --- | --- | --- | --- | --- |\n\n## Conclusion\n'],
-  ['salvage-and-retention', 'Salvage and owner retention notes', 'template', 'total-loss-valuation', 'ALL', ['salvage'],
-    'Handling salvage value and owner-retained units.', '## Salvage bids\n\n## Owner retention\n\n## Title handling\n'],
-  ['municipal-fleet-guide', 'Police, plow, bus and fire apparatus guide', 'guide', 'municipal-fleet-specialty', 'ALL', ['police', 'fire', 'plow', 'bus'],
-    'Upfit equipment to document: lights, radios, cages, lettering, plows.', '## Police units\n\n## Fire apparatus\n\n## Plow trucks\n\n## Buses\n\n## Upfit equipment checklist\n'],
-  ['claim-intake-checklist', 'Claim intake checklist', 'checklist', 'municipal-claims-process', 'ALL', ['intake'],
-    'Information to collect when a municipal claim comes in.', '## Claimant and vehicle\n\n## Loss details\n\n## Municipal contacts\n\n## Documents requested\n'],
-  ['notice-of-claim-pa', 'Notice-of-claim reference: Pennsylvania', 'reference', 'municipal-claims-process', 'PA', ['notice of claim', 'deadlines'],
-    'Notice requirements for claims against Pennsylvania municipalities.', `${SOURCE_NOTE}\n\n## Who must give notice\n\n## Deadline\n\n## Where to file\n\n## Sources\n`],
-  ['notice-of-claim-ny', 'Notice-of-claim reference: New York', 'reference', 'municipal-claims-process', 'NY', ['notice of claim', 'deadlines'],
-    'Notice requirements for claims against New York municipalities.', `${SOURCE_NOTE}\n\n## Who must give notice\n\n## Deadline\n\n## Where to file\n\n## Sources\n`],
-  ['scene-inspection-checklist', 'Scene inspection checklist', 'checklist', 'liability-investigation', 'ALL', ['scene'],
-    'What to capture at the loss scene.', '## Scene photos\n\n## Measurements\n\n## Witnesses\n\n## Road and weather conditions\n'],
-  ['recorded-statement-outline', 'Recorded statement outline', 'template', 'liability-investigation', 'ALL', ['statements'],
-    'Question outline for recorded statements.', '## Introduction and consent\n\n## Background\n\n## The loss\n\n## Injuries and damages\n\n## Closing\n'],
-  ['recovery-demand-letter', 'Recovery demand letter', 'template', 'subrogation-recovery', 'ALL', ['subrogation'],
-    'Template demand letter for recovery from an at-fault party.', '## Letter\n\n[Date]\n\n[Recipient]\n\nRe: [Claim number]\n\n...\n'],
-  ['evidence-to-keep', 'Evidence-to-keep list', 'checklist', 'subrogation-recovery', 'ALL', ['subrogation', 'evidence'],
-    'What to preserve so recovery is possible.', '- [ ] Damaged parts\n- [ ] Photos with metadata\n- [ ] Police report\n- [ ] Repair invoices\n'],
-  ['appraisal-report-template', 'Appraisal report template', 'template', 'reports-forms', 'ALL', ['report'],
-    'Standard structure for appraisal reports.', '## Assignment\n\n## Vehicle\n\n## Inspection\n\n## Damage and estimate\n\n## Recommendations\n'],
-  ['field-inspection-form', 'Field inspection form', 'form', 'reports-forms', 'ALL', ['inspection'],
-    'Form to complete on site.', '## Inspection details\n\n| Field | Value |\n| --- | --- |\n| Date | |\n| Location | |\n| Unit number | |\n'],
-  ['appraiser-onboarding', 'Onboarding module for new appraisers', 'module', 'training-modules', 'ALL', ['onboarding'],
-    'First-week training for new appraisers.', '## Welcome\n\n## How we work\n\n## Tools and accounts\n\n## First assignments\n'],
+  ['briefing-street-sweeper', 'Pre-inspection briefing: street sweeper', 'guide', 'municipal-equipment', 'ALL', ['briefing', 'street sweeper'],
+    'What to know before inspecting a street sweeper.', briefing('Street sweeper')],
+  ['briefing-ev-high-voltage', 'Pre-inspection briefing: EV high-voltage safety', 'guide', 'electric-vehicles', 'ALL', ['briefing', 'ev', 'high voltage'],
+    'High-voltage safety before inspecting an electric vehicle.', briefing('Electric vehicle (high-voltage system)')],
+  ['briefing-fire-apparatus', 'Pre-inspection briefing: fire apparatus', 'guide', 'fire-apparatus', 'ALL', ['briefing', 'fire'],
+    'What to know before inspecting fire apparatus.', briefing('Fire apparatus')],
+  ['briefing-ambulance', 'Pre-inspection briefing: ambulance', 'guide', 'emergency-first-responder', 'ALL', ['briefing', 'ambulance'],
+    'What to know before inspecting an ambulance.', briefing('Ambulance')],
+  ['briefing-school-bus', 'Pre-inspection briefing: school bus', 'guide', 'school-buses', 'ALL', ['briefing', 'school bus'],
+    'What to know before inspecting a school bus.', briefing('School bus')],
+  ['briefing-otr-tractor', 'Pre-inspection briefing: over-the-road tractor', 'guide', 'over-the-road-trucks', 'ALL', ['briefing', 'tractor'],
+    'What to know before inspecting an over-the-road tractor.', briefing('Over-the-road tractor')],
+  ['briefing-class-a-rv', 'Pre-inspection briefing: Class A RV', 'guide', 'recreational-vehicles', 'ALL', ['briefing', 'rv'],
+    'What to know before inspecting a Class A motorhome.', briefing('Class A RV')],
+  ['briefing-transit-bus', 'Pre-inspection briefing: transit bus', 'guide', 'buses', 'ALL', ['briefing', 'transit bus'],
+    'What to know before inspecting a transit bus.', briefing('Transit bus')],
+  ['briefing-wheel-loader', 'Pre-inspection briefing: wheel loader', 'guide', 'heavy-equipment', 'ALL', ['briefing', 'wheel loader'],
+    'What to know before inspecting a wheel loader.', briefing('Wheel loader')],
+  ['briefing-passenger-auto-adas', 'Pre-inspection briefing: passenger auto ADAS', 'guide', 'passenger-auto', 'ALL', ['briefing', 'adas'],
+    'Driver-assist sensors and calibration to note on a passenger auto.', briefing('Passenger auto with ADAS')],
 ]
 
 const pool = new pg.Pool({ connectionString: DATABASE_URL, ssl: DATABASE_URL.includes('localhost') || DATABASE_URL.includes('host=/') ? false : { rejectUnauthorized: false } })

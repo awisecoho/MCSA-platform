@@ -17,6 +17,12 @@ describe('schemas', () => {
     expect(createItemSchema.safeParse({ ...valid, jurisdiction: 'OH' }).success).toBe(false)
   })
 
+  it('accepts the vehicle categories and keeps old categories valid for existing drafts', () => {
+    expect(createItemSchema.safeParse({ ...valid, category: 'fire-apparatus' }).success).toBe(true)
+    expect(createItemSchema.safeParse({ ...valid, category: 'heavy-equipment' }).success).toBe(true)
+    expect(updateItemSchema.safeParse({ base_version: 1, category: 'municipal-claims-process' }).success).toBe(true)
+  })
+
   it('rejects missing or tiny titles', () => {
     expect(createItemSchema.safeParse({ ...valid, title: '' }).success).toBe(false)
     expect(createItemSchema.safeParse({ ...valid, title: 'ab' }).success).toBe(false)

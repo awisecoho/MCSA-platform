@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import MarkdownPreview from './MarkdownPreview'
-import { LIBRARY_CATEGORIES, JURISDICTIONS, ITEM_TYPE_LABELS } from '@/lib/library/categories'
+import { LIBRARY_CATEGORIES, JURISDICTIONS, ITEM_TYPE_LABELS, isLegacyCategory, categoryLabel } from '@/lib/library/categories'
 
 export interface EditorInitial {
   id?: string
@@ -74,6 +74,7 @@ export default function ItemEditor({ initial }: { initial: EditorInitial }) {
         <div>
           <label className={label} htmlFor="category">Category</label>
           <select id="category" className={field} value={f.category} onChange={e => set('category', e.target.value)}>
+            {isLegacyCategory(f.category) && <option value={f.category}>{categoryLabel(f.category)}</option>}
             {LIBRARY_CATEGORIES.map(c => <option key={c.slug} value={c.slug}>{c.label}</option>)}
           </select>
         </div>

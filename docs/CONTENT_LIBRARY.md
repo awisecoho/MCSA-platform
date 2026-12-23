@@ -78,9 +78,9 @@ Do not add new `CREATE TABLE` statements to API routes; add a migration instead.
 DATABASE_URL=... OWNER_CLERK_ID=user_xxx npm run seed:library
 ```
 
-Creates 15 starter Drafts across the eight categories, owned by the given user. Safe to re-run. Categories live in `src/lib/library/categories.ts`.
+Creates the first ten pre-inspection briefings from the MCSA Content Plan as Drafts, owned by the given user. Safe to re-run. The ten vehicle categories live in `src/lib/library/categories.ts`; the eight older categories stay valid there so existing drafts still open and save.
 
-**Legal deadlines:** items such as notice-of-claim references must cite a source and record the date checked before they are published. Pennsylvania first, then New York.
+**Sources:** every entry must cite its sources and record the date they were checked before it is published. OEM procedures come only from public manufacturer sources; otherwise link to the source. Keep field advice under a "Field tip / best practice" heading, apart from facts.
 
 ## Activity log events
 
