@@ -15,7 +15,7 @@ export default function PrivacyPage() {
             <span className="text-white">Privacy Policy</span>
           </div>
           <h1 className="text-4xl font-bold text-white" style={{ fontFamily: 'var(--font-playfair)' }}>Privacy Policy</h1>
-          <p className="text-slate-400 mt-2 text-sm">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+          <p className="text-slate-400 mt-2 text-sm">Last updated: December 23, 2026</p>
         </div>
       </div>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -28,13 +28,22 @@ export default function PrivacyPage() {
           <p>We use the information we collect to operate the MCSA platform, deliver training content, send account and transactional communications, and improve our services. We do not sell your personal information to third parties.</p>
 
           <h2>Data Storage and Security</h2>
-          <p>Your data is stored securely using Supabase, a SOC 2 compliant cloud database provider. All data is encrypted at rest and in transit. We implement appropriate technical and organizational measures to protect your information.</p>
+          <p>Your account and course data are stored in a Neon Postgres database, and files uploaded to the reference library are stored in Neon storage. Data is sent over encrypted connections. We implement appropriate technical and organizational measures to protect your information.</p>
+
+          <h2>Service Providers</h2>
+          <p>We use a small number of providers to run the platform. Each one receives only what it needs to do its job:</p>
+          <ul>
+            <li><strong>Clerk</strong> handles sign-in and account management, and stores your name, email address, and login details.</li>
+            <li><strong>Neon</strong> hosts our database and file storage.</li>
+            <li><strong>Vercel</strong> hosts the website and processes standard request information, such as IP addresses, to serve pages.</li>
+            <li><strong>Sentry</strong>, when error monitoring is turned on, receives reports of errors in the site. We configure it not to send personal information, to remove web address details, and to mask all text and form entries in error recordings.</li>
+          </ul>
 
           <h2>Cookies</h2>
-          <p>We use essential cookies to maintain your login session and remember your preferences. We do not use tracking or advertising cookies.</p>
+          <p>We use essential cookies, set by Clerk, to keep you signed in. We do not use tracking or advertising cookies.</p>
 
           <h2>Communications</h2>
-          <p>By creating an account, you agree to receive transactional emails such as account confirmations and course completions. You may opt out of marketing communications at any time via the unsubscribe link in any email.</p>
+          <p>We send account emails, such as sign-in and verification messages, through Clerk. Any optional or marketing email we send will include an unsubscribe link.</p>
 
           <h2>Your Rights</h2>
           <p>You may request access to, correction of, or deletion of your personal data at any time by contacting us at <a href="mailto:privacy@municipalclaims.org" className="text-navy-700">privacy@municipalclaims.org</a>. Account deletion will permanently remove your profile and enrollment history.</p>
