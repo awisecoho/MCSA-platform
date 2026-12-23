@@ -34,6 +34,10 @@ export default async function ReferencePage({ searchParams }: { searchParams: Re
         <p className="text-sm text-gray-500">Pre-inspection briefings and references for appraisers, by vehicle type.</p>
       </div>
       <ReferenceNotice />
+      <div className="flex flex-wrap gap-2 text-sm">
+        <Link href="/reference/browse" className="px-3 py-1.5 rounded-lg border border-gray-200 bg-white text-gray-700 hover:border-gray-400">Library index</Link>
+        <Link href="/reference/quick-start" className="px-3 py-1.5 rounded-lg border border-gray-200 bg-white text-gray-700 hover:border-gray-400">Pre-inspection quick start</Link>
+      </div>
 
       <form action="/reference" className="relative">
         <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
