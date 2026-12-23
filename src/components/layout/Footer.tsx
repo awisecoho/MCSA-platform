@@ -57,9 +57,6 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {[
                 ['About MCSA', '/about'],
-                ['Founding Membership', '/founding'],
-                ['Membership', '/membership'],
-                ['Accreditation & CMCA', '/accreditation'],
                 ['Resource Library', '/resources'],
                 ['Standards & SOPs', '/resources'],
                 ['Contact', '/contact'],
@@ -79,7 +76,6 @@ export default function Footer() {
                 ['Member Login', '/login'],
                 ['Dashboard', '/dashboard'],
                 ['My Courses', '/dashboard/courses'],
-                ['My Certifications', '/dashboard/certifications'],
                 ['Resource Library', '/dashboard/resources'],
                 ['Account Settings', '/dashboard/settings'],
               ].map(([label, href]) => (
@@ -88,7 +84,7 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-            <Link href="/membership"
+            <Link href="/sign-up"
               className="inline-block bg-gold-500 hover:bg-gold-400 text-navy-900 font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors">
               Join MCSA →
             </Link>

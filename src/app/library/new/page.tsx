@@ -12,7 +12,7 @@ export default function NewItemPage() {
       </div>
       <div className="bg-white border border-gray-200 rounded-xl p-5">
         <ItemEditor initial={{
-          title: '', summary: '', item_type: 'guide', category: 'vehicle-damage-appraisal',
+          title: '', summary: '', item_type: 'guide', category: 'passenger-auto',
           jurisdiction: 'ALL', tags: [], body_md: '',
         }} />
       </div>

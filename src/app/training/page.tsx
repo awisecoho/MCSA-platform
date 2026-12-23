@@ -4,20 +4,18 @@ import { useState, useEffect } from 'react'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import Link from 'next/link'
-import { BookOpen, Clock, ArrowRight, Award, ChevronRight, Loader2, Play, FileText } from 'lucide-react'
+import { BookOpen, Clock, ArrowRight, ChevronRight, Loader2, Play, FileText } from 'lucide-react'
 
 const LEVEL_STYLE: Record<string, string> = {
   Beginner:     'bg-emerald-100 text-emerald-700',
   Intermediate: 'bg-blue-100 text-blue-700',
   Advanced:     'bg-purple-100 text-purple-700',
-  Certification:'bg-amber-100 text-amber-700',
 }
 
 const TRACK_ORDER = [
   { label: 'Foundation',    levels: ['Beginner'],     color: 'border-emerald-300 bg-emerald-50',  dot: 'bg-emerald-500' },
   { label: 'Core Skills',   levels: ['Intermediate'], color: 'border-blue-300 bg-blue-50',        dot: 'bg-blue-500' },
   { label: 'Specialty',     levels: ['Advanced'],     color: 'border-purple-300 bg-purple-50',    dot: 'bg-purple-500' },
-  { label: 'Certification', levels: ['Certification'],color: 'border-amber-300 bg-amber-50',      dot: 'bg-amber-500' },
 ]
 
 export default function TrainingPage() {
@@ -45,22 +43,15 @@ export default function TrainingPage() {
             </div>
             <h1 className="text-4xl font-bold mb-4">Municipal Claims Training</h1>
             <p className="text-gray-300 text-lg leading-relaxed">
-              12 courses built from field experience. Start with the Foundation track
-              and work through to CMCA certification — or go straight to the apparatus
-              type you're working on.
+              Courses built from field experience. Start with the Foundation track,
+              or go straight to the apparatus type you're working on.
             </p>
             <div className="flex flex-wrap gap-6 mt-8 text-sm text-gray-400">
               <span className="flex items-center gap-2">
-                <BookOpen className="w-4 h-4 text-amber-400" />12 courses
-              </span>
-              <span className="flex items-center gap-2">
-                <Clock className="w-4 h-4 text-amber-400" />50 modules
+                <BookOpen className="w-4 h-4 text-amber-400" />{loading ? 'Courses' : `${courses.length} courses`}
               </span>
               <span className="flex items-center gap-2">
                 <Play className="w-4 h-4 text-amber-400" />Reference videos
-              </span>
-              <span className="flex items-center gap-2">
-                <Award className="w-4 h-4 text-amber-400" />CMCA certification
               </span>
             </div>
           </div>

@@ -3,6 +3,7 @@ export const dynamic = 'force-dynamic'
 
 import { NextResponse } from 'next/server'
 import { sql } from '@/lib/db'
+import { isHiddenCourse } from '@/lib/hidden-courses'
 
 export async function GET() {
   try {
@@ -11,7 +12,7 @@ export async function GET() {
       WHERE is_published = true
       ORDER BY order_index
     `
-    return NextResponse.json({ courses })
+    return NextResponse.json({ courses: courses.filter((c: any) => !isHiddenCourse(c.slug)) })
   } catch (err: any) {
     return NextResponse.json({ error: err.message }, { status: 500 })
   }

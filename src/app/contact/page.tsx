@@ -1,7 +1,7 @@
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import Link from 'next/link'
-import { Mail, ChevronRight, MessageSquare, Users, Award } from 'lucide-react'
+import { Mail, ChevronRight, MessageSquare } from 'lucide-react'
 
 export default function ContactPage() {
   return (
@@ -15,16 +15,14 @@ export default function ContactPage() {
             <span className="text-white">Contact</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-playfair)'}}>Contact MCSA</h1>
-          <p className="text-slate-300 max-w-xl">Questions about membership, training, or the CMCA? We're here to help.</p>
+          <p className="text-slate-300 max-w-xl">Questions about training, the reference library, or the standards? We're here to help.</p>
         </div>
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div className="grid grid-cols-1 gap-6 mb-12 max-w-md">
           {[
             { icon: MessageSquare, title: 'General Inquiries', email: 'info@municipalclaims.org', desc: 'Questions about the association, standards, or getting involved.' },
-            { icon: Users, title: 'Membership', email: 'membership@municipalclaims.org', desc: 'Membership options, billing, team accounts, and carrier programs.' },
-            { icon: Award, title: 'Certification', email: 'certification@municipalclaims.org', desc: 'CMCA requirements, exam scheduling, and credential verification.' },
           ].map(c => (
             <div key={c.title} className="bg-white rounded-2xl border border-slate-200 p-6">
               <div className="w-10 h-10 bg-navy-50 rounded-xl flex items-center justify-center mb-4">
@@ -60,8 +58,8 @@ export default function ContactPage() {
               <label className="block text-sm font-medium text-slate-700 mb-1.5">Topic</label>
               <select className="w-full px-4 py-3 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-navy-500 bg-white">
                 <option>General inquiry</option>
-                <option>Membership question</option>
-                <option>CMCA certification</option>
+                <option>Training question</option>
+                <option>Reference library</option>
                 <option>Carrier / TPA program</option>
                 <option>Standards feedback</option>
                 <option>Other</option>

@@ -65,7 +65,6 @@ const LEVEL_COLOR: Record<string, string> = {
   Beginner:      'bg-emerald-100 text-emerald-700',
   Intermediate:  'bg-blue-100 text-blue-700',
   Advanced:      'bg-purple-100 text-purple-700',
-  Certification: 'bg-amber-100 text-amber-700',
 }
 
 // ─── LEARNING OUTCOMES ───────────────────────────────────────────────────────
@@ -135,11 +134,6 @@ const OUTCOMES: Record<string, string[]> = {
     'Identify and apply the 5 automatic failure triggers',
     'Deliver actionable compliance feedback by category',
     'Build a QA sampling program with appropriate triggers and KPIs',
-  ],
-  'mcsa-201-cmca-certification': [
-    'Demonstrate mastery of all MCSA-101 through MCSA-301 core competencies',
-    'Pass the 60-question CMCA proctored examination with 80% or higher',
-    'Earn the Certified Municipal Claims Adjuster (CMCA) designation',
   ],
 }
 

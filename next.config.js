@@ -6,6 +6,18 @@ const nextConfig = {
     serverComponentsExternalPackages: ['pg'],
     instrumentationHook: true,
   },
+  // Pages removed when MCSA dropped certification, paid membership and the
+  // Claim Package Builder (Content Plan, Dec 2026). Old links land somewhere useful.
+  async redirects() {
+    return [
+      { source: '/membership/:path*', destination: '/training', permanent: false },
+      { source: '/accreditation/:path*', destination: '/training', permanent: false },
+      { source: '/founding/:path*', destination: '/', permanent: false },
+      { source: '/dashboard/certifications', destination: '/dashboard', permanent: false },
+      { source: '/tools/:path*', destination: '/dashboard', permanent: false },
+      { source: '/training/mcsa-201-cmca-certification', destination: '/training', permanent: false },
+    ]
+  },
 }
 
 module.exports = withSentryConfig(nextConfig, {
