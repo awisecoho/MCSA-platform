@@ -37,9 +37,7 @@ if ! command -v vercel &> /dev/null; then
   npm install -g vercel
 fi
 
-vercel deploy --prod \
-  --env NEXT_PUBLIC_SUPABASE_URL="https://izqenzzlzuiqbyodvuxo.supabase.co" \
-  --env NEXT_PUBLIC_SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml6cWVuenpsenVpcWJ5b2R2dXhvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY4MzMyOTEsImV4cCI6MjA5MjQwOTI5MX0.IgdFNnq7P7_Z7S1M_JKAwhgtjwOc43NyJohijKP1JxE"
+vercel deploy --prod
 
 echo ""
 echo "✓ MCSA Platform is LIVE!"

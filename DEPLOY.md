@@ -34,14 +34,7 @@ When prompted during `vercel deploy`:
 ## Step 4 — Set Environment Variables in Vercel Dashboard
 Go to: vercel.com → mcsa-platform → Settings → Environment Variables
 
-Add these two:
-```
-NEXT_PUBLIC_SUPABASE_URL
-= https://izqenzzlzuiqbyodvuxo.supabase.co
-
-NEXT_PUBLIC_SUPABASE_ANON_KEY
-= eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml6cWVuenpsenVpcWJ5b2R2dXhvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY4MzMyOTEsImV4cCI6MjA5MjQwOTI5MX0.IgdFNnq7P7_Z7S1M_JKAwhgtjwOc43NyJohijKP1JxE
-```
+The app no longer uses Supabase. Set the database and sign-in variables there (DATABASE_URL for Neon and the Clerk keys); never commit their values to the repo.
 
 Then run `vercel deploy --prod` once more to pick them up.
 

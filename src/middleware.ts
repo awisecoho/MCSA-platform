@@ -17,7 +17,6 @@ const isPublicRoute = createRouteMatcher([
   '/api/webhooks(.*)',
   '/api/courses(.*)',
   '/api/resources(.*)',
-  '/api/debug',
 ])
 
 const isAdminRoute = createRouteMatcher([
