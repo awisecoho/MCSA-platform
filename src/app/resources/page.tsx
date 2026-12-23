@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
+import NextLink from 'next/link'
 import { Loader2, Search, FileText, Video, Link as LinkIcon, BookOpen, ExternalLink } from 'lucide-react'
 
 const CATEGORIES = ['All', 'OEM', 'Diagram', 'Standards']
@@ -74,6 +75,11 @@ export default function ResourcesPage() {
       </div>
 
       <div className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8">
+        <div className="mb-6 border border-amber-200 bg-amber-50 rounded-xl px-4 py-3 text-sm text-amber-900 flex flex-wrap items-center justify-between gap-3">
+          <span>Looking for pre-inspection briefings by vehicle type? They are in the reference library.</span>
+          <NextLink href="/reference" className="font-semibold text-[#07061f] hover:underline">Open the reference library</NextLink>
+        </div>
+
         {/* Filters */}
         <div className="flex flex-col sm:flex-row gap-3 mb-5">
           <div className="relative flex-1">

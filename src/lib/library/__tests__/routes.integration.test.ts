@@ -82,6 +82,11 @@ describe.skipIf(!url)('library routes (integration)', async () => {
     as('user_staff', 'member', true)
     await status.POST(new Request('http://t', json({ action: 'submit' })), { params: { id: item.id } })
     as('user_admin', 'admin')
+    // Entry rules: no Facts, Field tips, dated source or review date yet → 422
+    const blocked = await status.POST(new Request('http://t', json({ action: 'publish' })), { params: { id: item.id } })
+    expect(blocked.status).toBe(422)
+    const complete = 'Last reviewed: 2026-12-23\n\n## Facts\nA fact.\n\n## Field tips\nA tip.\n\n## Sources\n- Maker page, https://example.com/x, checked 2026-12-23\n'
+    expect((await one.PATCH(new Request(`http://t/api/library/${item.id}`, { ...json({ base_version: 2, body_md: complete }), method: 'PATCH' }), { params: { id: item.id } })).status).toBe(200)
     const pub = await status.POST(new Request('http://t', json({ action: 'publish' })), { params: { id: item.id } })
     expect((await pub.json()).item.status).toBe('published')
 

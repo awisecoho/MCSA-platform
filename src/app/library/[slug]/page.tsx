@@ -13,6 +13,7 @@ import FileList from '@/components/library/FileList'
 import FileUploader from '@/components/library/FileUploader'
 import VersionHistory from '@/components/library/VersionHistory'
 import DeleteItemButton from '@/components/library/DeleteItemButton'
+import EntryRulesPanel from '@/components/library/EntryRulesPanel'
 
 export default async function ItemPage({ params }: { params: { slug: string } }) {
   const [access, detail] = await Promise.all([getUserAccess(), getItem(params.slug)])
@@ -77,6 +78,12 @@ export default async function ItemPage({ params }: { params: { slug: string } })
           )}
           <div className="pt-2 border-t border-gray-100"><StatusActions itemId={item.id} actions={actions} /></div>
         </div>
+
+        {item.status !== 'archived' && item.status !== 'published' && (
+          <div className="bg-white border border-gray-200 rounded-xl p-4">
+            <EntryRulesPanel body={version?.body_md ?? ''} />
+          </div>
+        )}
 
         <div className="bg-white border border-gray-200 rounded-xl p-4">
           <h2 className="font-semibold text-gray-900 mb-3 text-sm">History</h2>

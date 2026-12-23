@@ -195,6 +195,65 @@ export async function getStatus(id: string): Promise<ItemStatus | null> {
   return rows[0]?.status ?? null
 }
 
+/** The markdown of the item's current version ('' when it has none). */
+export async function getCurrentBody(id: string): Promise<string> {
+  const { rows } = await pool.query<{ body_md: string }>(
+    `SELECT v.body_md FROM mcsa_library_items i
+       JOIN mcsa_library_versions v ON v.id = i.current_version_id
+      WHERE i.id = $1`, [id],
+  )
+  return rows[0]?.body_md ?? ''
+}
+
+export interface ReaderFilters { q?: string; category?: string; page: number }
+
+/** Published entries only, for the reader view. */
+export async function listPublished(f: ReaderFilters): Promise<{ items: LibraryItem[]; total: number }> {
+  const where: string[] = [`i.status = 'published'`]
+  const params: unknown[] = []
+  if (f.q) {
+    params.push(f.q)
+    const n = params.length
+    where.push(`(i.search @@ websearch_to_tsquery('english', $${n}) OR i.title ILIKE '%' || $${n}::text || '%')`)
+  }
+  if (f.category) { params.push(f.category); where.push(`i.category = $${params.length}`) }
+  params.push(PAGE_SIZE, (f.page - 1) * PAGE_SIZE)
+  const { rows } = await pool.query<LibraryItem & { total: string }>(
+    `SELECT i.*, count(*) OVER () AS total
+       FROM mcsa_library_items i
+      WHERE ${where.join(' AND ')}
+      ORDER BY i.title ASC
+      LIMIT $${params.length - 1} OFFSET $${params.length}`,
+    params,
+  )
+  const total = rows[0] ? Number(rows[0].total) : 0
+  return { items: rows.map(({ total: _t, ...r }) => r as LibraryItem), total }
+}
+
+/** Every published entry with its current text, for the index and quick starts. */
+export async function allPublished(): Promise<(LibraryItem & { body_md: string })[]> {
+  const { rows } = await pool.query<LibraryItem & { body_md: string | null }>(
+    `SELECT i.*, v.body_md FROM mcsa_library_items i
+       LEFT JOIN mcsa_library_versions v ON v.id = i.current_version_id
+      WHERE i.status = 'published'
+      ORDER BY i.title ASC`,
+  )
+  return rows.map(r => ({ ...r, body_md: r.body_md ?? '' }))
+}
+
+/** One published entry with its current text, or null if it is not published. */
+export async function getPublished(slug: string): Promise<{ item: LibraryItem; body: string } | null> {
+  const { rows } = await pool.query<LibraryItem & { body_md: string | null }>(
+    `SELECT i.*, v.body_md FROM mcsa_library_items i
+       LEFT JOIN mcsa_library_versions v ON v.id = i.current_version_id
+      WHERE i.slug = $1 AND i.status = 'published'`, [slug],
+  )
+  const row = rows[0]
+  if (!row) return null
+  const { body_md, ...item } = row
+  return { item: item as LibraryItem, body: body_md ?? '' }
+}
+
 export async function listVersions(id: string): Promise<Omit<LibraryVersion, 'body_md'>[]> {
   const { rows } = await pool.query(
     `SELECT id, item_id, version_number, change_note, created_by, created_at
