@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import ItemEditor from '@/components/library/ItemEditor'
+import { ENTRY_TEMPLATE } from '@/lib/library/entry-rules'
 
 export const metadata = { title: 'New item · MCSA Library' }
 
@@ -13,7 +14,7 @@ export default function NewItemPage() {
       <div className="bg-white border border-gray-200 rounded-xl p-5">
         <ItemEditor initial={{
           title: '', summary: '', item_type: 'guide', category: 'passenger-auto',
-          jurisdiction: 'ALL', tags: [], body_md: '',
+          jurisdiction: 'ALL', tags: [], body_md: ENTRY_TEMPLATE,
         }} />
       </div>
     </div>

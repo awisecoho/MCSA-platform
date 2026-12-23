@@ -16,27 +16,31 @@ if (!DATABASE_URL || !OWNER_CLERK_ID) {
   process.exit(1)
 }
 
-const SOURCE_NOTE = '> Before publishing: OEM procedures come only from public manufacturer sources (otherwise link to the source), every fact gets a source link and the date it was checked, and field advice stays under "Field tip / best practice".'
+const SOURCE_NOTE = '> Before publishing: OEM procedures come only from public manufacturer sources (otherwise link to the source), every fact gets a source link and the date it was checked, and field advice stays under "Field tips". The library blocks Publish until the Last reviewed date, Facts, Field tips and at least one dated source are filled in.'
 
 /** Outline for a pre-inspection briefing. Headings only; nothing is filled in. */
 const briefing = (unit) => `${SOURCE_NOTE}
 
+Last reviewed:
+
 ## What this unit is
 ${unit}
 
-## Before you inspect
+## Facts
 
-## Safety and special operations
+### Before you inspect
 
-## What to document
+### Safety and special operations
 
-## Repair guides and procedures (public OEM sources)
+### What to document
 
-## Diagrams
+### Repair guides and procedures (public OEM sources)
 
-## Manufacturer resources
+### Diagrams
 
-## Field tip / best practice
+### Manufacturer resources
+
+## Field tips
 
 ## Sources (link and date checked)
 `
