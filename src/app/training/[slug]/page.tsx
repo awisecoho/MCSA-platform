@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from 'react'
 import { useParams } from 'next/navigation'
 import { useUser } from '@clerk/nextjs'
 import Navigation from '@/components/layout/Navigation'
+import CourseQuizAndCertificate from '@/components/training/CourseQuizAndCertificate'
 import Link from 'next/link'
 import ReactMarkdown from 'react-markdown'
 import { useMemo } from 'react'
@@ -716,6 +717,9 @@ export default function CoursePage() {
                 </Link>
               </div>
             )}
+
+            {/* Quiz and certificate of completion */}
+            {user && enrollment && <CourseQuizAndCertificate slug={slug} allComplete={allComplete} />}
           </main>
         </div>
       </div>

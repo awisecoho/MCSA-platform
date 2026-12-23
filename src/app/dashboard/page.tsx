@@ -6,13 +6,14 @@ import { useRouter } from 'next/navigation'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import Link from 'next/link'
-import { BookOpen, CheckCircle, ArrowRight, Clock, Loader2 } from 'lucide-react'
+import { BookOpen, CheckCircle, ArrowRight, Clock, Loader2, Award } from 'lucide-react'
 
 export default function Dashboard() {
   const { user, isLoaded } = useUser()
   const router = useRouter()
   const [enrollments, setEnrollments] = useState<any[]>([])
   const [dataLoaded, setDataLoaded] = useState(false)
+  const [certificates, setCertificates] = useState<any[]>([])
 
   useEffect(() => {
     if (!isLoaded) return
@@ -21,8 +22,10 @@ export default function Dashboard() {
     // Fetch enrollment data from API
     Promise.all([
       fetch('/api/enrollments/all').then(r => r.json()).catch(() => ({ enrollments: [] })),
-    ]).then(([enrData]) => {
+      fetch('/api/certificates/mine').then(r => r.json()).catch(() => ({ certificates: [] })),
+    ]).then(([enrData, certData]) => {
       setEnrollments(enrData.enrollments || [])
+      setCertificates(certData.certificates || [])
       setDataLoaded(true)
     })
   }, [isLoaded, user, router])
@@ -138,17 +141,39 @@ export default function Dashboard() {
               </div>
               <div className="px-6 py-3 bg-gray-50 border-t border-gray-100 text-center">
                 <Link href="/training" className="text-xs text-amber-600 font-medium hover:underline">
-                  View all 12 courses →
+                  View all courses →
                 </Link>
               </div>
             </div>
           )}
         </div>
 
+        {/* ── CERTIFICATES OF COMPLETION ──────────────────────────────── */}
+        {certificates.length > 0 && (
+          <div className="mb-8 bg-white rounded-xl border border-gray-200">
+            <div className="px-6 py-4 border-b border-gray-100 flex items-center gap-2">
+              <Award className="w-4 h-4 text-emerald-600" />
+              <h2 className="font-semibold text-[#07061f]">Certificates of completion</h2>
+            </div>
+            <div className="divide-y divide-gray-100">
+              {certificates.map((c: any) => (
+                <Link key={c.certificate_number} href={`/certificates/${c.certificate_number}`}
+                  className="flex items-center gap-4 px-6 py-3.5 hover:bg-gray-50 transition-colors group">
+                  <span className="text-sm text-gray-700 flex-1">{c.course_title}</span>
+                  <span className="text-xs text-gray-400 flex-shrink-0">{new Date(c.issued_at).toLocaleDateString()}</span>
+                  <span className="font-mono text-xs text-gray-500 flex-shrink-0">{c.certificate_number}</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-gray-300 flex-shrink-0 group-hover:text-amber-500 transition-colors" />
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* Quick links */}
         <div className="border-t border-gray-200 pt-6 flex flex-wrap gap-4 text-sm">
           <Link href="/resources" className="text-gray-500 hover:text-amber-600 transition-colors">Resource Library</Link>
           <Link href="/training" className="text-gray-500 hover:text-amber-600 transition-colors">All Courses</Link>
+          <Link href="/reference" className="text-gray-500 hover:text-amber-600 transition-colors">Reference Library</Link>
         </div>
 
       </div>
