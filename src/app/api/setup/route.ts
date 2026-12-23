@@ -1,15 +1,14 @@
 import { NextResponse } from 'next/server'
+import { adminOnly } from '@/lib/admin-guard'
 import { pool } from '@/lib/db'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 
-export async function GET(req: Request) {
-  const { searchParams } = new URL(req.url)
-  const token = searchParams.get('token')
-  if (token !== 'mcsa-setup-2026') {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
-  }
+export async function GET() {
+  // Admin sign-in required. These routes create tables and reseed content.
+  const denied = await adminOnly()
+  if (denied) return denied
 
   const dbUrl = process.env.DATABASE_URL || ''
   const hasUrl = !!dbUrl
