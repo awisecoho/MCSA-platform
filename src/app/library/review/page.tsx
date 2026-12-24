@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import { getUserAccess } from '@/lib/auth'
-import { reviewQueue } from '@/lib/library/repo'
+import { reviewQueue, listDrafts } from '@/lib/library/repo'
 import { displayNames } from '@/lib/library/people'
 import { categoryLabel, ITEM_TYPE_LABELS } from '@/lib/library/categories'
 import StatusActions from '@/components/library/StatusActions'
+import ReviewPublishButton from '@/components/library/ReviewPublishButton'
+import { checkEntryRules, onlyNeedsReviewDate, stampReviewed, todayInNewYork } from '@/lib/library/entry-rules'
 
 export const metadata = { title: 'Review queue · MCSA Library' }
 
@@ -15,8 +17,19 @@ function waited(iso: string | null): { text: string; old: boolean } {
 
 export default async function ReviewPage() {
   const access = await getUserAccess()
-  const items = await reviewQueue()
+  const [items, drafts] = await Promise.all([
+    reviewQueue(),
+    access.library.canPublish ? listDrafts() : Promise.resolve([]),
+  ])
   const names = await displayNames(items.map(i => i.owner_clerk_id))
+  const today = todayInNewYork()
+
+  // What blocks each draft once the review date is added.
+  const blocker = (body: string): string | undefined => {
+    const r = checkEntryRules(stampReviewed(body, today))
+    if (r.ok) return undefined
+    return onlyNeedsReviewDate(r) ? undefined : `Needs editing first. Missing: ${r.problems.join('; ')}.`
+  }
 
   return (
     <div className="space-y-5">
@@ -47,6 +60,37 @@ export default async function ReviewPage() {
             )
           })}
         </ul>
+      )}
+
+      {access.library.canPublish && (
+        <section className="space-y-3 pt-4">
+          <div>
+            <h2 className="text-lg font-semibold text-[#07061f]">Drafts waiting on your review</h2>
+            <p className="text-sm text-gray-500">
+              {drafts.length} draft{drafts.length === 1 ? '' : 's'}. Open each one and check its facts against its sources.
+              When it reads right, press Reviewed, publish. That dates it {today}, takes off the draft note and publishes it.
+              To change anything first, use Edit on the entry.
+            </p>
+          </div>
+          {drafts.length === 0 ? (
+            <div className="bg-white border border-gray-200 rounded-xl p-6 text-center text-gray-500">No drafts.</div>
+          ) : (
+            <ul className="space-y-3">
+              {drafts.map(d => (
+                <li key={d.id} className="bg-white border border-gray-200 rounded-xl p-4 flex flex-col md:flex-row md:items-center gap-3">
+                  <div className="flex-1">
+                    <Link href={`/library/${d.slug}`} className="font-medium text-[#07061f] hover:text-amber-700">{d.title}</Link>
+                    <div className="text-xs text-gray-500 mt-0.5">
+                      {ITEM_TYPE_LABELS[d.item_type]} · {categoryLabel(d.category)} · v{d.version_number ?? 0}
+                    </div>
+                  </div>
+                  <ReviewPublishButton itemId={d.id} baseVersion={d.version_number ?? 0} today={today}
+                    disabledReason={d.version_number ? blocker(d.body_md) : 'This draft has no text yet.'} />
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
       )}
     </div>
   )

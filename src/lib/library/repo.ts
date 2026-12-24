@@ -10,6 +10,7 @@ import type {
 import type { CreateItemInput, UpdateItemInput } from './schemas'
 import { slugify, uniqueSlug } from './slug'
 import { HttpError } from './http'
+import { checkEntryRules, publishBlockedMessage, stampReviewed } from './entry-rules'
 
 export const PAGE_SIZE = 25
 
@@ -85,6 +86,74 @@ export async function reviewQueue(): Promise<LibraryItemSummary[]> {
       ORDER BY i.submitted_at ASC NULLS LAST`,
   )
   return rows
+}
+
+/** Drafts with their current text, oldest change first, for the review page. */
+export async function listDrafts(): Promise<(LibraryItemSummary & { body_md: string })[]> {
+  const { rows } = await pool.query<LibraryItemSummary & { body_md: string | null }>(
+    `SELECT i.*, v.version_number, v.body_md,
+            (SELECT count(*)::int FROM mcsa_library_files fl WHERE fl.item_id = i.id) AS file_count
+       FROM mcsa_library_items i
+       LEFT JOIN mcsa_library_versions v ON v.id = i.current_version_id
+      WHERE i.status = 'draft'
+      ORDER BY i.category ASC, i.title ASC`,
+  )
+  return rows.map(r => ({ ...r, body_md: r.body_md ?? '' }))
+}
+
+/**
+ * Andy's one-step review: saves a new version with the reviewer note taken
+ * off and "Last reviewed:" set to `isoDate`, then publishes the entry.
+ * Works from draft or in review. Throws 422 if the reviewed text still
+ * breaks an entry rule, and 409 if the entry changed since `baseVersion`.
+ */
+export async function publishReviewed(
+  id: string, userId: string, isoDate: string, baseVersion: number,
+): Promise<{ item: LibraryItem; versionNumber: number; from: ItemStatus }> {
+  return tx(async c => {
+    const { rows } = await c.query<LibraryItem & { version_number: number | null; body_md: string | null }>(
+      `SELECT i.*, v.version_number, v.body_md
+         FROM mcsa_library_items i LEFT JOIN mcsa_library_versions v ON v.id = i.current_version_id
+        WHERE i.id = $1 FOR UPDATE OF i`, [id],
+    )
+    const cur = rows[0]
+    if (!cur) throw new HttpError('Item not found', 404)
+    if (cur.status !== 'draft' && cur.status !== 'in_review') {
+      throw new HttpError(`Only a draft or an entry in review can be published this way. This one is ${cur.status.replace('_', ' ')}.`, 409)
+    }
+    if (cur.version_number !== baseVersion) {
+      throw new HttpError('This entry changed since you opened the page. Reload and read it again before publishing.', 409)
+    }
+
+    const body = stampReviewed(cur.body_md ?? '', isoDate)
+    const rules = checkEntryRules(body)
+    if (!rules.ok) throw new HttpError(publishBlockedMessage(rules), 422)
+
+    let versionId = cur.current_version_id
+    let versionNumber = cur.version_number ?? 0
+    if (body !== cur.body_md) {
+      versionNumber += 1
+      const v = await c.query<{ id: string }>(
+        `INSERT INTO mcsa_library_versions (item_id, version_number, body_md, change_note, created_by)
+         VALUES ($1, $2, $3, $4, $5) RETURNING id`,
+        [id, versionNumber, body, `Reviewed on ${isoDate} and published`, userId],
+      )
+      versionId = v.rows[0].id
+    }
+
+    const { rows: updated } = await c.query<LibraryItem>(
+      `UPDATE mcsa_library_items SET
+         current_version_id = $2,
+         status = 'published',
+         review_note = NULL,
+         submitted_at = COALESCE(submitted_at, now()),
+         published_at = now(),
+         updated_at = now()
+       WHERE id = $1 RETURNING *`,
+      [id, versionId],
+    )
+    return { item: updated[0], versionNumber, from: cur.status }
+  })
 }
 
 export async function getItem(idOrSlug: string): Promise<LibraryItemDetail | null> {
