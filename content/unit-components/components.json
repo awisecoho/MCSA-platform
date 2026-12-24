@@ -24,14 +24,14 @@
    ],
    "component": "Front plow",
    "maker": "Viking-Cives",
-   "models": "Parallel lift J-Plow",
+   "models": "Parallel lift hitch 20301028; 14 ft MW J-Plow 22101003",
    "resource_kind": "manual",
    "title": "Parallel lift J-Plow manual",
    "source_url": "https://www.cives.com/wp-content/uploads/2024/01/PARALLEL-LIFT-J-PLOW-MANUAL.pdf",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Parts lists for the parallel lift hitch 20301028 and 14 ft J-Plow 22101003, e.g. cylinder 180138Z. Serial is stamped on the unit ID plate; the shipped unit tag is usually inside the driver's door."
   },
   {
    "slug": "viking-cives-mw-reversing-manual",
@@ -40,14 +40,14 @@
    ],
    "component": "Front plow",
    "maker": "Viking-Cives",
-   "models": "MW Series reversing plow",
+   "models": "MW and MW LW power reversing plows, 10 to 14 ft",
    "resource_kind": "manual",
    "title": "MW Series reversing plow manual",
    "source_url": "https://www.cives.com/wp-content/uploads/2024/01/MW-SERIES-REVERSING-PLOW-MANUAL.pdf",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Parts lists for 10, 11, 12 and 14 ft MW and MW LW power reversing plows, e.g. 120 in cutting edge 280020D, 12 ft rubber deflector 280573C. Serial is stamped on the unit ID plate; the shipped unit tag is usually inside the driver's door."
   },
   {
    "slug": "viking-cives-vee-plow-manual",
@@ -72,14 +72,14 @@
    ],
    "component": "Underbody scraper",
    "maker": "Viking-Cives",
-   "models": "Salt Saver underbody plow",
+   "models": "VCL two-stage underbody, hydraulic or air",
    "resource_kind": "manual",
    "title": "Salt Saver underbody plow manual",
    "source_url": "https://cives.com/wp-content/uploads/2024/01/SALT-SAVER-UNDERBODY-PLOW-MANUAL.pdf",
-   "source_date": null,
+   "source_date": "11/14/11",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "VCL two-stage underbody plow, hydraulic or air. Parts such as carbide edge 0500208 and tyne frame 40802003. Model and serial are on the tag on the unit; Ontario-built units carry a National Safety Mark label inside the driver's door."
   },
   {
    "slug": "viking-cives-underbody-scraper-manual",
@@ -88,14 +88,14 @@
    ],
    "component": "Underbody scraper",
    "maker": "Viking-Cives",
-   "models": null,
+   "models": "Power reverse underbody scrapers, 15 and 20 in moldboard",
    "resource_kind": "manual",
    "title": "Underbody scraper manual",
    "source_url": "https://cives.com/wp-content/uploads/2024/01/UNDERBODY-SCRAPER-MANUAL.pdf",
-   "source_date": null,
+   "source_date": "2017, version 1.0",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Power reverse underbody scraper assemblies: 10 ft by 20 in kink 23501028, 10 ft by 20 in no kink 23501033, 9 ft by 15 in 23501032. Serial is stamped on the unit ID plate; the shipped unit tag is usually inside the driver's door."
   },
   {
    "slug": "viking-cives-towplow-manual",
@@ -104,14 +104,14 @@
    ],
    "component": "Tow plow",
    "maker": "Viking-Cives",
-   "models": "TowPlow",
+   "models": "TowPlow, right or left hand deploy",
    "resource_kind": "manual",
    "title": "TowPlow manual",
    "source_url": "https://cives.com/wp-content/uploads/2024/01/TOWPLOW-MANUAL.pdf",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Right and left deploy TowPlow assemblies with Whelen lights, e.g. base RH assembly 51401124, 12 ft wing 41412561. Has serial, VIN and build tags; the shipped unit tag is usually inside the driver's door."
   },
   {
    "slug": "force-america-ssc6100-gen5-operation",
@@ -126,8 +126,8 @@
    "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Controls%20and%20Harnessing/Manuals/M0137-H%20-%20SSC6100%20Gen%205%20Operation%20Manual.pdf",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Covers granular, prewet, direct liquid, tow plow and hydraulic functions. Has a built-in GPS receiver and cell radio, records material use per logged-in driver, keeps a time-stamped error log, and exports reports to USB. Useful when asking for spreader data after a loss."
   },
   {
    "slug": "force-america-ssc6100-gen5-calibration",
@@ -156,10 +156,10 @@
    "resource_kind": "manual",
    "title": "SSC5100ex operation manual (M0118-Q)",
    "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Controls%20and%20Harnessing/Manuals/M0118-Q%20-%20SSC5100ex%20Operation%20Manual.pdf",
-   "source_date": null,
+   "source_date": "2/12/2021",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Document M0118-Q, released 2/12/2021, firmware 4.2. Controls augers, spinners, prewet and direct liquid, with optional hoist and plow control. Covers error messages and diagnostic mode."
   },
   {
    "slug": "force-america-ssc3100-spec",
@@ -172,10 +172,10 @@
    "resource_kind": "spec_guide",
    "title": "SSC3100 spec sheet",
    "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Controls%20and%20Harnessing/FA1054%20SSC3100%20Spec%20Sheet_.pdf",
-   "source_date": null,
+   "source_date": "2019",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Document FA1054-1019-05. Proportional granular and liquid control with a separate liquid dial and optional ground speed interrupt. No part numbers."
   },
   {
    "slug": "henderson-nys-price-list-plow",
@@ -223,8 +223,8 @@
    "source_url": "https://library.westernplows.com/",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Western's literature library by type: owner's manuals, parts lists and installation instructions, kit selection guide, mechanic's guides and parts posters. The page says a newer publications library has replaced it."
   },
   {
    "slug": "fisher-plows-library",
@@ -239,8 +239,8 @@
    "source_url": "https://library.fisherplows.com/publications.asp?cat=101",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Fisher's parts lists and installation instructions for snowplows, hydraulic kits and the solenoid electric hydraulic pump. Older conventional kits are listed for reference only. The page says a newer publications library has replaced it."
   },
   {
    "slug": "ntea-dump-body-hoist-directory",
@@ -273,8 +273,8 @@
    "source_url": "https://www.galiongodwin.com/DumpOperationManual.php",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Galion Godwin page offering a general operation manual for a typically equipped Galion dump body, with the advice to call Galion customer service for a specific body's options and upkeep."
   },
   {
    "slug": "mack-body-builder-manuals",
@@ -292,8 +292,8 @@
    "source_url": "https://www.macktrucks.com/parts-and-services/support/body-builders/manuals/",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Body builder manuals for Mack Class 8 (model codes PI, AN, GR, TD, LR, TE) and MD6/MD7 from US 2010 on: electrical, PTO, hydraulic pump and programming. Pre-2010 manuals are linked from the page."
   },
   {
    "slug": "elgin-pelican-brochure",
@@ -398,14 +398,14 @@
    ],
    "component": "Aerial device",
    "maker": "Versalift",
-   "models": "VST-39/43/50/55-TN",
+   "models": "VST-39, VST-43, VST-50, VST-55-TN",
    "resource_kind": "manual",
    "title": "Versalift VST-39/43/50/55-TN manual (Custom Truck dealer copy)",
    "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-39-43-50-55-TN.pdf",
-   "source_date": null,
+   "source_date": "08/16",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Versalift operator's manual 39020-02, 08/16, for VST-39, 43, 50 and 55-TN. Rated platform capacity 500 lb."
   },
   {
    "slug": "federal-signal-guidebook-vactor",
@@ -434,10 +434,10 @@
    "resource_kind": "spec_guide",
    "title": "Vactor iMPACT brochure",
    "source_url": "https://www.federalsignal.com/hubfs/2024%2004%2001%20-%20Vactor%20iMPACT%20Brochure%20Web.pdf",
-   "source_date": null,
+   "source_date": "01/24",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Debris body 3 cu yd (5 cu yd custom), 500 gal aluminum water tank, positive displacement blower up to 2,400 cfm, hose reel 500 ft of 3/4 in hose turning 180 degrees. Brochure P/N 00254-2."
   },
   {
    "slug": "vactor-ramjet-spec",
@@ -450,10 +450,10 @@
    "resource_kind": "spec_guide",
    "title": "Vactor Ramjet spec sheet",
    "source_url": "https://www.federalsignal.com/hubfs/2023%20Vactor%20Ramjet%20Spec%20Sheet.pdf",
-   "source_date": null,
+   "source_date": "06/23",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "JetRodder pump 80 gpm at 2,500 psi, 1,500 gal stainless tank, rear reel up to 900 ft or front reel up to 1,000 ft of 1 in hose. Minimum chassis 37,000 lb GVW with Allison 3000 RDS and air brakes. Spec sheet P/N 00289."
   },
   {
    "slug": "waterous-f2210-floto-pump",
@@ -482,14 +482,14 @@
    ],
    "component": "Fire pump",
    "maker": "Waterous",
-   "models": "Centrifugal fire pump",
+   "models": "Centrifugal fire pumps, general",
    "resource_kind": "manual",
    "title": "Waterous centrifugal fire pump (Montgomery County MD copy)",
    "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Waterous__Centrifugal_Fire_Pump.pdf",
-   "source_date": null,
+   "source_date": "Revised 11/21/96",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Waterous form F-1031, section 1000: how centrifugal fire pumps work, inspection tests and troubleshooting. General, with no model list or part numbers."
   },
   {
    "slug": "hale-muscle-pump-mcmd",
@@ -500,14 +500,14 @@
    ],
    "component": "Fire pump",
    "maker": "Hale",
-   "models": "Q Series Muscle",
+   "models": "Qpak, Qflo, Qmax, Qtwo",
    "resource_kind": "manual",
    "title": "Hale Muscle pump operating and maintenance manual (Montgomery County MD copy)",
    "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Hale_Pumps/Muscle_Pump_Operating_and_Maintenence_Manual.pdf",
-   "source_date": null,
+   "source_date": "Rev B, 2000",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Hale P/N 029-0020-63-0, Rev B, 2000, for Qpak, Qflo and Qmax single-stage and Qtwo two-stage pumps. Asks for the pump serial number in all correspondence."
   },
   {
    "slug": "hale-qmax-rg-parts",
@@ -518,14 +518,14 @@
    ],
    "component": "Fire pump",
    "maker": "Hale",
-   "models": "Qmax with RG gearbox",
+   "models": "Qmax 15R, 17R, 19R, 21R, 23R",
    "resource_kind": "parts_catalog",
    "title": "Hale Qmax pump with RG gearbox parts list PL913F",
    "source_url": "https://media.idexcorp.com/m/824f83e0f348769d/original/PL913F_-_QMAX_SERIES_PUMP_WITH_RG_GEARBOX-WEBSITE-pdf.pdf",
-   "source_date": null,
+   "source_date": "Rev F, Feb 3, 2022",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": "Hosted by IDEX, Hale's parent company."
+   "source_status": "read",
+   "note": "PL913 Rev F, Feb 3, 2022, for Qmax 15R to 23R pumps rated 1,000 to 2,250 gpm. Part numbers include pump body gasket 046-0941-00-0 and shaft gear 031-0920-00-0. Hosted by IDEX, Hale's parent company."
   },
   {
    "slug": "e-one-pumping-apparatus-manual",
@@ -554,26 +554,26 @@
    "resource_kind": "manual",
    "title": "Pierce pumper operator's manual (Montgomery County MD copy)",
    "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Pierce%20Pumper%20-%20Operator's%20Manual.pdf",
-   "source_date": null,
+   "source_date": "2018",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Pierce pumper operation and maintenance manual PM-P-OM260-0118. Points to the custom chassis manual PM-C-OM014 and commercial chassis supplement PM-C-OM090 for the chassis."
   },
   {
    "slug": "spartan-pumper-manual",
    "unit_types": [
     "fire-engine"
    ],
-   "component": "Custom cab and chassis",
+   "component": "Body",
    "maker": "Spartan",
    "models": null,
    "resource_kind": "manual",
-   "title": "Spartan Emergency Response manual SPN-PMP-24-01-01",
+   "title": "Spartan Fire pumping apparatus operations and service manual (SPN-PMP-2401)",
    "source_url": "https://spartaner.com/wp-content/uploads/2025/06/SPN-PMP-24-01-01-1.pdf",
-   "source_date": null,
+   "source_date": "November 2024",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Spartan Fire pumping apparatus operations and service manual, November 2024. Lists safety labels by code and points to separate custom and commercial chassis manuals."
   },
   {
    "slug": "seagrave-at703-chassis-mcmd",
@@ -586,10 +586,10 @@
    "resource_kind": "manual",
    "title": "Seagrave chassis operations manual (Montgomery County MD copy)",
    "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/20150325/UnitKBAerials/Twr703%20Seagrave/AT703%20chassis%20ops%20manual.pdf",
-   "source_date": null,
+   "source_date": "2019",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Seagrave chassis operation manual (2019) as issued to a Maryland fire department, covering the cab, chassis and Cummins engine, with safety labels by part number."
   },
   {
    "slug": "upf-tank-operation-maintenance",
@@ -603,10 +603,10 @@
    "resource_kind": "manual",
    "title": "UPF tank operation and maintenance instructions, Rev B",
    "source_url": "https://www.unitedplastic.com/wp-content/uploads/Operation-and-Mainenance-Instructions-Rev-B.pdf",
-   "source_date": null,
+   "source_date": "Rev B, 2018",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "UPF document 990-1147 Rev B (2018) for poly water and foam tanks. Damage from overpressurization is not covered by the tank warranty; the inlet limit is 100 psi. Damaged fasteners go back to UPF for a fix."
   },
   {
    "slug": "upf-tank-installation-2025",
@@ -620,10 +620,10 @@
    "resource_kind": "manual",
    "title": "UPF installation guidelines 2025",
    "source_url": "https://www.unitedplastic.com/wp-content/uploads/UPF-Installation-Guidlines-2025.pdf",
-   "source_date": null,
+   "source_date": "Revised June 1, 2025",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Mounting rules: rubber isolation at least 1/4 in (1/2 in for tanks over 40 in tall), corner stops over 500 gal, vertical hold-downs, 1 in clearance to the body and 8 in to exhaust, and no rigid pipe connections. Covers Defender tanks and skid units too."
   },
   {
    "slug": "hurst-tactical-combi-manual",
@@ -632,14 +632,14 @@
    ],
    "component": "Extrication tools",
    "maker": "HURST",
-   "models": "Tactical 258 and 358 combi tools",
+   "models": "SC 258 E3 and SC 358 E3 combi tools",
    "resource_kind": "manual",
    "title": "HURST Tactical 258/358 combi tool manual",
    "source_url": "https://media.idexcorp.com/m/3b6e481bc48a7586/original/HURST-Tactical-258-358-black-combi-maunal271833085-T_e3_black_print_29_pages.pdf",
-   "source_date": null,
+   "source_date": "11/2024",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": "Hosted by IDEX, HURST's parent company."
+   "source_status": "read",
+   "note": "HURST operating instructions 271833085-T, 11/2024, for the SC 258 E3 and SC 358 E3 battery combi tools. Spare parts lists are referenced but not included. Hosted by IDEX, HURST's parent company."
   },
   {
    "slug": "hurst-e2-flyer",
@@ -696,14 +696,14 @@
    ],
    "component": "Power load system",
    "maker": "Stryker",
-   "models": "Power-LOAD (6390)",
+   "models": "Power-LOAD 6390",
    "resource_kind": "manual",
    "title": "Stryker Power-LOAD 6390 user's manual (Montgomery County MD copy)",
    "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/Stryker_Power_Loading_System_6390_Users-Manual-10f4-1608377.pdf",
-   "source_date": null,
+   "source_date": "Rev B, Oct 2011",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Stryker Power-LOAD model 6390 manual 6390-009-001 Rev B, October 2011. Safe working load 870 lb (cot plus patient), patient limit 700 lb. The manual has a serial number location page. Kits: floor plate 6390-001-055, Power-LOAD assembly 6390-001-054."
   },
   {
    "slug": "gm-tahoe-9c1-2026-spec",
@@ -712,14 +712,14 @@
    ],
    "component": "Police vehicle",
    "maker": "Chevrolet",
-   "models": "Tahoe Police Pursuit Vehicle (9C1)",
+   "models": "Tahoe PPV 9C1, CC10706 and CK10706",
    "resource_kind": "spec_guide",
    "title": "2026 Police Tahoe 9C1 specification guide",
    "source_url": "https://www.gmupfitter.com/wp-content/uploads/2025/09/2026-Police-Tahoe-9C1-Specification-Guide-062226.pdf",
    "source_date": "2026 model year",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "2026 Tahoe police package (9C1), 2WD CC10706 and 4WD CK10706: 5.3L V8 (L84) with 10-speed, GVWR 7,400 lb 2WD and 7,600 lb 4WD, 250 amp alternator, Brembo front brakes, auxiliary battery and two upfitter harnesses (between the front seats and left cargo side)."
   },
   {
    "slug": "gm-tahoe-9c1-2027-spec",
@@ -792,14 +792,14 @@
    ],
    "component": "Emergency response guide",
    "maker": "Tesla",
-   "models": null,
+   "models": "Model S, 3, X, Y, Cybertruck, Roadster, Semi",
    "resource_kind": "manual",
    "title": "Tesla first responder information",
    "source_url": "https://www.tesla.com/firstresponders/vehicles-charging",
    "source_date": null,
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Tesla emergency response guides and rescue sheets for Model S, 3, X, Y, Cybertruck, Roadster and Semi, plus guides for the Supercharger and home Wall and Mobile Connectors."
   },
   {
    "slug": "great-dane-operator-manual",
@@ -844,10 +844,10 @@
    "resource_kind": "manual",
    "title": "Lippert through frame hydraulic slide-out owner's manual (Forest River copy)",
    "source_url": "https://forestriverinc.com/files/Component-Manuals/Slide%20Room/Lippert%20-%20Slide%20Out%20Model%20Through%20Frame%20Hydraulic%20Owner's%20Manual.pdf",
-   "source_date": null,
+   "source_date": "Rev 11.14.19",
    "checked_on": "2026-12-24",
-   "source_status": "found",
-   "note": null
+   "source_status": "read",
+   "note": "Lippert hydraulic through frame slide-out owner's manual CCD-0001616, Rev 11.14.19. A room can be moved by drill on the hex coupler under a label: counterclockwise extends, clockwise retracts. Low-temperature fluids are listed in TI-188."
   },
   {
    "slug": "lippert-schwintek-in-wall-slide",
@@ -1008,6 +1008,551 @@
    "checked_on": "2026-12-24",
    "source_status": "found",
    "note": null
+  },
+  {
+   "slug": "meyer-mdv-spreader-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Meyer",
+   "models": "MDV Series hopper spreader (Swenson controller)",
+   "resource_kind": "manual",
+   "title": "MDV Series spreader installation, operating and parts manual",
+   "source_url": "https://www.meyerproducts.com/MeyerProducts/media/MeyerMediaLibrary/manuals/18_MDV_Series_Spreader_OM.pdf",
+   "source_date": "November 2009",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Meyer P/N 00122-588-03, Nov 2009; controller parts carry the Swenson name. Parts lists with numbers, e.g. gearbox 63177, hydraulic motor 60324. The serial decal is part 63571; the manual does not say where it is mounted."
+  },
+  {
+   "slug": "roll-rite-document-library",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Tarp system",
+   "maker": "Roll-Rite",
+   "models": "TarpMaster, Super Duty, DC Series, STS Series",
+   "resource_kind": "product_page",
+   "title": "Roll-Rite technical manuals and downloads",
+   "source_url": "https://www.rollrite.com/services/resources/document-library.html",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Installation and owner's manuals by system (front-to-back TarpMaster and Super Duty, DC roll-off, STS side lock-down), wiring diagrams and spec sheets. No parts lists on the page."
+  },
+  {
+   "slug": "bendix-adb22x-service-data",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Bendix",
+   "models": "ADB22X and ADB22X-V air disc brakes",
+   "resource_kind": "manual",
+   "title": "Bendix ADB22X air disc brake service data (Montgomery County MD copy)",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Bendix%20ADB22X%20Brakes.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "The caliper ID label is near the guide pin housing. New pads are 30 mm thick and are replaced at 11 mm including the backing plate. Lists kits such as pad kit K070796."
+  },
+  {
+   "slug": "hendrickson-l977-id-guide",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Hendrickson",
+   "models": "VANTRAAX, INTRAAX, CONNEX and other trailer suspensions and axles",
+   "resource_kind": "spec_guide",
+   "title": "Hendrickson L977 trailer suspension and axle identification guide",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/96b954ed-d31a-4dd4-b820-5c4294ae4beb/L977.pdf",
+   "source_date": "Rev L, February 2024",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Tag place depends on model: VANTRAAX on the roadside front of the slider box side rail, INTRAAX on the inboard side of the roadside trailing arm. Axle tag: stainless on the inside edge of the brake chamber bracket after Nov 2010, mylar near the beam center before."
+  },
+  {
+   "slug": "hendrickson-l427-bushing-replacement",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Hendrickson",
+   "models": "INTRAAX, VANTRAAX, HT Series, ULTRA-K",
+   "resource_kind": "manual",
+   "title": "Hendrickson L427 bushing replacement procedure",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/9f3c647f-1b4d-4777-bb57-36f8283904af/L427.pdf",
+   "source_date": "Rev J, August 2023",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Pivot bushing replacement for Hendrickson trailer suspensions. The pivot bolt and nut must be replaced whenever the connection is loosened. Points to L977 for model and serial numbers."
+  },
+  {
+   "slug": "thermo-king-precedent-multitemp-operator",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Thermo King",
+   "models": "Precedent C-600M, S-610M, S-610DE",
+   "resource_kind": "manual",
+   "title": "Thermo King Precedent multi-temperature operator's manual (TK 56171-2-OP-EN)",
+   "source_url": "https://www.thermoking.com/content/dam/thermoking/documents/marketing/TK-56171-2-OP-EN-precedent-multi-temperature-unit-operators-manual.pdf",
+   "source_date": "Rev C, April 2022",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Operator's manual with alarm codes, gauges and data logger, plus a serial number locations section. No part numbers."
+  },
+  {
+   "slug": "nhtsa-takata-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Airbags and restraints",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NHTSA Takata air bag recall page",
+   "source_url": "https://www.nhtsa.gov/takata",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Lists affected models by make and points to the VIN recall look-up. Do Not Drive warnings cover 2006 Ford Ranger and Mazda B-Series and certain 2001 to 2003 Honda and Acura models."
+  },
+  {
+   "slug": "icar-oem-position-statements",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "I-CAR article on OEM position statements",
+   "source_url": "https://rts.i-car.com/collision-repair-news/oem-position-statements.html",
+   "source_date": "Validated 2024",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Explains OEM position statements and lists makers with scan, calibration and restraint statements (Toyota, Honda, GM, Ford, Stellantis, Nissan, Hyundai, Kia, Tesla and others) on its OEM information pages."
+  },
+  {
+   "slug": "tesla-model-3-body-repair",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Tesla",
+   "models": "Model 3, 2017 to 2023",
+   "resource_kind": "manual",
+   "title": "Tesla Model 3 collision repair manual",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_3/HTML/en-us/GUID-0D1BDA4F-7239-4BCB-98E0-9CCBC4C0AB08.html",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Tesla's own collision repair manual on its public service site: structural repair and sectioning guidelines, body structure procedures, and SRS inspection and component replacement."
+  },
+  {
+   "slug": "whelen-liberty-lc-lightbar-install",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "Whelen",
+   "models": "Liberty LC 2010 lightbar",
+   "resource_kind": "manual",
+   "title": "Whelen Liberty LC lightbar installation guide (Form 14349B)",
+   "source_url": "https://whelen.com/wp-content/uploads/2020/08/14349.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Installation guide with a parts list (endcaps, input cable, alley lights). The bar carries a model and serial number label; the guide does not say where it sits."
+  },
+  {
+   "slug": "havis-c-vs-0812-tah-1-install",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Console and mounts",
+   "maker": "Havis",
+   "models": "C-VS-0812-TAH-1 console for 2015 to 2020 Tahoe PPV",
+   "resource_kind": "manual",
+   "title": "Havis C-VS-0812-TAH-1 console installation instructions",
+   "source_url": "https://www.havis.com/wp-content/uploads/2022/01/C-VS-0812-TAH-1_INST_5-19.pdf",
+   "source_date": "May 2019",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Kit contents with part numbers, e.g. floor bracket CM006193 (two), driver side trim panel CM008219, barrel connectors GSM20208."
+  },
+  {
+   "slug": "cummins-onan-rv-generator-manuals",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Generator",
+   "maker": "Cummins Onan",
+   "models": "QD 3200, QG 4000, QG 7000i, QD 8000 and others",
+   "resource_kind": "product_page",
+   "title": "Cummins RV generator manuals",
+   "source_url": "https://www.cummins.com/generators/rv-generators/rv-generator-manuals",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Free operator, installation and service manuals by model and spec letter. The model and spec number are on the serial number tag on the generator; the letter code there gives the spec."
+  },
+  {
+   "slug": "knapheide-care-maintenance",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Utility body",
+   "maker": "Knapheide",
+   "models": "Service, crane, line and KUV bodies",
+   "resource_kind": "manual",
+   "title": "Knapheide care and maintenance manual",
+   "source_url": "https://www.knapheide.com/wp-content/uploads/2020/04/UB_Care_Maintenance_202004.pdf",
+   "source_date": "July 2016",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Care manual, document 12307104, for service, PGN, crane, line, KUV and tool box bodies. Covers latch, hinge and door holder upkeep. Does not give the body serial plate location."
+  },
+  {
+   "slug": "caas-gvs-v3-ambulance-standard",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "CAAS Ground Vehicle Standard for Ambulances v3.0 (Frazer copy)",
+   "source_url": "https://www.frazerbilt.com/wp-content/uploads/2025/07/CAAS_GVS_V3_Final_07_01_2022_2.pdf",
+   "source_date": "Effective July 1, 2022",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Builder standard. The body must carry an engraved metal plate on the interior forward wall of the most forward street-side compartment, with the builder name, body ID number and build date. The certification and payload label goes in a conspicuous place inside. Hosted by Frazer, an ambulance builder."
+  },
+  {
+   "slug": "heil-manuals-resource-center",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "DuraPack 4060, 5000, Python; Half/Pack; PT1000, PT1100; Rapid Rail; Liberty",
+   "resource_kind": "product_page",
+   "title": "Heil manuals resource center",
+   "source_url": "https://support.terexesg.com/heil/get-technical-support/manuals/",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Operation and service manuals by model for front, side and rear loaders. Parts are only in combined manuals, such as the PT1000A parts and service manual."
+  },
+  {
+   "slug": "hale-foamlogix-2-1a-manual",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Foam system",
+   "maker": "Hale",
+   "models": "FoamLogix 2.1A and 1.7AHP",
+   "resource_kind": "manual",
+   "title": "Hale FoamLogix 2.1A and 1.7AHP manual (029-0020-74-0, Rev F)",
+   "source_url": "https://media.idexcorp.com/m/c4d64bb88d889c38/original/029-0020-74-0-F-2-1A-1-7A-FOAMLOGIX-MANUAL.PDF",
+   "source_date": "Rev F, 11/1/18",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Part numbers include control display unit 111530, check valve injector fitting 038-1790-00-0 and flow sensor paddle wheel 102714. Has a page to record the system serial number. Hosted by IDEX, Hale's parent company."
+  },
+  {
+   "slug": "e-one-aerial-platform-manual",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "HP100P and other aerial platforms",
+   "resource_kind": "manual",
+   "title": "E-ONE aerial platform operations and service manual",
+   "source_url": "https://e-one.com/wp-content/uploads/2026/02/E-ONE-PLT-AL-95-100-2601.pdf",
+   "source_date": "January 2026",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "E-ONE's own operations and service manual, with a section on reading the load chart. Points to the VIN label for warranty claims; no aerial serial plate location given."
+  },
+  {
+   "slug": "pierce-aerial-platform-2016-mcmd",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Pierce",
+   "models": "Rear mount steel aerial platform, 85 ft and 100 ft",
+   "resource_kind": "manual",
+   "title": "Pierce rear mount aerial platform operator's manual PM-A-OM033-0116 (Montgomery County MD copy)",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2016_Pierce_AWS_Aerial%20Operator%20Manual.pdf",
+   "source_date": "2016",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Rated 1,000 lb tip load. Basket capacity 1,000 lb dry and 500 lb wet on the 85 ft and 100 ft models."
+  },
+  {
+   "slug": "amerex-dry-chemical-owner-manual",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Fire suppression",
+   "maker": "Amerex",
+   "models": "V13ABC, V25ABC, V50ABC, VS75 ABC",
+   "resource_kind": "manual",
+   "title": "Amerex dry chemical vehicle fire suppression owner's manual (P/N 10722)",
+   "source_url": "https://www.amerex-fire.com/upl/downloads/manuals/english/amerex-vehicle-systems-owner-s-manual-389a712c.pdf",
+   "source_date": "Rev M, April 2021",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Daily check of the panel's green OK light and the gauges, monthly component check, and service every six months by an Amerex distributor. Rupture disc dust cap P/N 25685-P012 or 22973-P006. Install manual is P/N 13980."
+  },
+  {
+   "slug": "immi-bti-school-bus-seat-manual",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Seating",
+   "maker": "IMMI",
+   "models": "IC Bus BTI FlexSeat, Two-Belt, Integrated Child Seat",
+   "resource_kind": "manual",
+   "title": "IC Bus BTI school bus seating usage and care manual (IMMI SafeGuard)",
+   "source_url": "https://www.imminet.com/wp-content/uploads/2019/12/BTI-School-Bus-Seat-Manual.pdf",
+   "source_date": "09/16",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Seat model and build date are on a label on the lower seat frame under the cushion. Seats and belts are inspected after a crash and replaced if damaged. Belt part numbers are on a label sewn to the webbing at the anchor."
+  },
+  {
+   "slug": "elgin-broom-bear-spec-brooms",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Brooms",
+   "maker": "Elgin",
+   "models": "Broom Bear",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Broom Bear spec sheet",
+   "source_url": "https://www.federalsignal.com/hubfs/Broom%20Bear%20Spec%20Sheet%20011%2023.pdf",
+   "source_date": "Effective 11/23",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Four-wheel mechanical sweeper. Main broom 34 in diameter by 60 in, gutter broom 46 in plastic segments. Spec sheet P/N 0705288-O. No serial plate location given."
+  },
+  {
+   "slug": "elgin-broom-bear-spec-hopper",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Hopper",
+   "maker": "Elgin",
+   "models": "Broom Bear",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Broom Bear spec sheet",
+   "source_url": "https://www.federalsignal.com/hubfs/Broom%20Bear%20Spec%20Sheet%20011%2023.pdf",
+   "source_date": "Effective 11/23",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Hopper 4.5 cu yd volumetric, 3.3 cu yd of material. Built on Class 7 chassis: Freightliner M2, Autocar Xpert, International MV607 or Peterbilt 537."
+  },
+  {
+   "slug": "westin-push-bumper-elite-durango",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Push bumper",
+   "maker": "Westin",
+   "models": "Push Bumper Elite 36-4075, 2021 Dodge Durango",
+   "resource_kind": "manual",
+   "title": "Westin Push Bumper Elite 36-4075 installation instructions",
+   "source_url": "https://www.westinautomotive.com/images/ePIM/original/75-364075-RevA.pdf",
+   "source_date": "Rev A, 09/17/21",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Bumper part 36-4075 for the 2021 Durango, with the full kit list (brackets, straps, cross bar, hardware). Wing wraps 4075W and pit bar 4075PB sold separately."
+  },
+  {
+   "slug": "cat-undercarriage-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Undercarriage",
+   "maker": "Caterpillar",
+   "models": "Abrasion, General Duty, Heavy Duty, HDXL with DuraLink, rubber track",
+   "resource_kind": "product_page",
+   "title": "Cat undercarriage maintenance page",
+   "source_url": "https://www.cat.com/en_US/support/maintenance/undercarriage.html",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Describes Cat undercarriage lines by machine and use, and the dealer Custom Track Service that measures wear. No free wear handbook on the page."
+  },
+  {
+   "slug": "cives-ahw-025-mid-mount-wing",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Wing plow",
+   "maker": "Viking-Cives",
+   "models": "AHW-025 mid-mount hydraulic wing, 6 to 9 ft",
+   "resource_kind": "manual",
+   "title": "Viking-Cives AHW-025 mid-mount wing owner's manual",
+   "source_url": "https://www.cives.com/wp-content/uploads/2024/01/MID-MOUNT-JR-WING-MANUAL.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Parts lists with item numbers, e.g. 8 ft wing kit 01401168, 7 ft trip edge wing assembly 21401051, cylinder 20540248CB. Model and serial are stamped on the unit ID plate; the shipped unit tag is usually inside the driver's door."
+  },
+  {
+   "slug": "braunability-commercial-manuals",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Wheelchair lift",
+   "maker": "BraunAbility",
+   "models": "Century, Millennium, NL500, Vista lifts; RA200 to RA500 ramps",
+   "resource_kind": "product_page",
+   "title": "BraunAbility commercial product manuals",
+   "source_url": "https://braunability.com/us/en/commercial/support/product-manuals.html",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Free operator, service and installation manuals by lift series. BraunAbility says they are meant to help find serial and part numbers, basic schematics and service intervals."
+  },
+  {
+   "slug": "cummins-commercial-mobile-generator-manuals",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Generator and lighting",
+   "maker": "Cummins Onan",
+   "models": "HDKBB, HDKAT, HGJAD, RBAB, YD 15-40",
+   "resource_kind": "product_page",
+   "title": "Cummins commercial mobile generator manuals",
+   "source_url": "https://www.cummins.com/cm-generator-manuals",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Free operator, installation and parts manuals for Onan commercial mobile generators, listed by model and spec letter."
+  },
+  {
+   "slug": "vactor-2100i-brochure-boom",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Hose reel and boom",
+   "maker": "Vactor",
+   "models": "2100i",
+   "resource_kind": "spec_guide",
+   "title": "Vactor 2100i brochure",
+   "source_url": "https://www.vactor.com/hubfs/2025%2004%20Vactor%202100i%20Brochure.pdf",
+   "source_date": "05/2025",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Hose reel 800 ft of 1 in hose (up to 1,000 ft), telescopes 15 in and rotates 270 degrees. Hydraulic boom with 180 degree rotation. Jet pump 60 to 100 gpm at 2,000 to 3,000 psi. Brochure P/N 00107-6."
+  },
+  {
+   "slug": "vactor-2100i-brochure-debris",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "Vactor",
+   "models": "2100i",
+   "resource_kind": "spec_guide",
+   "title": "Vactor 2100i brochure",
+   "source_url": "https://www.vactor.com/hubfs/2025%2004%20Vactor%202100i%20Brochure.pdf",
+   "source_date": "05/2025",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Cylindrical debris body 5 to 15 cu yd, 3/16 in steel on single axle and 1/4 in on tandem. Aluminum water tank 1,000 to 1,500 gal."
+  },
+  {
+   "slug": "havis-pt-prisoner-transport-insert",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Partition and prisoner seat",
+   "maker": "Havis",
+   "models": "Prisoner Transport insert, 50 or 60 in high, 60 to 120 in long",
+   "resource_kind": "manual",
+   "title": "Havis prisoner transport insert installation guide (PT-2)",
+   "source_url": "https://www.havis.com/wp-content/uploads/2022/01/PT-2_INST_2-23.pdf",
+   "source_date": "February 2023",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Rear cargo prisoner insert for vans and trucks. Hardware kits KKM007452 (rear), KKM007453 (forward) and C-HK-277 (center divider). Points to vehicle-specific PT-A-3XX instructions."
+  },
+  {
+   "slug": "nhtsa-hv-battery-owner-guidance",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NHTSA interim guidance on high-voltage batteries for owners",
+   "source_url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/811577-interimguidehev-hv-batt_owner-v2.pdf",
+   "source_date": "Version 2, March 2014",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "After a crash that badly damages a lithium-ion battery, keep the vehicle out of buildings and at least 50 ft from structures, vehicles and anything that burns. Gas, fire or smoke can come later. Tell the maker or an authorized service center so they can secure and discharge the battery."
+  },
+  {
+   "slug": "load-king-dump-body-parts",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Tailgate",
+   "maker": "Load King",
+   "models": "16 to 18 ft dump bodies",
+   "resource_kind": "parts_catalog",
+   "title": "Load King 16 to 18 ft dump body parts manual (Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/07/16-18-DUMP-BODIES-PARTS-MANUAL-REV-C.pdf",
+   "source_date": "Rev C, 7/23/2019",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Tailgate parts by number: latch cylinder DMP00086, inner latch DMP00568, latch pin DMP01865 or DMP01866 by serial range. Tailgate assemblies DMP00770 (48 in sides) and DMP00790 (60 in sides). Parts change by serial range, but no plate location is given."
+  },
+  {
+   "slug": "tesla-charging-first-responders",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Charging equipment",
+   "maker": "Tesla",
+   "models": "Supercharger, Wall Connector, Mobile Connector",
+   "resource_kind": "spec_guide",
+   "title": "Tesla first responder information for Superchargers and home chargers",
+   "source_url": "https://www.tesla.com/firstresponders/vehicles-charging",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Tesla's first responder page has an emergency response guide for the Supercharger and safety information for the Wall Connector and Mobile Connector home chargers."
+  },
+  {
+   "slug": "elgin-pelican-brochure-water",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Water system",
+   "maker": "Elgin",
+   "models": "Pelican three-wheel broom sweeper",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Pelican brochure (P/N 0705031-J)",
+   "source_url": "https://www.federalsignal.com/hubfs/Pelican%20Brochure%202024%20web.pdf",
+   "source_date": "Effective 03/24",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "220 gal poly water tank, spray nozzles at each broom and a pump that can run dry. John Deere 4045 4.5L diesel, 3.5 cu yd hopper that dumps up to 9 ft 6 in, main broom 35 by 66 in."
   }
  ]
 }
