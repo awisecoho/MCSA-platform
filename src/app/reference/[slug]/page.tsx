@@ -11,9 +11,9 @@ export default async function ReferenceEntryPage({ params }: { params: { slug: s
   const { item, body } = entry
   return (
     <article className="space-y-4">
-      <Link href="/reference" className="text-sm text-gray-500 hover:text-[#07061f]">Back to the reference library</Link>
+      <Link href="/reference" className="text-sm text-gray-500 hover:text-[#063456]">Back to the reference library</Link>
       <div>
-        <h1 className="text-2xl font-bold text-[#07061f]">{item.title}</h1>
+        <h1 className="text-2xl font-bold text-[#063456]">{item.title}</h1>
         {item.summary && <p className="text-gray-600 mt-1">{item.summary}</p>}
         <p className="text-xs text-gray-400 mt-1">
           {categoryLabel(item.category)} · {ITEM_TYPE_LABELS[item.item_type]}

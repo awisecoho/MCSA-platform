@@ -89,7 +89,7 @@ export default function ClientLinksManager({ initialLinks }: { initialLinks: Cli
             ))}
           </select>
         </label>
-        <button type="submit" disabled={busy} className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-[#07061f] text-white text-sm font-medium hover:bg-[#1e1b6e] disabled:opacity-50">
+        <button type="submit" disabled={busy} className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-[#063456] text-white text-sm font-medium hover:bg-[#0a4773] disabled:opacity-50">
           <Plus className="w-4 h-4" /> Make link
         </button>
         <p className="w-full text-xs text-gray-500">The new link is copied so you can paste it into your message to the client.</p>
@@ -118,7 +118,7 @@ export default function ClientLinksManager({ initialLinks }: { initialLinks: Cli
                 <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${style.className}`}>{style.label}</span>
                 {state === 'active' && (
                   <>
-                    <button onClick={() => copy(link)} className="inline-flex items-center gap-1 text-sm text-gray-700 hover:text-[#07061f]">
+                    <button onClick={() => copy(link)} className="inline-flex items-center gap-1 text-sm text-gray-700 hover:text-[#063456]">
                       {copied === link.id ? <Check className="w-4 h-4 text-emerald-600" /> : <Copy className="w-4 h-4" />}
                       {copied === link.id ? 'Copied' : 'Copy'}
                     </button>

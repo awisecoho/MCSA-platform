@@ -34,7 +34,7 @@ export default function TrainingPage() {
       <Navigation />
 
       {/* Hero */}
-      <div className="bg-[#07061f] text-white py-14">
+      <div className="bg-[#063456] text-white py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 text-sm text-amber-400 mb-3">
@@ -85,7 +85,7 @@ export default function TrainingPage() {
               The course catalog is being updated. Try refreshing in a moment.
             </p>
             <button onClick={() => window.location.reload()}
-              className="mt-4 px-4 py-2 bg-amber-400 text-[#07061f] font-semibold text-sm rounded-lg hover:bg-amber-300 transition-colors">
+              className="mt-4 px-4 py-2 bg-amber-400 text-[#063456] font-semibold text-sm rounded-lg hover:bg-amber-300 transition-colors">
               Refresh
             </button>
           </div>
@@ -144,7 +144,7 @@ function CourseCard({ course, levelStyle }: { course: any; levelStyle: string })
         </div>
 
         {/* Title */}
-        <h3 className="font-semibold text-[#07061f] text-base mb-2 group-hover:text-amber-700 transition-colors leading-snug">
+        <h3 className="font-semibold text-[#063456] text-base mb-2 group-hover:text-amber-700 transition-colors leading-snug">
           {course.title}
         </h3>
 

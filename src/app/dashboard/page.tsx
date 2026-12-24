@@ -49,7 +49,7 @@ export default function Dashboard() {
 
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-2xl font-bold text-[#07061f]">Welcome back, {firstName}</h1>
+          <h1 className="text-2xl font-bold text-[#063456]">Welcome back, {firstName}</h1>
           <p className="text-gray-500 mt-1">Your MCSA member dashboard</p>
         </div>
 
@@ -66,7 +66,7 @@ export default function Dashboard() {
                   <Icon className={`w-5 h-5 ${color.split(' ')[1]}`} />
                 </div>
                 <div>
-                  <div className="text-2xl font-bold text-[#07061f]">{value}</div>
+                  <div className="text-2xl font-bold text-[#063456]">{value}</div>
                   <div className="text-xs text-gray-500">{label}</div>
                 </div>
               </div>
@@ -114,13 +114,13 @@ export default function Dashboard() {
           ) : (
             <div className="bg-white rounded-xl border border-gray-200 overflow-hidden">
               {/* Get started guidance */}
-              <div className="bg-gradient-to-r from-[#07061f] to-[#1e1b4b] px-6 py-5 flex items-center justify-between gap-4">
+              <div className="bg-gradient-to-r from-[#063456] to-[#04223a] px-6 py-5 flex items-center justify-between gap-4">
                 <div>
                   <p className="text-white font-semibold mb-1">Start with MCSA-101 — Introduction to Municipal Claims</p>
                   <p className="text-gray-400 text-sm">4 modules · 1.5h · The foundation for everything that follows</p>
                 </div>
                 <Link href="/training/mcsa-101-introduction"
-                  className="flex-shrink-0 bg-amber-400 text-[#07061f] font-semibold px-5 py-2.5 rounded-lg hover:bg-amber-300 transition-colors text-sm whitespace-nowrap">
+                  className="flex-shrink-0 bg-amber-400 text-[#063456] font-semibold px-5 py-2.5 rounded-lg hover:bg-amber-300 transition-colors text-sm whitespace-nowrap">
                   Begin Course →
                 </Link>
               </div>
@@ -153,7 +153,7 @@ export default function Dashboard() {
           <div className="mb-8 bg-white rounded-xl border border-gray-200">
             <div className="px-6 py-4 border-b border-gray-100 flex items-center gap-2">
               <Award className="w-4 h-4 text-emerald-600" />
-              <h2 className="font-semibold text-[#07061f]">Certificates of completion</h2>
+              <h2 className="font-semibold text-[#063456]">Certificates of completion</h2>
             </div>
             <div className="divide-y divide-gray-100">
               {certificates.map((c: any) => (

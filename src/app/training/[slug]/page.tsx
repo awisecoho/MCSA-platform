@@ -142,7 +142,7 @@ const OUTCOMES: Record<string, string[]> = {
 
 const md: any = {
   h2: ({ children }: any) => (
-    <h2 className="text-xl font-bold text-[#07061f] mt-8 mb-3 pb-2 border-b-2 border-amber-200 first:mt-0">{children}</h2>
+    <h2 className="text-xl font-bold text-[#063456] mt-8 mb-3 pb-2 border-b-2 border-amber-200 first:mt-0">{children}</h2>
   ),
   h3: ({ children }: any) => (
     <h3 className="text-base font-semibold text-gray-800 mt-6 mb-2">{children}</h3>
@@ -182,7 +182,7 @@ const md: any = {
       <table className="w-full text-sm">{children}</table>
     </div>
   ),
-  thead: ({ children }: any) => <thead className="bg-[#07061f]">{children}</thead>,
+  thead: ({ children }: any) => <thead className="bg-[#063456]">{children}</thead>,
   th: ({ children }: any) => (
     <th className="px-4 py-2.5 text-left text-xs font-semibold text-white uppercase tracking-wider whitespace-nowrap">{children}</th>
   ),
@@ -320,7 +320,7 @@ export default function CoursePage() {
       <Navigation />
       <div className="flex items-center justify-center h-96">
         <div className="text-center">
-          <div className="w-8 h-8 border-2 border-[#07061f] border-t-transparent rounded-full animate-spin mx-auto mb-3" />
+          <div className="w-8 h-8 border-2 border-[#063456] border-t-transparent rounded-full animate-spin mx-auto mb-3" />
           <p className="text-sm text-gray-400">Loading course...</p>
         </div>
       </div>
@@ -345,7 +345,7 @@ export default function CoursePage() {
       <Navigation />
 
       {/* ── Course header ────────────────────────────────────────────────── */}
-      <div className="bg-[#07061f] text-white">
+      <div className="bg-[#063456] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <Link href="/training"
             className="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-white mb-5 transition-colors">
@@ -454,7 +454,7 @@ export default function CoursePage() {
                     {done ? '✓' : idx + 1}
                   </span>
                 </div>
-                <span className={`text-sm flex-1 truncate ${active ? 'font-semibold text-[#07061f]' : 'text-gray-700'}`}>
+                <span className={`text-sm flex-1 truncate ${active ? 'font-semibold text-[#063456]' : 'text-gray-700'}`}>
                   {mod.title}
                 </span>
                 <span className="text-xs text-gray-400 flex-shrink-0">{mod.duration_minutes}m</span>
@@ -492,13 +492,13 @@ export default function CoursePage() {
                         ${done ? 'bg-emerald-500' : active ? 'bg-amber-400' : 'bg-gray-100'}`}>
                         {done
                           ? <CheckCircle className="w-3.5 h-3.5 text-white" />
-                          : <span className={`text-xs font-bold ${active ? 'text-[#07061f]' : 'text-gray-500'}`}>
+                          : <span className={`text-xs font-bold ${active ? 'text-[#063456]' : 'text-gray-500'}`}>
                               {idx + 1}
                             </span>
                         }
                       </div>
                       <div className="flex-1 min-w-0">
-                        <p className={`text-xs font-medium leading-snug ${active ? 'text-[#07061f]' : 'text-gray-700'}`}>
+                        <p className={`text-xs font-medium leading-snug ${active ? 'text-[#063456]' : 'text-gray-700'}`}>
                           {mod.title}
                         </p>
                         <p className="text-xs text-gray-400 mt-0.5">{mod.duration_minutes} min</p>
@@ -543,7 +543,7 @@ export default function CoursePage() {
                   <button key={t} onClick={() => setTab(t)}
                     className={`px-4 py-3.5 text-sm font-medium border-b-2 -mb-px transition-colors whitespace-nowrap flex-shrink-0
                       ${tab === t
-                        ? 'border-amber-400 text-[#07061f]'
+                        ? 'border-amber-400 text-[#063456]'
                         : 'border-transparent text-gray-400 hover:text-gray-700'}`}>
                     {t === 'videos'    ? `Videos (${videos.length})`
                     : t === 'resources' ? `OEM Docs (${resources.length})`
@@ -566,7 +566,7 @@ export default function CoursePage() {
                         </span>
                       )}
                     </div>
-                    <h2 className="text-lg font-semibold text-[#07061f]">{activeModule.title}</h2>
+                    <h2 className="text-lg font-semibold text-[#063456]">{activeModule.title}</h2>
                     <p className="text-xs text-gray-400 mt-1 flex items-center gap-1.5">
                       <Clock className="w-3.5 h-3.5" />{activeModule.duration_minutes} min read
                     </p>
@@ -591,18 +591,18 @@ export default function CoursePage() {
                         </span>
                       ) : enrollment && !isDone ? (
                         <button onClick={markComplete} disabled={completing}
-                          className="flex items-center gap-1.5 px-4 py-2 bg-amber-400 text-[#07061f] text-sm font-semibold rounded-lg hover:bg-amber-300 transition-colors disabled:opacity-60">
+                          className="flex items-center gap-1.5 px-4 py-2 bg-amber-400 text-[#063456] text-sm font-semibold rounded-lg hover:bg-amber-300 transition-colors disabled:opacity-60">
                           <CheckCircle className="w-3.5 h-3.5" />
                           {completing ? 'Saving...' : 'Mark Complete'}
                         </button>
                       ) : !enrollment && user ? (
                         <button onClick={enroll} disabled={enrolling}
-                          className="px-4 py-2 bg-[#07061f] text-white text-sm font-semibold rounded-lg hover:bg-[#1e1b4b] transition-colors disabled:opacity-60">
+                          className="px-4 py-2 bg-[#063456] text-white text-sm font-semibold rounded-lg hover:bg-[#04223a] transition-colors disabled:opacity-60">
                           {enrolling ? '...' : 'Track Progress'}
                         </button>
                       ) : !enrollment && !user ? (
                         <Link href="/sign-in"
-                          className="px-4 py-2 bg-[#07061f] text-white text-sm font-semibold rounded-lg hover:bg-[#1e1b4b] transition-colors">
+                          className="px-4 py-2 bg-[#063456] text-white text-sm font-semibold rounded-lg hover:bg-[#04223a] transition-colors">
                           Sign in to track
                         </Link>
                       ) : null}
@@ -641,7 +641,7 @@ export default function CoursePage() {
                           <span className="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-medium">{v.mod}</span>
                           <span className="text-xs text-gray-400">{v.src}</span>
                         </div>
-                        <h4 className="font-semibold text-[#07061f] text-sm">{v.title}</h4>
+                        <h4 className="font-semibold text-[#063456] text-sm">{v.title}</h4>
                         <p className="text-sm text-gray-500 mt-1 leading-relaxed">{v.desc}</p>
                       </div>
                     </div>
@@ -676,7 +676,7 @@ export default function CoursePage() {
                           </div>
                           <div className="flex-1 min-w-0">
                             <div className="flex flex-wrap items-center gap-2 mb-0.5">
-                              <span className="font-medium text-[#07061f] text-sm group-hover:text-amber-700 transition-colors">
+                              <span className="font-medium text-[#063456] text-sm group-hover:text-amber-700 transition-colors">
                                 {r.title}
                               </span>
                               {r.category && (

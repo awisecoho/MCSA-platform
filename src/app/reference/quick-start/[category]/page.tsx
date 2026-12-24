@@ -33,8 +33,8 @@ export default async function QuickStartPage({ params }: { params: { category: s
   return (
     <div className="space-y-5">
       <div>
-        <Link href="/reference/quick-start" className="text-sm text-gray-500 hover:text-[#07061f]">All vehicle types</Link>
-        <h1 className="text-2xl font-bold text-[#07061f] mt-1">Quick start: {category.label}</h1>
+        <Link href="/reference/quick-start" className="text-sm text-gray-500 hover:text-[#063456]">All vehicle types</Link>
+        <h1 className="text-2xl font-bold text-[#063456] mt-1">Quick start: {category.label}</h1>
       </div>
       <ReferenceNotice />
 
@@ -83,7 +83,7 @@ export default async function QuickStartPage({ params }: { params: { category: s
         <section className="bg-white border border-gray-200 rounded-xl p-4">
           <h2 className="font-semibold text-gray-900 mb-2">More for this vehicle type</h2>
           <ul className="space-y-1 text-sm">
-            {others.map(e => <li key={e.slug}><Link href={`/reference/${e.slug}`} className="text-[#07061f] hover:underline">{e.title}</Link></li>)}
+            {others.map(e => <li key={e.slug}><Link href={`/reference/${e.slug}`} className="text-[#063456] hover:underline">{e.title}</Link></li>)}
           </ul>
         </section>
       )}

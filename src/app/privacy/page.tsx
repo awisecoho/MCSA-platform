@@ -14,7 +14,7 @@ export default function PrivacyPage() {
             <ChevronRight className="w-3.5 h-3.5" />
             <span className="text-white">Privacy Policy</span>
           </div>
-          <h1 className="text-4xl font-bold text-white" style={{ fontFamily: 'var(--font-playfair)' }}>Privacy Policy</h1>
+          <h1 className="text-4xl font-bold text-white" style={{ fontFamily: 'var(--font-display)' }}>Privacy Policy</h1>
           <p className="text-slate-400 mt-2 text-sm">Last updated: December 23, 2026</p>
         </div>
       </div>

@@ -33,7 +33,7 @@ export default async function ClientLinksPage() {
       <Navigation />
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-5">
         <div>
-          <h1 className="text-2xl font-bold text-[#07061f]">Client sample links</h1>
+          <h1 className="text-2xl font-bold text-[#063456]">Client sample links</h1>
           <p className="text-sm text-gray-500">
             Each client gets their own link to the <Link href="/sample" className="text-amber-700 hover:underline">client sample page</Link>.
             Anyone without a working link sees only your contact details. You can turn off one link without affecting the others.

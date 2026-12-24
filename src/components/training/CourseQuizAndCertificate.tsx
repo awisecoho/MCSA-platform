@@ -79,7 +79,7 @@ export default function CourseQuizAndCertificate({ slug, allComplete }: { slug: 
       {quiz && (
         <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-4">
           <div className="flex items-center justify-between gap-3">
-            <h2 className="font-semibold text-[#07061f]">Course quiz</h2>
+            <h2 className="font-semibold text-[#063456]">Course quiz</h2>
             <span className="text-xs text-gray-500">Pass mark {quiz.passMark}%</span>
           </div>
           {quiz.preview && (
@@ -128,7 +128,7 @@ export default function CourseQuizAndCertificate({ slug, allComplete }: { slug: 
             </div>
           ) : (
             <button onClick={submitQuiz} disabled={busy || Object.keys(answers).length < quiz.questions.length}
-              className="px-4 py-2 rounded-lg bg-[#07061f] text-white text-sm font-medium disabled:opacity-50">
+              className="px-4 py-2 rounded-lg bg-[#063456] text-white text-sm font-medium disabled:opacity-50">
               {busy ? 'Grading…' : 'Submit answers'}
             </button>
           )}

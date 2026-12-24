@@ -14,7 +14,7 @@ export default function TermsPage() {
             <ChevronRight className="w-3.5 h-3.5" />
             <span className="text-white">Terms of Use</span>
           </div>
-          <h1 className="text-4xl font-bold text-white" style={{ fontFamily: 'var(--font-playfair)' }}>Terms of Use</h1>
+          <h1 className="text-4xl font-bold text-white" style={{ fontFamily: 'var(--font-display)' }}>Terms of Use</h1>
           <p className="text-slate-400 mt-2 text-sm">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
         </div>
       </div>

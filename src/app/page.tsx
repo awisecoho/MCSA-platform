@@ -61,9 +61,9 @@ export default function HomePage() {
               <span className="text-white/40 text-xs group-hover:text-white/60 transition-colors">→</span>
             </Link>
 
-            <h1 className="text-5xl md:text-7xl font-bold text-white leading-[1.05] mb-6 animate-fade-in-up delay-100" style={{fontFamily:'var(--font-playfair)'}}>
+            <h1 className="text-5xl md:text-7xl font-bold text-white leading-[1.05] mb-6 animate-fade-in-up delay-100" style={{fontFamily:'var(--font-display)'}}>
               The Standard for{' '}
-              <span className="text-gold-400">Municipal</span>{' '}
+              <span className="text-gold-500">Municipal</span>{' '}
               Claims.
             </h1>
 
@@ -78,7 +78,7 @@ export default function HomePage() {
 
             <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up delay-300">
               <Link href="/resources"
-                className="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-8 py-4 rounded-xl text-base transition-all shadow-lg shadow-gold-500/20 hover:shadow-gold-400/30">
+                className="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-8 py-4 rounded-full text-base transition-all shadow-lg shadow-gold-500/20 hover:shadow-gold-400/30">
                 Browse Resources <ArrowRight className="w-5 h-5" />
               </Link>
               <Link href="/training"
@@ -105,7 +105,7 @@ export default function HomePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               {stats.map(s => (
                 <div key={s.label} className="text-center">
-                  <div className="text-2xl font-bold text-gold-400" style={{fontFamily:'var(--font-playfair)'}}>{s.value}</div>
+                  <div className="text-2xl font-bold text-gold-400" style={{fontFamily:'var(--font-display)'}}>{s.value}</div>
                   <div className="text-white text-xs font-semibold">{s.label}</div>
                   <div className="text-slate-400 text-xs">{s.sub}</div>
                 </div>
@@ -121,7 +121,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
             <p className="text-slate-400 text-sm font-semibold uppercase tracking-widest mb-3">Purpose-Built Systems — Not Standard Vehicles</p>
-            <h2 className="text-3xl font-bold text-white" style={{fontFamily:'var(--font-playfair)'}}>
+            <h2 className="text-3xl font-bold text-white" style={{fontFamily:'var(--font-display)'}}>
               Every vehicle in this catalog is a <span className="text-gold-400">specialized claims challenge.</span>
             </h2>
           </div>
@@ -152,7 +152,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className="inline-block bg-red-100 text-red-700 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4">The Problem</div>
-            <h2 className="text-4xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-playfair)'}}>
+            <h2 className="text-4xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-display)'}}>
               Municipal claims fail at the same points — every time.
             </h2>
             <p className="text-slate-600 max-w-2xl mx-auto">
@@ -184,7 +184,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className="inline-block bg-navy-100 text-navy-700 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4">The Solution</div>
-            <h2 className="text-4xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-playfair)'}}>
+            <h2 className="text-4xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-display)'}}>
               A complete system, not just training.
             </h2>
             <p className="text-slate-600 max-w-2xl mx-auto">
@@ -210,7 +210,7 @@ export default function HomePage() {
         <div className="absolute inset-0 hero-bg opacity-50" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="h-1 w-16 gold-bar rounded-full mx-auto mb-8" />
-          <blockquote className="text-3xl md:text-4xl font-bold text-white leading-snug mb-6" style={{fontFamily:'var(--font-playfair)'}}>
+          <blockquote className="text-3xl md:text-4xl font-bold text-white leading-snug mb-6" style={{fontFamily:'var(--font-display)'}}>
             "Municipal vehicles are purpose-built systems — not standard vehicles with add-ons. Every MCSA standard starts here."
           </blockquote>
           <p className="text-slate-400 text-sm">— MCSA Core Doctrine</p>
@@ -223,7 +223,7 @@ export default function HomePage() {
           <div className="flex items-end justify-between mb-12">
             <div>
               <div className="inline-block bg-navy-100 text-navy-700 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-3">Training</div>
-              <h2 className="text-4xl font-bold text-navy-900" style={{fontFamily:'var(--font-playfair)'}}>Courses built from the field up.</h2>
+              <h2 className="text-4xl font-bold text-navy-900" style={{fontFamily:'var(--font-display)'}}>Courses built from the field up.</h2>
             </div>
             <Link href="/training" className="hidden md:flex items-center gap-1 text-navy-700 font-semibold text-sm hover:text-navy-900">
               All Courses <ArrowRight className="w-4 h-4" />
@@ -258,7 +258,7 @@ export default function HomePage() {
           <div className="bg-gradient-to-br from-navy-900 to-navy-800 rounded-3xl p-10 md:p-16">
             <div className="max-w-3xl">
               <div className="inline-block bg-gold-500/20 text-gold-400 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Reference Library</div>
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-playfair)'}}>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-display)'}}>
                 Know the unit before you inspect it.
               </h2>
               <p className="text-slate-300 leading-relaxed mb-6">
@@ -273,7 +273,7 @@ export default function HomePage() {
                 ))}
               </ul>
               <Link href="/resources"
-                className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-xl transition-colors">
+                className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-full transition-colors">
                 Browse Resources <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
@@ -284,7 +284,7 @@ export default function HomePage() {
       {/* CLOSING CTA */}
       <section className="py-24 bg-slate-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-playfair)'}}>
+          <h2 className="text-4xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-display)'}}>
             Ready to work to the standard?
           </h2>
           <p className="text-slate-600 mb-10 text-lg">

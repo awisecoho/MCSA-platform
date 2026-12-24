@@ -22,7 +22,7 @@ export default async function MyCoursesPage() {
     <div className="min-h-screen bg-gray-50">
       <Navigation />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <h1 className="text-2xl font-bold text-[#07061f] mb-6">My Courses</h1>
+        <h1 className="text-2xl font-bold text-[#063456] mb-6">My Courses</h1>
 
         {enrollments.length === 0 ? (
           <div className="bg-white rounded-xl border border-gray-200 p-10 text-center">

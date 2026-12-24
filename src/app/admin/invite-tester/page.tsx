@@ -102,7 +102,7 @@ export default function InviteTesterPage() {
               <ChevronRight className="w-3.5 h-3.5" />
               <span>Invite Tester</span>
             </div>
-            <h1 className="text-2xl font-bold text-[#07061f]">Invite a Tester</h1>
+            <h1 className="text-2xl font-bold text-[#063456]">Invite a Tester</h1>
             <p className="text-gray-500 text-sm mt-1">
               Send a Clerk invitation with tester-role access. Testers get full platform access except downloads and clean exports.
             </p>
@@ -121,7 +121,7 @@ export default function InviteTesterPage() {
             <div className="bg-white rounded-xl border border-gray-200 overflow-hidden">
               <div className="px-6 py-4 border-b border-gray-100 bg-gray-50 flex items-center gap-2">
                 <UserPlus className="w-4 h-4 text-amber-500" />
-                <h2 className="font-semibold text-[#07061f] text-sm">Tester Details</h2>
+                <h2 className="font-semibold text-[#063456] text-sm">Tester Details</h2>
               </div>
 
               {result && (
@@ -233,7 +233,7 @@ export default function InviteTesterPage() {
 
                 {/* Submit */}
                 <button type="submit" disabled={loading}
-                  className="w-full flex items-center justify-center gap-2 py-3 bg-[#07061f] text-white font-semibold rounded-xl hover:bg-[#1e1b4b] transition-colors disabled:opacity-60 text-sm">
+                  className="w-full flex items-center justify-center gap-2 py-3 bg-[#063456] text-white font-semibold rounded-xl hover:bg-[#04223a] transition-colors disabled:opacity-60 text-sm">
                   <UserPlus className="w-4 h-4" />
                   {loading ? 'Sending Invitation...' : 'Send Tester Invitation'}
                 </button>

@@ -33,9 +33,9 @@ export default async function ItemPage({ params }: { params: { slug: string } })
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <div className="lg:col-span-2 space-y-5">
         <div>
-          <Link href="/library" className="text-sm text-gray-500 hover:text-[#07061f]">← Library</Link>
+          <Link href="/library" className="text-sm text-gray-500 hover:text-[#063456]">← Library</Link>
           <div className="flex flex-wrap items-start justify-between gap-3 mt-1">
-            <h1 className="text-2xl font-bold text-[#07061f]">{item.title}</h1>
+            <h1 className="text-2xl font-bold text-[#063456]">{item.title}</h1>
             {editable && (
               <Link href={`/library/${item.slug}/edit`} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-200 bg-white text-sm text-gray-700 hover:bg-gray-50">
                 <Pencil className="w-3.5 h-3.5" /> Edit

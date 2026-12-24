@@ -30,7 +30,7 @@ export default async function ReferencePage({ searchParams }: { searchParams: Re
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-2xl font-bold text-[#07061f]">Reference library</h1>
+        <h1 className="text-2xl font-bold text-[#063456]">Reference library</h1>
         <p className="text-sm text-gray-500">Pre-inspection briefings and references for appraisers, by vehicle type.</p>
       </div>
       <ReferenceNotice />
@@ -48,12 +48,12 @@ export default async function ReferencePage({ searchParams }: { searchParams: Re
 
       <div className="flex flex-wrap gap-2">
         <Link href={href({ category: undefined, page: undefined })}
-          className={`px-3 py-1.5 text-xs font-medium rounded-full border ${!filters.category ? 'bg-[#07061f] text-white border-[#07061f]' : 'border-gray-200 text-gray-600 bg-white hover:border-gray-400'}`}>
+          className={`px-3 py-1.5 text-xs font-medium rounded-full border ${!filters.category ? 'bg-[#063456] text-white border-[#063456]' : 'border-gray-200 text-gray-600 bg-white hover:border-gray-400'}`}>
           All
         </Link>
         {LIBRARY_CATEGORIES.map(c => (
           <Link key={c.slug} href={href({ category: c.slug, page: undefined })}
-            className={`px-3 py-1.5 text-xs font-medium rounded-full border ${filters.category === c.slug ? 'bg-[#07061f] text-white border-[#07061f]' : 'border-gray-200 text-gray-600 bg-white hover:border-gray-400'}`}>
+            className={`px-3 py-1.5 text-xs font-medium rounded-full border ${filters.category === c.slug ? 'bg-[#063456] text-white border-[#063456]' : 'border-gray-200 text-gray-600 bg-white hover:border-gray-400'}`}>
             {c.label}
           </Link>
         ))}
@@ -68,7 +68,7 @@ export default async function ReferencePage({ searchParams }: { searchParams: Re
           {items.map(i => (
             <li key={i.id}>
               <Link href={`/reference/${i.slug}`} className="block px-4 py-3 hover:bg-gray-50">
-                <div className="font-medium text-[#07061f]">{i.title}</div>
+                <div className="font-medium text-[#063456]">{i.title}</div>
                 {i.summary && <div className="text-sm text-gray-600">{i.summary}</div>}
                 <div className="text-xs text-gray-400 mt-0.5">{categoryLabel(i.category)}</div>
               </Link>

@@ -42,8 +42,8 @@ export default async function UnitFactsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <Link href="/library" className="text-sm text-gray-500 hover:text-[#07061f]">← Library</Link>
-        <h1 className="text-2xl font-bold text-[#07061f] mt-1">Unit facts</h1>
+        <Link href="/library" className="text-sm text-gray-500 hover:text-[#063456]">← Library</Link>
+        <h1 className="text-2xl font-bold text-[#063456] mt-1">Unit facts</h1>
         <p className="text-sm text-gray-500">
           Where tags and plates are, build specs, required checks and recalls, by unit type and builder. Open each source,
           check the fact, then publish it. Published facts show on the unit type pages at /find.
@@ -56,13 +56,13 @@ export default async function UnitFactsPage() {
       ) : (
         <>
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-[#07061f]">Waiting on your check ({drafts.length})</h2>
+            <h2 className="text-lg font-semibold text-[#063456]">Waiting on your check ({drafts.length})</h2>
             {drafts.length === 0 ? <p className="text-sm text-gray-500">Nothing waiting.</p> : (
               <ul className="space-y-3">{drafts.map(f => <FactRow key={f.id} f={f} />)}</ul>
             )}
           </section>
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-[#07061f]">Published ({published.length})</h2>
+            <h2 className="text-lg font-semibold text-[#063456]">Published ({published.length})</h2>
             {published.length === 0 ? <p className="text-sm text-gray-500">None yet.</p> : (
               <ul className="space-y-3">{published.map(f => <FactRow key={f.id} f={f} />)}</ul>
             )}

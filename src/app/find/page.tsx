@@ -67,11 +67,11 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
     <div className="space-y-6">
       <div>
         <p className="text-sm text-gray-500">{categoryLabel(type.category)}</p>
-        <h1 className="text-3xl font-bold text-[#07061f]">{type.label}</h1>
+        <h1 className="text-3xl font-bold text-[#063456]">{type.label}</h1>
       </div>
 
       <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
-        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><FileText className="w-5 h-5 text-amber-600" /> Data sources</h2>
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#063456]"><FileText className="w-5 h-5 text-amber-600" /> Data sources</h2>
         {entries.length === 0 ? (
           <p className="text-sm text-gray-500">No library entries are published for this unit type yet.</p>
         ) : !signedIn ? (
@@ -89,7 +89,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
                 </li>
               ))}
             </ul>
-            <Link href={`/reference/quick-start/${type.category}`} className="inline-flex items-center gap-1 text-sm font-medium text-[#07061f] hover:underline">
+            <Link href={`/reference/quick-start/${type.category}`} className="inline-flex items-center gap-1 text-sm font-medium text-[#063456] hover:underline">
               Pre-inspection quick start for {categoryLabel(type.category).toLowerCase()} <ArrowRight className="w-4 h-4" />
             </Link>
           </>
@@ -97,7 +97,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
       </section>
 
       <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
-        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><Tag className="w-5 h-5 text-amber-600" /> What to look for on this unit</h2>
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#063456]"><Tag className="w-5 h-5 text-amber-600" /> What to look for on this unit</h2>
         {facts.length === 0 ? (
           <p className="text-sm text-gray-500">No builder or model facts are published for this unit type yet.</p>
         ) : !signedIn ? (
@@ -133,7 +133,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
       </section>
 
       <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
-        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><Wrench className="w-5 h-5 text-amber-600" /> Components and makers</h2>
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#063456]"><Wrench className="w-5 h-5 text-amber-600" /> Components and makers</h2>
         {components.length === 0 ? (
           <p className="text-sm text-gray-500">No component makers are published for this unit type yet.</p>
         ) : !signedIn ? (
@@ -170,7 +170,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
 
       {lookups.length > 0 && (
         <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
-          <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><ExternalLink className="w-5 h-5 text-amber-600" /> Public lookups and standards</h2>
+          <h2 className="flex items-center gap-2 text-lg font-semibold text-[#063456]"><ExternalLink className="w-5 h-5 text-amber-600" /> Public lookups and standards</h2>
           <ul className="space-y-2">
             {lookups.map(s => (
               <li key={s.url}>
@@ -184,7 +184,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
       )}
 
       <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
-        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><BookOpen className="w-5 h-5 text-amber-600" /> Training</h2>
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#063456]"><BookOpen className="w-5 h-5 text-amber-600" /> Training</h2>
         {ownCourses.length === 0 ? (
           <p className="text-sm text-gray-500">No course is built for this unit type yet.</p>
         ) : (
@@ -231,12 +231,12 @@ export default async function FindPage({ searchParams }: { searchParams: { unit?
           <UnitTypeResults type={matches[0]} signedIn={!!userId} />
         ) : matches.length > 1 ? (
           <section className="space-y-3">
-            <h1 className="text-xl font-semibold text-[#07061f]">Which unit type do you mean?</h1>
+            <h1 className="text-xl font-semibold text-[#063456]">Which unit type do you mean?</h1>
             <UnitTypeList types={matches} />
           </section>
         ) : (
           <section className="space-y-3">
-            <h1 className="text-xl font-semibold text-[#07061f]">
+            <h1 className="text-xl font-semibold text-[#063456]">
               {text ? `No unit type matches “${text}”` : 'Pick a unit type'}
             </h1>
             {text && <p className="text-sm text-gray-600">Try another name for it, or pick from the list.</p>}

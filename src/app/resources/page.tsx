@@ -55,7 +55,7 @@ export default function ResourcesPage() {
     <div className="min-h-screen bg-gray-50 flex flex-col">
       <Navigation />
 
-      <div className="bg-[#07061f] text-white py-12">
+      <div className="bg-[#063456] text-white py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2 text-amber-400 text-sm mb-3">
             <BookOpen className="w-4 h-4" />
@@ -77,7 +77,7 @@ export default function ResourcesPage() {
       <div className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8">
         <div className="mb-6 border border-amber-200 bg-amber-50 rounded-xl px-4 py-3 text-sm text-amber-900 flex flex-wrap items-center justify-between gap-3">
           <span>Looking for pre-inspection briefings by vehicle type? They are in the reference library.</span>
-          <NextLink href="/reference" className="font-semibold text-[#07061f] hover:underline">Open the reference library</NextLink>
+          <NextLink href="/reference" className="font-semibold text-[#063456] hover:underline">Open the reference library</NextLink>
         </div>
 
         {/* Filters */}
@@ -99,7 +99,7 @@ export default function ResourcesPage() {
             {CATEGORIES.map(cat => (
               <button key={cat} onClick={() => setCategory(cat)}
                 className={`px-3 py-1.5 text-xs font-medium rounded-full border transition-colors
-                  ${category === cat ? 'bg-[#07061f] text-white border-[#07061f]' : 'border-gray-200 text-gray-600 bg-white hover:border-gray-400'}`}>
+                  ${category === cat ? 'bg-[#063456] text-white border-[#063456]' : 'border-gray-200 text-gray-600 bg-white hover:border-gray-400'}`}>
                 {cat}
                 {cat !== 'All' && resources.filter(r => r.category === cat).length > 0 && (
                   <span className="ml-1 text-xs opacity-60">({resources.filter(r => r.category === cat).length})</span>
@@ -147,7 +147,7 @@ export default function ResourcesPage() {
                       <Icon className="w-4 h-4 text-blue-600" />
                     </div>
                     <div className="flex-1 min-w-0">
-                      <h3 className="text-sm font-semibold text-[#07061f] leading-snug group-hover:text-amber-700 transition-colors">
+                      <h3 className="text-sm font-semibold text-[#063456] leading-snug group-hover:text-amber-700 transition-colors">
                         {r.title}
                       </h3>
                       <p className="text-xs text-gray-400 mt-0.5">{r.source_name}</p>
@@ -158,7 +158,7 @@ export default function ResourcesPage() {
                     <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${catColor}`}>{r.category}</span>
                     <span className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 uppercase">{r.type}</span>
                     {r.course_slug && (
-                      <span className="text-xs px-2 py-0.5 rounded-full bg-[#07061f]/5 text-[#07061f] font-medium">
+                      <span className="text-xs px-2 py-0.5 rounded-full bg-[#063456]/5 text-[#063456] font-medium">
                         {COURSE_LABEL[r.course_slug] || r.course_slug}
                       </span>
                     )}

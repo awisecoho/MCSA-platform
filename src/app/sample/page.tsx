@@ -22,7 +22,7 @@ function ContactCard() {
   const { company, person, email, phone } = SAMPLE_CONTACT
   return (
     <section className="bg-white border border-amber-200 rounded-xl p-5">
-      <h2 className="text-lg font-semibold text-[#07061f]">Talk to us</h2>
+      <h2 className="text-lg font-semibold text-[#063456]">Talk to us</h2>
       <p className="text-sm text-gray-700 mt-1">{person}, {company}</p>
       {email && <p className="text-sm"><a href={`mailto:${email}`} className="text-amber-700 hover:underline">{email}</a></p>}
       {phone && <p className="text-sm"><a href={`tel:${phone.replace(/[^\d+]/g, '')}`} className="text-amber-700 hover:underline">{phone}</a></p>}
@@ -38,7 +38,7 @@ function LockedSample() {
       <Navigation />
       <main className="flex-1 max-w-3xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 space-y-5">
         <div className="bg-white border border-gray-200 rounded-xl p-6 space-y-2">
-          <h1 className="text-xl font-semibold text-[#07061f]">This sample is shared by private link</h1>
+          <h1 className="text-xl font-semibold text-[#063456]">This sample is shared by private link</h1>
           <p className="text-sm text-gray-600">
             {SAMPLE_CONTACT.company} sends each client their own link to this page. If your link has stopped working,
             or you would like one, get in touch.
@@ -79,7 +79,7 @@ export default async function SamplePage({ searchParams }: { searchParams: { k?:
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col">
       <Navigation />
-      <div className="bg-[#07061f] text-white py-12">
+      <div className="bg-[#063456] text-white py-12">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-3xl font-bold mb-2">Appraiser reference library</h1>
           <p className="text-gray-300 max-w-2xl">
@@ -100,7 +100,7 @@ export default async function SamplePage({ searchParams }: { searchParams: { k?:
         <ReferenceNotice />
 
         <section className="space-y-3">
-          <h2 className="text-xl font-semibold text-[#07061f]">What is in the library</h2>
+          <h2 className="text-xl font-semibold text-[#063456]">What is in the library</h2>
           {index.total === 0 ? (
             <p className="text-sm text-gray-500">Entries are being prepared.</p>
           ) : (
@@ -117,10 +117,10 @@ export default async function SamplePage({ searchParams }: { searchParams: { k?:
 
         {samples.length > 0 && (
           <section className="space-y-4">
-            <h2 className="text-xl font-semibold text-[#07061f]">Sample entries</h2>
+            <h2 className="text-xl font-semibold text-[#063456]">Sample entries</h2>
             {samples.map(e => (
               <article key={e.slug} className="bg-white border border-gray-200 rounded-xl p-5">
-                <h3 className="text-lg font-semibold text-[#07061f] mb-2">{e.title}</h3>
+                <h3 className="text-lg font-semibold text-[#063456] mb-2">{e.title}</h3>
                 <MarkdownPreview body={e.body_md} />
               </article>
             ))}
