@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { normalizeQuery, searchUnitTypes, mentionsUnitType, unitTypeBySlug, UNIT_TYPES, GENERAL_COURSES } from '../unit-types'
+import { normalizeQuery, searchUnitTypes, mentionsUnitType, unitTypeBySlug, sourcesFor, UNIT_TYPES, GENERAL_COURSES, PUBLIC_SOURCES } from '../unit-types'
 import { LIBRARY_CATEGORIES } from '@/lib/library/categories'
 
 const slugs = (q: string) => searchUnitTypes(q).map(t => t.slug)
@@ -48,5 +48,33 @@ describe('unit type search', () => {
     expect(mentionsUnitType({ title: 'Snow plow hitch damage', tags: [] }, plow)).toBe(true)
     expect(mentionsUnitType({ title: 'Brake check', tags: ['plow truck'] }, plow)).toBe(true)
     expect(mentionsUnitType({ title: 'Ladder truck brakes', tags: [] }, plow)).toBe(false)
+  })
+})
+
+describe('public lookups and standards', () => {
+  it('only links to https pages', () => {
+    for (const s of Object.values(PUBLIC_SOURCES)) {
+      expect(s.url.startsWith('https://')).toBe(true)
+      expect(s.label.length).toBeGreaterThan(0)
+      expect(s.note.length).toBeGreaterThan(0)
+    }
+  })
+
+  it('lists a unit type\'s own sources first, then the VIN lookups', () => {
+    const labels = sourcesFor(unitTypeBySlug('plow-truck')!).map(s => s.label)
+    expect(labels[0]).toBe(PUBLIC_SOURCES.snowPlowManual.label)
+    expect(labels).toContain(PUBLIC_SOURCES.vinDecoder.label)
+  })
+
+  it('leaves VIN lookups off heavy equipment, which uses a PIN', () => {
+    const labels = sourcesFor(unitTypeBySlug('heavy-equipment')!).map(s => s.label)
+    expect(labels).toEqual([PUBLIC_SOURCES.nerTheft.label])
+  })
+
+  it('never lists the same page twice for a unit type', () => {
+    for (const t of UNIT_TYPES) {
+      const urls = sourcesFor(t).map(s => s.url)
+      expect(new Set(urls).size).toBe(urls.length)
+    }
   })
 })

@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { auth } from '@clerk/nextjs/server'
-import { BookOpen, FileText, ArrowRight } from 'lucide-react'
+import { BookOpen, FileText, ArrowRight, ExternalLink } from 'lucide-react'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import UnitTypeSearch from '@/components/reference/UnitTypeSearch'
@@ -8,7 +8,7 @@ import { sql } from '@/lib/db'
 import { allPublished } from '@/lib/library/repo'
 import { categoryLabel } from '@/lib/library/categories'
 import { isHiddenCourse } from '@/lib/hidden-courses'
-import { GENERAL_COURSES, UNIT_TYPES, mentionsUnitType, searchUnitTypes, unitTypeBySlug, type UnitType } from '@/lib/reference/unit-types'
+import { GENERAL_COURSES, UNIT_TYPES, mentionsUnitType, searchUnitTypes, sourcesFor, unitTypeBySlug, type UnitType } from '@/lib/reference/unit-types'
 
 export const dynamic = 'force-dynamic'
 export const metadata = { title: 'Find a unit type · MCSA' }
@@ -48,6 +48,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
   ])
   const entries = published.filter(e => e.category === type.category || mentionsUnitType(e, type))
   const signInHref = `/sign-in?redirect_url=${encodeURIComponent(`/find?type=${type.slug}`)}`
+  const lookups = sourcesFor(type)
 
   return (
     <div className="space-y-6">
@@ -81,6 +82,21 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
           </>
         )}
       </section>
+
+      {lookups.length > 0 && (
+        <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
+          <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><ExternalLink className="w-5 h-5 text-amber-600" /> Public lookups and standards</h2>
+          <ul className="space-y-2">
+            {lookups.map(s => (
+              <li key={s.url}>
+                <a href={s.url} target="_blank" rel="noopener noreferrer" className="font-medium text-amber-700 hover:underline">{s.label}</a>
+                <p className="text-sm text-gray-600">{s.note}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="text-xs text-gray-500">These open the agency&apos;s or publisher&apos;s own site. Links were checked on December 24, 2026.</p>
+        </section>
+      )}
 
       <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
         <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><BookOpen className="w-5 h-5 text-amber-600" /> Training</h2>
