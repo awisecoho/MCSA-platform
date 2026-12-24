@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Plus, Inbox, Users, ClipboardCheck, Link2 } from 'lucide-react'
+import { Plus, Inbox, Users, ClipboardCheck, Link2, Tag } from 'lucide-react'
 import LibraryFilters from '@/components/library/LibraryFilters'
 import LibraryTable from '@/components/library/LibraryTable'
 import { listQuerySchema } from '@/lib/library/schemas'
@@ -44,6 +44,11 @@ export default async function LibraryPage({ searchParams }: { searchParams: Reco
           {access.role === 'admin' && (
             <Link href="/admin/client-links" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-200 bg-white text-sm text-gray-700 hover:bg-gray-50">
               <Link2 className="w-4 h-4" /> Client links
+            </Link>
+          )}
+          {access.library.canPublish && (
+            <Link href="/library/unit-facts" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-200 bg-white text-sm text-gray-700 hover:bg-gray-50">
+              <Tag className="w-4 h-4" /> Unit facts
             </Link>
           )}
           <Link href="/library/review" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-200 bg-white text-sm text-gray-700 hover:bg-gray-50">

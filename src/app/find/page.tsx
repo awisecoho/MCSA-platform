@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { auth } from '@clerk/nextjs/server'
-import { BookOpen, FileText, ArrowRight, ExternalLink } from 'lucide-react'
+import { BookOpen, FileText, ArrowRight, ExternalLink, Tag } from 'lucide-react'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import UnitTypeSearch from '@/components/reference/UnitTypeSearch'
@@ -9,6 +9,12 @@ import { allPublished } from '@/lib/library/repo'
 import { categoryLabel } from '@/lib/library/categories'
 import { isHiddenCourse } from '@/lib/hidden-courses'
 import { GENERAL_COURSES, UNIT_TYPES, mentionsUnitType, searchUnitTypes, sourcesFor, unitTypeBySlug, type UnitType } from '@/lib/reference/unit-types'
+import { FACT_KIND_LABELS, groupFacts, modelLine, withBuilderTerms } from '@/lib/reference/unit-facts'
+import { DRAFT_FACTS } from '@/lib/reference/unit-facts-data'
+import { publishedFactsFor } from '@/lib/reference/unit-facts-repo'
+
+/** Unit types searchable by the builders named in the facts too, so "demers" finds ambulances. */
+const SEARCH_TYPES = withBuilderTerms(UNIT_TYPES, DRAFT_FACTS)
 
 export const dynamic = 'force-dynamic'
 export const metadata = { title: 'Find a unit type · MCSA' }
@@ -41,11 +47,13 @@ function UnitTypeList({ types }: { types: UnitType[] }) {
 }
 
 async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: boolean }) {
-  const [published, ownCourses, generalCourses] = await Promise.all([
+  const [published, ownCourses, generalCourses, facts] = await Promise.all([
     allPublished(),
     coursesFor(type.courses),
     coursesFor(GENERAL_COURSES.filter(s => !type.courses.includes(s))),
+    publishedFactsFor(type.slug),
   ])
+  const factGroups = groupFacts(facts, type.slug)
   const entries = published.filter(e => e.category === type.category || mentionsUnitType(e, type))
   const signInHref = `/sign-in?redirect_url=${encodeURIComponent(`/find?type=${type.slug}`)}`
   const lookups = sourcesFor(type)
@@ -80,6 +88,42 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
               Pre-inspection quick start for {categoryLabel(type.category).toLowerCase()} <ArrowRight className="w-4 h-4" />
             </Link>
           </>
+        )}
+      </section>
+
+      <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><Tag className="w-5 h-5 text-amber-600" /> What to look for on this unit</h2>
+        {facts.length === 0 ? (
+          <p className="text-sm text-gray-500">No builder or model facts are published for this unit type yet.</p>
+        ) : !signedIn ? (
+          <p className="text-sm text-gray-700">
+            {facts.length} {facts.length === 1 ? 'fact covers' : 'facts cover'} tag and plate locations, build specs, required checks and recalls, each with its public source.{' '}
+            <Link href={signInHref} className="text-amber-700 font-medium hover:underline">Sign in free to read them</Link>.
+          </p>
+        ) : (
+          <div className="space-y-4">
+            {factGroups.map(g => (
+              <div key={g.heading}>
+                <h3 className="text-sm font-semibold text-gray-800">{g.heading}</h3>
+                <ul className="mt-1 space-y-2">
+                  {g.facts.map(f => {
+                    const model = modelLine(f)
+                    return (
+                      <li key={f.slug} className="text-sm">
+                        <span className="text-xs text-gray-500">{FACT_KIND_LABELS[f.kind]}{model ? ` · ${model}` : ''}</span>
+                        <p className="text-gray-800">{f.fact}</p>
+                        <p className="text-xs text-gray-500">
+                          <a href={f.source_url} target="_blank" rel="noopener noreferrer" className="text-amber-700 hover:underline">{f.source_label}</a>
+                          {f.source_date ? ` (${f.source_date})` : ''} · checked {f.checked_on}
+                        </p>
+                      </li>
+                    )
+                  })}
+                </ul>
+              </div>
+            ))}
+            <p className="text-xs text-gray-500">Each fact comes from the public source shown. Confirm it on the unit itself.</p>
+          </div>
         )}
       </section>
 
@@ -133,7 +177,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
 export default async function FindPage({ searchParams }: { searchParams: { unit?: string | string[]; type?: string | string[] } }) {
   const text = typeof searchParams.unit === 'string' ? searchParams.unit.slice(0, 100) : ''
   const picked = typeof searchParams.type === 'string' ? unitTypeBySlug(searchParams.type) : undefined
-  const matches = picked ? [picked] : searchUnitTypes(text)
+  const matches = picked ? [picked] : searchUnitTypes(text, SEARCH_TYPES)
   const { userId } = await auth()
 
   return (
