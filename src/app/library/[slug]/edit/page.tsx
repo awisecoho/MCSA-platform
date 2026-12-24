@@ -13,8 +13,8 @@ export default async function EditItemPage({ params }: { params: { slug: string 
   return (
     <div className="max-w-3xl space-y-5">
       <div>
-        <Link href={`/library/${item.slug}`} className="text-sm text-gray-500 hover:text-[#07061f]">← {item.title}</Link>
-        <h1 className="text-2xl font-bold text-[#07061f] mt-1">Edit</h1>
+        <Link href={`/library/${item.slug}`} className="text-sm text-gray-500 hover:text-[#063456]">← {item.title}</Link>
+        <h1 className="text-2xl font-bold text-[#063456] mt-1">Edit</h1>
       </div>
       <div className="bg-white border border-gray-200 rounded-xl p-5">
         <ItemEditor initial={{

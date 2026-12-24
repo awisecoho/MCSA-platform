@@ -14,7 +14,7 @@ export default function ContactPage() {
             <ChevronRight className="w-3.5 h-3.5" />
             <span className="text-white">Contact</span>
           </div>
-          <h1 className="text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-playfair)'}}>Contact MCSA</h1>
+          <h1 className="text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-display)'}}>Contact MCSA</h1>
           <p className="text-slate-300 max-w-xl">Questions about training, the reference library, or the standards? We're here to help.</p>
         </div>
       </div>
@@ -38,7 +38,7 @@ export default function ContactPage() {
         </div>
 
         <div className="bg-white rounded-2xl border border-slate-200 p-8 max-w-2xl mx-auto">
-          <h2 className="text-xl font-bold text-navy-900 mb-6" style={{fontFamily:'var(--font-playfair)'}}>Send us a message</h2>
+          <h2 className="text-xl font-bold text-navy-900 mb-6" style={{fontFamily:'var(--font-display)'}}>Send us a message</h2>
           <div className="space-y-4">
             <div className="grid grid-cols-2 gap-4">
               <div>

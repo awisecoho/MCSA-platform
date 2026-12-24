@@ -27,7 +27,7 @@ export default function UnitTypeSearch({ defaultValue = '', tone = 'light' }: { 
           {UNIT_TYPES.map(t => <option key={t.slug} value={t.label} />)}
         </datalist>
       </div>
-      <button type="submit" className={`px-5 py-3 rounded-xl font-semibold ${dark ? 'bg-gold-500 hover:bg-gold-400 text-navy-900' : 'bg-[#07061f] hover:bg-[#1e1b6e] text-white'}`}>
+      <button type="submit" className={`px-5 py-3 rounded-xl font-semibold ${dark ? 'bg-gold-500 hover:bg-gold-400 text-navy-900' : 'bg-[#063456] hover:bg-[#0a4773] text-white'}`}>
         Search
       </button>
     </form>

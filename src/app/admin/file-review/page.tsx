@@ -20,7 +20,7 @@ export default async function FileReviewPage() {
       <Navigation />
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-5">
         <div>
-          <h1 className="text-2xl font-bold text-[#07061f]">File review checklist</h1>
+          <h1 className="text-2xl font-bold text-[#063456]">File review checklist</h1>
           <p className="text-sm text-gray-500">
             Pick the vehicle type and work down the list. Nothing you tick is saved, and the list clears when you leave this page.
             No claim details are entered or stored here.

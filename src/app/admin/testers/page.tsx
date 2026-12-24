@@ -84,11 +84,11 @@ export default function TestersPage() {
         {/* Header */}
         <div className="flex items-center justify-between mb-6">
           <div>
-            <h1 className="text-2xl font-bold text-[#07061f]">Tester Management</h1>
+            <h1 className="text-2xl font-bold text-[#063456]">Tester Management</h1>
             <p className="text-gray-500 text-sm mt-0.5">Manage invited testers and their access status</p>
           </div>
           <Link href="/admin/invite-tester"
-            className="flex items-center gap-2 bg-[#07061f] text-white text-sm font-semibold px-4 py-2.5 rounded-xl hover:bg-[#1e1b4b] transition-colors">
+            className="flex items-center gap-2 bg-[#063456] text-white text-sm font-semibold px-4 py-2.5 rounded-xl hover:bg-[#04223a] transition-colors">
             <UserPlus className="w-4 h-4" />
             Invite Tester
           </Link>
@@ -97,7 +97,7 @@ export default function TestersPage() {
         {/* Stats */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
           {[
-            { label: 'Total Invited', value: stats.total, color: 'text-[#07061f]' },
+            { label: 'Total Invited', value: stats.total, color: 'text-[#063456]' },
             { label: 'Pending', value: stats.invited, color: 'text-blue-600' },
             { label: 'Active', value: stats.active, color: 'text-emerald-600' },
             { label: 'Expired', value: stats.expired, color: 'text-gray-500' },
@@ -112,7 +112,7 @@ export default function TestersPage() {
         {/* Tester list */}
         {loading ? (
           <div className="flex items-center justify-center py-20">
-            <div className="w-7 h-7 border-2 border-[#07061f] border-t-transparent rounded-full animate-spin" />
+            <div className="w-7 h-7 border-2 border-[#063456] border-t-transparent rounded-full animate-spin" />
           </div>
         ) : testers.length === 0 ? (
           <div className="bg-white rounded-xl border border-gray-200 p-12 text-center">
@@ -120,7 +120,7 @@ export default function TestersPage() {
             <h3 className="font-semibold text-gray-600 mb-2">No testers invited yet</h3>
             <p className="text-gray-400 text-sm mb-5">Invite someone to test the MCSA platform with tester-level access</p>
             <Link href="/admin/invite-tester"
-              className="inline-flex items-center gap-2 bg-amber-400 text-[#07061f] font-semibold px-5 py-2.5 rounded-lg hover:bg-amber-300 text-sm">
+              className="inline-flex items-center gap-2 bg-amber-400 text-[#063456] font-semibold px-5 py-2.5 rounded-lg hover:bg-amber-300 text-sm">
               <UserPlus className="w-4 h-4" />
               Invite First Tester
             </Link>

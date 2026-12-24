@@ -23,7 +23,7 @@ export default function AboutPage() {
             <span className="text-white">About</span>
           </div>
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{fontFamily:'var(--font-playfair)'}}>
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{fontFamily:'var(--font-display)'}}>
               About MCSA
             </h1>
             <p className="text-slate-300 text-lg leading-relaxed">
@@ -39,7 +39,7 @@ export default function AboutPage() {
           <div className="w-14 h-14 bg-navy-900 rounded-2xl flex items-center justify-center mx-auto mb-6">
             <Target className="w-7 h-7 text-gold-400" />
           </div>
-          <h2 className="text-3xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-playfair)'}}>Our Mission</h2>
+          <h2 className="text-3xl font-bold text-navy-900 mb-4" style={{fontFamily:'var(--font-display)'}}>Our Mission</h2>
           <p className="text-lg text-slate-700 leading-relaxed">
             To standardize and improve how municipal property and equipment claims are documented, estimated, and resolved — reducing cost, improving defensibility, and elevating the profession.
           </p>
@@ -47,7 +47,7 @@ export default function AboutPage() {
 
         {/* The Problem */}
         <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-10 mb-10">
-          <h2 className="text-2xl font-bold text-navy-900 mb-6" style={{fontFamily:'var(--font-playfair)'}}>The Gap We Fill</h2>
+          <h2 className="text-2xl font-bold text-navy-900 mb-6" style={{fontFamily:'var(--font-display)'}}>The Gap We Fill</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             {[
               ['CCC / Mitchell', 'No meaningful data for emergency equipment or apparatus systems'],
@@ -67,7 +67,7 @@ export default function AboutPage() {
         </div>
 
         {/* Values */}
-        <h2 className="text-2xl font-bold text-navy-900 mb-6" style={{fontFamily:'var(--font-playfair)'}}>Our Operating Principles</h2>
+        <h2 className="text-2xl font-bold text-navy-900 mb-6" style={{fontFamily:'var(--font-display)'}}>Our Operating Principles</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-12">
           {values.map(v => (
             <div key={v.title} className="bg-white rounded-xl border border-slate-200 p-5">
@@ -85,11 +85,11 @@ export default function AboutPage() {
         {/* Positioning Statement */}
         <div className="bg-navy-900 rounded-2xl p-8 text-center">
           <div className="h-1 w-12 gold-bar rounded-full mx-auto mb-6" />
-          <p className="text-xl md:text-2xl font-bold text-white leading-snug mb-6" style={{fontFamily:'var(--font-playfair)'}}>
+          <p className="text-xl md:text-2xl font-bold text-white leading-snug mb-6" style={{fontFamily:'var(--font-display)'}}>
             "We don't just teach municipal claims — we define how they are properly handled from intake through settlement."
           </p>
           <p className="text-slate-400 text-sm mb-8">MCSA is the standards authority, not a training company. Training is how we deliver the standards.</p>
-          <Link href="/training" className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-xl transition-colors">
+          <Link href="/training" className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-full transition-colors">
             Browse Training <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

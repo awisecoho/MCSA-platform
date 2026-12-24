@@ -32,8 +32,8 @@ export default async function LibraryTeamPage({ searchParams }: { searchParams: 
       <Navigation />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-5">
         <div>
-          <Link href="/library" className="text-sm text-gray-500 hover:text-[#07061f]">← Library</Link>
-          <h1 className="text-2xl font-bold text-[#07061f] mt-1">Library team</h1>
+          <Link href="/library" className="text-sm text-gray-500 hover:text-[#063456]">← Library</Link>
+          <h1 className="text-2xl font-bold text-[#063456] mt-1">Library team</h1>
           <p className="text-sm text-gray-500">
             {teamCount} with access. Turn on access for each appraiser; they can write and submit, and only admins publish.
           </p>
@@ -41,7 +41,7 @@ export default async function LibraryTeamPage({ searchParams }: { searchParams: 
         <form className="flex gap-2">
           <input name="q" defaultValue={q} placeholder="Search by name or email"
             className="flex-1 border border-gray-200 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-amber-400" />
-          <button className="px-4 py-2 rounded-lg bg-[#07061f] text-white text-sm">Search</button>
+          <button className="px-4 py-2 rounded-lg bg-[#063456] text-white text-sm">Search</button>
         </form>
         <ul className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
           {users.length === 0 && <li className="p-6 text-center text-gray-500 text-sm">No users found. They need to sign up first.</li>}

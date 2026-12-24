@@ -34,8 +34,8 @@ export default async function ReviewPage() {
   return (
     <div className="space-y-5">
       <div>
-        <Link href="/library" className="text-sm text-gray-500 hover:text-[#07061f]">← Library</Link>
-        <h1 className="text-2xl font-bold text-[#07061f] mt-1">Review queue</h1>
+        <Link href="/library" className="text-sm text-gray-500 hover:text-[#063456]">← Library</Link>
+        <h1 className="text-2xl font-bold text-[#063456] mt-1">Review queue</h1>
         <p className="text-sm text-gray-500">
           {items.length} waiting{access.library.canPublish ? '' : ' · only an admin can publish'}
         </p>
@@ -49,7 +49,7 @@ export default async function ReviewPage() {
             return (
               <li key={i.id} className="bg-white border border-gray-200 rounded-xl p-4 flex flex-col md:flex-row md:items-center gap-3">
                 <div className="flex-1">
-                  <Link href={`/library/${i.slug}`} className="font-medium text-[#07061f] hover:text-amber-700">{i.title}</Link>
+                  <Link href={`/library/${i.slug}`} className="font-medium text-[#063456] hover:text-amber-700">{i.title}</Link>
                   <div className="text-xs text-gray-500 mt-0.5">
                     {ITEM_TYPE_LABELS[i.item_type]} · {categoryLabel(i.category)} · by {names[i.owner_clerk_id] ?? 'team member'} · v{i.version_number}
                   </div>
@@ -65,7 +65,7 @@ export default async function ReviewPage() {
       {access.library.canPublish && (
         <section className="space-y-3 pt-4">
           <div>
-            <h2 className="text-lg font-semibold text-[#07061f]">Drafts waiting on your review</h2>
+            <h2 className="text-lg font-semibold text-[#063456]">Drafts waiting on your review</h2>
             <p className="text-sm text-gray-500">
               {drafts.length} draft{drafts.length === 1 ? '' : 's'}. Open each one and check its facts against its sources.
               When it reads right, press Reviewed, publish. That dates it {today}, takes off the draft note and publishes it.
@@ -79,7 +79,7 @@ export default async function ReviewPage() {
               {drafts.map(d => (
                 <li key={d.id} className="bg-white border border-gray-200 rounded-xl p-4 flex flex-col md:flex-row md:items-center gap-3">
                   <div className="flex-1">
-                    <Link href={`/library/${d.slug}`} className="font-medium text-[#07061f] hover:text-amber-700">{d.title}</Link>
+                    <Link href={`/library/${d.slug}`} className="font-medium text-[#063456] hover:text-amber-700">{d.title}</Link>
                     <div className="text-xs text-gray-500 mt-0.5">
                       {ITEM_TYPE_LABELS[d.item_type]} · {categoryLabel(d.category)} · v{d.version_number ?? 0}
                     </div>

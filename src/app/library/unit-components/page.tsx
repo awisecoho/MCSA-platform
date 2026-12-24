@@ -43,8 +43,8 @@ export default async function UnitComponentsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <Link href="/library" className="text-sm text-gray-500 hover:text-[#07061f]">← Library</Link>
-        <h1 className="text-2xl font-bold text-[#07061f] mt-1">Components</h1>
+        <Link href="/library" className="text-sm text-gray-500 hover:text-[#063456]">← Library</Link>
+        <h1 className="text-2xl font-bold text-[#063456] mt-1">Components</h1>
         <p className="text-sm text-gray-500">
           The parts of each unit type, the makers of each part, and a public manual, parts list or spec guide from each maker.
           Open each link, check it is the maker&apos;s document, then publish it. Published rows show on the unit type pages at /find.
@@ -57,13 +57,13 @@ export default async function UnitComponentsPage() {
       ) : (
         <>
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-[#07061f]">Waiting on your check ({drafts.length})</h2>
+            <h2 className="text-lg font-semibold text-[#063456]">Waiting on your check ({drafts.length})</h2>
             {drafts.length === 0 ? <p className="text-sm text-gray-500">Nothing waiting.</p> : (
               <ul className="space-y-3">{drafts.map(c => <ComponentRow key={c.id} c={c} />)}</ul>
             )}
           </section>
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-[#07061f]">Published ({published.length})</h2>
+            <h2 className="text-lg font-semibold text-[#063456]">Published ({published.length})</h2>
             {published.length === 0 ? <p className="text-sm text-gray-500">None yet.</p> : (
               <ul className="space-y-3">{published.map(c => <ComponentRow key={c.id} c={c} />)}</ul>
             )}

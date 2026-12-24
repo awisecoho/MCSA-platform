@@ -60,7 +60,7 @@ export default function FileReviewChecklist({ entries }: { entries: Entry[] }) {
         ) : (
           <ul className="space-y-1 text-sm">
             {related.map(e => (
-              <li key={e.slug}><Link href={`/reference/${e.slug}`} target="_blank" className="text-[#07061f] hover:underline">{e.title}</Link></li>
+              <li key={e.slug}><Link href={`/reference/${e.slug}`} target="_blank" className="text-[#063456] hover:underline">{e.title}</Link></li>
             ))}
           </ul>
         )}

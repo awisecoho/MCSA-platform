@@ -27,7 +27,7 @@ export default async function CertificatePage({ params }: { params: { number: st
       <main className="flex-1 max-w-3xl mx-auto w-full px-4 py-10 space-y-4">
         {!cert ? (
           <div className="bg-white border border-gray-200 rounded-xl p-6 text-center space-y-2">
-            <h1 className="text-xl font-semibold text-[#07061f]">No certificate found</h1>
+            <h1 className="text-xl font-semibold text-[#063456]">No certificate found</h1>
             <p className="text-sm text-gray-600">There is no certificate of completion with the number {number}.</p>
             <Link href="/certificates" className="text-sm text-amber-700 hover:underline">Check another number</Link>
           </div>
@@ -36,13 +36,13 @@ export default async function CertificatePage({ params }: { params: { number: st
             <div className={`rounded-lg px-4 py-2 text-sm print:hidden ${valid ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-red-50 text-red-800 border border-red-200'}`}>
               {valid ? 'This certificate of completion is valid.' : 'This certificate of completion has been withdrawn.'}
             </div>
-            <div className="bg-white border-4 border-double border-[#07061f] rounded-xl p-10 text-center space-y-4">
+            <div className="bg-white border-4 border-double border-[#063456] rounded-xl p-10 text-center space-y-4">
               <p className="text-xs tracking-widest uppercase text-gray-500">Municipal Claims Standards Association</p>
-              <h1 className="text-3xl font-bold text-[#07061f]">Certificate of Completion</h1>
+              <h1 className="text-3xl font-bold text-[#063456]">Certificate of Completion</h1>
               <p className="text-gray-600">This is to confirm that</p>
-              <p className="text-2xl font-semibold text-[#07061f]">{cert.recipient_name}</p>
+              <p className="text-2xl font-semibold text-[#063456]">{cert.recipient_name}</p>
               <p className="text-gray-600">completed the course</p>
-              <p className="text-xl font-semibold text-[#07061f]">{cert.course_title}</p>
+              <p className="text-xl font-semibold text-[#063456]">{cert.course_title}</p>
               <p className="text-gray-600">on {new Date(cert.issued_at).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'America/New_York' })}</p>
               <p className="text-sm text-gray-700 pt-4">Issued by Andy Wise, Legacy Claims Services</p>
               <p className="text-xs text-gray-500">Certificate number {cert.certificate_number}</p>

@@ -16,7 +16,7 @@ export default function Footer() {
                 <Shield className="w-5 h-5 text-navy-900" strokeWidth={2.5} />
               </div>
               <div>
-                <span className="font-bold text-lg text-white leading-none" style={{fontFamily:'var(--font-playfair)'}}>MCSA</span>
+                <span className="font-bold text-lg text-white leading-none" style={{fontFamily:'var(--font-display)'}}>MCSA</span>
                 <span className="block text-xs text-slate-400 mt-0.5">Municipal Claims Standards</span>
               </div>
             </Link>
@@ -85,7 +85,7 @@ export default function Footer() {
               ))}
             </ul>
             <Link href="/sign-up"
-              className="inline-block bg-gold-500 hover:bg-gold-400 text-navy-900 font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors">
+              className="inline-block bg-gold-500 hover:bg-gold-400 text-navy-900 font-semibold text-sm px-4 py-2.5 rounded-full transition-colors">
               Join MCSA →
             </Link>
           </div>

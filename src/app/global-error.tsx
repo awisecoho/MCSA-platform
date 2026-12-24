@@ -14,7 +14,7 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
         <div className="max-w-md text-center">
           <h1 className="text-2xl font-bold text-gray-900 mb-2">Something went wrong</h1>
           <p className="text-gray-600 mb-6">The error has been reported. Please try again.</p>
-          <button onClick={reset} className="px-4 py-2 rounded-lg bg-[#07061f] text-white font-medium">
+          <button onClick={reset} className="px-4 py-2 rounded-lg bg-[#063456] text-white font-medium">
             Try again
           </button>
         </div>

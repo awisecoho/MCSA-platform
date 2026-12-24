@@ -13,7 +13,7 @@ const VIEWS = [
 
 function EntryLink({ e, plain }: { e: IndexEntry; plain?: boolean }) {
   return (
-    <Link href={`/reference/${e.slug}`} className="text-[#07061f] hover:text-amber-700 hover:underline">
+    <Link href={`/reference/${e.slug}`} className="text-[#063456] hover:text-amber-700 hover:underline">
       {plain ? sortTitle(e.title) : e.title}
     </Link>
   )
@@ -26,8 +26,8 @@ export default async function BrowsePage({ searchParams }: { searchParams: { vie
   return (
     <div className="space-y-5">
       <div>
-        <Link href="/reference" className="text-sm text-gray-500 hover:text-[#07061f]">Back to the reference library</Link>
-        <h1 className="text-2xl font-bold text-[#07061f] mt-1">Library index</h1>
+        <Link href="/reference" className="text-sm text-gray-500 hover:text-[#063456]">Back to the reference library</Link>
+        <h1 className="text-2xl font-bold text-[#063456] mt-1">Library index</h1>
         <p className="text-sm text-gray-500">{index.total} published entr{index.total === 1 ? 'y' : 'ies'}. The index updates as entries are published.</p>
       </div>
       <ReferenceNotice />
@@ -35,7 +35,7 @@ export default async function BrowsePage({ searchParams }: { searchParams: { vie
       <div className="flex gap-2">
         {VIEWS.map(v => (
           <Link key={v.key} href={`/reference/browse?view=${v.key}`}
-            className={`px-3 py-1.5 text-sm rounded-lg border ${view === v.key ? 'bg-[#07061f] text-white border-[#07061f]' : 'bg-white text-gray-700 border-gray-200 hover:border-gray-400'}`}>
+            className={`px-3 py-1.5 text-sm rounded-lg border ${view === v.key ? 'bg-[#063456] text-white border-[#063456]' : 'bg-white text-gray-700 border-gray-200 hover:border-gray-400'}`}>
             {v.label}
           </Link>
         ))}

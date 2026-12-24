@@ -18,7 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <ClerkProvider
       appearance={{
         variables: {
-          colorPrimary: '#07061f',
+          colorPrimary: '#063456',
           colorTextOnPrimaryBackground: '#ffffff',
         },
       }}

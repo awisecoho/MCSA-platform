@@ -10,31 +10,31 @@ const config: Config = {
     extend: {
       colors: {
         navy: {
-          50: '#f0f4ff',
-          100: '#e0e9ff',
-          200: '#c7d6fe',
-          300: '#a5b8fd',
-          400: '#818ef9',
-          500: '#6366f1',
-          600: '#4f46e5',
-          700: '#3730a3',
-          800: '#1e1b6e',
-          900: '#0f0d3d',
-          950: '#07061f',
+          50: '#eef5fb',
+          100: '#d6e6f3',
+          200: '#aecde6',
+          300: '#7eaed3',
+          400: '#4a88b8',
+          500: '#1d6fa5',
+          600: '#0e5a8c',
+          700: '#0a4773',
+          800: '#063f66',
+          900: '#063456',
+          950: '#04223a',
         },
         gold: {
-          300: '#fcd34d',
-          400: '#fbbf24',
-          500: '#f59e0b',
-          600: '#d97706',
+          300: '#f5e08a',
+          400: '#f0d65a',
+          500: '#eacc38',
+          600: '#c9ab1c',
         },
         slate: {
           850: '#1e293b',
         }
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        display: ['var(--font-playfair)', 'Georgia', 'serif'],
+        sans: ['var(--font-body)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-mono)', 'monospace'],
       },
       backgroundImage: {

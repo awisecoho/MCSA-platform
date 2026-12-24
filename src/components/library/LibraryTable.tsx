@@ -47,7 +47,7 @@ export default function LibraryTable({ items, owners }: { items: LibraryItemSumm
           {items.map(i => (
             <tr key={i.id} className="hover:bg-gray-50">
               <td className="px-4 py-3">
-                <Link href={`/library/${i.slug}`} className="font-medium text-[#07061f] hover:text-amber-700">{i.title}</Link>
+                <Link href={`/library/${i.slug}`} className="font-medium text-[#063456] hover:text-amber-700">{i.title}</Link>
                 {i.file_count > 0 && <Paperclip className="inline w-3.5 h-3.5 ml-1.5 text-gray-400" aria-label={`${i.file_count} files`} />}
               </td>
               <td className="px-4 py-3 text-gray-600">{ITEM_TYPE_LABELS[i.item_type]}</td>

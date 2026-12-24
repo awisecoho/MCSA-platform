@@ -45,7 +45,7 @@ export default function UnitFactActions({ id, status, endpoint = '/api/unit-fact
         disabled={busy}
         className={
           action === 'publish'
-            ? 'px-3 py-1.5 text-sm rounded-lg bg-[#07061f] text-white hover:bg-[#1a1940] disabled:opacity-50'
+            ? 'px-3 py-1.5 text-sm rounded-lg bg-[#063456] text-white hover:bg-[#052a46] disabled:opacity-50'
             : 'px-3 py-1.5 text-sm rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-50 disabled:opacity-50'
         }
       >

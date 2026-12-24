@@ -27,7 +27,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Reco
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold text-[#07061f]">Library</h1>
+          <h1 className="text-2xl font-bold text-[#063456]">Library</h1>
           <p className="text-sm text-gray-500">{total} item{total === 1 ? '' : 's'}</p>
         </div>
         <div className="flex gap-2">
@@ -60,7 +60,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Reco
             <Inbox className="w-4 h-4" /> Review queue
             {queue.length > 0 && <span className="bg-amber-100 text-amber-800 text-xs font-semibold px-1.5 rounded-full">{queue.length}</span>}
           </Link>
-          <Link href="/library/new" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-[#07061f] text-white text-sm font-medium hover:bg-[#1e1b6e]">
+          <Link href="/library/new" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-[#063456] text-white text-sm font-medium hover:bg-[#0a4773]">
             <Plus className="w-4 h-4" /> New item
           </Link>
         </div>
