@@ -25,6 +25,10 @@ describe('checked-in component rows', () => {
     for (const c of notes) expect(c.note).toMatch(/Hosted|Link opens/)
   })
 
+  it('every row that was read carries a note from that reading', () => {
+    expect(DRAFT_COMPONENTS.filter(c => c.source_status === 'read' && !c.note).map(c => c.slug)).toEqual([])
+  })
+
   it('every unit type has a parts list', () => {
     expect(UNIT_TYPES.map(t => t.slug).filter(s => !COMPONENTS_BY_UNIT_TYPE[s]?.length)).toEqual([])
   })
