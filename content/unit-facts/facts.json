@@ -1,0 +1,813 @@
+{
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "slug": "federal-label-location",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck",
+    "street-sweeper",
+    "refuse-truck",
+    "bucket-truck",
+    "sewer-truck",
+    "fire-engine",
+    "ladder-truck",
+    "water-tender",
+    "rescue-truck",
+    "police-car",
+    "ambulance",
+    "passenger-car",
+    "electric-vehicle",
+    "rv",
+    "transit-bus",
+    "school-bus"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The federal certification label goes on the hinge pillar, the door-latch post or the door edge next to the driver's seat. If none of those works, it goes on the left side of the instrument panel, then on the inside of the driver's door. It has to be readable without moving any part except an outer door.",
+   "source_label": "49 CFR 567.4 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/567.4",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "federal-label-contents",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck",
+    "street-sweeper",
+    "refuse-truck",
+    "bucket-truck",
+    "sewer-truck",
+    "fire-engine",
+    "ladder-truck",
+    "water-tender",
+    "rescue-truck",
+    "police-car",
+    "ambulance",
+    "passenger-car",
+    "electric-vehicle",
+    "tractor-trailer",
+    "rv",
+    "transit-bus",
+    "school-bus"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The certification label gives the maker, the month and year of manufacture, the GVWR, the GAWR for each axle from front to rear, a compliance statement, the VIN and the vehicle type (truck, bus, MPV, trailer and so on).",
+   "source_label": "49 CFR 567.4 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/567.4",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "trailer-label-location",
+   "unit_types": [
+    "tractor-trailer",
+    "rv"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On a trailer, including a travel trailer, the certification label goes on the forward half of the left side, where it can be read from outside.",
+   "source_label": "49 CFR 567.4 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/567.4",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "final-stage-label",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck",
+    "street-sweeper",
+    "refuse-truck",
+    "bucket-truck",
+    "sewer-truck",
+    "fire-engine",
+    "ladder-truck",
+    "water-tender",
+    "rescue-truck",
+    "ambulance",
+    "school-bus",
+    "transit-bus",
+    "rv",
+    "tractor-trailer"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "When a vehicle is finished in stages (a chassis finished by a body builder), each later maker adds its own label without covering the earlier ones. The final-stage label names that maker and gives the month and year it finished the vehicle, the GVWR, GAWR, a compliance statement, the VIN and the vehicle type.",
+   "source_label": "49 CFR 567.5 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/567.5",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "vin-through-windshield",
+   "unit_types": [
+    "passenger-car",
+    "police-car",
+    "electric-vehicle"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On cars, MPVs and trucks of 10,000 lb GVWR or less, the VIN is inside the passenger compartment and readable through the glass from outside, near the left windshield pillar.",
+   "source_label": "49 CFR 565.23 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/565.23",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "vin-permanent-part",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck",
+    "street-sweeper",
+    "refuse-truck",
+    "bucket-truck",
+    "sewer-truck",
+    "fire-engine",
+    "ladder-truck",
+    "water-tender",
+    "rescue-truck",
+    "police-car",
+    "ambulance",
+    "passenger-car",
+    "electric-vehicle",
+    "tractor-trailer",
+    "rv",
+    "transit-bus",
+    "school-bus"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On every vehicle, the VIN is marked on a part not meant to come off except for repair, or on a permanent plate or label fixed to such a part.",
+   "source_label": "49 CFR 565.23 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/565.23",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "tire-rim-info",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck",
+    "street-sweeper",
+    "refuse-truck",
+    "bucket-truck",
+    "sewer-truck",
+    "fire-engine",
+    "ladder-truck",
+    "water-tender",
+    "rescue-truck",
+    "ambulance",
+    "school-bus",
+    "transit-bus",
+    "rv",
+    "tractor-trailer"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On vehicles other than passenger cars, the tire size, cold inflation pressure and rim size appear either after each GAWR on the certification label or on a separate tire information label placed like the certification label.",
+   "source_label": "49 CFR 571.120, FMVSS 120 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/571.120",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "rv-load-label",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Motor homes and RV trailers carry a load carrying capacity label on the inside of the forward-most exterior passenger door on the right side. It gives the most that occupants and cargo can weigh (cargo only, on a trailer), the VIN, the seating capacity on a motor home, and a caution that water counts as cargo.",
+   "source_label": "49 CFR 571.120, FMVSS 120 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/571.120",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "caas-body-plate",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Under CAAS GVS, the ambulance body has an engraved metal VIN-type plate on the inside forward wall of the most forward street-side compartment. It names the final stage manufacturer and gives the body ID number and date of manufacture.",
+   "source_label": "CAAS Ground Vehicle Standard v3.0 (copy hosted by Frazer)",
+   "source_url": "https://www.frazerbilt.com/wp-content/uploads/2025/07/CAAS_GVS_V3_Final_07_01_2022_2.pdf",
+   "source_date": "Effective July 1, 2022",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "caas-payload-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "CAAS GVS calls for a certification and payload label in a conspicuous spot inside the ambulance.",
+   "source_label": "CAAS Ground Vehicle Standard v3.0 (copy hosted by Frazer)",
+   "source_url": "https://www.frazerbilt.com/wp-content/uploads/2025/07/CAAS_GVS_V3_Final_07_01_2022_2.pdf",
+   "source_date": "Effective July 1, 2022",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "caas-fuel-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "CAAS GVS calls for a permanent label at the fuel filler that names the fuel type required.",
+   "source_label": "CAAS Ground Vehicle Standard v2.0 (Alabama Department of Public Health copy)",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/caas-gvs-v2.0-final.pdf",
+   "source_date": "Effective July 1, 2019",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "caas-oxygen-tag",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "After the oxygen piping leak test, the system is capped and tagged with the test date and the signature of the person and firm who did the test.",
+   "source_label": "CAAS Ground Vehicle Standard v2.0 (Alabama Department of Public Health copy)",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/caas-gvs-v2.0-final.pdf",
+   "source_date": "Effective July 1, 2019",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "caas-shore-inlet",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "component",
+   "fact": "The shore power inlet is permanently labeled with its voltage and amperage rating, and patient compartment receptacles are labeled 125-VOLT AC.",
+   "source_label": "CAAS Ground Vehicle Standard v2.0 (Alabama Department of Public Health copy)",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/caas-gvs-v2.0-final.pdf",
+   "source_date": "Effective July 1, 2019",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "caas-remount-sticker",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A remounted ambulance gets a CAAS GVS remount compliance sticker from the remounter. The sticker covers the remount standard only and does not certify the vehicle as a new ambulance under CAAS GVS, KKK-A-1822 or NFPA 1917.",
+   "source_label": "CAAS Ground Vehicle Standard v2.0 (Alabama Department of Public Health copy)",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/caas-gvs-v2.0-final.pdf",
+   "source_date": "Effective July 1, 2019",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "demers-23v117",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": null,
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 23V117: rear step plates on certain Demers ambulances were not welded properly and can fail under a person's weight. The fix adds a second plate bolted to the bumper. The notice does not list models or years.",
+   "source_label": "NHTSA recall notice 23V117",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCMN-23V117-4161.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "demers-21v183",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MX170E on E-450 and MXP170E on Ram 5500, with sliding seat",
+   "model_years": "2019 to 2021",
+   "kind": "recall",
+   "fact": "Recall 21V183: the sliding seat's locking mechanism under the cushion can fail, and the vehicles do not meet FMVSS 207 and 210. The fix replaces the locking sub-assembly.",
+   "source_label": "NHTSA recall notice 21V183",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V183-5485.pdf",
+   "source_date": "2021",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "demers-22v915",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MXP150",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 22V915: the battery compartment is not vented, so hydrogen gas and acid fumes can reach the patient compartment. The fix drills a vent hole in the compartment.",
+   "source_label": "NHTSA recall notice 22V915",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V915-8484.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "demers-25v327",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MXP150, MXP164, Transit TX and Transit TS",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 25V327: rivet-nuts holding the equipment storage cushion to the seat lid were installed wrong, so the cushion and its equipment can come loose. The fix replaces the cushion.",
+   "source_label": "NHTSA recall notice 25V327",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCMN-25V327-1592.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "demers-20v661",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "TSE and EXE (Transit and Sprinter Type II) with 6-point bench belts",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA file 20V661: bolts for the upper anchorage of the 6-point bench seat belts can loosen because of wrong hardware and order. The fix reinstalls the bolts in a new layout.",
+   "source_label": "NHTSA recall file 20V661, Demers owner notice",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCMN-20V661-8643.pdf",
+   "source_date": "2020",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "demers-mxp153-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MXP153",
+   "model_years": "2020 quotation",
+   "kind": "build_spec",
+   "fact": "A Demers quotation lists the MXP153 as a Type I ambulance on a Ford F-450 chassis, with payload capacity up to 4,500 lb and a 13,300 lb GVWR on that chassis.",
+   "source_label": "Demers quotation for an MXP153 (hosted by Siddons-Martin)",
+   "source_url": "https://www.siddons-martin.com/wp-content/uploads/Fayette-County-Spec.pdf",
+   "source_date": "Quotation dated Sep 9, 2020",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "demers-mx152e-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MX152E (Mystere)",
+   "model_years": "2014",
+   "kind": "build_spec",
+   "fact": "A Demers specification lists the Mystere MX152E as a Type III ambulance on a Sprinter 3500 cutaway with a 144-inch wheelbase.",
+   "source_label": "Demers MX152E specification (Florida Sheriffs Association copy)",
+   "source_url": "https://www.flsheriffs.org/uploads/demersfsa12mx152esprinter.pdf",
+   "source_date": "Form V14.01, drawings dated May 27, 2014",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "nfpa-cab-marker",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "water-tender",
+    "rescue-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "NFPA 1901 calls for a marker in the cab that gives the driver the apparatus height, length and weight.",
+   "source_label": "Fire Engineering, \"Specifying the Small Stuff\"",
+   "source_url": "https://fireengineering.com/?p=271750",
+   "source_date": "June 1, 2005",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "nfpa-red-belts",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "water-tender",
+    "rescue-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "component",
+   "fact": "Apparatus built to the 2003 edition of NFPA 1901 have red seat belts, so an officer can see whether riders are buckled.",
+   "source_label": "Fire Engineering, \"Specifying the Small Stuff\"",
+   "source_url": "https://fireengineering.com/?p=271750",
+   "source_date": "June 1, 2005",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "pierce-aerial-inspections",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce",
+   "model": "Rear mount steel aerial platform, 85 ft and 100 ft, 1,000 lb tip load",
+   "model_years": "2016 manual",
+   "kind": "testing",
+   "fact": "Pierce's manual says to inspect the apparatus and aerial before every shift, at least weekly when it is not run regularly, and lists 25-hour, 50-hour and 200-hour or annual inspections. It points to NFPA 1911 for in-service testing.",
+   "source_label": "Pierce rear mount steel aerial platform operator manual (Montgomery County, MD copy)",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2016_Pierce_AWS_Aerial%20Operator%20Manual.pdf",
+   "source_date": "2016, part PM-A-OM033-0116",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "ford-piu-2025-powertrain",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility",
+   "model_years": "2025",
+   "kind": "build_spec",
+   "fact": "The 2025 Police Interceptor Utility is all-wheel drive, order code K8A, with a 3.3L hybrid (99W), a 3.3L V6 flex fuel (99B) or a 3.0L EcoBoost (99C), each with a 10-speed automatic. GVWR is 6,840 lb for the hybrid, 6,465 lb for the flex fuel and 6,500 lb for the EcoBoost.",
+   "source_label": "Ford Pro 2025 Police Interceptor Utility specifications",
+   "source_url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/police/legacy/FordPro_Police_MY25PIU_guide.pdf",
+   "source_date": "Model year 2025",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "ford-piu-2025-ballistic",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility",
+   "model_years": "2025",
+   "kind": "component",
+   "fact": "Ballistic door panels on the 2025 Police Interceptor Utility are options: Level III+ (90D driver's door, 90E both front doors) and Level IV+ (90F driver's door, 90G both front doors).",
+   "source_label": "Ford Pro 2025 Police Interceptor Utility specifications",
+   "source_url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/police/legacy/FordPro_Police_MY25PIU_guide.pdf",
+   "source_date": "Model year 2025",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "ford-piu-aftermarket",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility",
+   "model_years": "2025",
+   "kind": "component",
+   "fact": "Ford says non-original equipment can hurt crash performance and that it does not test aftermarket equipment with Ford parts.",
+   "source_label": "Ford Pro 2025 Police Interceptor Utility specifications",
+   "source_url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/police/legacy/FordPro_Police_MY25PIU_guide.pdf",
+   "source_date": "Model year 2025",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "ev-orange-cables",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "component",
+   "fact": "NHTSA says to avoid contact with orange high-voltage cabling and with areas that warning labels mark as high-voltage risk.",
+   "source_label": "NHTSA interim guidance for damaged EVs and hybrids (DOT HS 811 576)",
+   "source_url": "https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/811576-interimguidehev-hv-batt_towing-recovery-storage-v2.pdf",
+   "source_date": "March 2014",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "ev-storage-distance",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "handling",
+   "fact": "NHTSA says not to store a severely damaged lithium-ion vehicle inside a structure or within 50 feet of any structure, vehicle or combustibles, because a delayed fire is possible.",
+   "source_label": "NHTSA interim guidance for damaged EVs and hybrids (DOT HS 811 576)",
+   "source_url": "https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/811576-interimguidehev-hv-batt_towing-recovery-storage-v2.pdf",
+   "source_date": "March 2014",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "school-bus-exit-marking",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Each school bus emergency exit is marked \"Emergency Door\" or \"Emergency Exit\" in letters at least 5 cm high, inside and outside, at or above the door or at the top or bottom of a window exit.",
+   "source_label": "49 CFR 571.217, FMVSS 217 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/571.217",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "school-bus-exit-tape",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "component",
+   "fact": "Each required school bus emergency exit is outlined outside with retroreflective tape at least 2.5 cm wide, in red, white or yellow.",
+   "source_label": "49 CFR 571.217, FMVSS 217 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/571.217",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "aerial-ansi-build",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Vehicle-mounted aerial devices bought on or after July 1, 1975 must be built to ANSI A92.2-1969.",
+   "source_label": "29 CFR 1910.67 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/29/1910.67",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "aerial-daily-controls",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Lift controls are tested each day before use.",
+   "source_label": "29 CFR 1910.67 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/29/1910.67",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "aerial-insulated-test",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Insulated aerial devices are electrically tested under ANSI A92.2-1969, Section 5.",
+   "source_label": "29 CFR 1910.67 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/29/1910.67",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "aerial-modification",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A field modification to an aerial device needs written certification from the manufacturer or an equivalent entity.",
+   "source_label": "29 CFR 1910.67 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/29/1910.67",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "aerial-controls-marked",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Aerial device controls are plainly marked with their function.",
+   "source_label": "29 CFR 1910.67 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/29/1910.67",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "cmv-annual-inspection",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "A commercial motor vehicle has to pass a periodic inspection at least once every 12 months.",
+   "source_label": "49 CFR 396.17 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/396.17",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "cmv-inspection-decal",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "A sticker or decal on the vehicle can stand in for the inspection report. It shows the inspection date, where the report is kept, the vehicle's ID if not marked on it, and that it passed.",
+   "source_label": "49 CFR 396.17 (Cornell LII)",
+   "source_url": "https://www.law.cornell.edu/cfr/text/49/396.17",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "plow-prestorm",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "TxDOT's pre-storm checks: hydraulic hoses and fittings, the blade and moldboard, plow lights and the trip chain adjustment.",
+   "source_label": "TxDOT Snow and Ice Control Operations Manual, Section 5: Snow Plow",
+   "source_url": "https://www.txdot.gov/manuals/mnt/sic/equipment_maintenance/snow_plow-i1000811.html",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "plow-poststorm",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "TxDOT's post-storm checks: hydraulic lines and fittings for wear or leaks, a new blade if needed, and fatigue cracks in the plow.",
+   "source_label": "TxDOT Snow and Ice Control Operations Manual, Section 5: Snow Plow",
+   "source_url": "https://www.txdot.gov/manuals/mnt/sic/equipment_maintenance/snow_plow-i1000811.html",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "refuse-ansi",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "OSHA cites ANSI Z245.1 for the safety requirements of waste collection and compaction equipment.",
+   "source_label": "OSHA safety bulletin SHIB 12-09-2003",
+   "source_url": "https://obis.osha.gov/dts/shib/shib120903.html",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "refuse-tipping-parts",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "OSHA says to inspect the parts that tip and empty dumpsters: the trunnion bar locking mechanism, wire rope, and hooks with safety latches.",
+   "source_label": "OSHA safety bulletin SHIB 12-09-2003",
+   "source_url": "https://obis.osha.gov/dts/shib/shib120903.html",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "sweeper-types",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Sweepers come as mechanical (chain-and-paddle or belt conveyor), vacuum, regenerative air, and high efficiency mechanical-vacuum or regenerative air units.",
+   "source_label": "Minnesota Stormwater Manual: street sweeping equipment",
+   "source_url": "https://stormwater.pca.state.mn.us/key_functionality_limitations_and_examples_of_street_sweeping_equipment",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "sweeper-conveyor-cleaning",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "On a belt conveyor sweeper, the conveyor must be cleaned daily to keep debris from building up.",
+   "source_label": "Minnesota Stormwater Manual: street sweeping equipment",
+   "source_url": "https://stormwater.pca.state.mn.us/key_functionality_limitations_and_examples_of_street_sweeping_equipment",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "vactor-2100i-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i",
+   "model_years": "2025 brochure",
+   "kind": "build_spec",
+   "fact": "Vactor lists the 2100i with a 5 to 15 cubic yard debris body, a 1,000 to 1,500 gallon water tank, a 60 to 100 gpm water pump at 2,000 to 3,000 psi, a positive displacement or fan vacuum, and a boom with 180-degree rotation.",
+   "source_label": "Vactor 2100i brochure",
+   "source_url": "https://www.vactor.com/hubfs/2025%2004%20Vactor%202100i%20Brochure.pdf",
+   "source_date": "Effective May 2025",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "fta-useful-life",
+   "unit_types": [
+    "transit-bus",
+    "school-bus"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "FTA's default useful life is 14 years for a bus, articulated bus, over-the-road bus or school bus, 10 years for a cutaway and 8 years for a van or minivan.",
+   "source_label": "FTA default useful life benchmark cheat sheet",
+   "source_url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/2021-11/TAM-ULB-CheatSheet.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "iso-pin",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "ISO 10261 sets the content, structure and location of the product identification number (PIN) on earth-moving machines. It does not cover components or attachments.",
+   "source_label": "ISO 10261:2021 abstract (iso.org)",
+   "source_url": "https://committee.iso.org/standard/82369.html?browse=ics",
+   "source_date": "Published Aug 27, 2021",
+   "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "caterpillar-pin",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Caterpillar identifies a machine that an operator rides by its PIN. Engines, transmissions and major attachments carry their own serial numbers, and the CE plate sits near the SIN and PIN plates.",
+   "source_label": "U.S. Army TM 5-3895-382-10, plate locations page (tpub copy)",
+   "source_url": "https://constructionrollers.tpub.com/TM-5-3895-382-10/css/TM-5-3895-382-10_85.htm",
+   "source_date": null,
+   "checked_on": "2026-12-24"
+  }
+ ]
+}
