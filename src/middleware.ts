@@ -7,6 +7,7 @@ const isPublicRoute = createRouteMatcher([
   '/resources',
   '/certificates(.*)',
   '/sample',
+  '/find',
   '/contact(.*)',
   '/terms(.*)',
   '/privacy(.*)',

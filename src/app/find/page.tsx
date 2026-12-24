@@ -1,0 +1,149 @@
+import Link from 'next/link'
+import { auth } from '@clerk/nextjs/server'
+import { BookOpen, FileText, ArrowRight } from 'lucide-react'
+import Navigation from '@/components/layout/Navigation'
+import Footer from '@/components/layout/Footer'
+import UnitTypeSearch from '@/components/reference/UnitTypeSearch'
+import { sql } from '@/lib/db'
+import { allPublished } from '@/lib/library/repo'
+import { categoryLabel } from '@/lib/library/categories'
+import { isHiddenCourse } from '@/lib/hidden-courses'
+import { GENERAL_COURSES, UNIT_TYPES, mentionsUnitType, searchUnitTypes, unitTypeBySlug, type UnitType } from '@/lib/reference/unit-types'
+
+export const dynamic = 'force-dynamic'
+export const metadata = { title: 'Find a unit type · MCSA' }
+
+interface CourseRow { slug: string; course_code: string; title: string; description: string | null }
+
+async function coursesFor(slugs: string[]): Promise<CourseRow[]> {
+  const wanted = slugs.filter(s => !isHiddenCourse(s))
+  if (wanted.length === 0) return []
+  const rows = (await sql`
+    SELECT slug, course_code, title, description FROM mcsa_courses
+     WHERE is_published = true AND slug = ANY(${wanted})
+  `) as CourseRow[]
+  return wanted.map(s => rows.find(r => r.slug === s)).filter((r): r is CourseRow => !!r)
+}
+
+function UnitTypeList({ types }: { types: UnitType[] }) {
+  return (
+    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+      {types.map(t => (
+        <li key={t.slug}>
+          <Link href={`/find?type=${t.slug}`} className="block bg-white border border-gray-200 rounded-lg px-4 py-3 hover:border-amber-300">
+            <span className="font-medium text-gray-900">{t.label}</span>
+            <span className="block text-xs text-gray-500">{categoryLabel(t.category)}</span>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: boolean }) {
+  const [published, ownCourses, generalCourses] = await Promise.all([
+    allPublished(),
+    coursesFor(type.courses),
+    coursesFor(GENERAL_COURSES.filter(s => !type.courses.includes(s))),
+  ])
+  const entries = published.filter(e => e.category === type.category || mentionsUnitType(e, type))
+  const signInHref = `/sign-in?redirect_url=${encodeURIComponent(`/find?type=${type.slug}`)}`
+
+  return (
+    <div className="space-y-6">
+      <div>
+        <p className="text-sm text-gray-500">{categoryLabel(type.category)}</p>
+        <h1 className="text-3xl font-bold text-[#07061f]">{type.label}</h1>
+      </div>
+
+      <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><FileText className="w-5 h-5 text-amber-600" /> Data sources</h2>
+        {entries.length === 0 ? (
+          <p className="text-sm text-gray-500">No library entries are published for this unit type yet.</p>
+        ) : !signedIn ? (
+          <p className="text-sm text-gray-700">
+            {entries.length} library {entries.length === 1 ? 'entry covers' : 'entries cover'} this unit type, each with its sources and the date they were checked.{' '}
+            <Link href={signInHref} className="text-amber-700 font-medium hover:underline">Sign in free to read them</Link>.
+          </p>
+        ) : (
+          <>
+            <ul className="space-y-2">
+              {entries.map(e => (
+                <li key={e.slug}>
+                  <Link href={`/reference/${e.slug}`} className="font-medium text-amber-700 hover:underline">{e.title}</Link>
+                  {e.summary && <p className="text-sm text-gray-600">{e.summary}</p>}
+                </li>
+              ))}
+            </ul>
+            <Link href={`/reference/quick-start/${type.category}`} className="inline-flex items-center gap-1 text-sm font-medium text-[#07061f] hover:underline">
+              Pre-inspection quick start for {categoryLabel(type.category).toLowerCase()} <ArrowRight className="w-4 h-4" />
+            </Link>
+          </>
+        )}
+      </section>
+
+      <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><BookOpen className="w-5 h-5 text-amber-600" /> Training</h2>
+        {ownCourses.length === 0 ? (
+          <p className="text-sm text-gray-500">No course is built for this unit type yet.</p>
+        ) : (
+          <ul className="space-y-2">
+            {ownCourses.map(c => (
+              <li key={c.slug}>
+                <Link href={`/training/${c.slug}`} className="font-medium text-amber-700 hover:underline">{c.course_code}: {c.title}</Link>
+                {c.description && <p className="text-sm text-gray-600">{c.description}</p>}
+              </li>
+            ))}
+          </ul>
+        )}
+        {generalCourses.length > 0 && (
+          <div className="pt-2 border-t border-gray-100">
+            <p className="text-sm text-gray-500 mb-1">For every unit type</p>
+            <ul className="space-y-1">
+              {generalCourses.map(c => (
+                <li key={c.slug}>
+                  <Link href={`/training/${c.slug}`} className="text-sm text-amber-700 hover:underline">{c.course_code}: {c.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </section>
+    </div>
+  )
+}
+
+/** Unit type search: takes a search like "plow truck" to its data sources and training. */
+export default async function FindPage({ searchParams }: { searchParams: { unit?: string | string[]; type?: string | string[] } }) {
+  const text = typeof searchParams.unit === 'string' ? searchParams.unit.slice(0, 100) : ''
+  const picked = typeof searchParams.type === 'string' ? unitTypeBySlug(searchParams.type) : undefined
+  const matches = picked ? [picked] : searchUnitTypes(text)
+  const { userId } = await auth()
+
+  return (
+    <div className="min-h-screen bg-gray-50 flex flex-col">
+      <Navigation />
+      <main className="flex-1 max-w-4xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+        <UnitTypeSearch defaultValue={picked ? picked.label : text} />
+
+        {matches.length === 1 ? (
+          <UnitTypeResults type={matches[0]} signedIn={!!userId} />
+        ) : matches.length > 1 ? (
+          <section className="space-y-3">
+            <h1 className="text-xl font-semibold text-[#07061f]">Which unit type do you mean?</h1>
+            <UnitTypeList types={matches} />
+          </section>
+        ) : (
+          <section className="space-y-3">
+            <h1 className="text-xl font-semibold text-[#07061f]">
+              {text ? `No unit type matches “${text}”` : 'Pick a unit type'}
+            </h1>
+            {text && <p className="text-sm text-gray-600">Try another name for it, or pick from the list.</p>}
+            <UnitTypeList types={UNIT_TYPES} />
+          </section>
+        )}
+      </main>
+      <Footer />
+    </div>
+  )
+}
