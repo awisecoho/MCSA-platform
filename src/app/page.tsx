@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
+import UnitTypeSearch from '@/components/reference/UnitTypeSearch'
 import { Shield, BookOpen, Users, CheckCircle, ArrowRight, TrendingDown, Clock, FileCheck, Truck, Zap, Star } from 'lucide-react'
 
 const stats = [
@@ -69,6 +70,11 @@ export default function HomePage() {
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed mb-8 max-w-2xl animate-fade-in-up delay-200">
               Fire apparatus. Police interceptors. Ambulances. Public works fleet. Municipal property and equipment claims demand specialized knowledge — and MCSA provides it.
             </p>
+
+            <div className="mb-8 animate-fade-in-up delay-200">
+              <p className="text-sm text-slate-300 mb-2">Find the data sources and training for a unit type</p>
+              <UnitTypeSearch tone="dark" />
+            </div>
 
             <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up delay-300">
               <Link href="/resources"
