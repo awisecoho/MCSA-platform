@@ -6,19 +6,75 @@ import ReferenceNotice from '@/components/reference/ReferenceNotice'
 import { allPublished } from '@/lib/library/repo'
 import { buildIndex } from '@/lib/reference/index-builder'
 import { SAMPLE_CONTACT, CLIENT_SAMPLE_TAG } from '@/lib/sample-contact'
+import { getUserAccess } from '@/lib/auth'
+import { openClientLink } from '@/lib/client-links/repo'
+import { isMissingTable } from '@/lib/training/certificates'
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Reference library sample · MCSA' }
+export const metadata = {
+  title: 'Reference library sample · MCSA',
+  robots: { index: false, follow: false },
+  // The page address carries the client's key, so don't pass it on to other sites.
+  referrer: 'no-referrer' as const,
+}
+
+function ContactCard() {
+  const { company, person, email, phone } = SAMPLE_CONTACT
+  return (
+    <section className="bg-white border border-amber-200 rounded-xl p-5">
+      <h2 className="text-lg font-semibold text-[#07061f]">Talk to us</h2>
+      <p className="text-sm text-gray-700 mt-1">{person}, {company}</p>
+      {email && <p className="text-sm"><a href={`mailto:${email}`} className="text-amber-700 hover:underline">{email}</a></p>}
+      {phone && <p className="text-sm"><a href={`tel:${phone.replace(/[^\d+]/g, '')}`} className="text-amber-700 hover:underline">{phone}</a></p>}
+      {!email && !phone && <p className="text-sm"><Link href="/contact" className="text-amber-700 hover:underline">Contact us</Link></p>}
+    </section>
+  )
+}
+
+/** What someone sees without a working client link. */
+function LockedSample() {
+  return (
+    <div className="min-h-screen bg-gray-50 flex flex-col">
+      <Navigation />
+      <main className="flex-1 max-w-3xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 space-y-5">
+        <div className="bg-white border border-gray-200 rounded-xl p-6 space-y-2">
+          <h1 className="text-xl font-semibold text-[#07061f]">This sample is shared by private link</h1>
+          <p className="text-sm text-gray-600">
+            {SAMPLE_CONTACT.company} sends each client their own link to this page. If your link has stopped working,
+            or you would like one, get in touch.
+          </p>
+        </div>
+        <ContactCard />
+      </main>
+      <Footer />
+    </div>
+  )
+}
 
 /**
- * Public sample for prospective clients: the index of published titles and
- * the full text of the entries tagged client-sample. Nothing else is shown.
+ * Sample for clients of LCS: the index of published titles and the full text
+ * of the entries tagged client-sample. It opens only with a working client
+ * link (?k=...) or for a signed-in admin. Everyone else sees the contact card.
  */
-export default async function SamplePage() {
+export default async function SamplePage({ searchParams }: { searchParams: { k?: string | string[] } }) {
+  const access = await getUserAccess()
+  const isAdmin = access.role === 'admin'
+  const key = typeof searchParams.k === 'string' ? searchParams.k : ''
+
+  let client: { label: string } | null = null
+  if (key && !isAdmin) {
+    try {
+      client = await openClientLink(key)
+    } catch (err) {
+      if (!isMissingTable(err)) throw err
+    }
+  }
+  if (!isAdmin && !client) return <LockedSample />
+
   const published = await allPublished()
   const index = buildIndex(published)
   const samples = published.filter(e => e.tags.some(t => t.toLowerCase() === CLIENT_SAMPLE_TAG))
-  const { company, person, email, phone } = SAMPLE_CONTACT
+  const { company } = SAMPLE_CONTACT
 
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col">
@@ -30,10 +86,17 @@ export default async function SamplePage() {
             Pre-inspection briefings and references for specialty vehicles, kept by {company}. Below is the
             current index and a few sample entries.
           </p>
+          {client && <p className="text-sm text-amber-300 mt-3">Prepared for {client.label}</p>}
         </div>
       </div>
 
       <main className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+        {isAdmin && (
+          <p className="text-sm bg-amber-50 border border-amber-200 text-amber-900 rounded-lg px-3 py-2">
+            You are seeing this as an admin. Clients see it only through their own link, which you make on the{' '}
+            <Link href="/admin/client-links" className="underline">client sample links</Link> page.
+          </p>
+        )}
         <ReferenceNotice />
 
         <section className="space-y-3">
@@ -64,13 +127,7 @@ export default async function SamplePage() {
           </section>
         )}
 
-        <section className="bg-white border border-amber-200 rounded-xl p-5">
-          <h2 className="text-lg font-semibold text-[#07061f]">Talk to us</h2>
-          <p className="text-sm text-gray-700 mt-1">{person}, {company}</p>
-          {email && <p className="text-sm"><a href={`mailto:${email}`} className="text-amber-700 hover:underline">{email}</a></p>}
-          {phone && <p className="text-sm"><a href={`tel:${phone.replace(/[^\d+]/g, '')}`} className="text-amber-700 hover:underline">{phone}</a></p>}
-          {!email && !phone && <p className="text-sm"><Link href="/contact" className="text-amber-700 hover:underline">Contact us</Link></p>}
-        </section>
+        <ContactCard />
       </main>
       <Footer />
     </div>
