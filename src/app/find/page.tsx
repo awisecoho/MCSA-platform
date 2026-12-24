@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { auth } from '@clerk/nextjs/server'
-import { BookOpen, FileText, ArrowRight, ExternalLink, Tag } from 'lucide-react'
+import { BookOpen, FileText, ArrowRight, ExternalLink, Tag, Wrench } from 'lucide-react'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import UnitTypeSearch from '@/components/reference/UnitTypeSearch'
@@ -12,9 +12,12 @@ import { GENERAL_COURSES, UNIT_TYPES, mentionsUnitType, searchUnitTypes, sources
 import { FACT_KIND_LABELS, groupFacts, modelLine, withBuilderTerms } from '@/lib/reference/unit-facts'
 import { DRAFT_FACTS } from '@/lib/reference/unit-facts-data'
 import { publishedFactsFor } from '@/lib/reference/unit-facts-repo'
+import { RESOURCE_KIND_LABELS, groupComponents, withMakerTerms } from '@/lib/reference/unit-components'
+import { DRAFT_COMPONENTS } from '@/lib/reference/unit-components-data'
+import { publishedComponentsFor } from '@/lib/reference/unit-components-repo'
 
-/** Unit types searchable by the builders named in the facts too, so "demers" finds ambulances. */
-const SEARCH_TYPES = withBuilderTerms(UNIT_TYPES, DRAFT_FACTS)
+/** Unit types searchable by builders and component makers too, so "demers" finds ambulances and "viking" finds plow trucks. */
+const SEARCH_TYPES = withMakerTerms(withBuilderTerms(UNIT_TYPES, DRAFT_FACTS), DRAFT_COMPONENTS)
 
 export const dynamic = 'force-dynamic'
 export const metadata = { title: 'Find a unit type · MCSA' }
@@ -47,13 +50,15 @@ function UnitTypeList({ types }: { types: UnitType[] }) {
 }
 
 async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: boolean }) {
-  const [published, ownCourses, generalCourses, facts] = await Promise.all([
+  const [published, ownCourses, generalCourses, facts, components] = await Promise.all([
     allPublished(),
     coursesFor(type.courses),
     coursesFor(GENERAL_COURSES.filter(s => !type.courses.includes(s))),
     publishedFactsFor(type.slug),
+    publishedComponentsFor(type.slug),
   ])
   const factGroups = groupFacts(facts, type.slug)
+  const componentGroups = groupComponents(components, type.slug)
   const entries = published.filter(e => e.category === type.category || mentionsUnitType(e, type))
   const signInHref = `/sign-in?redirect_url=${encodeURIComponent(`/find?type=${type.slug}`)}`
   const lookups = sourcesFor(type)
@@ -123,6 +128,42 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
               </div>
             ))}
             <p className="text-xs text-gray-500">Each fact comes from the public source shown. Confirm it on the unit itself.</p>
+          </div>
+        )}
+      </section>
+
+      <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-[#07061f]"><Wrench className="w-5 h-5 text-amber-600" /> Components and makers</h2>
+        {components.length === 0 ? (
+          <p className="text-sm text-gray-500">No component makers are published for this unit type yet.</p>
+        ) : !signedIn ? (
+          <p className="text-sm text-gray-700">
+            {components.length} maker {components.length === 1 ? 'document covers' : 'documents cover'} the parts of this unit: manuals, parts lists and spec guides, each with its link.{' '}
+            <Link href={signInHref} className="text-amber-700 font-medium hover:underline">Sign in free to read them</Link>.
+          </p>
+        ) : (
+          <div className="space-y-4">
+            {componentGroups.map(g => (
+              <div key={g.component}>
+                <h3 className="text-sm font-semibold text-gray-800">
+                  {g.component}{g.makers.length > 0 ? <span className="font-normal text-gray-500"> · {g.makers.join(', ')}</span> : null}
+                </h3>
+                {g.rows.length === 0 ? (
+                  <p className="text-xs text-gray-400">No maker documents published for this part yet.</p>
+                ) : (
+                  <ul className="mt-1 space-y-2">
+                    {g.rows.map(c => (
+                      <li key={c.slug} className="text-sm">
+                        <a href={c.source_url} target="_blank" rel="noopener noreferrer" className="text-amber-700 hover:underline">{c.title}</a>
+                        <span className="text-xs text-gray-500"> · {RESOURCE_KIND_LABELS[c.resource_kind]}{c.models ? ` · ${c.models}` : ''}{c.source_date ? ` · ${c.source_date}` : ''}</span>
+                        {c.note && <p className="text-gray-700">{c.note}</p>}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
+            <p className="text-xs text-gray-500">Makers are listed by name, not ranked. Each link goes to the maker&apos;s document or a public copy of it. Confirm part numbers against the unit&apos;s own plates.</p>
           </div>
         )}
       </section>

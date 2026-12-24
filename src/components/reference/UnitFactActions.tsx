@@ -3,8 +3,15 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 
-/** Publish or unpublish one builder or model fact. Publishing stamps today's review date. */
-export default function UnitFactActions({ id, status }: { id: string; status: 'draft' | 'published' }) {
+/**
+ * Publish or unpublish one builder or model fact, or one component row when
+ * endpoint is /api/unit-components. Publishing stamps today's review date.
+ */
+export default function UnitFactActions({ id, status, endpoint = '/api/unit-facts' }: {
+  id: string
+  status: 'draft' | 'published'
+  endpoint?: '/api/unit-facts' | '/api/unit-components'
+}) {
   const router = useRouter()
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -14,7 +21,7 @@ export default function UnitFactActions({ id, status }: { id: string; status: 'd
     setBusy(true)
     setError(null)
     try {
-      const res = await fetch(`/api/unit-facts/${id}`, {
+      const res = await fetch(`${endpoint}/${id}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action }),
