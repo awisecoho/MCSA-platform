@@ -44,7 +44,8 @@ export default async function CertificatePage({ params }: { params: { number: st
               <p className="text-gray-600">completed the course</p>
               <p className="text-xl font-semibold text-[#07061f]">{cert.course_title}</p>
               <p className="text-gray-600">on {new Date(cert.issued_at).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'America/New_York' })}</p>
-              <p className="text-xs text-gray-500 pt-4">Certificate number {cert.certificate_number}</p>
+              <p className="text-sm text-gray-700 pt-4">Issued by Andy Wise, Legacy Claims Services</p>
+              <p className="text-xs text-gray-500">Certificate number {cert.certificate_number}</p>
               <p className="text-xs text-gray-400">Check it at /certificates on the MCSA website.</p>
             </div>
             {isOwner && valid && <div className="text-center print:hidden"><PrintButton /></div>}
