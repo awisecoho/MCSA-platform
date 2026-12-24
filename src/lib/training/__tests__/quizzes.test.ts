@@ -27,7 +27,12 @@ describe('quizzes', () => {
   })
 
   it('does not treat draft quizzes as live', () => {
-    expect(liveQuiz('mcsa-101-introduction')).toBeNull()
+    for (const q of QUIZZES) if (q.status === 'draft') expect(liveQuiz(q.courseSlug)).toBeNull()
+  })
+
+  it('has one quiz per course', () => {
+    const slugs = QUIZZES.map(q => q.courseSlug)
+    expect(new Set(slugs).size).toBe(slugs.length)
   })
 
   it('has well-formed questions', () => {
