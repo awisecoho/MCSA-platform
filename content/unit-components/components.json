@@ -1,0 +1,1013 @@
+{
+ "checked_on": "2026-12-24",
+ "components": [
+  {
+   "slug": "viking-cives-j-plow-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Viking-Cives",
+   "models": "J-Plow 3910TE-HDP, 3911TE-HDP, 3912TE-HDP; pushframe VCM PRTE-HD",
+   "resource_kind": "manual",
+   "title": "J-Plow owner's manual",
+   "source_url": "https://www.cives.com/wp-content/uploads/2024/01/J-PLOW-MANUAL.pdf",
+   "source_date": "Rev 05",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Owner's manual Form 1-1.121.152-1, Rev 05. Parts lists with item numbers and exploded drawings for the plows and pushframe."
+  },
+  {
+   "slug": "viking-cives-parallel-lift-j-plow-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Viking-Cives",
+   "models": "Parallel lift J-Plow",
+   "resource_kind": "manual",
+   "title": "Parallel lift J-Plow manual",
+   "source_url": "https://www.cives.com/wp-content/uploads/2024/01/PARALLEL-LIFT-J-PLOW-MANUAL.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "viking-cives-mw-reversing-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Viking-Cives",
+   "models": "MW Series reversing plow",
+   "resource_kind": "manual",
+   "title": "MW Series reversing plow manual",
+   "source_url": "https://www.cives.com/wp-content/uploads/2024/01/MW-SERIES-REVERSING-PLOW-MANUAL.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "viking-cives-vee-plow-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Viking-Cives",
+   "models": "Vee plow",
+   "resource_kind": "manual",
+   "title": "Vee plow manual",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/VEE-PLOW-MANUAL.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "viking-cives-salt-saver-underbody-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Underbody scraper",
+   "maker": "Viking-Cives",
+   "models": "Salt Saver underbody plow",
+   "resource_kind": "manual",
+   "title": "Salt Saver underbody plow manual",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/SALT-SAVER-UNDERBODY-PLOW-MANUAL.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "viking-cives-underbody-scraper-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Underbody scraper",
+   "maker": "Viking-Cives",
+   "models": null,
+   "resource_kind": "manual",
+   "title": "Underbody scraper manual",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/UNDERBODY-SCRAPER-MANUAL.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "viking-cives-towplow-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Tow plow",
+   "maker": "Viking-Cives",
+   "models": "TowPlow",
+   "resource_kind": "manual",
+   "title": "TowPlow manual",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/TOWPLOW-MANUAL.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "force-america-ssc6100-gen5-operation",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader controls",
+   "maker": "FORCE America",
+   "models": "SSC6100 Gen 5",
+   "resource_kind": "manual",
+   "title": "SSC6100 Gen 5 operation manual (M0137-H)",
+   "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Controls%20and%20Harnessing/Manuals/M0137-H%20-%20SSC6100%20Gen%205%20Operation%20Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "force-america-ssc6100-gen5-calibration",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader controls",
+   "maker": "FORCE America",
+   "models": "SSC6100 Gen 5",
+   "resource_kind": "manual",
+   "title": "SSC6100 Gen 5 calibration manual (M0136-L)",
+   "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Controls%20and%20Harnessing/Manuals/M0136-L%20-%20SSC6100%20Gen%205%20Calibration%20Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "force-america-ssc5100ex-operation",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader controls",
+   "maker": "FORCE America",
+   "models": "SSC5100ex",
+   "resource_kind": "manual",
+   "title": "SSC5100ex operation manual (M0118-Q)",
+   "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Controls%20and%20Harnessing/Manuals/M0118-Q%20-%20SSC5100ex%20Operation%20Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "force-america-ssc3100-spec",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader controls",
+   "maker": "FORCE America",
+   "models": "SSC3100",
+   "resource_kind": "spec_guide",
+   "title": "SSC3100 spec sheet",
+   "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Controls%20and%20Harnessing/FA1054%20SSC3100%20Spec%20Sheet_.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "henderson-nys-price-list-plow",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Henderson",
+   "models": "12 ft front plows, 9 ft wings, underbody blades, slide-in spreaders, liquid systems",
+   "resource_kind": "price_list",
+   "title": "NY State contract price list, Henderson",
+   "source_url": "https://online.ogs.ny.gov/purchase/spg/pdfdocs/4062523345PL_Henderson.pdf",
+   "source_date": "March 24, 2025",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "NY OGS contract PC70531 under NASPO ValuePoint, priced as of March 24, 2025. Lists plows, wings, underbody blades, spreaders and liquid systems by model. No part numbers."
+  },
+  {
+   "slug": "henderson-nys-price-list-bodies",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Henderson",
+   "models": "Steel, aluminum and stainless dump bodies; turnkey Ford F-750, Freightliner and Western Star packages",
+   "resource_kind": "price_list",
+   "title": "NY State contract price list, Henderson",
+   "source_url": "https://online.ogs.ny.gov/purchase/spg/pdfdocs/4062523345PL_Henderson.pdf",
+   "source_date": "March 24, 2025",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Same NY OGS price list (contract PC70531). Lists dump body options and complete truck packages on Ford, Freightliner and Western Star chassis. No part numbers."
+  },
+  {
+   "slug": "western-plows-library",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Western",
+   "models": "Light-duty pickup plows",
+   "resource_kind": "manual",
+   "title": "Western product literature library",
+   "source_url": "https://library.westernplows.com/",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "fisher-plows-library",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Fisher",
+   "models": "Light-duty pickup plows",
+   "resource_kind": "manual",
+   "title": "Fisher publications library",
+   "source_url": "https://library.fisherplows.com/publications.asp?cat=101",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "ntea-dump-body-hoist-directory",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Hoist",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NTEA Dump Body Hoist Directory",
+   "source_url": "https://www.ntea.com/directories-tools/directories/dump-body-hoist-directory?page=1",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Industry directory with about 1,807 hoist entries by body length, hoist class, maker, model and capacity. Crysteel, among other makers, is listed."
+  },
+  {
+   "slug": "godwin-dump-operation-manual",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Godwin",
+   "models": null,
+   "resource_kind": "manual",
+   "title": "Godwin dump body operation manual",
+   "source_url": "https://www.galiongodwin.com/DumpOperationManual.php",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "mack-body-builder-manuals",
+   "unit_types": [
+    "refuse-truck",
+    "dump-truck",
+    "plow-truck",
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "LR and other models",
+   "resource_kind": "body_builder",
+   "title": "Mack body builder manuals",
+   "source_url": "https://www.macktrucks.com/parts-and-services/support/body-builders/manuals/",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "elgin-pelican-brochure",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin",
+   "models": "Pelican",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Pelican brochure",
+   "source_url": "https://www.federalsignal.com/hubfs/Pelican%20Brochure%202024%20web.pdf",
+   "source_date": "Effective 03/24",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Three-wheel mechanical broom sweeper, 3.5 cu yd hopper rated 9,000 lb, John Deere 4045 engine at 74 hp. Brochure P/N 0705031-J. No serial plate location given."
+  },
+  {
+   "slug": "tymco-600-operator-manual",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "TYMCO",
+   "models": "600",
+   "resource_kind": "manual",
+   "title": "TYMCO Model 600 operator's manual",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5bf65b30770ea11d4d1/1604052420178/600+Operator_s.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": "Hosted on a Squarespace file server. Check that TYMCO's own site links to it before publishing."
+  },
+  {
+   "slug": "tymco-dst-6-operator-manual",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "TYMCO",
+   "models": "DST-6",
+   "resource_kind": "manual",
+   "title": "TYMCO DST-6 operator's manual",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be631df224e395fe24925/1604052541177/dst-6+operator_s.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": "Hosted on a Squarespace file server. Check that TYMCO's own site links to it before publishing."
+  },
+  {
+   "slug": "mcneilus-misc-ib-083",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Hydraulic pump and drive",
+   "maker": "McNeilus",
+   "models": "All models with a remote mount pump",
+   "resource_kind": "service_bulletin",
+   "title": "McNeilus bulletin MISC-IB-083 (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11025804-0001.pdf",
+   "source_date": "Updated Nov 17, 2025",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Remote mount pump CV drive shaft. Part numbers: shafts 1585071, 1701403, 1552191 and 1573748; screws 1140169; washers 0120302; gauge 1699421."
+  },
+  {
+   "slug": "altec-sil-3036-a",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Altec",
+   "models": "LR8RM built Feb to Nov 2021",
+   "resource_kind": "service_bulletin",
+   "title": "Altec SIL-3036-A (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10230763-0001.pdf",
+   "source_date": "Jan 24, 2023",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Outrigger placard replacement. Part numbers: kit 991566372, placards 970035432 and 970050629."
+  },
+  {
+   "slug": "versalift-vst-36-52-i-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift",
+   "models": "VST-36-I, VST-40-I, VST-47-I, VST-52-I",
+   "resource_kind": "manual",
+   "title": "Versalift VST-36/40/47/52-I operator's manual (Custom Truck dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-36-40-47-52-I.pdf",
+   "source_date": "06/16",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Time Manufacturing manual P/N 39014-03, 06/16. Mentions the ANSI A92.2 data plate."
+  },
+  {
+   "slug": "versalift-vst-39-55-tn-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift",
+   "models": "VST-39/43/50/55-TN",
+   "resource_kind": "manual",
+   "title": "Versalift VST-39/43/50/55-TN manual (Custom Truck dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-39-43-50-55-TN.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "federal-signal-guidebook-vactor",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor",
+   "models": "2100i, iMPACT and others",
+   "resource_kind": "spec_guide",
+   "title": "Federal Signal 2023 product guidebook",
+   "source_url": "https://www.federalsignal.com/hubfs/2023%20Product%20Guidebook%20-%20Web.pdf",
+   "source_date": "09/2023",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Covers Vactor 2100i and iMPACT combination sewer cleaners, effective 09/2023."
+  },
+  {
+   "slug": "vactor-impact-brochure",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor",
+   "models": "iMPACT",
+   "resource_kind": "spec_guide",
+   "title": "Vactor iMPACT brochure",
+   "source_url": "https://www.federalsignal.com/hubfs/2024%2004%2001%20-%20Vactor%20iMPACT%20Brochure%20Web.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "vactor-ramjet-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor",
+   "models": "Ramjet",
+   "resource_kind": "spec_guide",
+   "title": "Vactor Ramjet spec sheet",
+   "source_url": "https://www.federalsignal.com/hubfs/2023%20Vactor%20Ramjet%20Spec%20Sheet.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "waterous-f2210-floto-pump",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Waterous",
+   "models": "Floto-pump",
+   "resource_kind": "manual",
+   "title": "Waterous Floto-pump manual F-2210",
+   "source_url": "https://www.waterousco.com/media/pdfs/F2210.pdf",
+   "source_date": "Rev 10/01/07",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Parts lists use reference numbers. The pump nameplate decal carries the serial number."
+  },
+  {
+   "slug": "waterous-centrifugal-pump-mcmd",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Waterous",
+   "models": "Centrifugal fire pump",
+   "resource_kind": "manual",
+   "title": "Waterous centrifugal fire pump (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Waterous__Centrifugal_Fire_Pump.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "hale-muscle-pump-mcmd",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Hale",
+   "models": "Q Series Muscle",
+   "resource_kind": "manual",
+   "title": "Hale Muscle pump operating and maintenance manual (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Hale_Pumps/Muscle_Pump_Operating_and_Maintenence_Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "hale-qmax-rg-parts",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Hale",
+   "models": "Qmax with RG gearbox",
+   "resource_kind": "parts_catalog",
+   "title": "Hale Qmax pump with RG gearbox parts list PL913F",
+   "source_url": "https://media.idexcorp.com/m/824f83e0f348769d/original/PL913F_-_QMAX_SERIES_PUMP_WITH_RG_GEARBOX-WEBSITE-pdf.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": "Hosted by IDEX, Hale's parent company."
+  },
+  {
+   "slug": "e-one-pumping-apparatus-manual",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "E-ONE",
+   "models": "Pumping apparatus",
+   "resource_kind": "manual",
+   "title": "E-ONE pumping apparatus operations and service manual (E-ONE-PMP-2508)",
+   "source_url": "https://e-one.com/wp-content/uploads/2025/12/E-ONE-PMP-2508.pdf",
+   "source_date": "Aug 2025",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "E-ONE's own operations and service manual for its pumpers."
+  },
+  {
+   "slug": "pierce-pumper-operator-mcmd",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "Pierce",
+   "models": "Pumper",
+   "resource_kind": "manual",
+   "title": "Pierce pumper operator's manual (Montgomery County MD copy)",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Pierce%20Pumper%20-%20Operator's%20Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "spartan-pumper-manual",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Spartan",
+   "models": null,
+   "resource_kind": "manual",
+   "title": "Spartan Emergency Response manual SPN-PMP-24-01-01",
+   "source_url": "https://spartaner.com/wp-content/uploads/2025/06/SPN-PMP-24-01-01-1.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "seagrave-at703-chassis-mcmd",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Seagrave",
+   "models": "Aerial tower AT703",
+   "resource_kind": "manual",
+   "title": "Seagrave chassis operations manual (Montgomery County MD copy)",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/20150325/UnitKBAerials/Twr703%20Seagrave/AT703%20chassis%20ops%20manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "upf-tank-operation-maintenance",
+   "unit_types": [
+    "fire-engine",
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "United Plastic Fabricating",
+   "models": "Poly water and foam tanks",
+   "resource_kind": "manual",
+   "title": "UPF tank operation and maintenance instructions, Rev B",
+   "source_url": "https://www.unitedplastic.com/wp-content/uploads/Operation-and-Mainenance-Instructions-Rev-B.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "upf-tank-installation-2025",
+   "unit_types": [
+    "fire-engine",
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "United Plastic Fabricating",
+   "models": "Poly water and foam tanks",
+   "resource_kind": "manual",
+   "title": "UPF installation guidelines 2025",
+   "source_url": "https://www.unitedplastic.com/wp-content/uploads/UPF-Installation-Guidlines-2025.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "hurst-tactical-combi-manual",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST",
+   "models": "Tactical 258 and 358 combi tools",
+   "resource_kind": "manual",
+   "title": "HURST Tactical 258/358 combi tool manual",
+   "source_url": "https://media.idexcorp.com/m/3b6e481bc48a7586/original/HURST-Tactical-258-358-black-combi-maunal271833085-T_e3_black_print_29_pages.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": "Hosted by IDEX, HURST's parent company."
+  },
+  {
+   "slug": "hurst-e2-flyer",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST",
+   "models": "eDRAULIC E2 line",
+   "resource_kind": "spec_guide",
+   "title": "HURST E2 flyer",
+   "source_url": "https://media.idexcorp.com/asset/a155ebc8-4fcc-459c-a39a-02f1526ec2c7/HURST_E2_Flyer_v4_Print-2.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "hurst-support-page",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST",
+   "models": null,
+   "resource_kind": "product_page",
+   "title": "Jaws of Life support and technical page",
+   "source_url": "https://www.jawsoflife.com/support",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "stryker-power-pro-xt-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO XT (6506)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-PRO XT operations manual 6506-209-001 Rev AD",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6506/1604/Operations/6506-209-001AD.pdf",
+   "source_date": "2024-01",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Figure 5 shows where the serial number label is. The first two digits of the serial give the build year. Lists accessory part numbers such as 6500-002-100 and 6506-700-001."
+  },
+  {
+   "slug": "stryker-power-load-mcmd",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Power-LOAD (6390)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-LOAD 6390 user's manual (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/Stryker_Power_Loading_System_6390_Users-Manual-10f4-1608377.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "gm-tahoe-9c1-2026-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "Tahoe Police Pursuit Vehicle (9C1)",
+   "resource_kind": "spec_guide",
+   "title": "2026 Police Tahoe 9C1 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2025/09/2026-Police-Tahoe-9C1-Specification-Guide-062226.pdf",
+   "source_date": "2026 model year",
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "gm-tahoe-9c1-2027-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "Tahoe Police Pursuit Vehicle (9C1)",
+   "resource_kind": "spec_guide",
+   "title": "2027 Police Tahoe 9C1 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/08/2027-Police-Tahoe-9C1-Specification-Guide-081726.pdf",
+   "source_date": "2027 model year",
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "gm-blazer-ev-police-2027-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "Blazer EV police (9C1, 9C3, 5W4)",
+   "resource_kind": "spec_guide",
+   "title": "2027 Blazer EV 9C1/9C3/5W4 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/06/2027-BLAZER-EV-9C1-9C3-5W4-Specification-Guide-V061526.pdf",
+   "source_date": "2027 model year",
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "ford-police-upfit",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "Police Interceptor Utility and others",
+   "resource_kind": "body_builder",
+   "title": "Ford police vehicle upfit page",
+   "source_url": "https://www.ford.com/police-vehicles/features/upfit/",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "nhtsa-emergency-response-guides",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NHTSA emergency response guides",
+   "source_url": "https://www.nhtsa.gov/emergency-response-guides",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Maker-submitted emergency response guides and rescue sheets for battery-electric, hybrid, plug-in hybrid and fuel cell vehicles, searchable by make and model."
+  },
+  {
+   "slug": "tesla-first-responders",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Tesla",
+   "models": null,
+   "resource_kind": "manual",
+   "title": "Tesla first responder information",
+   "source_url": "https://www.tesla.com/firstresponders/vehicles-charging",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "great-dane-operator-manual",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Van and platform trailers",
+   "resource_kind": "manual",
+   "title": "Great Dane operator's manual for van and platform trailers",
+   "source_url": "https://greatdane.com/wp-content/uploads/2021/03/Operators-Manual-2017-Web.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Part No. 42101203. Covers dry van, reefer, extendable and meat rail trailers. Names the certification plate with GVWR and GAWR but does not give its location."
+  },
+  {
+   "slug": "ford-motorhome-guide",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Ford",
+   "models": "F-53, E-350/E-450, Transit, F-550/F-600",
+   "resource_kind": "body_builder",
+   "title": "Ford Pro motorhome guide",
+   "source_url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/upfit/rv/FRD25-CVH-MotorhomeGuide_Final.pdf",
+   "source_date": "2024 model year chart",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "Frame specs and GVWR by chassis (F-53 from 16,000 to 26,000 lb). Says the safety compliance label is on the left front door lock facing or latch post pillar."
+  },
+  {
+   "slug": "lippert-through-frame-hydraulic-slide",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Slide-outs",
+   "maker": "Lippert",
+   "models": "Through Frame hydraulic slide-out",
+   "resource_kind": "manual",
+   "title": "Lippert through frame hydraulic slide-out owner's manual (Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Slide%20Room/Lippert%20-%20Slide%20Out%20Model%20Through%20Frame%20Hydraulic%20Owner's%20Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "lippert-schwintek-in-wall-slide",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Slide-outs",
+   "maker": "Lippert",
+   "models": "In-Wall (Schwintek) slide-out",
+   "resource_kind": "manual",
+   "title": "Lippert in-wall (Schwintek) slide-out owner's manual (Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Slide%20Room/Lippert%20-%20Slide%20Out%20Model%20In-Wall%20(Schwintek)%20Owner's%20Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "lippert-auto-level-hydraulic",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Leveling system",
+   "maker": "Lippert",
+   "models": "Electronic hydraulic auto level",
+   "resource_kind": "manual",
+   "title": "Lippert auto level owner's manual (Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Leveling%20-%20Stabilizing/Lippert%20-%20Auto%20Level%20Electronic,%20Hydraulic%20Owner's%20Manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "gillig-low-floor-handbook-miami-dade",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "GILLIG",
+   "models": "Low Floor (CNG)",
+   "resource_kind": "manual",
+   "title": "GILLIG Low Floor driver's handbook (Miami-Dade County copy)",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/cng-gillig-operator-manual.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-24",
+   "source_status": "read",
+   "note": "GILLIG handbook marked preliminary, August 2019. VIN tag is on the overhead console compartment door above the driver's seat. Names a Cummins L9N engine, Voith transmission, Amerex fire suppression and Q'Pod securement."
+  },
+  {
+   "slug": "new-flyer-cng-handbook-miami-dade",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "New Flyer",
+   "models": "Xcelsior (CNG)",
+   "resource_kind": "manual",
+   "title": "New Flyer CNG operator manual (Miami-Dade County copy)",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/cng-flyer-operator-manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "thomas-c2-drivers-manual",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Thomas Built Buses",
+   "models": "Saf-T-Liner C2",
+   "resource_kind": "manual",
+   "title": "Saf-T-Liner C2 driver's manual (Daimler Truck service literature)",
+   "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/public/dtna-servicelit/dtna/en_us/thomas-built-buses/drivers-manuals/saf-t-liner-c2-school-bus-drivers-manual/section_ch18dm466.html",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": "Link opens the electric vehicle section; the rest of the manual is in the same online book."
+  },
+  {
+   "slug": "blue-bird-vision-electric-spec",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Blue Bird",
+   "models": "Vision Electric",
+   "resource_kind": "spec_guide",
+   "title": "Blue Bird Vision Electric spec sheet (California HVIP copy)",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2026/03/Vision-Electric-Spec-Sheet_08_23_23_PRINT-240201-1.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "cat-parts-diagrams",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": null,
+   "resource_kind": "parts_catalog",
+   "title": "Cat parts diagrams by serial number",
+   "source_url": "https://parts.cat.com/en/catcorp/parts-diagram",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "cat-parts-reference-guides",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": null,
+   "resource_kind": "parts_catalog",
+   "title": "Cat parts reference guides",
+   "source_url": "https://www.cat.com/en_US/support/maintenance/parts-reference-guides.html",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "deere-parts",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": null,
+   "resource_kind": "parts_catalog",
+   "title": "John Deere parts",
+   "source_url": "https://deere.com/en/parts-and-service/parts/",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  },
+  {
+   "slug": "case-parts-search",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "CASE",
+   "models": null,
+   "resource_kind": "parts_catalog",
+   "title": "CASE Construction parts and manuals search",
+   "source_url": "https://www.casece.com/en-us/northamerica/search",
+   "source_date": null,
+   "checked_on": "2026-12-24",
+   "source_status": "found",
+   "note": null
+  }
+ ]
+}
