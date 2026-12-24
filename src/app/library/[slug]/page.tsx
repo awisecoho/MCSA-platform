@@ -14,6 +14,8 @@ import FileUploader from '@/components/library/FileUploader'
 import VersionHistory from '@/components/library/VersionHistory'
 import DeleteItemButton from '@/components/library/DeleteItemButton'
 import EntryRulesPanel from '@/components/library/EntryRulesPanel'
+import ReviewPublishButton from '@/components/library/ReviewPublishButton'
+import { checkEntryRules, onlyNeedsReviewDate, stampReviewed, todayInNewYork } from '@/lib/library/entry-rules'
 
 export default async function ItemPage({ params }: { params: { slug: string } }) {
   const [access, detail] = await Promise.all([getUserAccess(), getItem(params.slug)])
@@ -23,6 +25,9 @@ export default async function ItemPage({ params }: { params: { slug: string } })
   const names = await displayNames([item.owner_clerk_id, ...versions.map(v => v.created_by)])
   const actions = availableActions(item.status, access.library)
   const editable = access.library.canEdit && item.status !== 'archived'
+  const today = todayInNewYork()
+  const reviewable = access.library.canPublish && version !== null && (item.status === 'draft' || item.status === 'in_review')
+  const afterReview = reviewable ? checkEntryRules(stampReviewed(version!.body_md, today)) : null
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -82,6 +87,13 @@ export default async function ItemPage({ params }: { params: { slug: string } })
         {item.status !== 'archived' && item.status !== 'published' && (
           <div className="bg-white border border-gray-200 rounded-xl p-4">
             <EntryRulesPanel body={version?.body_md ?? ''} />
+            {reviewable && afterReview && (
+              <div className="pt-3 mt-3 border-t border-gray-100 space-y-2">
+                <p className="text-xs text-gray-500">Read it through? This dates it {today}, takes off the draft note and publishes it.</p>
+                <ReviewPublishButton itemId={item.id} baseVersion={version!.version_number} today={today}
+                  disabledReason={afterReview.ok || onlyNeedsReviewDate(afterReview) ? undefined : `Needs editing first. Missing: ${afterReview.problems.join('; ')}.`} />
+              </div>
+            )}
           </div>
         )}
 

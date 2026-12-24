@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import path from 'node:path'
-import { checkEntryRules } from '../entry-rules'
+import { checkEntryRules, stampReviewed } from '../entry-rules'
 
 const DIR = path.resolve(__dirname, '../../../../content/library/briefings')
 const files = readdirSync(DIR).filter(f => f.endsWith('.md'))
@@ -19,5 +19,8 @@ describe('pre-inspection briefing drafts', () => {
     expect(before.problems).toEqual(['A "Last reviewed:" line with a date'])
     const reviewed = body.replace(/^Last reviewed:\s*$/m, 'Last reviewed: 2026-12-24')
     expect(checkEntryRules(reviewed).ok).toBe(true)
+    const published = stampReviewed(body, '2026-12-24')
+    expect(checkEntryRules(published).ok).toBe(true)
+    expect(published).not.toContain('Draft written')
   })
 })

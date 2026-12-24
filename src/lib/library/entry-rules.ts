@@ -93,3 +93,51 @@ export const ENTRY_TEMPLATE = `Last reviewed:
 ## Sources (link and date checked)
 - 
 `
+
+/**
+ * Drafts written for Andy start with a short note to him as a blockquote,
+ * for example "> Draft written on 2026-12-24 from public sources for Andy's
+ * review...". The note is for the reviewer, so it comes off when the entry
+ * is published. A blockquote counts as that note only when it is the first
+ * thing in the entry and mentions both a draft and a review.
+ */
+export function stripReviewerNote(body: string): string {
+  const lines = (body ?? '').split(/\r?\n/)
+  let i = 0
+  while (i < lines.length && lines[i].trim() === '') i++
+  if (i >= lines.length || !lines[i].trimStart().startsWith('>')) return body
+  let end = i
+  while (end < lines.length && lines[end].trimStart().startsWith('>')) end++
+  const note = lines.slice(i, end).join(' ')
+  if (!/\bdraft\b/i.test(note) || !/review/i.test(note)) return body
+  while (end < lines.length && lines[end].trim() === '') end++
+  return lines.slice(end).join('\n')
+}
+
+const LAST_REVIEWED_LINE = /^\s*(\*\*)?last reviewed\b/i
+
+/**
+ * The text an entry is published with once Andy has reviewed it on `isoDate`
+ * (YYYY-MM-DD): the reviewer note comes off and the "Last reviewed:" line
+ * carries the date. Adds the line at the top if the entry has none.
+ */
+export function stampReviewed(body: string, isoDate: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) throw new Error(`Not a YYYY-MM-DD date: ${isoDate}`)
+  const lines = stripReviewerNote(body ?? '').split('\n')
+  const at = lines.findIndex(l => LAST_REVIEWED_LINE.test(l))
+  if (at === -1) return `Last reviewed: ${isoDate}\n\n${lines.join('\n')}`
+  lines[at] = `Last reviewed: ${isoDate}`
+  return lines.join('\n')
+}
+
+/** True when the only rule an entry misses is the review date, which the review step adds. */
+export function onlyNeedsReviewDate(result: EntryRulesResult): boolean {
+  return result.checks.every(c => c.ok || c.key === 'last_reviewed')
+}
+
+/** Today's date in New York, where MCSA is run, as YYYY-MM-DD. */
+export function todayInNewYork(now: Date = new Date()): string {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).format(now)
+}
