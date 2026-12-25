@@ -5968,6 +5968,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Doosan shop manual for the DX225LC crawler excavator, hosted by the equipment dealer Custom Truck One Source. Covers specifications and service."
+  },
+  {
+   "slug": "mcfrs-2018-freightliner-us-tanker-guide",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "US Tanker Company (on Freightliner)",
+   "models": "2018 tanker, 3,500 gallon",
+   "resource_kind": "spec_guide",
+   "title": "2018 Freightliner / US Tanker Company apparatus guide (MCFRS driver training)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/20150325/UnitKBMisc/2018%20Freightliner%20Tanker.pdf",
+   "source_date": "Rev. 11/27/18",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire department driver training sheet for a 2018 US Tanker Company tanker on a Freightliner chassis, posted on Montgomery County, Maryland's training site. Covers tank size, pump, dump valves, portable tanks and dimensions."
+  },
+  {
+   "slug": "micro-bird-2014-operation-maintenance-guide",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Micro Bird (Blue Bird Micro Bird by Girardin)",
+   "models": "G5 and MBII Type A on Ford or GM chassis",
+   "resource_kind": "manual",
+   "title": "Micro Bird Operation and Maintenance Guide, first edition 2014",
+   "source_url": "https://d20zhcxsm1cs5t.cloudfront.net/uploads/documents/2014-Micro-Bird-Operation-and-Maintenance-Guide.pdf",
+   "source_date": "2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Micro Bird operation and maintenance guide for its G5 and MBII Type A school buses on Ford or GM chassis, from a copy on a CloudFront file host. Covers the certification plate, body systems and propane units."
+  },
+  {
+   "slug": "thomas-c2-electric-vehicle-chapter",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Thomas Built Buses",
+   "models": "Saf-T-Liner C2 Electric Vehicle",
+   "resource_kind": "manual",
+   "title": "Thomas Saf-T-Liner C2 school bus driver's manual: Electric Vehicle chapter",
+   "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/public/dtna-servicelit/dtna/en_us/thomas-built-buses/drivers-manuals/saf-t-liner-c2-school-bus-drivers-manual/section_ch18dm466.html",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chapter of the Thomas Saf-T-Liner C2 driver's manual on Daimler Truck's service literature site covering the electric version: battery disconnect, high-voltage shutoff, charging and warning indicators."
   }
  ]
 }

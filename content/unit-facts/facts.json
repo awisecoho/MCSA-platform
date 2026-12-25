@@ -6638,6 +6638,51 @@
    "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Doosan-DX225LC-Manual.pdf",
    "source_date": "Not dated",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mcfrs-2018-us-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "US Tanker Company",
+   "model": "2018 Freightliner tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Montgomery County Fire and Rescue's guide for its 2018 Freightliner / US Tanker Company tanker lists a 3,500 gallon water tank, a single stage Hale Qmax pump rated 1,500 gpm, three dump valves with air-actuated side chutes that extend 10.5 in and a rear dump that does not extend, and two 2,000 gallon Fol-Da-Tank single lane folding tanks. It is 9 ft 9 in high and 34 ft 1 in long on a 242 in wheelbase, with a 99 in body width.",
+   "source_label": "MCFRS 2018 Freightliner Tanker guide",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/20150325/UnitKBMisc/2018%20Freightliner%20Tanker.pdf",
+   "source_date": "Rev. 11/27/18",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "micro-bird-certification-plate",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Micro Bird",
+   "model": "G5 and MBII",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Micro Bird's 2014 operation and maintenance guide says the certification plate is fixed above the driver at the front of the bus, and that the plate carries both the VIN and the body number.",
+   "source_label": "Micro Bird Operation and Maintenance Guide 2014",
+   "source_url": "https://d20zhcxsm1cs5t.cloudfront.net/uploads/documents/2014-Micro-Bird-Operation-and-Maintenance-Guide.pdf",
+   "source_date": "2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-c2-ev-disconnect",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner C2 Electric Vehicle",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Thomas's C2 driver's manual says the electric C2 runs on two batteries with a direct drive two-speed transmission. The battery disconnect switch is inside the battery box on the side wall, high voltage shuts off when the key is removed though the instrument panel may stay on for 60 seconds, and high-voltage parts carry warning labels. Work on them requires HV3 Daimler safety training.",
+   "source_label": "Thomas Saf-T-Liner C2 driver's manual, Electric Vehicle chapter",
+   "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/public/dtna-servicelit/dtna/en_us/thomas-built-buses/drivers-manuals/saf-t-liner-c2-school-bus-drivers-manual/section_ch18dm466.html",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25"
   }
  ]
 }
