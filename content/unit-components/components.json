@@ -6418,6 +6418,179 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Great Dane operator's manual for its van and platform trailers, on Great Dane's site. A newer edition than the 2017 manual also listed."
+  },
+  {
+   "slug": "kenworth-operators-manual-y53-1212-1c1",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "Kenworth trucks (general, 2017)",
+   "resource_kind": "manual",
+   "title": "Kenworth Operator's Manual Y53-1212-1C1 (03/17)",
+   "source_url": "https://kenworth.com/media/tvbbxlsy/y53-1212-1c1_en.pdf",
+   "source_date": "03/17",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "PACCAR operator's manual for Kenworth trucks, part Y53-1212-1C1. It says the Tire and Rim Weight Ratings label, with axle weight ratings, is on the driver's door edge, and a door label carries greenhouse gas component codes."
+  },
+  {
+   "slug": "kenworth-2024-hd-body-builder-manual",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "T680, T880, T880S (SFFA), W990 with 2024 EPA engines",
+   "resource_kind": "body_builder",
+   "title": "Kenworth Body Builder Manual, September 2024 (2024 EPA engines)",
+   "source_url": "https://fr.kenworth.com/media/bt5ldk3m/2024_hd_bbm_master_10-24_v1lr.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Kenworth body builder manual for T680, T880 and W990 chassis with 2024 EPA engines. It covers dimensions, body mounting and frame modifications, says the Incomplete Vehicle Certification label is on the driver's side door frame or edge, and warns never to use a torch to make a hole in a frame rail."
+  },
+  {
+   "slug": "kenworth-tsb-99-049-eas-manual",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Engine",
+   "maker": "Kenworth",
+   "models": "MY2022 T680, T880, W990",
+   "resource_kind": "service_bulletin",
+   "title": "Kenworth bulletin 99-049: Engine Model Year 2022 aftertreatment system operator's manual (NHTSA MC-11037546)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037546-0001.pdf",
+   "source_date": "01/26/2024 (printed 9/23/26)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Kenworth says the glovebox literature packet on some engine model year 2022 T680, T880 and W990 chassis may be missing the engine aftertreatment system operator's manual, and owners can get a copy free."
+  },
+  {
+   "slug": "western-star-bbb-frame-components-r3-1",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Western Star",
+   "models": "4700, 4800, 4900, 4900XD, 6900, 6900XD (legacy)",
+   "resource_kind": "body_builder",
+   "title": "Western Star Bodybuilder Book Rev 3.1, Section 3: Frame, Bumper and Crossmember Components",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/03FrameComponents_Mar2017.pdf",
+   "source_date": "Rev 3.1 (file dated Mar 2017)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Legacy Western Star frame reference with frame rail codes, sizes and section modulus for 4700 and 4800/4900/6900 rails, hole dimensioning conventions and crossmember guidance."
+  },
+  {
+   "slug": "western-star-bbb-4900-layouts-r3-1",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Western Star",
+   "models": "4900SF, 4900SB, 4900SB TS, 4900SF LowMax (123 BBC), 4900SF EX (132 BBC)",
+   "resource_kind": "body_builder",
+   "title": "Western Star Bodybuilder Book Rev 3.1, Section 6B: 4900 123 and 132 BBC model layouts",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/06B_4900Model_Mar2017.pdf",
+   "source_date": "Rev 3.1 (file dated Mar 2017)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Legacy Western Star 4900 layout drawings with back-of-cab, cab height and frame width dimensions for 123 and 132 inch BBC models."
+  },
+  {
+   "slug": "hyundai-translead-chassis-flatbed-dolly-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Hyundai Translead",
+   "models": "Extendable and fixed container chassis, combo and drop-deck flatbeds, single and tandem dollies",
+   "resource_kind": "manual",
+   "title": "Hyundai Translead Operator's Manual: Chassis, Flatbed, Dolly (2023)",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/Hyundai-Translead_Chassis_Flatbeds_Dollies_operators-manual.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead operator's manual for its container chassis, flatbeds and converter dollies, with component diagrams that mark the VIN plate."
+  },
+  {
+   "slug": "cimc-reefer-trailer-operation-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Vanguard (CIMC Reefer Trailer)",
+   "models": "CIMC reefer trailers",
+   "resource_kind": "manual",
+   "title": "CIMC Reefer Trailer Operation Manual (hosted on vanguardtrailer.com)",
+   "source_url": "https://vanguardtrailer.com/literature/CIMC%20Reefer%20Trailer%20Parts%20Manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operation manual from CIMC Reefer Trailer (plants in Monon, Indiana and Moreno Valley, California), posted on Vanguard National Trailer's literature page. It describes the certification/VIN tag on the front wall."
+  },
+  {
+   "slug": "international-hv-series-brochure-2017",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International",
+   "models": "HV507, HV513, HV607, HV613",
+   "resource_kind": "product_page",
+   "title": "The New International HV Series brochure (TAD17023, 09/2017; copy in a Town of Barrington, NH bid file)",
+   "source_url": "https://www.barrington.nh.gov/sites/g/files/vyhlif2766/f/bids/20220119_sixwheel_allegiance.pdf",
+   "source_date": "09/2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "International HV Series brochure listing models, engines and gross vehicle weight ranges for vocational and dump applications."
+  },
+  {
+   "slug": "international-mv-series-brochure-2018",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International",
+   "models": "MV607, MV60H",
+   "resource_kind": "product_page",
+   "title": "The New International MV Series brochure (TAD18002, 01/2018; copy hosted by California HVIP)",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2021/06/MY21-Navistar-MV-ZE-210325.pdf",
+   "source_date": "01/2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "International MV Series diesel brochure: MV607 and MV60H (low profile) at 107-inch BBC, GVW 21,500 to 54,600 lbs, wheelbase 128 to 311 inches, Cummins B6.7 or L9."
+  },
+  {
+   "slug": "stoughton-rd-00067-rear-frame-repair",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Stoughton",
+   "models": "Steel version 1 roll-up rear door vans",
+   "resource_kind": "service_bulletin",
+   "title": "Stoughton bulletin RD-00067: Rear Frame Repair, Steel V1 (NHTSA MC-10125512)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10125512-9999.pdf",
+   "source_date": "November 07, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stoughton repair procedure for cracks in the rear door opening corners of steel version 1 roll-up door trailers, with a gusset kit for all units."
   }
  ]
 }

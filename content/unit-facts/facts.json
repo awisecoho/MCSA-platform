@@ -6986,6 +6986,150 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V391-1908.pdf",
    "source_date": "Aug 17, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-incomplete-vehicle-cert-label-2024",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "T680, T880, W990",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Kenworth's September 2024 body builder manual says an Incomplete Vehicle Certification label is affixed to the driver's side door frame or edge, and the Incomplete Vehicle Document ships with the vehicle.",
+   "source_label": "Kenworth Body Builder Manual, September 2024",
+   "source_url": "https://fr.kenworth.com/media/bt5ldk3m/2024_hd_bbm_master_10-24_v1lr.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-tire-rim-label-door-edge-2017",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "Kenworth trucks",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Kenworth's 2017 operator's manual (Y53-1212-1C1) says the Tire and Rim Weight Ratings label, which also lists axle weight ratings, is on the driver's door edge.",
+   "source_label": "Kenworth Operator's Manual Y53-1212-1C1",
+   "source_url": "https://kenworth.com/media/tvbbxlsy/y53-1212-1c1_en.pdf",
+   "source_date": "03/17",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-star-frame-rail-widths",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Western Star",
+   "model": "4700, 4800, 4900, 6900",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Western Star's Bodybuilder Book Rev 3.1 says 4800, 4900 and 6900 frame rails keep a constant 34-inch outside width, 4700 rails keep a constant 33.6-inch inside width, and the listed rails are 120 KSI material.",
+   "source_label": "Western Star Bodybuilder Book Rev 3.1, Section 3",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/03FrameComponents_Mar2017.pdf",
+   "source_date": "Rev 3.1",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-translead-chassis-vin-plate",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Hyundai Translead",
+   "model": "Chassis, flatbed, dolly",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Hyundai Translead's 2023 chassis, flatbed and dolly manual says the VIN plate is on the lower front of the trailer, and the rear impact guard certification label or plate is on the forward-facing surface of the guard's lower horizontal member.",
+   "source_label": "Hyundai Translead Operator's Manual: Chassis, Flatbed, Dolly",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/Hyundai-Translead_Chassis_Flatbeds_Dollies_operators-manual.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cimc-reefer-vin-tag-front-wall",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "CIMC Reefer Trailer (Vanguard)",
+   "model": "Reefer trailers",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The CIMC Reefer Trailer Operation Manual says the certification/VIN tag is on the trailer's front wall and lists the manufacturer, build month and year, GVWR, GAWR, tire and rim sizes, cold inflation pressure, VIN, and trailer type and model.",
+   "source_label": "CIMC Reefer Trailer Operation Manual (hosted on vanguardtrailer.com)",
+   "source_url": "https://vanguardtrailer.com/literature/CIMC%20Reefer%20Trailer%20Parts%20Manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vanguard-25v385-pintle-box",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Vanguard",
+   "model": "VXP 28 ft pup",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 25V385 (Vanguard National Trailer): 2014-2023 Vanguard VXP 28-foot pup trailers built Jan 1, 2020 to Dec 31, 2022 with pintle box assembly 1UCA00164, used only on units built for YRC, may crack where the pintle box attaches to the frame. Remedy: inspect, weld-repair cracks and add support brackets.",
+   "source_label": "NHTSA Part 573 report 25V385",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V385-1966.pdf",
+   "source_date": "Jun 19, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vanguard-23v497-tire-pilot-plus",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Vanguard",
+   "model": "All vans (2023-2024)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 23V-497 (Vanguard National Trailer): 2023-2024 Vanguard vans built Nov 30, 2022 to Jun 1, 2023 with the SAF Holland Tire Pilot Plus system can slowly deflate tires because its controller can open check valves in the inflation hoses. SAF Holland's final remedy reactivates the system.",
+   "source_label": "NHTSA Part 573 report 23V-497",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V497-8020.PDF",
+   "source_date": "Mar 07, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "stoughton-rear-frame-gussets",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Stoughton",
+   "model": "Steel V1 roll-up door vans",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Stoughton bulletin RD-00067 covers cracks in the rear door opening corners of steel version 1 roll-up door trailers: inspect the corner welds, grind out and re-weld cracks, and install gussets inside the rear frame on all units.",
+   "source_label": "Stoughton bulletin RD-00067",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10125512-9999.pdf",
+   "source_date": "November 07, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "international-hv-engines-2017",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck",
+    "straight-truck"
+   ],
+   "builder": "International",
+   "model": "HV507, HV513, HV607, HV613",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "International's 09/2017 HV Series brochure lists the 12.4L International A26 engine for the HV513 and HV613, and Cummins B6.7 or L9 engines for the HV507 and HV607.",
+   "source_label": "The New International HV Series brochure (TAD17023)",
+   "source_url": "https://www.barrington.nh.gov/sites/g/files/vyhlif2766/f/bids/20220119_sixwheel_allegiance.pdf",
+   "source_date": "09/2017",
+   "checked_on": "2026-12-25"
   }
  ]
 }
