@@ -12223,6 +12223,21 @@
    "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/2025BSCAOGE.pdf",
    "source_date": "2025 model year, (c) 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "landoll-vin-structure",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Landoll",
+   "model": "Landoll trailers",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Landoll's VIN chart filed with NHTSA (July 25, 2019) uses WMI 1LH. Positions 4 to 6 are the model number (such as 01A, 0GS or 0KP), position 7 is a length letter from A (15 ft and under) to Z (60 ft and over), position 8 is an axle type letter (for example A is single axle with dual wheels and electric brakes), position 9 is the check digit, position 10 the model year (A is 2010, E is 2014), position 11 the plant (1 Marysville KS, 2 Waterville KS), position 12 the model version and positions 13 to 17 the serial number.",
+   "source_label": "NHTSA VIN decoder filing, Landoll Corporation",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/75c29113-0590-41b5-ae27-bff43ba4b414",
+   "source_date": "July 25, 2019",
+   "checked_on": "2026-12-25"
   }
  ]
 }

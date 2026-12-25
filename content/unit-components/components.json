@@ -11445,6 +11445,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Builder owner's guide for the 2025 Bay Star on a Ford chassis, with Ford QVM notes, the appliance data sheet with the VIN and Newmar serial number, and sections on generators, leveling, slideouts and batteries."
+  },
+  {
+   "slug": "landoll-vin-decoder-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Landoll",
+   "models": "Landoll trailers (model codes such as 01A, 0GS, 0KP)",
+   "resource_kind": "spec_guide",
+   "title": "Landoll Corporation VIN decoding chart (filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/75c29113-0590-41b5-ae27-bff43ba4b414",
+   "source_date": "July 25, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Landoll's VIN chart filed with NHTSA, giving the WMI, the three character model code, letter codes for trailer length and axle type, the model year code and the plant code."
   }
  ]
 }
