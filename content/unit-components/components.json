@@ -16156,6 +16156,214 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "McNeilus Truck and Manufacturing Part 573 report for recall 25V-800 on 2024 to 2025 Volterra ZSL electric side collection refuse trucks whose grabber arm fingers may close without operator input."
+  },
+  {
+   "slug": "wabash-25v625-dvcvhpc-rear-guard",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Wabash",
+   "models": "Wabash DVCVHPC van trailer, 2026 (incorrect rear impact guard)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-625 Part 573 report: Wabash DVCVHPC van trailers built with incorrect rear impact guards",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V625-0070.pdf",
+   "source_date": "September 19, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Wabash National Part 573 report for recall 25V-625 on 2026 DVCVHPC van trailers equipped with incorrect rear impact guards."
+  },
+  {
+   "slug": "amo-25v468-utility-trailer-shackle-nuts",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "American Manufacturing Operations",
+   "models": "AMO Utility trailer, 2025 (axle bracket shackle nuts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-468 Part 573 report: AMO Utility trailer axle bracket shackle nuts may not lock",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V468-6949.pdf",
+   "source_date": "July 14, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "American Manufacturing Operations Part 573 report for recall 25V-468 on 2025 AMO Utility trailers whose axle bracket shackle nuts may not lock and can back off."
+  },
+  {
+   "slug": "great-dane-25v429-champion-rollup-door",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Great Dane Champion dry van trailer, 2026 (roll-up door operator bolts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-429 acknowledgment: Great Dane Champion roll-up door operator bolts may be loose",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V429-5631.pdf",
+   "source_date": "July 1, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Great Dane recall 25V-429 on 2026 Champion dry van trailers whose roll-up door operator bolts may not be tightened."
+  },
+  {
+   "slug": "great-dane-26v383-champion-mdv-liftgate",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Great Dane Champion van trailer, 2026 (Waltco MDV series liftgate deck pins)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V-383 Part 573 report: Great Dane Champion Waltco MDV liftgate deck pins may break",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V383-5239.pdf",
+   "source_date": "June 11, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Great Dane Trailers Part 573 report for recall 26V-383 on 2026 Champion van trailers with Waltco MDV series liftgates whose deck pins may break."
+  },
+  {
+   "slug": "great-dane-26v465-champion-guard-channel",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Great Dane Champion van trailer, 2027 (rear impact guard extension channels missing)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V-465 Part 573 report: Great Dane Champion rear impact guard extension channels not installed",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V465-9961.pdf",
+   "source_date": "July 17, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Great Dane Trailers Part 573 report for recall 26V-465 on 2027 Champion van trailers built without rear impact guard extension channels."
+  },
+  {
+   "slug": "great-dane-24v689-champion-guard-welds",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Great Dane Champion dry van trailer, 2025 (galvanized rear impact guard missing welds)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-689 Part 573 report: Great Dane Champion galvanized rear impact guard missing two welds",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V689-7159.PDF",
+   "source_date": "October 31, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Great Dane Trailers Part 573 report for recall 24V-689 on 2025 Champion dry vans whose hot dipped galvanized rear impact guards are missing two welds."
+  },
+  {
+   "slug": "great-dane-24v637-everest-support-gear",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "Great Dane",
+   "models": "Great Dane Everest SS refrigerated trailer, 2025 (support gear bracing mount welds)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-637 Part 573 report: Great Dane Everest SS support gear bracing mount welds may be insufficient",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V637-4773.PDF",
+   "source_date": "December 6, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Great Dane Trailers Part 573 report for recall 24V-637 on 2025 Everest SS refrigerated trailers built at Wayne, NE whose support gear bracing mounts may have insufficient welds."
+  },
+  {
+   "slug": "altec-25v650-outrigger-pad-holder",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Altec",
+   "models": "Altec AA, AM and AN series aerial devices, 2021 to 2025 (bolt on outrigger pad holder near exhaust)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-650 Part 573 report: Altec outrigger pad holder mounted near the exhaust outlet",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V650-1499.pdf",
+   "source_date": "September 25, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 25V-650 (CSN-3252) on AA, AM and AN series aerial devices whose bolt on outrigger pad holder is mounted near the exhaust outlet on certain chassis."
+  },
+  {
+   "slug": "altec-25v629-final-stage-label",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Altec",
+   "models": "Altec aerial devices, 2023 to 2025, and digger derricks, 2025 (final stage certification label GAWR or GVWR)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-629 Part 573 report: Altec final stage certification label may show wrong GAWR or GVWR",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V629-3126.pdf",
+   "source_date": "September 19, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 25V-629 (CSN-3251) on aerial devices and digger derricks whose Altec final stage certification label may show the wrong GAWR or GVWR."
+  },
+  {
+   "slug": "altec-25v581-m2-plus-ignition-circuit",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Altec",
+   "models": "Altec aerial devices and digger derricks on Freightliner M2 Plus chassis, 2024 to 2025 (ignition circuit overload, tank heater relay)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-581 Part 573 report: Altec units on Freightliner M2 Plus may overload the chassis ignition circuit",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V581-3944.pdf",
+   "source_date": "September 25, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 25V-581 (CSN-3247) on aerial devices and digger derricks on Freightliner M2 Plus chassis whose accessories can overload the chassis ignition circuit."
+  },
+  {
+   "slug": "altec-25v562-cable-step-crimp",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Utility body",
+   "maker": "Altec",
+   "models": "Altec aerial devices, digger derricks and service bodies, 2024 to 2025 (cable step wire rope crimp)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-562 Part 573 report: Altec cable step crimp may not meet specification",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V562-7648.pdf",
+   "source_date": "August 29, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 25V-562 (CSN-3246) on aerial devices, digger derricks and service bodies whose cable step wire rope crimp may be out of specification."
+  },
+  {
+   "slug": "altec-25v909-boom-hose-check-valve",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec",
+   "models": "Altec AA55, 2022 to 2023, and AM55, AN46 and AN55, 2023 (boom hose hydraulic in-line check valve)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-909 Part 573 report: Altec boom hose check valve may be missing, reducing upper boom insulation",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V909-9759.pdf",
+   "source_date": "December 23, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 25V-909 (CSN 3272) on AA55, AM55, AN46 and AN55 aerial devices that may be missing the boom hose check valve at the rotary joint."
+  },
+  {
+   "slug": "altec-25v529-winch-bumper-bolts",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Altec",
+   "models": "Altec aerial devices and digger derricks, 2024 to 2025 (front winch bumper bolts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-529 acknowledgment: Altec front winch bumper may be secured with incorrect bolts",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V529-7615.pdf",
+   "source_date": "August 20, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Altec recall 25V-529 (CSN-3244) on aerial devices and digger derricks whose front winch bumper may be held on with incorrect bolts."
   }
  ]
 }
