@@ -10661,6 +10661,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Dealer line sheet in a county agenda for a tandem axle 3,000 gallon tanker with pump, dump and chassis details. The sheet names Pierce parts and a Bradenton FL build location."
+  },
+  {
+   "slug": "wa-ospi-2025-thomas-minotour-type-a",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Wheelchair lift",
+   "maker": "Thomas Built Buses",
+   "models": "Minotour Type A gas, models 041MS to 051MS on GM chassis (2026 model year)",
+   "resource_kind": "spec_guide",
+   "title": "Washington OSPI SPI 1394-1 vehicle data sheet: Thomas Minotour Type A gas (Schetky NW Sales)",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2025-09/s_1394-1-type-thomas-2025.pdf",
+   "source_date": "Vendor signed August 1, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State price quote data sheet for a 2026 Thomas Minotour Type A with chassis, engine, capacity, length and lift details."
+  },
+  {
+   "slug": "wa-ospi-2026-thomas-370ds-type-d-84re",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Thomas Built Buses",
+   "models": "Model 370DS Type D rear engine, 84 passenger (2027 model year)",
+   "resource_kind": "spec_guide",
+   "title": "Washington OSPI SPI 1394-8 price quote specification: Thomas 370DS Type D 84 passenger rear engine (Schetky NW Sales)",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/schekty-1394-8-type-d-84re-pass-2026.pdf",
+   "source_date": "Quote signed July 31, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State price quote specification for a 2027 Thomas Type D rear engine bus with chassis, engine, axles, brakes and seating."
+  },
+  {
+   "slug": "sedgwick-county-ks-100ft-aerial-rfp-17-0090",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Sedgwick County KS (RFP)",
+   "models": "100 ft aerial on tilt cab custom chassis",
+   "resource_kind": "spec_guide",
+   "title": "Sedgwick County KS RFP 17-0090: 100 ft aerial truck for Fire District 1",
+   "source_url": "https://sedgwickcounty.org/media/36672/17-0090.pdf",
+   "source_date": "Issued November 15, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County RFP for a 100 ft aerial with custom chassis dimensions, engine and the plates and placards the builder must mount."
   }
  ]
 }

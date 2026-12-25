@@ -11293,6 +11293,51 @@
    "source_url": "https://agenda.webbcountytx.gov:8085/docs/2022/REG/20220509_1020/13366%5FBackup%5F%2D%5FTanker%5FLine%5FSheet%2Epdf",
    "source_date": "Bid date October 31, 2021 (printed May 4, 2022)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-minotour-type-a-2026-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Minotour Type A gas (041MS to 051MS)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington's 2025 data sheet for the 2026 Thomas Minotour Type A lists GM CG33503 to CG33803 chassis with 139 to 159 in. wheelbases, a 6.6 L GM V8 gas engine at 401 hp with a 6L90 six speed, 4,300 lb front and 8,600 lb rear axles, and 24 passengers without a lift or 19 with one. With the lift, overall length grows from 237.8 to 266.5 in. The lift is a Braun NCL919FIB with Sure-Lok FF627S-4C-3 securement.",
+   "source_label": "Washington OSPI SPI 1394-1 Thomas Minotour data sheet",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2025-09/s_1394-1-type-thomas-2025.pdf",
+   "source_date": "Vendor signed August 1, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-370ds-type-d-2027-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "370DS Type D rear engine (2027)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington's 2026 quote for the 2027 Thomas 370DS Type D lists a Thomas CHSY chassis with a 267 in. wheelbase, a rear Cummins B6.7 at 280 hp with an Allison 3000PTS, a Detroit front axle of at least 13,200 lb and a Dana rear of at least 23,000 lb, air drum brakes, 84 passenger design capacity seated for 78 at 30 in. spacing, and 396.5 in. from the stepwell to the rear seat. The quote says the builder's line setting ticket comes in the delivery packet.",
+   "source_label": "Washington OSPI SPI 1394-8 Thomas 370DS quote",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/schekty-1394-8-type-d-84re-pass-2026.pdf",
+   "source_date": "Quote signed July 31, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sedgwick-county-100ft-aerial-plate-locations",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sedgwick County KS",
+   "model": "100 ft aerial (RFP 17-0090)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Sedgwick County KS's 2017 aerial RFP describes a tilt cab custom chassis of about 57,500 lb GVWR, a 233.5 in. wheelbase, 11 ft 8 in. overall height and 39 ft 11 in. length, with a 12 L, 500 hp diesel. It requires a permanent fluid plate in the driver's compartment, a third party certification placard in the driver's side area, and a plate showing overall height, length and GVWR that the seated driver can clearly see.",
+   "source_label": "Sedgwick County KS RFP 17-0090",
+   "source_url": "https://sedgwickcounty.org/media/36672/17-0090.pdf",
+   "source_date": "Issued November 15, 2017",
+   "checked_on": "2026-12-25"
   }
  ]
 }
