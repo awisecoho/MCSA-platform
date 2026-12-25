@@ -8017,6 +8017,126 @@
    "source_url": "https://transportation.wv.gov/Turnpike/Purchasing/Documents/RFQ%20Truck%20Mounted%20Aerial%20Device%201920.pdf",
    "source_date": "May 2020",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "duluth-beb-hv-labels",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Duluth Transit Authority (bid spec)",
+   "model": "40 ft battery electric bus",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Duluth Transit Authority's battery electric bus specification requires labels on high-voltage devices identifying them as high-voltage components, battery compartments marked \"High Voltage Compartment\" and \"Low Voltage Compartment\", and bus numbers on the front, sides, rear and roof.",
+   "source_label": "Duluth Transit Authority electric transit bus technical specifications",
+   "source_url": "https://www.duluthtransit.com/wp-content/uploads/2024/05/Technical-Specifications-Battery-Electric-Bus-RFP.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "duluth-beb-build",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Duluth Transit Authority (bid spec)",
+   "model": "40 ft battery electric bus",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Duluth Transit Authority's specification calls for a 40 ft (38.5 to 43 ft) battery electric bus with two wheelchair positions, an ADA platform at the front entry, two-section slide-glide front and rear doors (pantograph rear doors not accepted), and a fire alarm for over temperature in the battery compartment.",
+   "source_label": "Duluth Transit Authority electric transit bus technical specifications",
+   "source_url": "https://www.duluthtransit.com/wp-content/uploads/2024/05/Technical-Specifications-Battery-Electric-Bus-RFP.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mehlville-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Mehlville Fire Protection District, MO (bid spec)",
+   "model": "Custom cab heavy rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mehlville FPD's 2024 heavy rescue RFP calls for a custom engine-forward 2-door cab with a Cummins X15 600 hp engine and an Allison 4000 series transmission, a walk-in body with riding positions for two and a 76 in. minimum walkway height, a hands-free SCBA release, and an overall length of about 39 ft.",
+   "source_label": "Mehlville FPD RFP: one 2-door custom cab heavy rescue",
+   "source_url": "https://mehlvillefire.com/wp-content/uploads/2024/06/MFPD-HDR-Spec-May-2024.pdf",
+   "source_date": "June 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-carlsbad-1285-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue on Gladiator chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's production specification for Carlsbad FD heavy rescue #1285 lists a 2024 Gladiator chassis with an aluminum cab, an overall length of about 36 ft 5 in., a Wabco SS440 air compressor rated 26 CFM at 1,200 rpm, and caution and safety labels from Innovative Controls.",
+   "source_label": "SVI Trucks production specification, heavy rescue SVI #1285",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/09/Carlsbad_CA_1285_hr_-Production-Specification.pdf",
+   "source_date": "04/03/24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "emanuel-tanker-label-locations",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Emanuel County, GA (bid spec)",
+   "model": "3,000 gallon tanker/engine",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Emanuel County's tanker specification puts the maximum occupancy label and a height, length and GVWR label in the cab visible to the driver, fluid and chassis data labels in the driver's compartment, a pump identification plate with serial number, model and performance at the pump operator's panel, and \"NO RIDE\" labels at the rear steps.",
+   "source_label": "Emanuel County RFP 11325: 3,000 gallon tanker/engine",
+   "source_url": "https://www.emanuelco-ga.gov/DocumentCenter/View/993/Emanuel-County-3000-Gallon-Tanker-Engine---RFP-11325",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "emanuel-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Emanuel County, GA (bid spec)",
+   "model": "3,000 gallon tanker/engine",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Emanuel County's 2025 tanker specification calls for a Freightliner M2 112 or Kenworth T480 tandem chassis of at least 400 hp, a 3,000 gallon UV-stabilized thermoplastic tank, a 1,000 gpm pump, one manual Newton 10 in. Model 1050 dump valve at the rear center, and left-side storage for a 3,000 gallon portable tank.",
+   "source_label": "Emanuel County RFP 11325: 3,000 gallon tanker/engine",
+   "source_url": "https://www.emanuelco-ga.gov/DocumentCenter/View/993/Emanuel-County-3000-Gallon-Tanker-Engine---RFP-11325",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "billings-aerial-ladder-build-labels",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "City of Billings, MT (bid spec)",
+   "model": "107 ft heavy duty aerial ladder",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Billings' 107 ft aerial ladder specification calls for a tilt cab custom chassis of at least 56,300 lb GVWR, a fluid plate in the driver's compartment listing fluid types and quantities, a plate visible to the seated driver showing overall height, length and GVWR, and a placard on the driver's side naming the third-party agency that inspected the aerial and the date.",
+   "source_label": "Billings IFB: 107 ft heavy duty aerial ladder apparatus",
+   "source_url": "https://www.billingsmt.gov/DocumentCenter/View/44743/FY22-IFB-Heavy-Duty-Aerial-Ladder-Truck-002",
+   "source_date": "August 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mentor-mid-mount-aerial-build",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "City of Mentor, OH (bid spec)",
+   "model": "Mid-mount aerial ladder truck",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mentor's 2024 mid-mount aerial ladder bid calls for a custom chassis built by the bidder with a Cummins X15 605 hp engine, an Allison 6-speed automatic, tandem axles with air-ride rear suspension, and a midship pump rated 2,000 gpm per NFPA 1901.",
+   "source_label": "Mentor Fire Department bid specification: aerial mid-mount ladder truck",
+   "source_url": "https://cityofmentor.com/wp-content/uploads/Mentor-Fire-Department-Purchase-of-Aerial-Mid-Mount-Ladder-Truck-August-2024.pdf",
+   "source_date": "August 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }

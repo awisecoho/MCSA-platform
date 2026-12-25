@@ -7424,6 +7424,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State authority purchase specification with chassis, ANSI A92.2 Category C rating, platform capacity, outriggers and body."
+  },
+  {
+   "slug": "duluth-transit-beb-technical-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Duluth Transit Authority (bid spec)",
+   "models": "40 ft battery electric transit bus",
+   "resource_kind": "spec_guide",
+   "title": "Duluth Transit Authority electric transit bus technical specifications",
+   "source_url": "https://www.duluthtransit.com/wp-content/uploads/2024/05/Technical-Specifications-Battery-Electric-Bus-RFP.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Transit authority purchase specification for 40 ft battery electric buses, covering size, seating, doors, high-voltage labeling and fire protection."
+  },
+  {
+   "slug": "mehlville-fpd-heavy-rescue-rfp-2024",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Mehlville Fire Protection District, MO (bid spec)",
+   "models": "Custom cab walk-in heavy rescue",
+   "resource_kind": "spec_guide",
+   "title": "Mehlville FPD RFP: one 2-door custom cab heavy rescue",
+   "source_url": "https://mehlvillefire.com/wp-content/uploads/2024/06/MFPD-HDR-Spec-May-2024.pdf",
+   "source_date": "June 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire district purchase specification for a custom cab walk-in heavy rescue, written to NFPA 1901."
+  },
+  {
+   "slug": "svi-carlsbad-1285-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue SVI #1285 on Gladiator chassis",
+   "resource_kind": "spec_guide",
+   "title": "SVI Trucks production specification, heavy rescue SVI #1285 (Carlsbad, CA)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/09/Carlsbad_CA_1285_hr_-Production-Specification.pdf",
+   "source_date": "04/03/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder production specification published on SVI's own site for a Carlsbad Fire Department heavy rescue."
+  },
+  {
+   "slug": "emanuel-county-3000-gal-tanker-rfp",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Emanuel County, GA (bid spec)",
+   "models": "3,000 gallon tanker/engine on commercial chassis",
+   "resource_kind": "spec_guide",
+   "title": "Emanuel County RFP 11325: 3,000 gallon tanker/engine",
+   "source_url": "https://www.emanuelco-ga.gov/DocumentCenter/View/993/Emanuel-County-3000-Gallon-Tanker-Engine---RFP-11325",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County purchase specification with chassis, tank, pump, dump valve, portable tank storage and label requirements."
+  },
+  {
+   "slug": "billings-107ft-aerial-ladder-ifb-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "City of Billings, MT (bid spec)",
+   "models": "107 ft heavy duty aerial ladder",
+   "resource_kind": "spec_guide",
+   "title": "Billings IFB: 107 ft heavy duty aerial ladder apparatus",
+   "source_url": "https://www.billingsmt.gov/DocumentCenter/View/44743/FY22-IFB-Heavy-Duty-Aerial-Ladder-Truck-002",
+   "source_date": "August 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City purchase specification for a four-section 107 ft aerial ladder on a tilt cab custom chassis."
+  },
+  {
+   "slug": "mentor-oh-mid-mount-aerial-bid-2024",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "City of Mentor, OH (bid spec)",
+   "models": "Mid-mount aerial ladder truck",
+   "resource_kind": "spec_guide",
+   "title": "Mentor Fire Department bid specification: aerial mid-mount ladder truck",
+   "source_url": "https://cityofmentor.com/wp-content/uploads/Mentor-Fire-Department-Purchase-of-Aerial-Mid-Mount-Ladder-Truck-August-2024.pdf",
+   "source_date": "August 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid specification for a mid-mount aerial ladder truck with a 2,000 gpm pump on a custom chassis."
   }
  ]
 }
