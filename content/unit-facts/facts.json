@@ -6683,6 +6683,66 @@
    "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/public/dtna-servicelit/dtna/en_us/thomas-built-buses/drivers-manuals/saf-t-liner-c2-school-bus-drivers-manual/section_ch18dm466.html",
    "source_date": "Not dated",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wheeled-coach-fsa-spec-1-module",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Wheeled Coach",
+   "model": "Type I on 2015 Ford F-450 (FSA Spec 1)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Wheeled Coach's Florida Sheriffs Association Specification 1 (bid 15-11-0116) puts a Type I module on a 2015 Ford F-450 XLT 4x2 with the 6.7L engine and a 189 in wheelbase, at 16,500 lb GVWR (7,000 lb front and 11,000 lb rear GAWR). The module is 95 in wide with at least 72 in of interior headroom, framed in 6061-T6 and 6063-T6 aluminum with a .090 in 5052-H32 aluminum skin. The spec lists a FW 175-4 cot mount.",
+   "source_label": "Wheeled Coach FSA Specification 1 (Florida Sheriffs Association)",
+   "source_url": "https://www.flsheriffs.org/uploads/Wheeled_Coach_Spec_1%2C_Ford%2C_F450%2C_170_x_95_x_72.pdf",
+   "source_date": "01/07/15",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-hv-battery-replace-and-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "R1T, R1S, EDV (2022 and later)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Rivian's RCI-30-25-001-1 says to assume a damaged HV battery is energized and fully charged, that any hole, crack or tear that may breach the pack is not repairable and needs a new pack, and that even a non-critical pack must pass pressure and leak checks with no HV fault codes. It says never to store a vehicle with a damaged HV battery indoors, never to charge one, to keep it at least 15 m (50 ft) from flammables, structures and other vehicles, and to hold storage charge between 30 and 50 percent.",
+   "source_label": "Rivian RCI-30-25-001-1 (hosted on I-CAR's OEM information portal)",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/rivian/service-guidelines/84805.pdf",
+   "source_date": "November 21, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-ev-post-collision-handling",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Volvo",
+   "model": "Electric vehicles",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Volvo Car USA's post-collision EV statement says not to switch on the ignition after a collision until the electrical systems are inspected, to assume the HV system is energized until verified, that severe battery damage may cause a delayed release of toxic or flammable gases or fire, not to open or top up the coolant tank, and that only an authorized Volvo workshop may replace the HV battery.",
+   "source_label": "Volvo Car USA EV Battery and Vehicle Handling Post Collision (hosted on I-CAR's OEM information portal)",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/75389.pdf",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-bev-hv-battery-criteria",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford and Lincoln",
+   "model": "Battery electric vehicles",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Ford's BEV HV battery inspection job aid (12/2021) says not to store a severely damaged vehicle with a lithium-ion HV battery inside a structure or within 50 ft of any structure or vehicle. Scratches on strike strips or the battery bottom can be painted and dented strike strips replaced, but a dent in the battery bottom deeper than 0.019 in (0.5 mm) means the pack must be opened, and a tray dent past that depth, a tear, corrosion, signs of a past thermal event, rupture or coolant or electrolyte leakage calls for a new battery.",
+   "source_label": "Ford and Lincoln BEV HV Battery Inspection Job Aid",
+   "source_url": "https://fordcrashparts.com/wp-content/uploads/2022/01/HV-Battery-Inspection-Job-Aid-12-10-2021.pdf",
+   "source_date": "12/2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }

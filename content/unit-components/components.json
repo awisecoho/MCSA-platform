@@ -6016,6 +6016,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Chapter of the Thomas Saf-T-Liner C2 driver's manual on Daimler Truck's service literature site covering the electric version: battery disconnect, high-voltage shutoff, charging and warning indicators."
+  },
+  {
+   "slug": "wheeled-coach-fsa-spec-1-f450",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Wheeled Coach Industries",
+   "models": "Type I on 2015 Ford F-450, 170 x 95 x 72 (Florida Sheriffs Association bid 15-11-0116)",
+   "resource_kind": "spec_guide",
+   "title": "Wheeled Coach Specification 1, Ford F450, 170 x 95 x 72 (Florida Sheriffs Association contract)",
+   "source_url": "https://www.flsheriffs.org/uploads/Wheeled_Coach_Spec_1%2C_Ford%2C_F450%2C_170_x_95_x_72.pdf",
+   "source_date": "01/07/15",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Wheeled Coach bid specification for a Type I ambulance on a 2015 Ford F-450, posted by the Florida Sheriffs Association for its cooperative bid. Covers chassis, module construction, patient compartment dimensions, electrical and warning parts."
+  },
+  {
+   "slug": "rivian-rci-30-25-001-hv-battery-inspection",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Rivian",
+   "models": "R1T, R1S and EDV, model year 2022 and later",
+   "resource_kind": "service_bulletin",
+   "title": "Rivian RCI-30-25-001-1 High Voltage Battery Handling and Damage Inspection Guidelines (hosted on I-CAR's OEM information portal)",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/rivian/service-guidelines/84805.pdf",
+   "source_date": "November 21, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rivian collision repair information document on handling and inspecting a damaged HV battery, hosted on I-CAR's OEM information portal. Covers when a pack must be replaced, Rivian review and storage after a collision."
+  },
+  {
+   "slug": "volvo-ev-battery-handling-post-collision",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Volvo Car USA",
+   "models": "Volvo electric vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "Volvo Car USA: EV Battery and Vehicle Handling Post Collision (hosted on I-CAR's OEM information portal)",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/75389.pdf",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Volvo Car USA statement on handling an electric vehicle and its HV battery after a collision, hosted on I-CAR's OEM information portal."
+  },
+  {
+   "slug": "ford-lincoln-bev-hv-battery-inspection-job-aid",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Ford Motor Company",
+   "models": "Ford and Lincoln battery electric vehicles with under-body HV battery packs",
+   "resource_kind": "service_bulletin",
+   "title": "Ford and Lincoln BEV High Voltage Battery Inspection Job Aid",
+   "source_url": "https://fordcrashparts.com/wp-content/uploads/2022/01/HV-Battery-Inspection-Job-Aid-12-10-2021.pdf",
+   "source_date": "12/2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford job aid on Ford's crash parts site for inspecting the HV battery of a Ford or Lincoln battery electric vehicle after a collision, with storage rules and repair or replace criteria by zone."
   }
  ]
 }
