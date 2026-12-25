@@ -16582,6 +16582,171 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCAK-14V250-4228.pdf",
    "source_date": "June 25, 2014",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-26v466-exhaust-cotter-pin",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision school bus, 2022 to 2027 (exhaust hanger cotter pin near brake line)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-466 (Blue Bird Body Company Part 573 report submitted August 21, 2026, Fort Valley, GA) covers 2022 to 2027 Blue Bird Vision school buses. An exhaust hanger cotter pin may rub against the hydraulic brake line; a leaking brake line could expose the exhaust to brake fluid or cause brake failure, raising the risk of a fire or crash. The remedy is to replace the exhaust hanger cotter pin and replace the brake line if it has been contacted.",
+   "source_label": "NHTSA recall 26V-466 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V466-9353.pdf",
+   "source_date": "August 21, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-26v319-wheelchair-retractor",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision school bus, 2027 (Q'Straint QRT-3 wheelchair restraint retractor)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-319 (Blue Bird Body Company Part 573 report submitted May 20, 2026, Fort Valley, GA) covers 2027 Blue Bird Vision school buses, compression ignition and spark ignition. A Q'Straint QRT-3 wheelchair restraint retractor may fail to lock because internal component interference can make the automatic release function stick, so a wheelchair may not be secured, raising the risk of injury during travel or a crash. The retractor is inspected and replaced if its part number and manufacturing date match the suspect criteria.",
+   "source_label": "NHTSA recall 26V-319 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V319-6720.pdf",
+   "source_date": "May 20, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-25v849-wheelchair-retractor",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Thomas Built Buses HDX, Saf-T-Liner C2, C2 Jouley, EFX and Minotour DRW, 2025 to 2027 (Q'Straint wheelchair retractor)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-849 (Daimler Trucks North America Part 573 report submitted December 9, 2025, Portland, OR) covers 2026 Thomas Built Buses HDX, 2025 Saf-T-Liner EFX, 2026 Saf-T-Liner C2 Jouley, 2026 to 2027 Saf-T-Liner C2 and 2025 to 2027 Minotour DRW school buses. The Q'Straint wheelchair restraint retractor may not lock, so a wheelchair may not be properly secured, creating a risk of serious injury during travel or a crash. Daimler Trucks authorized service facilities inspect and remove retractors with the suspect part and lot numbers.",
+   "source_label": "NHTSA recall 25V-849 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V849-5365.pdf",
+   "source_date": "December 9, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-25v604-tie-rod-castle-nut",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Thomas Built Buses Saf-T-Liner C2, C2 Jouley, EFX and HDX, 2025 to 2026 (reworked front axle tie rod castle nut)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-604 (Daimler Trucks North America Part 573 report submitted September 11, 2025, Portland, OR; recall D25R2) covers 2025 to 2026 Thomas Built Buses Saf-T-Liner C2, C2 Jouley, EFX and HDX school buses built with a front axle that went through a rework process. The tie rod castle nut may not be properly torqued or the cotter pin may not be properly installed, which can cause a loss of steering control without warning; drivers may notice extra steering free play or improper alignment. Authorized Daimler Truck North America facilities confirm the castle nut torque and install the cotter pin correctly at no charge.",
+   "source_label": "NHTSA recall 25V-604 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V604-3112.pdf",
+   "source_date": "September 11, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-26v228-door-switch-warning-lights",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Thomas Built Buses Saf-T-Liner C2, 2024 to 2027 (three position door switch, warning lights and stop arm)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-228 (Daimler Trucks North America Part 573 report submitted April 9, 2026, Portland, OR; recall F1032) covers 2024 to 2027 Thomas Built Buses Saf-T-Liner C2 school buses with a specific electrical configuration. If the driver bumps the three position door switch, the system may misread its position and cancel the amber warning lights, the warning light and stop sign sequence, or both, raising the risk of injury to people boarding or leaving the bus. Authorized facilities update a software parameter in the control module free of charge.",
+   "source_label": "NHTSA recall 26V-228 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V228-9768.pdf",
+   "source_date": "April 9, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "micro-bird-25v840-ac-power-cable",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Micro Bird",
+   "model": "Micro Bird T-Series, MBII and G5 school buses, 2021 to 2026 (Spheros ceiling A/C control board cable)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-840 (Micro Bird Part 573 report submitted December 12, 2025; recall 25-118-SUS) covers 2022 to 2025 Micro Bird T-Series school buses, 2022 to 2025 MBII and 2021 to 2026 G5 school buses with a ceiling mounted Spheros air conditioning system. The power cable to the A/C control board may be loosely connected to the board power stud, which can cause localized overheating that could melt the control board or start a fire. Dealers secure the power cable connection, with parts and instructions at no charge.",
+   "source_label": "NHTSA recall 25V-840 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V840-0816.pdf",
+   "source_date": "December 12, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-25v783-gvwr",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "IC Bus CE school bus (CESB), 2023 to 2027 (loaded weight over certification label GVWR)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-783 (International Motors Part 573 report submitted March 17, 2026, Lisle, IL) covers 2023 to 2027 IC Bus CE school buses (CESB). When fully loaded as set out for school buses, certain buses may not comply with 49 CFR 567.4(g)(3) because their actual weight may exceed the GVWR printed on the certification label; unknowingly exceeding GVWR may hurt handling and raise crash risk. The remedy depends on the actual bus weight and may involve front or rear suspension modification at an IC Bus dealer.",
+   "source_label": "NHTSA recall 25V-783 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V783-5866.pdf",
+   "source_date": "March 17, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-25v646-air-dryer-line",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "IC Bus CE school bus (CESB), 2024 to 2026 (air dryer discharge line tire contact)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-646 (International Motors Part 573 report submitted September 25, 2025, Lisle, IL; recall 25517) covers 2024 to 2026 IC Bus CE school buses (CESB). On a full right turn the passenger side tire can contact the air dryer discharge line, causing air leaks; low air pressure can engage the parking brakes without driver input, raising crash and injury risk. The fix adds clipping points, reroutes the air line and replaces any damaged sections.",
+   "source_label": "NHTSA recall 25V-646 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V646-9542.pdf",
+   "source_date": "September 25, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-25v640-wiper-module",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "IC Bus CE school bus (CESB), 2026 (CVG windshield wiper module crank shaft)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-640 (International Motors Part 573 report submitted September 25, 2025, Lisle, IL; recall 25515) covers 2026 IC Bus CE school buses (CESB). The wiper module crank shaft assembly, supplied by CVG, was not welded properly, which can keep the left side windshield wiper from wiping and reduce visibility, raising crash risk. Wiper modules with a suspect date code are inspected and replaced.",
+   "source_label": "NHTSA recall 25V-640 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V640-8730.pdf",
+   "source_date": "September 25, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-26v460-body-joint",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "IC Bus CE (CESB) and electric CE (EVSB) school buses, 2025 to 2027 (driver window and entrance door joint epoxy)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-460 (International Motors Part 573 report submitted July 16, 2026, Lisle, IL) covers 2025 to 2027 IC Bus EVSB and CESB school buses. The driver window panel and entrance door vertical joints may have been produced without enough epoxy coverage, so the buses may not comply with FMVSS 221 (school bus body joint strength) and the exterior joint may separate in a crash. The repair installs reinforcement rivets along the driver side window seam and entrance door seam.",
+   "source_label": "NHTSA recall 26V-460 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V460-0011.pdf",
+   "source_date": "July 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-25v703-shift-actuator",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "IC Bus CE school bus (CESB), 2026 (Curtiss-Wright transmission shift actuator)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-703 (International Motors Part 573 report submitted October 15, 2025, Lisle, IL; recall 25520) covers 2026 IC Bus CE school buses (CESB). The transmission shift actuator, supplied by Curtiss-Wright, may not have been calibrated properly, so the neutral set point can fall outside specification and the transmission may fail to shift into reverse, which can leave the bus in an unsafe position and raise crash risk. The shift actuator is replaced with a new part.",
+   "source_label": "NHTSA recall 25V-703 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V703-1350.pdf",
+   "source_date": "October 15, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
