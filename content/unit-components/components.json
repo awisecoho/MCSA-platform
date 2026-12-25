@@ -10501,6 +10501,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City council item with Braun Northwest's detailed build spec for Sacramento Fire ambulances: chassis, electrical, cot mount, HVAC, standards and label locations."
+  },
+  {
+   "slug": "carbon-county-mt-awd-motor-grader-bid-2025",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Carbon County MT (bid spec)",
+   "models": "AWD motor grader: Caterpillar 160M3AWD or John Deere 872GP or equal",
+   "resource_kind": "spec_guide",
+   "title": "Carbon County Board of Commissioners (MT) AWD motor grader bidder's package",
+   "source_url": "https://carbonmt.gov/wp-content/uploads/2025/03/Motor-Grader-bid-spec-2025.pdf",
+   "source_date": "February 2025 (bids open March 13, 2025)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid package for one articulated all-wheel-drive motor grader with engine, weight, moldboard, transmission and tire minimums."
+  },
+  {
+   "slug": "nebraska-14703-deere-524l-loader-contract",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "524L (earlier 524K-II) articulated AWD loader, 2.2 yd bucket",
+   "resource_kind": "spec_guide",
+   "title": "State of Nebraska contract 14703 OC: articulated AWD loader, minimum 2.2 cubic yard bucket",
+   "source_url": "https://das.nebraska.gov/materiel/purchasing/contracts/pdfs/14703(oc)ren(3)awd.pdf",
+   "source_date": "Amendment Two, March 14, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State contract renewal awarding John Deere 524L loaders with the options and attachments the state buys with them."
+  },
+  {
+   "slug": "mainedot-wheel-loader-rental-classes-2026",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "MaineDOT (rental bid)",
+   "models": "Articulated 4WD wheel loaders, Class 1 (23,000 to 28,000 lb) and Class 2 (29,000 to 35,000 lb)",
+   "resource_kind": "spec_guide",
+   "title": "MaineDOT Region 5 wheeled loader multi-year rental bid book (WIN 030497.21 and others)",
+   "source_url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/doing-business/bid-opportunities/bid-books/bp030497.21.pdf",
+   "source_date": "Special provisions dated May 14, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT rental bid with weight, horsepower, bucket, dump clearance and coupler classes for articulated wheel loaders used in winter and road work."
   }
  ]
 }

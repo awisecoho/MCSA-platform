@@ -11143,6 +11143,51 @@
    "source_url": "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2025-00566%20Cooperative%20Purchase%20Agreement%20Fire%20Ambulances%20Publish%20for%2010-Day%20Review%20on%2004-10-2025.pdf",
    "source_date": "Published April 10, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "carbon-county-mt-awd-grader-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar / John Deere",
+   "model": "160M3AWD or 872GP class AWD motor grader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Carbon County MT's 2025 grader bid preapproves the Caterpillar 160M3AWD and John Deere 872GP or equal, and asks for a turbocharged six-cylinder diesel of at least 9.0 L meeting Tier 4 Final with a 290 hp operating range, a typical operating weight of 44,570 lb and a 55,000 lb maximum, a moldboard at least 16 ft long, 27 in. high and 1 in. thick, a direct-drive power-shift countershaft transmission with auto-shift, and multipiece rims for 17.5R25 tires.",
+   "source_label": "Carbon County MT motor grader bid package",
+   "source_url": "https://carbonmt.gov/wp-content/uploads/2025/03/Motor-Grader-bid-spec-2025.pdf",
+   "source_date": "February 2025 (bids open March 13, 2025)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nebraska-deere-524l-loader-options",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "524L (Nebraska contract 14703)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Nebraska's loader contract 14703 moved from the John Deere 524K-II to the 524L by Amendment Two (effective April 1, 2019). The state's loaders carry a minimum 2.2 cubic yard bucket on a John Deere 2-bar hydraulic quick coupler, a forklift assembly, a TAG multipurpose bucket, a Grab Tec GA905 grapple, a third valve with lines to the front of the boom, a 3-function joystick and a Loup LoadLog 8000T scale with an in-cab printer.",
+   "source_label": "State of Nebraska contract 14703 OC renewal",
+   "source_url": "https://das.nebraska.gov/materiel/purchasing/contracts/pdfs/14703(oc)ren(3)awd.pdf",
+   "source_date": "Amendment Two, March 14, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mainedot-wheel-loader-class-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "MaineDOT",
+   "model": "Class 1 and Class 2 rental wheel loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "MaineDOT's 2026 loader rental bid sets Class 1 at 23,000 to 28,000 lb, at least 125 hp, a 2.5 cubic yard bucket and 8 ft 6 in. dump clearance at 45 degrees, and Class 2 at 29,000 to 35,000 lb, 155 to 205 hp, a 3 cubic yard bucket, 10 ft dump clearance and a coupler that fits the department's JRB 418 series attachments. Both are articulated four-wheel drive, no older than three years with no more than 1,600 hours, with a bolt-on cutting edge and a lift hook on the bucket.",
+   "source_label": "MaineDOT wheeled loader rental bid book",
+   "source_url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/doing-business/bid-opportunities/bid-books/bp030497.21.pdf",
+   "source_date": "Special provisions dated May 14, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }
