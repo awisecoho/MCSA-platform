@@ -7447,6 +7447,81 @@
    "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/specs_technical_2018-278.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-bev-md-hv-disconnects",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Peterbilt",
+   "model": "536EV, 537EV, 548EV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Peterbilt's BEV MD body builder manual says a Master Service Disconnect sits on each relay box and is only for EV certified personnel, a low voltage disconnect switch is on the 12V battery box, and a marked low voltage cut loop lets first responders disable the high-voltage system. It lists the ePTO operating voltage range as 538V to 672V.",
+   "source_label": "Peterbilt BEV Phase 3 MD Body Builder Manual, Rev 3.0",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/BEV%20Ph%203%20MD%20Body%20Builder%20Manual%20-%20Rev%20-%203.0.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-bev-md-labels",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Peterbilt",
+   "model": "536EV, 537EV, 548EV",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt's BEV MD body builder manual says the Incomplete Vehicle Certification label is affixed to the driver's side door frame or edge, and shows the tire, rim and weight rating label and chassis serial number with it on the driver's door and frame.",
+   "source_label": "Peterbilt BEV Phase 3 MD Body Builder Manual, Rev 3.0",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/BEV%20Ph%203%20MD%20Body%20Builder%20Manual%20-%20Rev%20-%203.0.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-520-bev-battery-service-point",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 520 BEV",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Peterbilt's 520 BEV supplement says the battery disconnect switch and high-voltage junction box are in the power controls and accessories system, a single service point where a diesel engine would normally sit. The lithium iron phosphate propulsion battery packs mount on the frame rails, high-voltage wires are orange, and only certified personnel should disconnect the battery pack fuses.",
+   "source_label": "Peterbilt 520 BEV Body Builder Manual Supplement, Rev B",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2022_Model_520_BEV_BBM_supplement_Rev_B.pdf",
+   "source_date": "Revision B",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jayco-class-c-2020-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Jayco",
+   "model": "Greyhawk, Redhawk (2020)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Jayco's 2020 Greyhawk and Redhawk owner's manuals say the Federal Certification label, the OCCC (occupant and cargo carrying capacity) label and the weight labels are on the inward-facing surface of the main entry door and on the lower sidewall left of the driver's seat.",
+   "source_label": "2020 Jayco Greyhawk and Redhawk Owner's Manuals",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/2020%20Jayco%20Greyhawk%20OM%20BW.pdf",
+   "source_date": "05/19",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "new-flyer-xcelsior-ess-drain-valves",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "New Flyer",
+   "model": "Xcelsior Electric",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "New Flyer bulletin SMB-196 says the battery enclosure drain valves on Xcelsior Electric buses with Next Generation ESS enclosures activate when liquid is inside the enclosure. If a valve has activated, the ESS should not go back into service until the cause is addressed.",
+   "source_label": "New Flyer Service Manual Bulletin SMB-196",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCMN-23V083-9300.pdf",
+   "source_date": "Jun 23, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

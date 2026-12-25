@@ -6880,6 +6880,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid specification for two custom tilt-cab 1,500 GPM pumpers, naming the engine, minimum GVW and the polypropylene booster tank."
+  },
+  {
+   "slug": "peterbilt-bev-ph3-md-body-builder",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Peterbilt",
+   "models": "536EV, 537EV, 548EV",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt BEV Phase 3 MD Body Builder Manual, Rev 3.0",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/BEV%20Ph%203%20MD%20Body%20Builder%20Manual%20-%20Rev%20-%203.0.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt body builder manual for the 536EV, 537EV and 548EV medium duty battery electric trucks, covering battery packs, high-voltage disconnects, the first responder cut loop, ePTO connections and label locations."
+  },
+  {
+   "slug": "peterbilt-520-bev-bbm-supplement-rev-b",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Peterbilt",
+   "models": "Model 520 BEV",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt 520 BEV Body Builder Manual Supplement, Rev B",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2022_Model_520_BEV_BBM_supplement_Rev_B.pdf",
+   "source_date": "Revision B",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt supplement to the 520 body builder manual for the battery electric 520, covering the frame-mounted LFP propulsion battery packs, the power controls service point and ePTO options."
+  },
+  {
+   "slug": "jayco-greyhawk-2020-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Greyhawk Class C (2020)",
+   "resource_kind": "manual",
+   "title": "2020 Jayco Greyhawk Owner's Manual",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/2020%20Jayco%20Greyhawk%20OM%20BW.pdf",
+   "source_date": "05/19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco owner's manual for the 2020 Greyhawk Class C motorhome, covering coach systems, label locations, generator and the Lippert Level UP leveling system where equipped."
+  },
+  {
+   "slug": "jayco-redhawk-2020-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Redhawk Class C (2020)",
+   "resource_kind": "manual",
+   "title": "2020 Jayco Redhawk Owner's Manual",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/2020%20Jayco%20Redhawk%20OM%20BW.pdf",
+   "source_date": "05/19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco owner's manual for the 2020 Redhawk Class C motorhome, covering coach systems, label locations and the Lippert Level UP leveling system where equipped."
+  },
+  {
+   "slug": "jayco-embark-2022-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Embark Class A diesel (2022)",
+   "resource_kind": "manual",
+   "title": "2022 Jayco Embark Owner's Manual (0311088.2022)",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/556-2022-Jayco-Embark-OM.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco owner's manual for the 2022 Embark Class A diesel motorhome, covering coach systems, weight label locations, the generator and the hydraulic leveling system."
+  },
+  {
+   "slug": "new-flyer-smb-196-ess-drain-valve",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "New Flyer",
+   "models": "Xcelsior Electric with Next Generation ESS enclosures",
+   "resource_kind": "service_bulletin",
+   "title": "New Flyer Service Manual Bulletin SMB-196: ESS enclosure drain valve inspection and replacement",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCMN-23V083-9300.pdf",
+   "source_date": "Jun 23, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "New Flyer service bulletin, filed with NHTSA, setting quarterly inspection and four-year replacement of the battery enclosure drain valves on Xcelsior Electric buses."
   }
  ]
 }
