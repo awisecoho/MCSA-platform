@@ -7024,6 +7024,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Braun bid specification for a Chief XL Type I ambulance with a 169 inch module on a Ram 4500 Cummins diesel chassis, listing module dimensions in inches, the Weldon V-MUX electrical system and label locations."
+  },
+  {
+   "slug": "braun-super-chief-i-mv607-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Super Chief Type I on International MV607 4x2",
+   "resource_kind": "spec_guide",
+   "title": "Braun Super Chief I International MV607 4x2 bid specification (dealer copy, PennCare)",
+   "source_url": "https://www.penncare.net/download/157270",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun bid specification for a Super Chief Type I medium duty ambulance on an International MV607 diesel chassis, listing module dimensions in inches, the Weldon V-MUX electrical system, the Stat-Trac cot fastener and sticker locations."
+  },
+  {
+   "slug": "braun-express-plus-i-ram4500-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Express Plus Type I on Ram 4500 4x2",
+   "resource_kind": "spec_guide",
+   "title": "Braun Express Plus I Ram 4500 4x2 bid specification (dealer copy, PennCare)",
+   "source_url": "https://www.penncare.net/download/156373",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun bid specification for an Express Plus Type I ambulance on a Ram 4500 chassis, listing module dimensions in inches, the Weldon V-MUX electrical system, the Stat-Trac cot fastener and sticker locations."
+  },
+  {
+   "slug": "braun-chief-xl-iii-g4500-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Chief XL Type III on Chevrolet Express G4500 cutaway",
+   "resource_kind": "spec_guide",
+   "title": "Braun Chief XL III G-4500 bid specification (dealer copy, PennCare)",
+   "source_url": "https://www.penncare.net/download/13275",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun bid specification for a Chief XL Type III ambulance with a 169 inch module on a Chevrolet Express G4500 gas cutaway, listing module dimensions in inches, the Weldon V-MUX electrical system and sticker locations."
+  },
+  {
+   "slug": "braun-express-iii-g3500-bid-spec-2020",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Express Type III on Chevrolet Express G3500 cutaway (2020)",
+   "resource_kind": "spec_guide",
+   "title": "Braun Express III Chevy G3500 4x2 bid specification, May 2020 (dealer copy, PennCare)",
+   "source_url": "https://penncare.net/download/13259",
+   "source_date": "2020-05-06",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun bid specification for an Express Type III ambulance with a 144 inch module on a 2020 Chevrolet Express 3500 gas cutaway, listing module dimensions in inches, the Weldon V-MUX electrical system, charger and sticker locations."
+  },
+  {
+   "slug": "warwick-ri-2024-type-i-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "City of Warwick, RI (bid spec)",
+   "models": "Type I ambulance on Ford F-550 4x4",
+   "resource_kind": "spec_guide",
+   "title": "City of Warwick bid 2024-100: Type 1 ambulance specification",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2024-100_fire_apparatus_-_type_1_ambulance.pdf",
+   "source_date": "June 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid specification for a Type I ambulance on a Ford F-550 4x4 diesel chassis, naming the module length and headroom, cabinet dimensions in inches, the electrical system and the Stryker Power-LOAD and Power-PRO 2 cot."
+  },
+  {
+   "slug": "marysville-wa-2024-4x4-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Marysville Fire District, WA (bid spec)",
+   "models": "Type I ambulance on Ford F-450 4x4",
+   "resource_kind": "spec_guide",
+   "title": "Marysville Fire District 2024 Type 1 4x4 ambulance bid specifications",
+   "source_url": "https://www.marysvillefiredistrict.org/app/download/7250426592/2024+4x4+Ambulance+Specs.pdf",
+   "source_date": "April 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire district bid specification for a Type I ambulance on a 2024 or newer Ford F-450 4x4 chassis, with wheelbase, overall length, maximum height and width in inches, weight limits and the charging system."
   }
  ]
 }

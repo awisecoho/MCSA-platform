@@ -7612,6 +7612,96 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V914-8461.pdf",
    "source_date": "2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-super-chief-i-mv607-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Super Chief I on International MV607",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Super Chief I bid specification lists an International MV607 4x2 diesel with a 175 in. wheelbase and 20,000 lb GVWR, a module with at least 73.5 in. interior height, 292.5 in. overall length, 98 in. overall width and no more than 112 in. overall height. It puts the KKK-A-1822F compliance, electrical load analysis and payload stickers in the oxygen compartment.",
+   "source_label": "Braun Super Chief I International MV607 bid specification",
+   "source_url": "https://www.penncare.net/download/157270",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-express-plus-i-ram4500-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Express Plus I on Ram 4500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Express Plus I bid specification lists a Ram 4500 regular cab 4x2 with a 168.5 in. wheelbase and 16,500 lb GVWR, a module with at least 72 in. interior height, 282.75 in. overall length, 95 in. overall width and no more than 111.5 in. overall height, and a Stat-Trac center mount cot fastener.",
+   "source_label": "Braun Express Plus I Ram 4500 bid specification",
+   "source_url": "https://www.penncare.net/download/156373",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-chief-xl-iii-g4500-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Chief XL III on Chevrolet G4500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Chief XL III bid specification lists a 2020 Chevrolet Express G4500 gas cutaway with the 6.0L V8, a 159 in. wheelbase and 14,200 lb GVWR, a 169 in. module with at least 72 in. interior height, 279 in. overall length, 98 in. overall width and no more than 106.5 in. overall height.",
+   "source_label": "Braun Chief XL III G-4500 bid specification",
+   "source_url": "https://www.penncare.net/download/13275",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-express-iii-g3500-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Express III on Chevrolet G3500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's May 2020 Express III bid specification lists a 2020 Chevrolet Express 3500 gas cutaway with a 139 in. wheelbase and 12,300 lb GVWR, a 144 in. module with at least 68 in. interior height, 254 in. overall length, 95 in. overall width and no more than 102.5 in. overall height.",
+   "source_label": "Braun Express III Chevy G3500 bid specification (2020)",
+   "source_url": "https://penncare.net/download/13259",
+   "source_date": "2020-05-06",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "warwick-2024-ambulance-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "City of Warwick, RI (bid spec)",
+   "model": "Type I on Ford F-550 4x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Warwick's 2024 Type 1 ambulance specification calls for a Ford F-550 4x4 diesel with a 193 in. wheelbase, a body at least 167 in. long with at least 72 in. headroom, an Intelliplex (or equal) electrical system, an InPower battery switch, a Vanner LSC12-1100 inverter/charger, and a Stryker Power-LOAD system in the center position with a Stryker Power-PRO 2 cot.",
+   "source_label": "City of Warwick bid 2024-100 Type 1 ambulance specification",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2024-100_fire_apparatus_-_type_1_ambulance.pdf",
+   "source_date": "June 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "marysville-2024-4x4-ambulance-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Marysville Fire District, WA (bid spec)",
+   "model": "Type I on Ford F-450 4x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Marysville Fire District's 2024 specification calls for a Ford F-450 XLT 4x4 with an approximate 193 in. wheelbase and 306 in. overall length, a maximum height of 114 in. and width of 96 in., a maximum loaded weight of 16,500 lb or the chassis GVWR if less, and a dual 410 amp alternator system.",
+   "source_label": "Marysville Fire District 2024 4x4 ambulance specifications",
+   "source_url": "https://www.marysvillefiredistrict.org/app/download/7250426592/2024+4x4+Ambulance+Specs.pdf",
+   "source_date": "April 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }
