@@ -11908,6 +11908,21 @@
    "source_url": "https://piercecountyga.gov/currentbids/SPECSPierceCountyambulanceRFPVer.43025.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jefferson-parish-vachunter-3635-build",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Pipehunter (per parish bid)",
+   "model": "Vachunter 3635 PH6C",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jefferson Parish's July 2024 bid names a Pipehunter Vachunter Model 3635 PH6C on a non-CDL 26,000 GVWR Freightliner, with a 3 cu yd 72 in. round 10 gauge stainless debris tank, a dual lobe positive displacement blower rated for at least 3,300 CFM, a triplex water pump rated 40 GPM at 3,000 PSI, a 600 gal round stainless water tank, a front mounted hydraulic reel holding 800 ft of 3/4 in. hose and a 6 ft front mounted telescoping boom.",
+   "source_label": "Jefferson Parish LA Bid No. 50-00145609, combination vacuum/jetter units",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8482700.pdf",
+   "source_date": "July 3, 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }

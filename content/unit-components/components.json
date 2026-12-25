@@ -11205,6 +11205,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "County bid spec for a Type I modular ambulance, listing the chassis, module size, V-Mux electrical system, Stryker cot mount and loader, and oxygen system brackets and outlets."
+  },
+  {
+   "slug": "jefferson-parish-50-00145609-pipehunter-vachunter-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Pipehunter (named in parish bid)",
+   "models": "Vachunter Model 3635 PH6C on Freightliner 108SD, 26,000 GVWR non-CDL",
+   "resource_kind": "spec_guide",
+   "title": "Jefferson Parish LA Bid No. 50-00145609: truck-mounted combination vacuum/jetter units",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8482700.pdf",
+   "source_date": "July 3, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Parish bid spec naming the Pipehunter Vachunter 3635 PH6C as the standard, with debris tank, blower, water pump, water tank, hose reel and boom sizes. Posted on the Louisiana LaPAC site."
   }
  ]
 }
