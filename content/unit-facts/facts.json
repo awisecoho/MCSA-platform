@@ -2977,6 +2977,521 @@
    "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/0bcfbf28-1350-4c7a-a835-07e0b08c8798",
    "source_date": "2019",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-24v012-vmux-node",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce",
+   "model": "Freightliner and International chassis, 2020 to 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-012 (Pierce 74B332) covers 248 Pierce units on 2020 to 2023 Freightliner and International chassis built May 12, 2020 to December 21, 2023. The Weldon V-MUX node, part 6030-2000-00, firmware 1.00 to 1.02, may not shut off power in a short circuit, raising the risk of heat damage or fire. Weldon updates the firmware free. Affected units are found by node firmware version, not VIN range.",
+   "source_label": "NHTSA recall report 24V-012",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V012-9211.PDF",
+   "source_date": "January 10, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-24v147-hercules-node",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce",
+   "model": "Commercial chassis, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-147 (Pierce 74B334) covers 15 Pierce commercial chassis units built December 23, 2023 to February 15, 2024. The Weldon Hercules HC 1.7 multiplex node, part 6060-2010-00, on firmware 1.00 may not turn off power in a short circuit, raising the risk of heat damage or fire. The fix is free firmware version 1.01.",
+   "source_label": "NHTSA recall report 24V-147",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V147-1951.PDF",
+   "source_date": "February 26, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "spartan-19v304-peterbilt-520",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Spartan",
+   "model": "Body on Peterbilt Model 520",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-304 (Spartan 19009) covers 89 Spartan truck bodies on Peterbilt Model 520 chassis cabs built in 2018. The connector between the cab power harness and the power distribution harness may overheat and melt, which can cut power and shut the engine off. The remedy replaces the 10 gauge main power wire with 4 gauge wire on left and right hand steer trucks built before March 4, 2019, through a Peterbilt dealer.",
+   "source_label": "NHTSA recall report 19V-304",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V304-8417.PDF",
+   "source_date": "October 25, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "utilimaster-20v216-plate-lamp",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Utilimaster",
+   "model": null,
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-216 (Spartan 20-05) covers 50 Utilimaster truck bodies built in Montebello, California from February 18 to March 31, 2020, with a Maxxon license plate lamp that faces outward instead of down and fails FMVSS 108. Utilimaster replaces the lamp free.",
+   "source_label": "NHTSA recall report 20V-216",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V216-6667.PDF",
+   "source_date": "April 16, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "crestline-26v428-cot-bolt",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Crestline",
+   "model": "CCL166III on Ford, 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-428 (Crestline 10408) covers 23 Crestline CCL166III ambulances on Ford chassis built January 28 to June 17, 2026. A cot retention mounting bolt may be too long and touch the fuel line above the tank, which could spill fuel and cause a fire. The fix is an inspection, a shorter bolt and new fuel line parts if damaged; owners are told not to drive and to park outside until it is done.",
+   "source_label": "NHTSA recall report 26V-428",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V428-5975.pdf",
+   "source_date": "July 2, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-18v642-tank-bracket",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Refuse bodies, 2014 to 2016",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-642 covers 5,704 Heil refuse bodies built June 3, 2014 to October 17, 2016. The brackets holding the hydraulic oil tank may crack, and the tank could come off the frame rails and spill oil. Dealers replace both brackets free with a redesigned angled bracket, and owners are told to check daily for cracks until then.",
+   "source_label": "NHTSA recall report 18V-642",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V642-4494.PDF",
+   "source_date": "October 11, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-25v523-cng-solenoid",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Front end loader, CNG, 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-523 covers 222 Heil 2024 CNG front end loaders built January 10 to August 28, 2024. The CNG fuel shutoff solenoid valve, part 102-0084, may not open fully after a low voltage start and can stall the engine. Heil removed the solenoid on all affected units at its own cost.",
+   "source_label": "NHTSA recall report 25V-523",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V523-3143.pdf",
+   "source_date": "August 21, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-24v194-hercules-node",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "Commercial, Cyclone N, Typhoon N and Typhoon EV, 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-194 covers 22 2024 E-ONE units (14 Commercial, 3 Cyclone N, 3 Typhoon N, 2 Typhoon EV) built October 13, 2023 to February 12, 2024. The Weldon Hercules HC 1.7 multiplex node, part 6060-2010-00, version 1.00, may not cut power in a short circuit, raising the risk of heat damage or fire. The fix is a free firmware update.",
+   "source_label": "NHTSA recall report 24V-194",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V194-3867.PDF",
+   "source_date": "March 12, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-24v006-io-node",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "ARFF, Commercial, Cyclone and Typhoon, 2020 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-006 covers about 400 E-ONE ARFF, Commercial, Cyclone 2, Cyclone N, Cyclone E, Typhoon and Typhoon N units built April 16, 2020 to December 6, 2023. The Weldon 8 x 16 input output node, part 6030-2000-00, firmware 1.00 to 1.02, may not shut off in a short circuit, raising the risk of heat damage or fire. Weldon updates the firmware free, and owners who already paid for this repair can ask E-ONE for reimbursement.",
+   "source_label": "NHTSA recall report 24V-006",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V006-8518.PDF",
+   "source_date": "January 9, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-18v749-hale-lamps",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "E-ONE",
+   "model": "Classic, 2007",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-749 covers 4 E-ONE 2007 Classic fire bodies built June 29 to July 13, 2007. The Hale pump panel LED warning lamps for engine temperature and oil pressure may be wired wrong and fail to warn before the engine and pump stop. Hale supplies a free fix, either rewiring instructions or a plug-in harness.",
+   "source_label": "NHTSA recall report 18V-749",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V749-9184.PDF",
+   "source_date": "October 22, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-26v098-seat-floor",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun",
+   "model": "FXP174 on Ford F-Series, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-098 covers 7 Braun ambulances (model FXP174, modular body part B800657) on Ford F-Series built August 14, 2025 to January 13, 2026. The floor structure under a seat may not hold it in a crash as FMVSS 207 and 210 require. The planned fix is a large reinforcement plate under the vehicle; owners are told not to drive it and to park outside until it is fixed.",
+   "source_label": "NHTSA recall report 26V-098",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V098-9155.pdf",
+   "source_date": "March 19, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "demers-21v740-oxygen-harness",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MXP153 on Ford F-450 and Ram 5500, 2020 to 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-740 covers 9 Demers MXP153 ambulances on Ford F-450 and Ram 5500 chassis built June 26, 2020 to June 9, 2021. Ceiling spacers can pinch the wiring harness and the medical oxygen tube against the insulation boards, and road vibration may damage them and cause a fire. The fix removes the ceiling panel, replaces damaged wire or tubing and cuts a routing channel in the insulation, free.",
+   "source_label": "NHTSA recall report 21V-740",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V740-3541.PDF",
+   "source_date": "October 29, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-25v677-brake-switch",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun",
+   "model": "Liberty, RMT, Chief XL, Express Plus and Select Chief XL on Ford, 2023 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-677 (Braun 2025-1) covers Braun Liberty I, RMT US I, Chief XL, Chief XL I, Express Plus I and Select Chief XL I ambulances built from 2023 to September 30, 2025; the report gives 413 vehicles though its model counts add to more. A damaged brake pedal switch may not turn off cruise control when the brake is pressed. A Ford dealer replaces the switch free, and Braun reimburses up to $300 until October 10, 2027.",
+   "source_label": "NHTSA recall report 25V-677",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V677-3922.pdf",
+   "source_date": "January 12, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-22v751-rear-door-striker",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun",
+   "model": "Chief XL, Express, Express Plus, Liberty, Signature, Super Chief and TLC, 2018 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-751 (Braun 22-001) covers 1,240 Braun ambulances built June 1, 2018 to August 1, 2022, across the Chief XL, Express, Express Plus, Liberty, Signature Series, Super Chief and TLC lines. The rear door upper striker bolts, part 97136, can loosen or fall out, so a door may not latch and could open in a crash. Braun replaces the striker with part 97259 free and re-torques the other rear door strikers.",
+   "source_label": "NHTSA recall report 22V-751",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V751-6629.PDF",
+   "source_date": "November 8, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-22v370-hercules-node-resistor",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun",
+   "model": "TLC, Express Plus and Chief XL, built April 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-370 covers 4 Braun ambulances built in April 2022 (TLC on Navistar MV607, Express Plus on Ford F450, Chief XL Type I on Ram 5500). The Weldon Hercules HC 1.5 node has an extra termination resistor that can cause a CAN network failure and lose lighting and other loads. The node is replaced free.",
+   "source_label": "NHTSA recall report 22V-370",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V370-5524.PDF",
+   "source_date": "June 30, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-24v082-node-software",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun",
+   "model": "Chief XL, Express and Liberty, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-082 (Braun 2024-2) covers 29 Braun Chief XL, Express and Liberty ambulances built November 1 to December 29, 2023. Node part 28739 (Weldon 6060-2010-00) on software 1.03 can make module turn signals, backup alarms, backup cameras and added brake lights fail or come on by themselves. The fix is a free update to software 1.04.",
+   "source_label": "NHTSA recall report 24V-082",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V082-1542.PDF",
+   "source_date": "February 22, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-24v692-broom-badger-fuel",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Broom Badger CJ, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-692 (Elgin SB-0260) covers 60 Elgin Broom Badger CJ sweepers built May 5, 2023 to May 20, 2024. The fuel fill system can let the tank fill past 95 percent, which breaks federal motor carrier rules and could lead to a fuel leak and fire. Signs are a diesel smell or fuel under the sweeper. Dealers install free kit 1144147 to limit the fill.",
+   "source_label": "NHTSA recall report 24V-692",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V692-8242.PDF",
+   "source_date": "September 23, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-22v391-regenx-fan",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "RegenX, 2018 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-391 (Elgin SB-0243) covers 120 Elgin RegenX sweepers built December 26, 2018 to May 31, 2022. The fan assembly bolts may not be tight, and the fan could fall off the machine. Dealers install free kit 1140232 with stronger hardware; units shipped from June 1, 2022 already have it.",
+   "source_label": "NHTSA recall report 22V-391",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V391-7809.PDF",
+   "source_date": "June 8, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-26v404-hybrid-pelican-battery",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Hybrid Pelican, 2024 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-404 (Elgin 26E009) covers 7 Elgin Hybrid Pelican sweepers built December 21, 2022 to April 8, 2026 with the Webasto CV Standard Gen1 high voltage battery and Samsung SDI cells, which have been recalled in other uses for possible overheating. The planned fix is software that warns and then shuts off the pack if it starts to change; owners are told not to drive and to park outside until then.",
+   "source_label": "NHTSA recall report 26V-404",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V404-1526.pdf",
+   "source_date": "June 24, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-25v897-ev-12v-cables",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "All American and Vision electric, 2019 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-897 covers 2,337 Blue Bird All American and Vision electric school buses built from October 2019 to December 2, 2025. A loose 12V cable at the battery disconnect switch can make the instruments, lights, brake or steering assist cut out, and the bus may lose motion. Dealers check and torque the 12V connections; owners are told not to drive and to park outside until then.",
+   "source_label": "NHTSA recall report 25V-897",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V897-6988.pdf",
+   "source_date": "May 22, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-25v852-ricon-lift-brace",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Vision with Ricon wheelchair lift, 2025 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-852 covers 52 Blue Bird Vision school buses with Ricon wheelchair lifts built July 15, 2024 to October 3, 2025. The lift may have four brackets instead of the required five, which fails FMVSS 404 and could let the lift structure fail without warning. The fix adds center brace part 10056541 with its bolts, nuts and washers.",
+   "source_label": "NHTSA recall report 25V-852",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V852-9378.pdf",
+   "source_date": "December 15, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-26v002-transit-12v",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "All American transit bus, electric, 2022 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-002 covers 16 Blue Bird All American electric transit buses built March 9, 2022 to September 19, 2025. Loose 12V cables can cut out the displays, steering or brake assist or the traction motor; the report notes a November 2025 case where a bus lost power and hit a tree. Dealers check and torque the 12V connections.",
+   "source_label": "NHTSA recall report 26V-002",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V002-0368.pdf",
+   "source_date": "January 5, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mcneilus-25v755-metro-pak-lamps",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "Metro Pak, 2021 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-755 covers 70 McNeilus Metro Pak refuse trucks built August 19, 2021 to June 23, 2025. Trucks 30 feet or longer were built without the side and rear reflectors and rear clearance and identification lamps FMVSS 108 requires. McNeilus technicians add them free.",
+   "source_label": "NHTSA recall report 25V-755",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V755-3652.pdf",
+   "source_date": "November 17, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mcneilus-24v766-rear-loader-plate-lamp",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "Rear loader with moved license plate, 2010 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-766 covers 431 McNeilus rear loader refuse trucks built June 25, 2011 to September 5, 2024 with the option that moves the license plate. The plate lamp lights the plate from below, which fails FMVSS 108. Dealers move the lamp to light it from the top, free.",
+   "source_label": "NHTSA recall report 24V-766",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V766-3980.PDF",
+   "source_date": "January 2, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v738-jib-pin",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AN, AA and AM series, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-738 (Altec CSN-3381) covers 3,083 Altec AN, AA and AM series aerial devices built April 1, 2025 to September 25, 2026. The nut that holds the jib tilt cylinder rear pin may not be torqued and can back out, letting the jib move and the winch line drop up to 10 feet. Owners check under the boom tip cover and Altec sends free hardware if it is loose or missing.",
+   "source_label": "NHTSA recall report 26V-738",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V738-8298.pdf",
+   "source_date": "November 6, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-25v820-lr8-lockbolts",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "LR8 series, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-820 (Altec CSN-3266) covers 2025 Altec LR8 series aerial devices built May 1 to October 28, 2025. Shear plate lockbolt collars may not have been crimped, so bolts can loosen or shear and the aerial device could separate from the chassis; one subbase did separate in use. Altec inspects and replaces bad lockbolts free, and owners are told not to drive until then.",
+   "source_label": "NHTSA recall report 25V-820",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V820-7173.pdf",
+   "source_date": "January 19, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-26v546-header-plates",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner EFX2 and HDX2, 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-546 (Daimler F1038) covers 65 2027 Thomas Saf-T-Liner EFX2 and HDX2 school buses built January to June 2026. Some may be missing interior header connector plates that reinforce the driver seat belt anchor and a body joint, which may fail FMVSS 210 and 221. Service facilities add the plates free; owners are told not to drive and to park outside until then.",
+   "source_label": "NHTSA recall report 26V-546",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V546-3767.pdf",
+   "source_date": "September 8, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-25v602-caliper-bolts",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner C2 and C2 Jouley, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-602 (Daimler F1023) covers 36 Thomas Saf-T-Liner C2 and C2 Jouley electric school buses built June 19, 2024 to June 12, 2025. Front brake caliper mounting bolts on reworked axles may not be fully tightened and could back out. A dealer checks and tightens or replaces them free.",
+   "source_label": "NHTSA recall report 25V-602",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V602-7915.pdf",
+   "source_date": "October 22, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "paccar-25v436-emux-software",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "refuse-truck"
+   ],
+   "builder": "Kenworth and Peterbilt",
+   "model": "T280, T380, T480, T680, T880, W990, L770; Peterbilt 520, 536, 537, 548, 567, 579, 589, 2023 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-436 (PACCAR 25PACF) covers 56,575 Kenworth and Peterbilt trucks with the EMUX electrical system (VECU3 part Q21-1157) built through May 23, 2025, including the Kenworth T680 and T880 and Peterbilt 520, 567 and 579. A software timing error can make the stop lamps, headlamps, reverse lamps and turn signals not match the driver's input, and lift axles can rise or move by themselves. The fix is a free software update.",
+   "source_label": "NHTSA recall report 25V-436",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V436-0087.pdf",
+   "source_date": "July 7, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "paccar-24v915-bendix-ec80",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Kenworth and Peterbilt",
+   "model": "Tractors with Bendix EC80, 2021 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-915 (PACCAR 24KWL and 24PBL) covers about 220,764 Kenworth and Peterbilt tractors from 2021 to 2025 with the Bendix EC80 ABS module, set up to pull a trailer, including the Kenworth T680, T880 and W900B and Peterbilt 389, 567 and 579. Electrical noise can make the module fault or stop ABS, traction or stability control, and rarely apply the brakes on an axle by itself; the ABS lamp comes on with a fault. Dealers reprogram the module free.",
+   "source_label": "NHTSA recall report 24V-915",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V915-9569.pdf",
+   "source_date": "July 14, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wabash-25v774-stepdeck-guard",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wabash",
+   "model": "Stepdeck with aluminum rear impact guard, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-774 covers 158 Wabash 2025 to 2026 stepdeck trailers with aluminum rear impact guards that may not meet FMVSS 223. Wabash replaces the guards with compliant ones; owners are told not to use the trailers until then.",
+   "source_label": "NHTSA recall report 25V-774",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V774-8863.pdf",
+   "source_date": "November 11, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wabash-25v762-stepdeck-bumper-tube",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wabash",
+   "model": "Stepdeck with 66 inch rear guard member, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-762 covers 295 Wabash 2025 to 2026 stepdeck trailers built July 1, 2024 to August 28, 2025 whose rear impact guard has a 66 inch bumper tube, part 4800-0124-066, that does not meet FMVSS 223 and 224. Wabash replaces the guards.",
+   "source_label": "NHTSA recall report 25V-762",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V762-5714.pdf",
+   "source_date": "November 5, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "great-dane-25v848-waltco-liftgate",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Great Dane",
+   "model": "Champion van with Waltco ZS liftgate, 2024 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-848 (Great Dane 25E-025) covers 3 Great Dane Champion van trailers built December 14, 2023 to January 24, 2024 with Waltco ZS-33 or ZS-44 slide liftgates. The cylinder pivot pins may lack grease and seize, so the liftgate could fail under load. Hiab-Waltco replaces both pins with greaseable ones free.",
+   "source_label": "NHTSA recall report 25V-848",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V848-0103.pdf",
+   "source_date": "December 9, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "great-dane-25v200-bridgestone-tires",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Great Dane",
+   "model": "Champion dry van, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-200 (Great Dane 25T004) covers 16 Great Dane Champion dry vans built in Danville and Elysburg, Pennsylvania on Bridgestone Ecopia R123 295/75R22.5 tires with a belt put in the wrong way. The tires may not meet FMVSS 119 and can show a rounded tread and center wear. Bridgestone replaces them free.",
+   "source_label": "NHTSA recall report 25V-200",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V200-5266.PDF",
+   "source_date": "May 12, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
