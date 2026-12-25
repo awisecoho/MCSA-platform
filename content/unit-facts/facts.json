@@ -5683,6 +5683,51 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V074-8865.pdf",
    "source_date": "February 8, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "push-bumper-airbag-deployment-speed",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Federal Signal",
+   "model": "DFC-PB-FPIU20 push bumper, 2020 and later Ford Police Interceptor Utility",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Federal Signal's push bumper manual for the 2020 and later Police Interceptor Utility (25500796 Rev A2) warns that a push bumper may raise the vehicle's minimum collision speed for airbag deployment. It also says not to install equipment or route wiring in an airbag's deployment path, and to check with the vehicle maker on seat recalibration if a seat is removed.",
+   "source_label": "Federal Signal DFC-PB-FPIU20 installation manual 25500796",
+   "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/DFC-PB-FPIU20%20Push%20Bumper%20for%20Ford%20Police%20Interceptor%C2%AE%20Utility%202020%2B%20%7C%2025500796.pdf",
+   "source_date": "April 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pathfinder-pf400-install-rules",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Federal Signal",
+   "model": "Pathfinder PF400 and PF400Q",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Federal Signal's Pathfinder PF400 manual (25500840 Rev A1) says the amplifier can go in a console, the trunk or under a seat on a 12 or 24 volt negative ground vehicle, but not near a heater duct or under the hood, and the housing is not waterproof. It drives one to four 11 ohm, 100 watt speakers, each on its own channel, and its siren tones meet SAE J1849. It warns against mounting equipment or routing wires in an airbag deployment path or where speaker wiring could interfere with airbag sensors.",
+   "source_label": "Federal Signal Pathfinder PF400 manual 25500840",
+   "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/Pathfinder%20PF400%20and%20PF400Q%20Manual%20%7C%2025500840.pdf",
+   "source_date": "January 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gamber-johnson-piu-push-bumper-parts",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Gamber-Johnson",
+   "model": "Push bumper, Ford PI Utility 2020 and later",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Gamber-Johnson's install sheet for its 2020 and later Ford PI Utility push bumper lists four part numbers: 7170-0736-01 steel standard bar, 7170-0736-02 steel light bar, 7170-0736-03 aluminum standard bar and 7170-0736-04 aluminum light bar.",
+   "source_label": "Gamber-Johnson push bumper installation instructions, Ford PI Utility 2020 and later",
+   "source_url": "https://www.gamberjohnson.com/wp-content/uploads/2024/08/Installation-Guide-929.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
   }
  ]
 }

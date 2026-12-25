@@ -4908,6 +4908,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Global's price sheet posted by Missouri DOT for its sweeper contract, with base list prices for four models and recommended options; prices are subject to change."
+  },
+  {
+   "slug": "fedsig-dfc-pb-fpiu20-push-bumper",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Push bumper",
+   "maker": "Federal Signal",
+   "models": "DFC-PB-FPIU20 for 2020 and later Ford Police Interceptor Utility",
+   "resource_kind": "manual",
+   "title": "Federal Signal DFC-PB-FPIU20 push bumper installation manual 25500796 Rev A2",
+   "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/DFC-PB-FPIU20%20Push%20Bumper%20for%20Ford%20Police%20Interceptor%C2%AE%20Utility%202020%2B%20%7C%2025500796.pdf",
+   "source_date": "April 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal Signal's install manual for its push bumper on the 2020 and later Police Interceptor Utility, with airbag cautions for push bumpers and in-cab equipment."
+  },
+  {
+   "slug": "gamber-johnson-piu-2020-push-bumper",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Push bumper",
+   "maker": "Gamber-Johnson",
+   "models": "7170-0736-01 to -04 for 2020 and later Ford PI Utility",
+   "resource_kind": "manual",
+   "title": "Gamber-Johnson push bumper installation instructions, Ford PI Utility 2020 and later",
+   "source_url": "https://www.gamberjohnson.com/wp-content/uploads/2024/08/Installation-Guide-929.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gamber-Johnson's install sheet for its steel and aluminum push bumpers (standard bar and light bar) on the 2020 and later Ford PI Utility, listing the four part numbers."
+  },
+  {
+   "slug": "westin-push-bumper-elite-36-2055",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Push bumper",
+   "maker": "Westin",
+   "models": "Push Bumper Elite 36-2055 for 2016 to 2019 Ford Police Interceptor Utility",
+   "resource_kind": "manual",
+   "title": "Westin Push Bumper Elite 36-2055 installation instructions, P.N. 75-36200 Rev E",
+   "source_url": "https://westinpublicsafety.com/images/ePIM/original/75-36200.pdf",
+   "source_date": "May 2, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Westin's install instructions for the Push Bumper Elite on the 2016 to 2019 Police Interceptor Utility."
+  },
+  {
+   "slug": "fedsig-pathfinder-pf400-manual",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "Federal Signal",
+   "models": "Pathfinder PF400 and PF400Q siren and light controller",
+   "resource_kind": "manual",
+   "title": "Federal Signal Pathfinder PF400 and PF400Q installation and maintenance manual 25500840 Rev A1",
+   "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/Pathfinder%20PF400%20and%20PF400Q%20Manual%20%7C%2025500840.pdf",
+   "source_date": "January 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal Signal's install and maintenance manual for the Pathfinder PF400 siren and light controller: amplifier mounting, speaker loads, wiring and airbag cautions."
   }
  ]
 }
