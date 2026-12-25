@@ -11773,6 +11773,36 @@
    "source_url": "https://ncsheriffs.org/wp-content/uploads/Wheel-Loader-2.23.22.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fldoe-itb-2017-02-lift-part-numbers",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird, IC, Thomas (Ricon and Braun lifts)",
+   "model": "Type C and Type D buses on Florida ITB 2017-02",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Florida's ITB 2017-02 bus order guide lists the standard lift as a Ricon S5510-ADA/403 with a 34 in. platform on Blue Bird Type C and D, a Ricon S-5510-403 on IC, and a Braun or Ricon NCL919IB / S5510-F1020100A on Thomas Type C. The 1,000 lb options are Ricon S2005-S5510 and Braun NCL9454IB3454 on Blue Bird, Ricon Titanium S-5510-FF-403 and Braun NCL1000FIB3451 on IC, and Braun NCL954FIB3454-2 and Ricon S5510FF1120601N on Thomas. Standard wheelchair tie-downs are Q'Straint QRT Deluxe on Blue Bird, Sure-Lok FF612-4C-7 on IC and Sure-Lok FF612S-4C-9 retractable on Thomas.",
+   "source_label": "Florida DOE ITB 2017-02 price and order guide (prepared by Florida Transportation Systems)",
+   "source_url": "https://www.fldoe.org/core/fileparse.php/7585/urlt/POGFLTSI.pdf",
+   "source_date": "Ordering window July 1, 2017 to December 31, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fldoe-itb-2017-02-body-models-by-type",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird, IC, Thomas",
+   "model": "Type C and Type D buses on Florida ITB 2017-02",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Florida's ITB 2017-02 order guide lists Type C buses at 29, 47, 65, 71 and 77 passengers as Blue Bird BBCV 1910, 2311, 3011, 3303 and 3507 on BBCV chassis, IC CE on IC CE chassis, and Thomas 161TS, 221TS, 310TS, 311TS and 341TS on the Freightliner B2 106. Type D front engine buses are Blue Bird T3FE 3603 (71 and 83 passengers) and 3800 (77), and Thomas 1418S (89). Rear engine buses are Blue Bird T3RE 3802 (72) and 4006 (78 and 84), IC RE (72, 78 and 84) and Thomas 141YS (84). Standard engines are the Cummins ISB on most Blue Bird and Thomas models and the Cummins L9 on IC RE.",
+   "source_label": "Florida DOE ITB 2017-02 price and order guide (prepared by Florida Transportation Systems)",
+   "source_url": "https://www.fldoe.org/core/fileparse.php/7585/urlt/POGFLTSI.pdf",
+   "source_date": "Ordering window July 1, 2017 to December 31, 2018",
+   "checked_on": "2026-12-25"
   }
  ]
 }

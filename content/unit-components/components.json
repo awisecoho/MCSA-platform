@@ -11109,6 +11109,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Award list for a heavy equipment contract posted on the North Carolina Sheriffs' Association site, giving the wheel loader makes and model numbers on contract."
+  },
+  {
+   "slug": "fldoe-itb-2017-02-bus-lift-and-wtors-guide",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Wheelchair lift",
+   "maker": "Ricon and Braun lifts (Florida DOE ITB 2017-02)",
+   "models": "Blue Bird BBCV, T3FE and T3RE; IC CE and RE; Thomas Type C and Type D models",
+   "resource_kind": "spec_guide",
+   "title": "Florida DOE ITB 2017-02 school bus price and order guide (Florida Transportation Systems)",
+   "source_url": "https://www.fldoe.org/core/fileparse.php/7585/urlt/POGFLTSI.pdf",
+   "source_date": "Ordering window July 1, 2017 to December 31, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Statewide school bus order guide listing each Type C and Type D body and chassis model by capacity, the standard and optional wheelchair lift part numbers, wheelchair tie-down systems and seating option codes."
   }
  ]
 }
