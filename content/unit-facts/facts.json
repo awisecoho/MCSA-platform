@@ -11188,6 +11188,51 @@
    "source_url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/doing-business/bid-opportunities/bid-books/bp030497.21.pdf",
    "source_date": "Special provisions dated May 14, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tymco-600-regen-air-components",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "TYMCO",
+   "model": "Model 600 (2008 edition manual)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "TYMCO's 2008 Model 600 operator manual describes a regenerative air sweeper with a hopper of about 7.3 cubic yards, a standard 220 gallon water tank just below the auxiliary engine, a turbocharged auxiliary engine driving a turbine type blower through a sheave and belt at a 1.45 to 1 ratio, and an 87 in. pickup head.",
+   "source_label": "TYMCO Model 600 Operator's Manual, 2008 edition",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5bf65b30770ea11d4d1/1604052420178/600+Operator_s.pdf",
+   "source_date": "2008 edition",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "norwich-ny-m2-jetter-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "M2 sewer jetter (Norwich NY bid)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Norwich NY's jetter bid calls for a 2025 or newer Freightliner M2 or equal with a Cummins diesel, an Allison 3000RDS automatic, 12,000 lb front and 21,000 lb rear axles and a 33,000 lb GVWR, carrying 1,500 gallons of water in two connected 750 gallon Duraprolene tanks, a positive displacement pump of at least 65 gpm at 2,000 psi, and a rear mounted rotating, telescoping hose reel holding 700 ft of 1 in. hose (or 800 ft of 3/4 in.).",
+   "source_label": "City of Norwich NY sewer cleaner truck bid",
+   "source_url": "https://norwichnewyork.net/pdfs/bids/Invitation-to-bid-Sewer-Cleaner-Truck.pdf",
+   "source_date": "No date printed (bids opened February 13)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "modot-sweeper-minimum-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "MoDOT",
+   "model": "Vacuum or regenerative air sweeper (item 1)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "MoDOT's sweeper spec asks for a diesel chassis of at least 200 hp and 32,000 lb GVWR with full air brakes, a hopper of at least 5.8 cubic yards in 304 stainless steel or an epoxy-lined equal, a hydraulically driven main broom and a gutter broom on each side with power tilt from the cab, a water tank with a strainer and low level indicator, and a turbocharged four cylinder diesel auxiliary engine.",
+   "source_label": "Missouri DOT street sweeper specifications, item 1",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/streetsweeperspecifications-item1.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

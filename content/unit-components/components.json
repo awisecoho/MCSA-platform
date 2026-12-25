@@ -10549,6 +10549,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State DOT rental bid with weight, horsepower, bucket, dump clearance and coupler classes for articulated wheel loaders used in winter and road work."
+  },
+  {
+   "slug": "tymco-600-operators-manual-2008",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "TYMCO",
+   "models": "Model 600 regenerative air sweeper (2008 edition)",
+   "resource_kind": "manual",
+   "title": "TYMCO Model 600 Operator's Manual, 2008 edition (copy on a Squarespace-hosted site)",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5bf65b30770ea11d4d1/1604052420178/600+Operator_s.pdf",
+   "source_date": "2008 edition",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "TYMCO's operator manual for the Model 600 regenerative air sweeper with hopper, water, blower and pickup head details. The file sits on a Squarespace host, not on a page we confirmed as TYMCO's own."
+  },
+  {
+   "slug": "norwich-ny-sewer-jetter-truck-bid",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "City of Norwich NY (bid spec)",
+   "models": "Truck mounted sewer jetter on 2025 or newer Freightliner M2",
+   "resource_kind": "spec_guide",
+   "title": "City of Norwich NY Department of Public Works invitation to bid: sewer cleaner (jetter) truck",
+   "source_url": "https://norwichnewyork.net/pdfs/bids/Invitation-to-bid-Sewer-Cleaner-Truck.pdf",
+   "source_date": "No date printed (bids opened February 13)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Small-city bid spec for a high-pressure jetter on a Freightliner M2 with pump, water tank and hose reel requirements."
+  },
+  {
+   "slug": "modot-vacuum-regen-sweeper-spec-item1",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "MoDOT (bid spec)",
+   "models": "Three or four wheel vacuum or regenerative air sweeper with extension broom",
+   "resource_kind": "spec_guide",
+   "title": "Missouri DOT street sweeper specifications, item 1",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/streetsweeperspecifications-item1.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT minimum spec for a vacuum or regenerative air sweeper: chassis, hopper, brooms, water system and auxiliary engine."
   }
  ]
 }
