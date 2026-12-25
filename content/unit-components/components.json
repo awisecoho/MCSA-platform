@@ -10325,6 +10325,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State transit bid spec for a Ford Transit high roof van with Braun lift, seating layouts, doors, HVAC and decal placement."
+  },
+  {
+   "slug": "thor-motor-coach-owners-manual-rev-2019-cruise-america",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Thor Motor Coach",
+   "models": "Class A and Class C motorhomes (general owner's manual, Rev. 03.01.2019)",
+   "resource_kind": "manual",
+   "title": "Thor Motor Coach owner's manual, Rev. 03.01.2019 (copy posted by Cruise America, a rental fleet)",
+   "source_url": "https://www.cruiseamerica.com/media/gguhqzca/2020-thor-motor-coach-manual.pdf",
+   "source_date": "Rev. 03.01.2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "General TMC owner's manual with label locations for the federal weight label, occupant and cargo capacity label and serial number, plus step-by-step weighing guidance."
+  },
+  {
+   "slug": "tiffin-owners-manual-general-byway-2026-file",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Tiffin Motorhomes",
+   "models": "Tiffin motorhomes (general owner's manual, posted as the 2026 Byway file)",
+   "resource_kind": "manual",
+   "title": "Tiffin Motorhomes owner's manual (general edition, posted on Tiffin's site as the 2026 Byway manual)",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2024/01/2026-Byway-Owners-Manual-Final-02.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "General Tiffin owner's manual with serial number, federal standards label, weight label and LP warning label locations."
+  },
+  {
+   "slug": "darley-base-f550-tactical-pumper-2025",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "Darley",
+   "models": "Ford F550 4x4 Tactical Pumper with PSMC 1,500 GPM pump",
+   "resource_kind": "body_builder",
+   "title": "Darley base Ford F550 Tactical Pumper specifications",
+   "source_url": "https://www.darley.com/wp-content/uploads/2025/08/Darley-Base-F550-Tactical-Pumper-Specifications-8-11-2025.pdf",
+   "source_date": "2025 (file dated 8-11-2025)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder base spec for a Ford F550 tactical pumper with pump, tank, foam, CAFS, copolymer body and cab and pump panel plate locations."
+  },
+  {
+   "slug": "southbury-ct-bid-2025-010-pumper",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Town of Southbury CT (bid spec)",
+   "models": "Custom cab pumper, Cummins X10 450 hp, 1,750 to 2,000 GPM midship pump",
+   "resource_kind": "spec_guide",
+   "title": "Town of Southbury Bid #2025-010: fire fighting apparatus",
+   "source_url": "https://southbury-ct.org/filestorage/20556/20679/47174/2025-010_Bid_Fire_Fighting_Apparatus.pdf",
+   "source_date": "October 29, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town bid spec for a custom cab stainless body pumper with engine, transmission, pump, tank and cab label locations."
   }
  ]
 }

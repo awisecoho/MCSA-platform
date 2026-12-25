@@ -10918,6 +10918,81 @@
    "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8663000-06.pdf",
    "source_date": "2025 (Rev. 3)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thor-tmc-label-locations-weighing",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Thor Motor Coach",
+   "model": "Class A and Class C motorhomes",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Thor Motor Coach's 2019 owner's manual puts the occupant and cargo carrying capacity weight label on the interior side of the forward-most passenger side door, directly below the window screen on Class A coaches or on the front door jamb on Class C coaches. The federal weight label is in the driver's area and lists the tire pressures. The TMC serial number label is on an inside wall of a Class A or inside the passenger door of a Class C, and the 17-digit chassis VIN location is in the chassis maker's manual.",
+   "source_label": "Thor Motor Coach owner's manual Rev. 03.01.2019 (Cruise America copy)",
+   "source_url": "https://www.cruiseamerica.com/media/gguhqzca/2020-thor-motor-coach-manual.pdf",
+   "source_date": "Rev. 03.01.2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thor-tmc-weighing-procedure",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Thor Motor Coach",
+   "model": "Class A and Class C motorhomes",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Thor Motor Coach's manual says to weigh the coach fully loaded on a certified scale, as level as possible, taking front axle, total and rear axle readings, then repeating with one side on the scale to get each wheel position by subtraction. A four-pad scale is preferred, and no corner should exceed half the axle's GAWR or the tire load rating, whichever is less.",
+   "source_label": "Thor Motor Coach owner's manual Rev. 03.01.2019 (Cruise America copy)",
+   "source_url": "https://www.cruiseamerica.com/media/gguhqzca/2020-thor-motor-coach-manual.pdf",
+   "source_date": "Rev. 03.01.2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tiffin-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin Motorhomes",
+   "model": "Tiffin motorhomes (general manual)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Tiffin's general owner's manual says the Tiffin serial number is on the side of the dashboard, the Federal Motor Vehicle Standards label is in the entrance, the sample motorhome weight label is found in the bedroom closet (the towing section also points to a sticker inside the closet for weight and GCWR), and an LP warning label is near the LP gas container.",
+   "source_label": "Tiffin Motorhomes owner's manual (2026 Byway file)",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2024/01/2026-Byway-Owners-Manual-Final-02.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "darley-f550-tactical-pumper-plates",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Darley",
+   "model": "Ford F550 4x4 Tactical Pumper",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Darley's 2025 base spec builds the tactical pumper on a Ford F550 SuperCrew 4x4 with the 6.7 L Power Stroke, a 203 in. wheelbase and 19,500 lb GVW, a Darley PSMC single-stage pump rated 1,500 GPM, a 300 gallon copolymer tank with a 25 gallon foam cell and FoamPro 2001, and a copolymer body. It puts the identification plate (fluids, build dates, paint, VIN) and the occupant plate in the driver's area of the cab, the travel height and GVWR plate where the seated driver can see it, the pump ID plate on the pump operator's panel, and a fuel type label near the left rear wheelwell fuel fill.",
+   "source_label": "Darley base F550 Tactical Pumper specifications",
+   "source_url": "https://www.darley.com/wp-content/uploads/2025/08/Darley-Base-F550-Tactical-Pumper-Specifications-8-11-2025.pdf",
+   "source_date": "2025 (file dated 8-11-2025)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "southbury-pumper-2025-010-labels",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Town of Southbury CT",
+   "model": "Custom cab pumper (Bid #2025-010)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Southbury's October 2025 bid asks for a 4x2 custom cab pumper with a 10 in. raised roof, up to six seats, a Cummins X10 rated 450 hp and 1,250 lb-ft, an Allison EVS 4000, a midship pump of at least 1,750 GPM (2,000 preferred), a 1,000 gallon water or foam tank and an all stainless steel body. It calls for the final stage label on the driver's side doorjamb, a personnel capacity label visible to the driver, a seated and belted sign visible from each seat, and an overall height warning sign.",
+   "source_label": "Town of Southbury Bid #2025-010",
+   "source_url": "https://southbury-ct.org/filestorage/20556/20679/47174/2025-010_Bid_Fire_Fighting_Apparatus.pdf",
+   "source_date": "October 29, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
