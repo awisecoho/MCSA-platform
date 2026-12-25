@@ -7601,6 +7601,134 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "County bid specification for dump trucks, including a Galion 433U stainless body, hoist, tailgate and tarp details."
+  },
+  {
+   "slug": "tulsa-ifb-26-829-sewer-vacuum-truck",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "City of Tulsa, OK (bid spec)",
+   "models": "High-pressure sewer cleaner with vacuum, 66,000 GVW",
+   "resource_kind": "spec_guide",
+   "title": "City of Tulsa IFB 26-829: vacuum truck (sewer cleaner)",
+   "source_url": "https://www.cityoftulsa.org/media/29182/ifb-26-829-vacuum-truck.pdf",
+   "source_date": "October 22, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid specification for a sewer cleaner with centrifugal vacuum, debris body, water tanks, jetter pump, hose reel and boom; names Vactor, Vaccon or an acceptable equivalent."
+  },
+  {
+   "slug": "goshen-in-sewer-jetter-rodder-rfp-2025",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "City of Goshen, IN (bid spec)",
+   "models": "15 yd combination sewer jetter rodder truck",
+   "resource_kind": "spec_guide",
+   "title": "City of Goshen RFP: 2025 combination sewer jetter rodder truck",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "October 21, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City request for proposals for a single engine combination sewer and catch basin cleaner with a positive displacement blower and hydraulic water pump."
+  },
+  {
+   "slug": "calhoun-county-sc-pumper-tanker-rfp-2106",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Calhoun County, SC (bid spec)",
+   "models": "Freightliner M2 106MD pumper tanker",
+   "resource_kind": "spec_guide",
+   "title": "Calhoun County RFP 2106: 4 door Freightliner pumper tanker",
+   "source_url": "https://calhouncounty.sc.gov/sites/default/files/Documents/Calhoun%20County/Departments/Procurement/CALHOUN-RFP_2106_Tanker.pdf",
+   "source_date": "October 2021 (submittals due Oct 22, 2021)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County specification for a commercial chassis pumper tanker with a poly tank, midship pump, Newton dump valve and folding tank storage."
+  },
+  {
+   "slug": "svi-1317-colony-tx-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue #1317 on Metro Star chassis",
+   "resource_kind": "spec_guide",
+   "title": "SVI production specification: The Colony TX heavy rescue SVI#1317",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/04/Colony_TX_hr22_1317_Production-Specification_Customer.pdf",
+   "source_date": "10/10/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder production specification for a heavy rescue on a custom chassis, posted on SVI Trucks' own site."
+  },
+  {
+   "slug": "gm-position-statement-trailer-hitch",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "General Motors",
+   "models": "Chevrolet, Buick, GMC, Cadillac",
+   "resource_kind": "service_bulletin",
+   "title": "GM collision position statement: trailer hitch repair and use of non-GM hitches",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/trailer-hitch-repair-and-replacement.pdf",
+   "source_date": "September 18, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM position statement on its own parts site prohibiting hitch repair as a collision procedure."
+  },
+  {
+   "slug": "gm-position-statement-srs-used-parts",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Airbags and restraints",
+   "maker": "General Motors",
+   "models": "Chevrolet, Buick, GMC, Cadillac",
+   "resource_kind": "service_bulletin",
+   "title": "GM collision position statement: used, salvaged or imitation SRS components",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/supplemental-restraint-systems-srs.pdf",
+   "source_date": "June 23, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM position statement on its own parts site prohibiting used, salvaged or imitation restraint parts."
+  },
+  {
+   "slug": "gm-position-statement-windshield",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": "General Motors",
+   "models": "GM vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "GM collision position statement: windshield replacement",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/windshield-replacement.pdf",
+   "source_date": "September 18, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM position statement on its own parts site requiring GM glass and a camera calibration or learn after windshield replacement."
+  },
+  {
+   "slug": "gm-position-statement-bumper-fascia-adas",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": "General Motors",
+   "models": "Chevrolet, Buick, GMC, Cadillac",
+   "resource_kind": "service_bulletin",
+   "title": "GM collision position statement: bumper and fascia replacement on ADAS vehicles",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/bumper-fascia-with-adas.pdf",
+   "source_date": "September 18, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM position statement on its own parts site covering bumper and fascia parts, repair limits and paint thickness on ADAS vehicles."
   }
  ]
 }

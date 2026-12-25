@@ -8213,6 +8213,141 @@
    "source_url": "https://webhost.co.ocean.nj.us/ocbidportal.nsf/0/a929eb6492fef52e85258cf10044f484/$FILE/FINAL%20-MOTOR%20VEHICLES%20-%20DUMP,%20TANDEM%20AND%20TRI-AXLE%20TRUCKS.pdf",
    "source_date": "August 27, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tulsa-sewer-vacuum-build",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Tulsa, OK (bid spec)",
+   "model": "Sewer cleaner with vacuum",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tulsa's IFB 26-829 calls for a high-pressure sewer cleaner on a 66,000 GVW tandem chassis with a 10 cubic yard minimum debris body, at least 1,500 gallons of metered aluminum water tanks, a water pump rated 100 gpm at 2,500 psi, vacuum from two centrifugal compressors of at least 38 in. diameter, a front hose reel for up to 1,000 ft of 1 in. hose and a front boom with 277 in. minimum reach. It names Vactor, Vaccon or an acceptable equivalent.",
+   "source_label": "City of Tulsa IFB 26-829: vacuum truck",
+   "source_url": "https://www.cityoftulsa.org/media/29182/ifb-26-829-vacuum-truck.pdf",
+   "source_date": "October 22, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "goshen-jetter-rodder-build",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Goshen, IN (bid spec)",
+   "model": "15 yd combination jetter rodder",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Goshen's 2025 RFP calls for a 15 yard combination sewer jetter rodder on a Freightliner 114SD chassis with a Cummins ISL 370 hp engine and Allison 3000 RDS transmission, a 1,500 gallon metered water tank, a water pump rated for continuous delivery of 100 gpm at 2,500 psi, and a Roots 824RCS positive displacement blower or equal.",
+   "source_label": "City of Goshen RFP: combination sewer jetter rodder truck",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "October 21, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "calhoun-pumper-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Calhoun County, SC (bid spec)",
+   "model": "Freightliner M2 pumper tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Calhoun County's RFP 2106 calls for a 2,000 gallon polypropylene tank by United Plastic Fabricating, a Hale DSD1250 midship pump rated 1,250 gpm, a 10 in. square stainless Newton dump valve controlled from the cab and the left rear of the body, and storage for a 2,100 gallon folding portable tank, on a Freightliner M2 106MD chassis with a Cummins L9 360 hp engine and a 47,000 lb minimum GVWR.",
+   "source_label": "Calhoun County RFP 2106: pumper tanker",
+   "source_url": "https://calhouncounty.sc.gov/sites/default/files/Documents/Calhoun%20County/Departments/Procurement/CALHOUN-RFP_2106_Tanker.pdf",
+   "source_date": "October 2021 (submittals due Oct 22, 2021)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1317-colony-chassis",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue #1317",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's production spec for The Colony, TX heavy rescue (SVI#1317) puts it on a Metro Star custom chassis with a 2025 model year VIN, a Cummins X12 rated 500 hp, an Allison EVS 4000 transmission, a 197 in. wheelbase, a 92 in. rear overhang and front and rear axle ratings of 20,000 and 24,000 lb.",
+   "source_label": "SVI production specification: The Colony TX heavy rescue SVI#1317",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/04/Colony_TX_hr22_1317_Production-Specification_Customer.pdf",
+   "source_date": "10/10/24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1317-labels",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue #1317",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SVI's production spec for heavy rescue #1317 says the GVWR and axle ratings are supplied on a label affixed to the vehicle, that a high-visibility label is permanently affixed where the seated driver can see it, and that cab caution, warning and safety labels are Innovative Controls brand.",
+   "source_label": "SVI production specification: The Colony TX heavy rescue SVI#1317",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/04/Colony_TX_hr22_1317_Production-Specification_Customer.pdf",
+   "source_date": "10/10/24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-hitch-repair-prohibited",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "General Motors",
+   "model": "Chevrolet, Buick, GMC, Cadillac",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM's September 18, 2026 position statement says GM does not recommend any repair of trailer hitches on Chevrolet, Buick, GMC or Cadillac vehicles and prohibits hitch repair as a collision procedure, because repair may introduce conditions not visible in routine inspection. It says to use only the GM Original Equipment hitch specified for the vehicle.",
+   "source_label": "GM collision position statement: trailer hitch repair",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/trailer-hitch-repair-and-replacement.pdf",
+   "source_date": "September 18, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-srs-used-parts-prohibited",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "General Motors",
+   "model": "Chevrolet, Buick, GMC, Cadillac",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM's June 23, 2026 position statement says GM strictly prohibits used, salvaged or imitation supplemental restraint system parts in repairs, and that only new, genuine GM warranted parts should be used.",
+   "source_label": "GM collision position statement: SRS components",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/supplemental-restraint-systems-srs.pdf",
+   "source_date": "June 23, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-windshield-calibration",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "General Motors",
+   "model": "GM vehicles",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM's September 18, 2026 windshield position statement requires GM Genuine (OEM) glass for all windshield replacements and says a service point calibration or learn procedure must be performed so ADAS features keep working as designed.",
+   "source_label": "GM collision position statement: windshield replacement",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/windshield-replacement.pdf",
+   "source_date": "September 18, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-adas-fascia-paint-limit",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "General Motors",
+   "model": "Chevrolet, Buick, GMC, Cadillac",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM's September 18, 2026 position statement limits repair of bumpers and fascias on ADAS-equipped vehicles to topcoat refinish only, requires replacement when the substrate needs repair, prohibits salvage, reconditioned and aftermarket fascias on those vehicles, and says total paint thickness on a repair should not exceed 13 mils, measured with a non-metallic film thickness gauge.",
+   "source_label": "GM collision position statement: bumper and fascia with ADAS",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/bumper-fascia-with-adas.pdf",
+   "source_date": "September 18, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }
