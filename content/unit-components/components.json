@@ -11594,6 +11594,57 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA record for Mickey Truck Bodies of High Point, North Carolina: its world manufacturer identifier and the truck body and trailer weight classes it registered."
+  },
+  {
+   "slug": "volvo-group-na-vin-record-nhtsa",
+   "unit_types": [
+    "tractor-trailer",
+    "refuse-truck",
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Volvo Trucks",
+   "models": "VNL, VNR, VNX, VHD, VAH and WhiteGMC series",
+   "resource_kind": "spec_guide",
+   "title": "Volvo Group North America on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/1015",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Volvo Group North America of Greensboro, NC: its world manufacturer identifiers, truck and bus weight classes, and the Volvo and WhiteGMC model codes it registered."
+  },
+  {
+   "slug": "dtna-vin-record-nhtsa",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner and Western Star",
+   "models": "Cascadia, M2, 108SD, 114SD, eM2, eCascadia, Western Star 47X, 49X, 57X and older models",
+   "resource_kind": "spec_guide",
+   "title": "Daimler Truck North America on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/1024",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Daimler Truck North America of Portland, OR (Freightliner and Western Star): its world manufacturer identifiers, weight classes for complete and incomplete trucks, and the model names it registered."
+  },
+  {
+   "slug": "ud-trucks-vin-record-nhtsa",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "UD Trucks",
+   "models": "UD1200, UD1400, UD1800, UD2000, UD2300, UD2600, UD3300 and others",
+   "resource_kind": "spec_guide",
+   "title": "UD Trucks Corporation on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/14584",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for UD Trucks Corporation of Ageo, Saitama, Japan: its world manufacturer identifiers, the Class 5 to Class 7 truck range, and the UD model names it registered."
   }
  ]
 }

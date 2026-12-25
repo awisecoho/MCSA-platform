@@ -12364,6 +12364,70 @@
    "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/10121",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-group-na-wmi",
+   "unit_types": [
+    "tractor-trailer",
+    "refuse-truck",
+    "dump-truck"
+   ],
+   "builder": "Volvo Trucks",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Volvo Group North America (Greensboro, NC) with world manufacturer identifiers 4V1 through 4V6 and 4VA, 4VB, 4VC, 4VD, 4VE, 4VG, 4VH, 4VJ, 4VK and 4VM, for Class 7 and Class 8 trucks, truck-tractors and incomplete vehicles for refuse, concrete mixer and dump uses, and for heavy-duty transit coaches. Registered Volvo models include VNL, VNM, VNR, VNX, VHD, VAH, VT and WG, and older WhiteGMC models include ACL, WCA, WHL and WIA.",
+   "source_label": "NHTSA vPIC decoder, Volvo Group North America manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/1015",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dtna-wmi",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Freightliner and Western Star",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Daimler Truck North America (Portland, OR; Freightliner and Western Star) with world manufacturer identifiers 1FU, 1FV, 5KJ and 5KK, for trucks in Class 5 through Class 8 and incomplete vehicles in Class 6 through Class 8. Current models named are Freightliner eCascadia, eM2, Cascadia, Business Class M2, 108SD and 114SD and Western Star 47X, 49X and 57X; older registered models include the FL and FLD series, Columbia, Coronado, Argosy, Condor and Western Star 4700, 4800, 4900, 5700 and 6900.",
+   "source_label": "NHTSA vPIC decoder, Daimler Truck North America manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/1024",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ud-trucks-wmi",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "UD Trucks",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists UD Trucks Corporation (Ageo, Saitama, Japan) with world manufacturer identifiers JNA, JNE, JPA, JPB and JPE, for trucks from Class 5 (16,001 to 19,500 lb) to Class 7 (26,001 to 33,000 lb). Registered UD models include 3000HD, UD1100, UD1200, UD1300, UD1400, UD1800, UD2000, UD2300, UD2600, UD2800, UD3000 and UD3300. The same record also lists International model names.",
+   "source_label": "NHTSA vPIC decoder, UD Trucks Corporation manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/14584",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "paccar-sbv-wmi",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "PACCAR (Kenworth and Peterbilt)",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists PACCAR Inc. (Bellevue, WA) with world manufacturer identifier SBV for trucks from Class 5 (16,001 to 19,500 lb) to Class 8 (33,001 lb and above), under the Kenworth and Peterbilt makes. Kenworth models on the record include T680, T880, W900, W990, T280, T380, K270/K370 and the T2000 and T800.",
+   "source_label": "NHTSA vPIC decoder, PACCAR Inc. manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/1031",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }
