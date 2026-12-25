@@ -12238,6 +12238,36 @@
    "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/75c29113-0590-41b5-ae27-bff43ba4b414",
    "source_date": "July 25, 2019",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "grande-west-vin-structure",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Grande West",
+   "model": "Transit bus",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Grande West's VIN chart filed with NHTSA (March 19, 2018) uses WMI 1G9 with 545 in positions 12 to 14. Position 4 B is a transit bus, positions 5 and 6 give length (27 is 27.5 ft, 30, 33 or 35 ft), position 7 the engine (A Cummins ISB 6.7 diesel, G Cummins ISB 6.7 G natural gas), position 8 A is air brakes, position 9 the check digit, position 10 the model year (H 2017, J 2018, K 2019), position 11 G the College Park, GA plant, and positions 15 to 17 the serial number.",
+   "source_label": "NHTSA VIN decoder filing, Grande West",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/a9de5bf2-745f-4374-89bb-54ea4ad7cae3",
+   "source_date": "March 19, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "norstar-trailers-vin-structure",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Norstar Trailers",
+   "model": "Norstar trailers",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Norstar's VIN chart filed with NHTSA (March 19, 2019) uses WMI 50H. Position 4 is the model (D dump, G gooseneck, E equipment, U utility, C car hauler, T tilt deck, F flat deck), position 5 the hitch (B bumper pull, G gooseneck, P pintle, K kingpin), positions 6 and 7 the length in feet, position 8 the axles (1 single, 2 tandem, 3 triple), position 9 the check digit, position 10 the model year (A 2010 through S 2025), position 11 the plant (1 Texas) and positions 12 to 17 the serial number.",
+   "source_label": "NHTSA VIN decoder filing, Norstar Trailers",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/7dfd7d6f-7f35-4d32-beb7-ff5c4831783a",
+   "source_date": "March 19, 2019",
+   "checked_on": "2026-12-25"
   }
  ]
 }

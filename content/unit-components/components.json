@@ -11461,6 +11461,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Landoll's VIN chart filed with NHTSA, giving the WMI, the three character model code, letter codes for trailer length and axle type, the model year code and the plant code."
+  },
+  {
+   "slug": "grande-west-vin-decoder-nhtsa",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Grande West",
+   "models": "Transit bus, 27.5 to 35 ft",
+   "resource_kind": "spec_guide",
+   "title": "Grande West transit bus VIN chart (filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/a9de5bf2-745f-4374-89bb-54ea4ad7cae3",
+   "source_date": "March 19, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Grande West's VIN chart filed with NHTSA, decoding vehicle type, bus length, Cummins diesel or natural gas engine, brake type, model year and the College Park, GA plant."
+  },
+  {
+   "slug": "norstar-trailers-vin-decoder-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Norstar Trailers",
+   "models": "Dump, gooseneck, equipment, utility, car hauler, tilt deck and flat deck trailers",
+   "resource_kind": "spec_guide",
+   "title": "Norstar Trailers VIN chart (filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/7dfd7d6f-7f35-4d32-beb7-ff5c4831783a",
+   "source_date": "March 19, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Norstar's VIN chart filed with NHTSA, decoding trailer model, hitch type, length in feet, axle count, model year and plant."
   }
  ]
 }
