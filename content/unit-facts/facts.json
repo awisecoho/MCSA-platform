@@ -14810,6 +14810,171 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V772-1110.pdf",
    "source_date": "November 10, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "trail-king-23v578-shims",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Trail King Industries",
+   "model": "TKFA, TKPA, AB and AB EXT, 1992 to 2023 (pin-on axles and pivot extensions)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-578 (Trail King Part 573 report August 14, 2023) covers Trail King TKFA, TKPA, AB and AB EXT trailers, model years 1992 to 2023, built January 1, 2013 to August 10, 2023. The pin-on axles and pivot extensions use shims to transfer weight to the trailer with no separate retention, so if an airline or air suspension fails suddenly the axle or extension can lose compression, the trailer can shift, and the shims can loosen and fall onto the road. Trail King provides new shims, a tether and hardware to tether the shims to the pin-on axle or pivot extension, with up to 1 hour of labor covered; units built August 10, 2023 already have the tethered shim package.",
+   "source_label": "NHTSA recall 23V-578 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V578-3381.PDF",
+   "source_date": "August 14, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "trail-king-21v713-beam",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Trail King Industries",
+   "model": "TK80ACS and TK80AACS, 2019 (rear sliding axle suspension)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-713 (Trail King Part 573 report December 2, 2021) covers 2019 Trail King TK80ACS and TK80AACS trailers built August 1 to October 31, 2018 with slider pan part 100253210. The rear sliding axle suspension beams can contact a frame reinforcement during normal suspension travel and crack where they touch, and if not repaired the cracks can grow until a beam comes loose from the frame bracket. A dealer inspects the beams and reinforcements; cracked trailers are taken out of service until repaired, cracked beams are replaced, and all frame reinforcements are replaced with a design that gives clearance, free of charge.",
+   "source_label": "NHTSA recall 21V-713 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V713-3555.PDF",
+   "source_date": "December 2, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "trail-king-24v866-subframe",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Trail King Industries",
+   "model": "TKHT hydraulic tail trailer, 2020 to 2024 (subframe beam)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-866 (Trail King Part 573 report December 19, 2024) covers 2020 to 2024 Trail King TKHT hydraulic tail trailers built July 1, 2020 to September 1, 2024. The suspension assembly can flex the subframe beam and fatigue it until it cracks, and if the cracks are not addressed the suspension support channel or suspension could separate from the beam. Trail King adds reinforcements to the web above the suspension hanger mounts and a larger reinforcement plate at the front of the suspension hangers, free of charge.",
+   "source_label": "NHTSA recall 24V-866 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V866-7589.PDF",
+   "source_date": "December 19, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "trail-king-17v186-coupler",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Trail King Industries",
+   "model": "ACS and AACS aluminum and aluminum-steel drop deck trailers, 2016 to 2017",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-186 (Trail King Part 573 report March 15, 2017) covers 2016 to 2017 Trail King ACS and AACS all aluminum or aluminum and steel drop deck trailers built July 1, 2015 to February 28, 2017. The fifth wheel coupler plate is not thick enough to support the trailer weight and may crack at the outer rear corners, and if it cracks through the trailer may come apart from the tractor. Trail King replaces the coupler plate at no charge with a longer plate whose main lower plate is 3/8 inch thick instead of the original 1/4 inch.",
+   "source_label": "NHTSA recall 17V-186 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V186-3247.PDF",
+   "source_date": "March 15, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "trail-king-17v600-brakes",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Trail King Industries",
+   "model": "TK20, TKT20, TK24, TKT24 and TK32, 2013 to 2018 (electric brakes)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-600 (Trail King Part 573 report September 26, 2017) covers 2013 to 2018 Trail King TK20, TKT20, TK24, TKT24 and TK32 trailers built February 1, 2013 to September 20, 2017. The axles were installed incorrectly so the electric brakes are reversed, and the operator may not be able to apply the full strength of the brakes. Trail King inspects all affected trailers and changes the brake orientation where needed, free of charge.",
+   "source_label": "NHTSA recall 17V-600 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V600-7719.PDF",
+   "source_date": "September 26, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "trail-king-17v614-caliper",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Trail King Industries",
+   "model": "OLB844NG-HH, 2018 (Meritor axles and MPA/MTA suspensions)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-614 (Trail King Part 573 report October 2, 2017) covers 2018 Trail King OLB844NG-HH trailers built June 20 to June 26, 2017 with Meritor trailer axles and MPA/MTA suspensions assembled at Meritor Frankfort from January 1 to August 4, 2017. The brake caliper bolts may not meet torque specifications, and a caliper failure would reduce braking performance and lengthen stopping distance; the report says it would not cause loss of control. Dealers inspect and repair the axles under Meritor instructions at no charge, with Meritor supplying parts.",
+   "source_label": "NHTSA recall 17V-614 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V614-7158.PDF",
+   "source_date": "October 2, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fruehauf-23v602-tire-pilot",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fruehauf Inc.",
+   "model": "Fruehauf Composite van trailer, 2025 (SAF-HOLLAND Tire Pilot Plus)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-602 (Fruehauf Part 573 report December 14, 2023) covers 2025 Fruehauf Composite van trailers built March 23 to August 10, 2023 with the SAF-HOLLAND Tire Pilot Plus electronic regulator control unit, SAF-HOLLAND part 2116300000520. The tire pressure regulation system may unintentionally lose pressure in all 8 tires at speeds above 45 mph, reducing vehicle control and stability and risking tread separation and road debris. The interim fix is to disable the tire pressure system and manage tire pressure by hand; the final fix was not known when the report was filed.",
+   "source_label": "NHTSA recall 23V-602 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V602-6511.PDF",
+   "source_date": "December 14, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fruehauf-mexico-20v564-gusset",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fruehauf de Mexico",
+   "model": "Trailer FB 53, 68,000 lb GVWR, 2018 to 2019 (rear impact guard)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-564 (Fruehauf de Mexico Part 573 report September 18, 2020) covers 2018 to 2019 Fruehauf Trailer FB 53, 68,000 lb GVWR, built April 13, 2018 to March 29, 2019. A bumper reinforcement gusset was left off in production, so the rear impact guard does not comply with FMVSS 223 and 224 and a passenger car in a rear end crash may go under the trailer. The missing gussets are stainless roadside XK-F0020-0020 and curbside XK-F0020-0021, or galvanized roadside XK-F0020-0018 and curbside XK-F0020-0019, and they are shipped to dealers and installed at no charge.",
+   "source_label": "NHTSA recall 20V-564 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V564-1388.PDF",
+   "source_date": "September 18, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "etnyre-14v067-slack-adjuster",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "E. D. Etnyre and Co.",
+   "model": "Etnyre asphalt tanker, heavy haul lowboy and live bottom dump trailers, 2012 (Gunite slack adjusters)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-067 (E. D. Etnyre defect report, recall issued April 4, 2011) covers 2012 Etnyre asphalt tanker, heavy haul low boy and live bottom dump trailers built November 2010 through April 2011 with Gunite slack adjusters, Etnyre parts 6450568 and 6450827. The report gives no defect description of its own and refers to Gunite recall 11E-008 for the defect, risk and remedy. Owners were notified by certified mail, and those who paid for repairs before notice were reimbursed under standard warranty guidelines.",
+   "source_label": "NHTSA recall 14V-067 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V067-8818P.pdf",
+   "source_date": "April 4, 2011 (recall issued)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kentucky-trailer-11v241-slack-adjuster",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Kentucky Trailer",
+   "model": "Kentucky Trailer semi trailers, 2011 (Gunite slack adjusters)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 11V-241 (Kentucky Trailer defect report April 15, 2011, Louisville, KY) covers 2011 Kentucky Trailer semi trailers built October 26, 2010 to March 17, 2011 with Gunite slack adjusters (the attached Gunite notice cites trailers built October 15, 2010 to January 31, 2011). Some slack adjuster housings may have a flow notch in the handle that can lead to a broken housing under normal braking load, making that brake inoperative and lengthening stopping distance; a noticeable drop in braking is the warning sign. The slack adjuster is replaced in full.",
+   "source_label": "NHTSA recall 11V-241 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCDNN-11V241-7697.pdf",
+   "source_date": "April 15, 2011",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-23v331-brake-line",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Ambulances",
+   "model": "Braun Chief XL, Express Plus and Liberty ambulances, 2019 to 2023 (rear brake lines)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-331 (Braun Ambulances Part 573 report May 9, 2023, Van Wert, OH) covers 2019 to 2023 Braun Chief XL, Express Plus and Liberty ambulances built March 1, 2019 to March 31, 2023. The right rear brake line may be contacted, leading to fatigue and failure that can happen while driving and increase the risk of a crash. Braun inspects and replaces the rear brake lines free of charge and routes them to remove any contact points between the liquid springs and chassis during actuation.",
+   "source_label": "NHTSA recall 23V-331 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V331-5780.PDF",
+   "source_date": "May 9, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

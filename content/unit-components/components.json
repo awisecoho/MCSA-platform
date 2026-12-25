@@ -13834,6 +13834,182 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Coach and Equipment Part 573 report for recall 25V-772 on 2025 Phoenix buses with QSTRAINT QRT-MAX (Q8-6209) and QRT-DELUXE (Q8-6200) wheelchair restraint retractors that may not auto-lock."
+  },
+  {
+   "slug": "trail-king-23v578-pin-on-axle-shims",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "Trail King Industries",
+   "models": "TKFA, TKPA, AB and AB EXT, 1992 to 2023 (pin-on axles and pivot extensions)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-578 Part 573 report: Trail King pin-on axle and pivot extension shim retention",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V578-3381.PDF",
+   "source_date": "August 14, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trail King Part 573 report for recall 23V-578 on TKFA, TKPA, AB and AB EXT trailers whose pin-on axle and pivot extension shims have no separate retention and can fall out if air suspension pressure is lost."
+  },
+  {
+   "slug": "trail-king-21v713-slider-suspension-beam",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Trail King Industries",
+   "models": "TK80ACS and TK80AACS, 2019 (rear sliding axle suspension)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-713 Part 573 report: Trail King TK80ACS sliding axle suspension beam cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V713-3555.PDF",
+   "source_date": "December 2, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trail King Part 573 report for recall 21V-713 on 2019 TK80ACS and TK80AACS trailers whose rear sliding axle suspension beams can rub a frame reinforcement on the slider pan (part 100253210) and crack."
+  },
+  {
+   "slug": "trail-king-24v866-tkht-subframe-beam",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Trail King Industries",
+   "models": "TKHT hydraulic tail trailer, 2020 to 2024 (subframe beam)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-866 Part 573 report: Trail King TKHT hydraulic tail subframe beam fatigue",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V866-7589.PDF",
+   "source_date": "December 19, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trail King Part 573 report for recall 24V-866 on 2020 to 2024 TKHT hydraulic tail trailers whose subframe beam can flex and crack at the suspension hangers, fixed with added reinforcements."
+  },
+  {
+   "slug": "trail-king-17v186-coupler-plate",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Trail King Industries",
+   "models": "ACS and AACS aluminum and aluminum-steel drop deck trailers, 2016 to 2017",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-186 Part 573 report: Trail King ACS and AACS fifth wheel coupler plate cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V186-3247.PDF",
+   "source_date": "March 15, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trail King Part 573 report for recall 17V-186 on 2016 to 2017 ACS and AACS drop deck trailers whose fifth wheel coupler plate is too thin and may crack at the outer rear corners."
+  },
+  {
+   "slug": "trail-king-17v600-reversed-electric-brakes",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Trail King Industries",
+   "models": "TK20, TKT20, TK24, TKT24 and TK32, 2013 to 2018 (electric brakes)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-600 Part 573 report: Trail King axles installed with electric brakes reversed",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V600-7719.PDF",
+   "source_date": "September 26, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trail King Part 573 report for recall 17V-600 on 2013 to 2018 TK20, TKT20, TK24, TKT24 and TK32 trailers whose axles were installed so the electric brakes are reversed."
+  },
+  {
+   "slug": "trail-king-17v614-meritor-caliper-bolts",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Trail King Industries",
+   "models": "OLB844NG-HH, 2018 (Meritor axles and MPA/MTA suspensions)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-614 Part 573 report: Trail King Meritor axle brake caliper bolt torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V614-7158.PDF",
+   "source_date": "October 2, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trail King Part 573 report for recall 17V-614 on 2018 OLB844NG-HH trailers with Meritor axles and MPA/MTA suspensions whose brake caliper bolts may not meet torque specification."
+  },
+  {
+   "slug": "fruehauf-23v602-tire-pilot-plus",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Fruehauf Inc.",
+   "models": "Fruehauf Composite van trailer, 2025 (SAF-HOLLAND Tire Pilot Plus)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-602 Part 573 report: Fruehauf Composite van SAF-HOLLAND Tire Pilot Plus pressure loss",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V602-6511.PDF",
+   "source_date": "December 14, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fruehauf Part 573 report for recall 23V-602 on 2025 Fruehauf Composite van trailers whose SAF-HOLLAND Tire Pilot Plus regulator control unit (part 2116300000520) may deflate all 8 tires above 45 mph."
+  },
+  {
+   "slug": "fruehauf-mexico-20v564-rear-guard-gusset",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Fruehauf de Mexico",
+   "models": "Trailer FB 53, 68,000 lb GVWR, 2018 to 2019 (rear impact guard)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-564 Part 573 report: Fruehauf de Mexico FB 53 rear impact guard gusset missing",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V564-1388.PDF",
+   "source_date": "September 18, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fruehauf de Mexico Part 573 report for recall 20V-564 on 2018 to 2019 FB 53 trailers built without a rear bumper reinforcement gusset (FMVSS 223 and 224), listing the gusset part numbers."
+  },
+  {
+   "slug": "etnyre-14v067-gunite-slack-adjuster",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "E. D. Etnyre and Co.",
+   "models": "Etnyre asphalt tanker, heavy haul lowboy and live bottom dump trailers, 2012 (Gunite slack adjusters)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-067 defect report: Etnyre trailers with Gunite slack adjusters (Gunite recall 11E-008)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V067-8818P.pdf",
+   "source_date": "April 4, 2011 (recall issued)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Etnyre defect report for recall 14V-067 on 2012 asphalt tanker, heavy haul lowboy and live bottom dump trailers with Gunite slack adjusters (Etnyre parts 6450568 and 6450827), which points to Gunite recall 11E-008 for the defect details."
+  },
+  {
+   "slug": "kentucky-trailer-11v241-gunite-slack-adjuster",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Kentucky Trailer",
+   "models": "Kentucky Trailer semi trailers, 2011 (Gunite slack adjusters)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 11V-241 defect report: Kentucky Trailer Gunite slack adjuster housing flow notch",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCDNN-11V241-7697.pdf",
+   "source_date": "April 15, 2011",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Kentucky Trailer defect report for recall 11V-241 on 2011 semi trailers with Gunite slack adjusters whose housing may have a flow notch in the handle and break under braking load."
+  },
+  {
+   "slug": "braun-23v331-rear-brake-line-routing",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Braun Ambulances",
+   "models": "Braun Chief XL, Express Plus and Liberty ambulances, 2019 to 2023 (rear brake lines)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-331 Part 573 report: Braun Chief XL, Express Plus and Liberty right rear brake line contact",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V331-5780.PDF",
+   "source_date": "May 9, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun Ambulances Part 573 report for recall 23V-331 on 2019 to 2023 Chief XL, Express Plus and Liberty ambulances whose right rear brake line may be contacted and fatigue, fixed by replacing and rerouting the rear brake lines."
   }
  ]
 }
