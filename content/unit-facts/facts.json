@@ -11878,6 +11878,36 @@
    "source_url": "https://www.mauicounty.gov/DocumentCenter/View/96201",
    "source_date": "No date printed (IFB 14-15/P-59)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-county-ga-ambulance-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Pierce County GA spec",
+   "model": "Type I 12 ft modular on Dodge B3500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce County GA's ambulance spec calls for a Type I 12 ft modular body on a Dodge B3500 4x2 diesel chassis with 84 in. CA, body exterior 149 in. long, 96 in. wide and 72 in. high, with a V-Mux 12V electrical system with two rocker switch panels, a Vanner 1100 W inverter with 50 A charger, a Whelen Howler siren and a KKK spec reflective package.",
+   "source_label": "Pierce County GA ambulance RFP specifications (piercecountyga.gov)",
+   "source_url": "https://piercecountyga.gov/currentbids/SPECSPierceCountyambulanceRFPVer.43025.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-county-ga-ambulance-cot-oxygen",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Pierce County GA spec",
+   "model": "Type I 12 ft modular on Dodge B3500",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Pierce County GA's ambulance spec lists a center mounted Stryker floor plate with power source for the cot fastener and a Stryker auto loader system, a Zico QRM-V bracket on the back wall for M and H oxygen cylinders, two Zico QR-D-2 brackets for D cylinders below the pass-thru, a 50 PSI preset regulator, one O2 outlet at the head end of the squad wall and a dual outlet in the action area.",
+   "source_label": "Pierce County GA ambulance RFP specifications (piercecountyga.gov)",
+   "source_url": "https://piercecountyga.gov/currentbids/SPECSPierceCountyambulanceRFPVer.43025.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

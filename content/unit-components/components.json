@@ -11189,6 +11189,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "County bid spec for a 6x6 elliptical tanker on a Peterbilt 367, covering tank size and material and the required cab signs, plates and labels."
+  },
+  {
+   "slug": "pierce-county-ga-type-1-ambulance-rfp-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Pierce County GA bid spec (builder not named)",
+   "models": "Type I 12 ft modular body on Dodge B3500 4x2 diesel, 84 CA",
+   "resource_kind": "spec_guide",
+   "title": "Pierce County GA Type I ambulance RFP specifications",
+   "source_url": "https://piercecountyga.gov/currentbids/SPECSPierceCountyambulanceRFPVer.43025.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid spec for a Type I modular ambulance, listing the chassis, module size, V-Mux electrical system, Stryker cot mount and loader, and oxygen system brackets and outlets."
   }
  ]
 }
