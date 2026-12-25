@@ -9625,6 +9625,156 @@
    "source_url": "https://ferdinandindiana.org/wp-content/uploads/2026/08/Fire-Dept-Bid-for-Rescue-Truck-1.pdf",
    "source_date": "July 23, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-950-current-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "950 wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Caterpillar's product page lists the current 950 with a Cat C7.1 engine rated 253 hp gross at 2,100 rpm, an operating weight of 42,461 lb with a 4.1 cubic yard general purpose bucket, 40,690 lbf breakout force, and a full turn static tipping load of 24,694 lb with tire deflection. It meets EPA Tier 4 Final.",
+   "source_label": "Cat 950 Medium Wheel Loader product page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/wheel-loaders/medium-wheel-loaders/130308.html",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-950m-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "950M wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Caterpillar's 2017 950M brochure lists a C7.1 ACERT Tier 4 Final engine at 230 hp net, a 42,357 lb operating weight, buckets from 3.3 to 12.0 cubic yards, 40,690 lbf breakout force, an 11 ft wheelbase, 11 ft 4 in. to the top of the ROPS, and a length without bucket of 22 ft 8 in. (standard lift).",
+   "source_label": "Cat 950M specifications, form AEXQ1166-02",
+   "source_url": "https://www.petersoncat.com/sites/cat/files/products/documents/18581223-32576.pdf",
+   "source_date": "02-2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-210-p-tier-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "210 P-Tier excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere's 210 P-Tier sheet lists a PowerTech 6.8 L engine at 159 hp net, an operating weight of 51,940 lb with standard counterweight, a 21 ft 11 in. maximum dig depth and 32 ft 7 in. reach, a 31,698 lbf SAE bucket digging force, 13.3 rpm swing speed, and an overall length of 31 ft 8 in. and height of 9 ft 11 in.",
+   "source_label": "John Deere 210 P-Tier excavator specifications",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/ME210PAU-210-p-tier-excavator.pdf",
+   "source_date": "Form ME210PAU (25-01)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-vacuum-sweeper-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Vacuum sweeper (256-850D)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD's 2023 spec 256-850D asks for a vacuum sweeper on a 35,000 lb GVWR chassis with a 300 hp 7.7 L diesel, a 10 cubic yard stainless hopper with a 55 degree discharge angle, a single stage fan rated for 68 in. of water column at the nozzles, a 28 in. steel gutter broom, and a 530 gallon stainless water tank. It names a Freightliner M2-106 with a Bucher VS80h unit as representative.",
+   "source_label": "Louisiana DOTD spec 256-850D",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8370900-02.pdf",
+   "source_date": "Rev. 5/15/2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tarrant-regen-sweeper-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Tarrant County, TX",
+   "model": "Regenerative air sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tarrant County's 2023 bid asks for a regenerative air sweeper on a chassis of at least 31,000 lb GVWR with a 200 hp 6.7 L diesel and Allison 2500 RDS, a John Deere 4045HFC04 auxiliary engine of 99 hp or equal, a hopper of about 7.3 cubic yards, twin 43 in. gutter brooms, 330 gallons of polyethylene water tanks, and a turbine blower not over 3000 RPM.",
+   "source_label": "Tarrant County RFB 2023-129",
+   "source_url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Bids%20and%20RFPs/2023-bids-rfps/2023-129_RFB.pdf",
+   "source_date": "Bids due May 22, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kingsport-regen-sweeper-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "City of Kingsport, TN",
+   "model": "Regenerative air sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Kingsport's 2018 bid asks for a regenerative air sweeper on a 31,000 lb GVWR chassis with at least a 167 in. wheelbase, a pickup head at least 41 in. by 87 in., a turbine of at least 3,000 RPM and 20,000 CFM with a 14 in. intake, two 43 in. gutter brooms for a 142 in. sweep path, a 7.2 cubic yard hopper, a 220 gallon water tank, and a 99 hp auxiliary diesel.",
+   "source_label": "City of Kingsport street sweeper bid packet",
+   "source_url": "https://www.kingsporttn.gov/Uploads/Street%20Sweeper%20Bid%20Packet%2018.pdf",
+   "source_date": "Issued 03/12/2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-piu-2025-wa-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "2025 Police Interceptor Utility (K8A)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington DES's spec page for the 2025 Ford Police Interceptor Utility AWD lists a 3.3 L V6 at 285 hp with a police-calibrated 10-speed automatic, a 136 mph top speed, a 21.4 gallon fuel tank, a 3.73 axle, a heavy duty 250 amp DC/DC converter in place of an alternator, a 100 watt siren and speaker prep kit, and 75 mph rear impact crash testing.",
+   "source_label": "Washington DES vehicle specifications, 2025 Ford PIU",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2679",
+   "source_date": "2025 model year",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-piu-2020-police-package",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "2020 Police Interceptor Utility (K8A)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Nevada's 2020 Police Interceptor Utility bid lists a standard 3.3 L hybrid with AWD and a 220 amp DC/DC converter, a 114 in. wheelbase, front seats with steel intrusion plates, a certified speedometer, and 75 mph rear impact rating that requires the factory-location full-size spare. Ford option codes include 90D to 90G for ballistic door panels, 67U for the ultimate wiring package, 18X for the 100 watt siren speaker and 47A for police engine idle.",
+   "source_label": "Nevada State Purchasing bid 8477, 2020 Ford PIU",
+   "source_url": "https://purchasing.nv.gov/uploadedFiles/purchasingnvgov/content/Contracts/Vehicles/1-2pjwford(1).pdf",
+   "source_date": "Updated 2019-01-14",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rochester-nh-combo-truck-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Rochester, NH",
+   "model": "Dual engine combination truck",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rochester, NH's bid asks for a combination truck on a Freightliner 114SD 4x2 at 43,000 lb GVWR with a Cummins L9-370, a Roots 824 RCS blower of 5,197 CFM free air, a round 1/4 in. Corten debris body of at least 9 cubic yards with a 50 degree dump, 1,000 gallons of polyethylene water, a Giant triplex pump at 60 GPM and 3,000 psi on a gasoline auxiliary engine, a front reel for 600 ft of 1 in. hose, and an 8 in. boom. It names the Vac-Con PD3690H/1000LHA.",
+   "source_label": "City of Rochester, NH bid 24-16",
+   "source_url": "https://www.rochesternh.gov/sites/g/files/vyhlif9211/f/bids/24-16_vacuum_truck.pdf",
+   "source_date": "Bids due October 18, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tulsa-jet-rodder-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Tulsa, OK",
+   "model": "Sewer jet rodder",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tulsa's 2026 bid asks for a jet rodder on a 33,000 lb GVW conventional chassis with a 190 in. wheelbase, a Cummins L9 of at least 325 hp and an Allison 3500 RDS, a 2,500 gallon polyethylene water tank at frame level, a water pump rated 100 GPM set to deliver 80 GPM at 2,500 psi continuous, and a telescoping, rotating reel for 1,000 ft of 1 in. hose.",
+   "source_label": "City of Tulsa IFB 26-534",
+   "source_url": "https://www.cityoftulsa.org/media/30167/ifb-26-534-vacuum-truck.pdf",
+   "source_date": "Issued 03/10/2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

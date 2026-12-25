@@ -8979,6 +8979,166 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Town bid specification for a light rescue body, with chassis, compartments, lighting, light tower, dimensions and required plates."
+  },
+  {
+   "slug": "cat-950-medium-wheel-loader-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "950 medium wheel loader (current)",
+   "resource_kind": "product_page",
+   "title": "Cat 950 Medium Wheel Loader product page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/wheel-loaders/medium-wheel-loaders/130308.html",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Caterpillar's US product page for the current 950 wheel loader with engine, power, operating weight, breakout force and tipping loads."
+  },
+  {
+   "slug": "cat-950m-wheel-loader-spec-sheet-aexq1166",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "950M wheel loader",
+   "resource_kind": "spec_guide",
+   "title": "Cat 950M wheel loader specifications, form AEXQ1166-02 (dealer copy hosted by Peterson Cat)",
+   "source_url": "https://www.petersoncat.com/sites/cat/files/products/documents/18581223-32576.pdf",
+   "source_date": "02-2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Caterpillar specification brochure for the 950M, hosted by a Cat dealer, with engine, power, weight, bucket range, tipping loads and dimensions."
+  },
+  {
+   "slug": "deere-210-p-tier-excavator-sheet",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "210 P-Tier excavator",
+   "resource_kind": "spec_guide",
+   "title": "John Deere 210 P-Tier excavator specifications, form ME210PAU (25-01)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/ME210PAU-210-p-tier-excavator.pdf",
+   "source_date": "Form ME210PAU (25-01)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Deere specification sheet for the 210 P-Tier mid-size excavator with engine, power, weights, dig depth, reach and digging forces."
+  },
+  {
+   "slug": "louisiana-dotd-vacuum-sweeper-256-850d",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Vacuum street sweeper on 35,000 lb GVWR chassis (Freightliner M2-106 and Bucher VS80h representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 256-850D: vacuum street sweeper truck",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8370900-02.pdf",
+   "source_date": "Rev. 5/15/2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT specification for a truck-mounted vacuum sweeper, with hopper, fan, nozzles, brooms, water tank and sweep drive."
+  },
+  {
+   "slug": "tarrant-county-tx-regen-air-sweeper-2023-129",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Tarrant County, TX (bid spec)",
+   "models": "Truck mounted regenerative air sweeper with John Deere 4045HFC04 auxiliary engine",
+   "resource_kind": "spec_guide",
+   "title": "Tarrant County RFB 2023-129: truck mounted regenerative air street sweeper",
+   "source_url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Bids%20and%20RFPs/2023-bids-rfps/2023-129_RFB.pdf",
+   "source_date": "Bids due May 22, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid for a regenerative air sweeper, with chassis, auxiliary engine, hopper, brooms, water tanks and blower."
+  },
+  {
+   "slug": "kingsport-tn-regen-air-sweeper-2018",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "City of Kingsport, TN (bid spec)",
+   "models": "Diesel regenerative air street sweeper on 31,000 lb GVWR conventional chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Kingsport street sweeper bid packet",
+   "source_url": "https://www.kingsporttn.gov/Uploads/Street%20Sweeper%20Bid%20Packet%2018.pdf",
+   "source_date": "Issued 03/12/2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid for a regenerative air sweeper, with chassis, pickup head, blower, brooms, hopper, water tank and auxiliary engine."
+  },
+  {
+   "slug": "wa-des-2025-ford-piu-k8a-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "2025 Police Interceptor Utility AWD (K8A)",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES vehicle specifications: 2025 Ford Police Interceptor Utility AWD (K8A)",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2679",
+   "source_date": "2025 model year",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State vehicle contract spec page for the 2025 Ford Police Interceptor Utility with engine, top speed, electrical and police features."
+  },
+  {
+   "slug": "nevada-2020-ford-piu-bid-8477",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "2020 Police Interceptor Utility (K8A) hybrid",
+   "resource_kind": "spec_guide",
+   "title": "Nevada State Purchasing bid 8477: 2020 Ford Police Interceptor Utility cost matrix and option list",
+   "source_url": "https://purchasing.nv.gov/uploadedFiles/purchasingnvgov/content/Contracts/Vehicles/1-2pjwford(1).pdf",
+   "source_date": "Updated 2019-01-14",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State police vehicle contract page with standard police package content and Ford option codes for lighting, wiring, ballistic panels and more."
+  },
+  {
+   "slug": "rochester-nh-combination-vacuum-truck-24-16",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "City of Rochester, NH (bid spec)",
+   "models": "Dual engine combination truck (Vac-Con PD3690H/1000LHA representative)",
+   "resource_kind": "spec_guide",
+   "title": "City of Rochester, NH bid 24-16: vacuum dual engine combination truck",
+   "source_url": "https://www.rochesternh.gov/sites/g/files/vyhlif9211/f/bids/24-16_vacuum_truck.pdf",
+   "source_date": "Bids due October 18, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid for a dual engine combination sewer truck, with chassis, PD blower, debris body, water tank, triplex pump, hose reel and boom."
+  },
+  {
+   "slug": "tulsa-ok-jet-rodder-ifb-26-534",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "City of Tulsa, OK (bid spec)",
+   "models": "Truck mounted sewer jet rodder on 33,000 lb GVW chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Tulsa IFB 26-534: vacuum truck (sewer jet rodder)",
+   "source_url": "https://www.cityoftulsa.org/media/30167/ifb-26-534-vacuum-truck.pdf",
+   "source_date": "Issued 03/10/2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid for a sewer jet rodder with chassis, 2,500 gallon water tank, 80 GPM water pump and 1,000 ft hose reel."
   }
  ]
 }
