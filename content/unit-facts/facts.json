@@ -13088,6 +13088,96 @@
    "source_url": "https://rosap.ntl.bts.gov/view/dot/62561/dot_62561_DS1.pdf",
    "source_date": "June 2022",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "arboc-som-2021-weights-seating",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ARBOC Specialty Vehicles",
+   "model": "Spirit of Mobility (2021) on Chevrolet Express 4500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In FTA bus test report LTI-BT-R2021-06 (November 2021), a 2021 ARBOC Spirit of Mobility (27 ft 10 in) was built on a modified Chevrolet Express 4500 chassis, with the frame cut and dropped behind the driver's seat and over the rear axle. It had GVWR 14,200 lb and a measured curb weight of 10,520 lb (4,230 lb front, 6,290 lb rear). It seated 21 including the driver, with 6 seats folding for 2 wheelchair positions, and had a BraunAbility BF-3462NY-2S bi-fold electric ramp at the curbside main door and a GM 6.6 L gasoline engine with a 6-speed automatic.",
+   "source_label": "FTA bus test report LTI-BT-R2021-06 (Larson Transportation Institute, Penn State), posted by NYSDOT",
+   "source_url": "https://dot.ny.gov/document/lot-f-arboc-mobility-test-report",
+   "source_date": "November 29, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "arboc-som-2021-durability-defects",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ARBOC Specialty Vehicles",
+   "model": "Spirit of Mobility (2021) on Chevrolet Express 4500",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In FTA bus test report LTI-BT-R2021-06, durability testing of a 2021 ARBOC Spirit of Mobility over 7,525 miles found a cracked lower core support, separation of the body framework from the OEM Chevrolet body at several locations, cracked welds on the front bumper bracket and roof framework, and a crack in the gas tank near its rear mounting bracket. The bus has no tow eyes or hooks, so static towing was not tested.",
+   "source_label": "FTA bus test report LTI-BT-R2021-06 (Larson Transportation Institute, Penn State), posted by NYSDOT",
+   "source_url": "https://dot.ny.gov/document/lot-f-arboc-mobility-test-report",
+   "source_date": "November 29, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "champion-defender-m2-weights-lift",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Champion Bus",
+   "model": "Defender on Freightliner Business Class M2",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In FTA STURAA test report PTI-BT-R0911 (December 2009), a Champion Bus / General Coach America Defender (35 ft 5 in) on a Freightliner Business Class M2 chassis weighed 16,440 lb curb (7,180 lb front, 9,260 lb rear), 21,630 lb at seated load and 24,540 lb gross. It had 29 seats including the driver and 2 wheelchair positions, a Braun NL919F1BHB-2 hydraulic platform lift at the right rear, a front-mounted Mercedes-Benz OM926 LA diesel with a 60-gallon fuel tank and an Allison 2200 automatic.",
+   "source_label": "FTA bus test report PTI-BT-R0911 (Larson Transportation Institute, Penn State), posted by NYSDOT",
+   "source_url": "https://dot.ny.gov/document/lots-i-j-and-k-champion-defender-test-report",
+   "source_date": "December 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-pacifica-ada-2022-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "BraunAbility",
+   "model": "Chrysler Pacifica / Voyager ADA (2022), side-entry manual in-floor ramp",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In FTA bus test report LTI-BT-R2023-08 (November 2023), a 2022 Chrysler Pacifica/Voyager ADA conversion by BraunAbility, on a Voyager LX with the original floor dropped for the wheelchair space and in-floor ramp, was 16 ft 11.5 in long on a 121.5 in wheelbase, with GVWR 6,055 lb and curb weight 4,720 lb (2,550 lb front, 2,170 lb rear). It had 5 seats including the driver plus 1 wheelchair position, a BraunAbility 515971ADS manual pull-out ramp at the curbside rear door, a 3.6 L V6 and a 948TE 9-speed automatic. The one reliability failure was a crack in the unibody.",
+   "source_label": "FTA bus test report LTI-BT-R2023-08 (Larson Transportation Institute, Penn State), posted by NYSDOT",
+   "source_url": "https://dot.ny.gov/document/lot-braun-test-report",
+   "source_date": "November 13, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "phoenix-e450-weights-lift-springs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Coach & Equipment",
+   "model": "Phoenix on Ford E-450 Super Duty",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In FTA STURAA test report PTI-BT-R0514 (November 2005), a Coach & Equipment Phoenix (25 ft 4.5 in) on a Ford E-450 Super Duty had GVWR 14,050 lb and curb weight 10,600 lb, and its 9,450 lb rear axle rating limited the seated load test weight to 13,410 lb. It had 15 seats including the driver, 2 wheelchair positions, a Braun wheelchair lift, a 6.0 L Power Stroke diesel and a TorqShift 5-speed. Durability testing found broken rear spring center bolts, broken shackle rivets and worn rear spring bushings.",
+   "source_label": "FTA bus test report PTI-BT-R0514 (Larson Transportation Institute, Penn State), posted by NYSDOT",
+   "source_url": "https://dot.ny.gov/document/lots-d-e-and-g-phoenix-test-report",
+   "source_date": "November 2005",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "madera-schwarze-regen-rfp-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Schwarze",
+   "model": "Regenerative air sweeper, 8 cu yd, on Freightliner M2",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a City of Madera, CA council report (February 2019), the city awarded a Schwarze 8 cu yd diesel PM-10 certified regenerative air sweeper on a Freightliner M2 chassis (2018 or newer, minimum 33,000 lb GVW). Its RFP minimums were a 7.3 cu yd hopper, a 240-gallon removable polyethylene water tank, 42 in hydraulic side brooms, a 90 x 30 in pickup head, a 3,300 rpm blower, 12,000 lb front and 21,000 lb rear axles, a 20-gallon hydraulic reservoir and a hopper floor angle of at least 50 degrees when dumping.",
+   "source_label": "City of Madera, CA council report on street sweeper bid award (Item C-5, RFP 201819-01)",
+   "source_url": "https://madera.gov/wp-content/uploads/2019/02/C-5-022019-Municipal-Mtnc-Equipment-Inc-Street-Sweeper.pdf",
+   "source_date": "February 20, 2019",
+   "checked_on": "2026-12-25"
   }
  ]
 }

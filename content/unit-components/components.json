@@ -12062,6 +12062,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA-sponsored Southwest Research Institute survey of engine firewalls on 16 buses from model years 1994 to 2021: motorcoaches, transit buses, cutaway and medium-size buses and school buses. Gives firewall area, number of penetrations and penetration share for each bus."
+  },
+  {
+   "slug": "fta-bustest-arboc-spirit-of-mobility-2021",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ARBOC Specialty Vehicles",
+   "models": "Spirit of Mobility (2021) on Chevrolet Express 4500",
+   "resource_kind": "spec_guide",
+   "title": "FTA bus test report LTI-BT-R2021-06: ARBOC Spirit of Mobility",
+   "source_url": "https://dot.ny.gov/document/lot-f-arboc-mobility-test-report",
+   "source_date": "November 29, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal Transit Administration bus test of a 2021 ARBOC Spirit of Mobility cutaway in the 7-year/200,000-mile category, posted by NYSDOT. Covers the modified chassis, dimensions, weights, seating and wheelchair positions, ramp, doors, powertrain, braking, handling, structural and durability results and the defects found."
+  },
+  {
+   "slug": "fta-bustest-champion-defender",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Champion Bus",
+   "models": "Defender on Freightliner Business Class M2",
+   "resource_kind": "spec_guide",
+   "title": "FTA bus test report PTI-BT-R0911: Champion Bus / General Coach America Defender",
+   "source_url": "https://dot.ny.gov/document/lots-i-j-and-k-champion-defender-test-report",
+   "source_date": "December 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal Transit Administration STURAA test of a Champion Bus / General Coach America Defender in the 10-year/350,000-mile category, posted by NYSDOT. Covers the chassis, dimensions, weights, seating, lift, doors, powertrain and the handling, structural, fuel economy, noise and durability results."
+  },
+  {
+   "slug": "fta-bustest-braun-pacifica-ada-2022",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Wheelchair ramp",
+   "maker": "BraunAbility",
+   "models": "Chrysler Pacifica / Voyager ADA (2022), side-entry manual in-floor ramp",
+   "resource_kind": "spec_guide",
+   "title": "FTA bus test report LTI-BT-R2023-08: BraunAbility Chrysler Pacifica/Voyager ADA",
+   "source_url": "https://dot.ny.gov/document/lot-braun-test-report",
+   "source_date": "November 13, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal Transit Administration bus test of a 2022 BraunAbility wheelchair-accessible Chrysler Pacifica/Voyager in the 4-year/100,000-mile category, posted by NYSDOT. Covers the modified floor, dimensions, weights, seating, ramp, doors, powertrain and the braking, handling, structural and durability results."
+  },
+  {
+   "slug": "fta-bustest-coach-equipment-phoenix",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Coach & Equipment",
+   "models": "Phoenix on Ford E-450 Super Duty",
+   "resource_kind": "spec_guide",
+   "title": "FTA bus test report PTI-BT-R0514: Coach & Equipment Phoenix",
+   "source_url": "https://dot.ny.gov/document/lots-d-e-and-g-phoenix-test-report",
+   "source_date": "November 2005",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal Transit Administration STURAA test of a diesel Coach & Equipment Phoenix cutaway in the 7-year/200,000-mile category, posted by NYSDOT. Covers the chassis, dimensions, weights and axle limits, seating, lift, doors, powertrain, structural results and the suspension and other repairs during durability testing."
+  },
+  {
+   "slug": "madera-ca-2019-schwarze-regen-sweeper-award",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Schwarze",
+   "models": "Regenerative air sweeper, 8 cu yd, on Freightliner M2",
+   "resource_kind": "spec_guide",
+   "title": "City of Madera, CA street sweeper bid award with RFP specifications (2019)",
+   "source_url": "https://madera.gov/wp-content/uploads/2019/02/C-5-022019-Municipal-Mtnc-Equipment-Inc-Street-Sweeper.pdf",
+   "source_date": "February 20, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City council report awarding a Schwarze 8 cu yd regenerative air sweeper on a Freightliner M2 chassis, with the city's RFP and addendum. Lists the minimum hopper, water tank, broom, pickup head, axle, hydraulic and dump specifications and the warranty terms."
   }
  ]
 }
