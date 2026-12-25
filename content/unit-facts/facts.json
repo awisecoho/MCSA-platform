@@ -17542,6 +17542,177 @@
    "source_url": "https://media.stellantisnorthamerica.com/pdf.do?id=12118",
    "source_date": "March 18, 2012",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v511-recall",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Toyota",
+   "model": "Camry Hybrid 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Toyota recall 26V511 (August 6, 2026) covers 2025 to 2026 Camry Hybrid models whose 7-inch combination meter may go blank from a startup sequence error, and the turn signals, hazard lamps and some warning buzzers such as the seat belt reminder may not work. Dealers update the combination meter software.",
+   "source_label": "NHTSA recall 26V511 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V511-8251.pdf",
+   "source_date": "August 6, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v110-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Toyota",
+   "model": "Corolla 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Toyota recall 26V110 (February 25, 2026) covers 2026 Corolla models built in a short November 2025 window whose headlamp lenses may lack the optical axis marking that FMVSS No. 108 requires, which could lead to improper aiming during service. Dealers replace both headlamp assemblies.",
+   "source_label": "NHTSA recall 26V110 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V110-5688.pdf",
+   "source_date": "February 25, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-25v869-recall",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Toyota",
+   "model": "Camry Hybrid 2025 to 2026 and Corolla Cross Hybrid 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Toyota recall 25V869 covers 2025 to 2026 Camry Hybrid and 2026 Corolla Cross Hybrid models where a bolt inside the hybrid inverter may be improperly torqued. It can cause a warning lamp, limp mode or loss of motive power, or a short circuit with heat damage and fire risk. Dealers inspect the bolt and re-torque it or replace the inverter.",
+   "source_label": "NHTSA recall 25V869 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V869-5109.pdf",
+   "source_date": "February 10, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v765-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Honda and Acura",
+   "model": "Honda Civic 2012 to 2013, CR-V 2012 to 2013, Accord 2013; Acura ILX 2013, RDX 2013",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Honda recall 26V765 (November 19, 2026) covers 2012 to 2013 Civic and CR-V, 2013 Accord, and 2013 Acura ILX and RDX. Takata frontal airbag inflator propellant can degrade with humidity and temperature swings and the inflator can rupture, sending metal fragments through the cushion. Dealers replace the driver or passenger inflator with a different supplier's part.",
+   "source_label": "NHTSA recall 26V765 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V765-0225.pdf",
+   "source_date": "November 19, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v366-recall",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Honda",
+   "model": "CR-V Fuel Cell EV 2025 to 2026, CR-V Hybrid 2023 to 2026, Accord Hybrid 2023 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Honda recall 26V366 (June 4, 2026) covers 2023 to 2026 CR-V Hybrid and Accord Hybrid and 2025 to 2026 CR-V Fuel Cell EV. If the tire repair kit nozzle is not connected to the valve properly, pressure can build in the sealant bottle and the cap can detach and injure the user. Dealers replace the kit nozzle or sealant bottle.",
+   "source_label": "NHTSA recall 26V366 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V366-2401.pdf",
+   "source_date": "June 4, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v054-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Honda",
+   "model": "Accord 2023, HR-V 2024, Pilot 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Honda recall 26V054 (January 29, 2026) covers 2023 Accord, 2024 HR-V and 2024 Pilot vehicles fitted with driver seat cushion frames that should have been scrapped under recall 24V-859. Improperly torqued bolts can loosen and fall off, letting the driver seat wobble. Dealers replace the driver seat cushion frame.",
+   "source_label": "NHTSA recall 26V054 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V054-4581.pdf",
+   "source_date": "January 29, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v332-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Honda and Acura",
+   "model": "Honda Civic and Accord 2016 to 2022, CR-V 2017 to 2022, Fit, Insight, HR-V, Pilot, Odyssey and others; Acura TLX, RDX, MDX",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Honda recall 26V332 (May 21, 2026) covers many Honda and Acura models, including 2016 to 2022 Civic and Accord and 2017 to 2022 CR-V. A capacitor in the front passenger seat weight sensor can crack from humidity, so the passenger airbag may deploy when it should be suppressed; the SRS light may come on and the passenger airbag indicator may stay off. Dealers replace the sensor.",
+   "source_label": "NHTSA recall 26V332 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V332-6150.pdf",
+   "source_date": "May 21, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-25v744-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Toyota, Lexus and Subaru",
+   "model": "Toyota, Lexus and Subaru Solterra models with Panoramic View Monitor, 2022 to 2026 (Camry Hybrid, Prius, RAV4, Highlander, ES, RX and others)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Toyota recall 25V744 (October 30, 2025) covers Toyota, Lexus and Subaru Solterra models with the Panoramic View Monitor, including the 2025 to 2026 Camry Hybrid. Parking Assist ECU software can briefly freeze the rearview image or keep it from showing on the next start, so the vehicle may not meet FMVSS No. 111. Dealers update the ECU software.",
+   "source_label": "NHTSA recall 25V744 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V744-2593.pdf",
+   "source_date": "October 30, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tesla-model-y-allowed-operations",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Model Y 2020 to 2024",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tesla's 2020 to 2024 Model Y materials page allows sectioning only at approved locations and limits aluminum heat to 212 F (100 C); steel can take controlled heat up to 1200 F (650 C). Hydraulic structural pulling equipment and frame-mounted tension towers are not allowed, any part with an attached crash sensor must be replaced, and the HV disablement procedure comes before welding.",
+   "source_label": "Tesla Model Y collision repair manual",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y/HTML/en-us/GUID-B4A61C9E-4CE2-4D9A-B9B3-B6D74EEFE038.html",
+   "source_date": "Last modified December 19, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tesla-model-y-sp-castings",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Model Y Structural Pack 2022 to 2024",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tesla's 2022 to 2024 Model Y Structural Pack repair manual has separate cast front under body procedures for vehicles built through February 7, 2024 and after it, and rear panel side procedures for both 1-piece and 2-piece cast rear under body builds. Cast front and 1-piece rear under body repair guidelines sit under Part Repairability Guidelines.",
+   "source_label": "Tesla Model Y Structural Pack collision repair manual",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y_SP/HTML/en-us/index.html",
+   "source_date": "Last modified December 19, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tesla-model-s-2021-castings",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Model S 2021 and later",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tesla's 2021+ Model S collision repair manual lists separate repair guidelines for the cast rear node, cast front shock tower and cast front torque box inner, plus sill repair guidelines and windshield and roof glass guidelines, under Part Repairability Guidelines.",
+   "source_label": "Tesla 2021+ Model S collision repair manual",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_S_Palladium/HTML/en-us/index.html",
+   "source_date": "2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

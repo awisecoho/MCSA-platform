@@ -16796,6 +16796,222 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Chrysler Group press release introducing the Dodge Durango Special Service for police and fire departments and government agencies. A Special Service, not a Durango Pursuit."
+  },
+  {
+   "slug": "nhtsa-26v511-report",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Toyota",
+   "models": "Camry Hybrid 2025 to 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V511 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V511-8251.pdf",
+   "source_date": "August 6, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Toyota Part 573 safety recall report 26V511 (Toyota 26TB16/26TA16) for the Camry Hybrid 7-inch combination meter, supplied by Visteon."
+  },
+  {
+   "slug": "nhtsa-26v110-report",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Toyota",
+   "models": "Corolla 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V110 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V110-5688.pdf",
+   "source_date": "February 25, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Toyota Part 573 safety recall report 26V110 (Toyota 26TA05) for 2026 Corolla headlamp assemblies made by North American Lighting."
+  },
+  {
+   "slug": "nhtsa-25v869-report",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Toyota",
+   "models": "Camry Hybrid 2025 to 2026 and Corolla Cross Hybrid 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V869 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V869-5109.pdf",
+   "source_date": "February 10, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Toyota Part 573 safety recall report 25V869 (Toyota 25TB15/25TA15) for the hybrid inverter assembly supplied by Denso Manufacturing Tennessee."
+  },
+  {
+   "slug": "nhtsa-26v765-report",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Airbags and restraints",
+   "maker": "Honda and Acura",
+   "models": "Honda Civic 2012 to 2013, CR-V 2012 to 2013, Accord 2013; Acura ILX 2013, RDX 2013",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V765 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V765-0225.pdf",
+   "source_date": "November 19, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Honda Part 573 safety recall report 26V765 for Takata driver and passenger frontal airbag inflators."
+  },
+  {
+   "slug": "nhtsa-26v366-report",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Honda",
+   "models": "CR-V Fuel Cell EV 2025 to 2026, CR-V Hybrid 2023 to 2026, Accord Hybrid 2023 to 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V366 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V366-2401.pdf",
+   "source_date": "June 4, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Honda Part 573 safety recall report 26V366 for the tire repair kit assembly made by TEK Corporation."
+  },
+  {
+   "slug": "nhtsa-26v054-report",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Honda",
+   "models": "Accord 2023, HR-V 2024, Pilot 2024",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V054 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V054-4581.pdf",
+   "source_date": "January 29, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Honda Part 573 safety recall report 26V054, tied to earlier recall 24V-859, for driver seat cushion frames supplied by Adient."
+  },
+  {
+   "slug": "nhtsa-26v332-report",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Airbags and restraints",
+   "maker": "Honda and Acura",
+   "models": "Honda Civic and Accord 2016 to 2022, CR-V 2017 to 2022, Fit, Insight, HR-V, Pilot, Odyssey and others; Acura TLX, RDX, MDX",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V332 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V332-6150.pdf",
+   "source_date": "May 21, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Honda Part 573 safety recall report 26V332, related to recall 24V064, for the front passenger seat weight sensor supplied by Aisin Electronics Illinois."
+  },
+  {
+   "slug": "nhtsa-25v744-report",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": "Toyota, Lexus and Subaru",
+   "models": "Toyota, Lexus and Subaru Solterra models with Panoramic View Monitor, 2022 to 2026 (Camry Hybrid, Prius, RAV4, Highlander, ES, RX and others)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V744 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V744-2593.pdf",
+   "source_date": "October 30, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Toyota Part 573 safety recall report 25V744 (Toyota 25TB13/25LB06, Subaru WRE25) for the Parking Assist ECU in the Panoramic View Monitor system, supplied by DENSO."
+  },
+  {
+   "slug": "tesla-model-y-materials-ops",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Tesla",
+   "models": "Model Y 2020 to 2024",
+   "resource_kind": "manual",
+   "title": "Model Y Body Structure Materials and Allowed Operations (2020-2024 Model Y Collision Repair Procedures Manual)",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y/HTML/en-us/GUID-B4A61C9E-4CE2-4D9A-B9B3-B6D74EEFE038.html",
+   "source_date": "Last modified December 19, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tesla collision repair manual page for the 2020 to 2024 Model Y listing each body structure material (5xxx, 6xxx, extruded and cast aluminum; mild, high-strength and ultra high-strength steel) and the repair operations allowed on it."
+  },
+  {
+   "slug": "tesla-model-y-sp-manual",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Tesla",
+   "models": "Model Y Structural Pack 2022 to 2024",
+   "resource_kind": "manual",
+   "title": "2022-2024 Model Y Structural Pack Collision Repair Procedures Manual",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y_SP/HTML/en-us/index.html",
+   "source_date": "Last modified December 19, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tesla collision repair procedures index for the 2022 to 2024 Model Y with the Structural Pack. Sections cover general repair guidelines, part repairability, the cast front and cast 1-piece rear under body, body side, roof and rear end panels."
+  },
+  {
+   "slug": "tesla-model-s-2021-manual",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Tesla",
+   "models": "Model S 2021 and later",
+   "resource_kind": "manual",
+   "title": "2021+ Model S Collision Repair Procedures",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_S_Palladium/HTML/en-us/index.html",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tesla collision repair procedures index for the 2021 and later Model S. Sections cover general repair guidelines, approved parts and tools, part repairability, and front inner, body side, center under body, rear quarter inner, rear end and roof panels."
+  },
+  {
+   "slug": "tesla-model-x-2021-manual",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Tesla",
+   "models": "Model X 2021 and later",
+   "resource_kind": "manual",
+   "title": "2021+ Model X Collision Repair Procedures",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_X_Palladium/HTML/en-us/index.html",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tesla collision repair procedures index for the 2021 and later Model X. Lists repair guidelines for the cast rear node, cast front shock tower and cast front torque box inner, plus a Falcon door striker bracket procedure under center under body panels."
+  },
+  {
+   "slug": "tesla-model-s-2012-2020-manual",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Tesla",
+   "models": "Model S 2012 to 2020",
+   "resource_kind": "manual",
+   "title": "2012-2020 Model S Collision Repair Procedures",
+   "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_S/HTML/en-us/index.html",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tesla collision repair procedures index for the 2012 to 2020 Model S. Sections cover general repair guidelines, approved parts and tools, part repairability, and front inner, body side, center under body, rear quarter inner, rear end and roof panels."
   }
  ]
 }
