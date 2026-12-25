@@ -52,7 +52,9 @@
     "tractor-trailer",
     "rv",
     "transit-bus",
-    "school-bus"
+    "school-bus",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -67,7 +69,7 @@
   {
    "slug": "trailer-label-location",
    "unit_types": [
-    "tractor-trailer",
+    "trailer",
     "rv"
    ],
    "builder": null,
@@ -97,7 +99,8 @@
     "school-bus",
     "transit-bus",
     "rv",
-    "tractor-trailer"
+    "tractor-trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -146,7 +149,9 @@
     "tractor-trailer",
     "rv",
     "transit-bus",
-    "school-bus"
+    "school-bus",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -175,7 +180,9 @@
     "school-bus",
     "transit-bus",
     "rv",
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -631,7 +638,9 @@
   {
    "slug": "cmv-annual-inspection",
    "unit_types": [
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -646,7 +655,9 @@
   {
    "slug": "cmv-inspection-decal",
    "unit_types": [
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -1003,6 +1014,1203 @@
    "source_label": "Cat 416D to 442D Backhoe Loaders Operation and Maintenance Manual SEBU7821-08 (dealer copy, gawest.com)",
    "source_url": "https://www.gawest.com/assets/uploads/CAT-420D.pdf",
    "source_date": "January 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-fmvss-label-b-pillar",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "Business Class M2",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The FMVSS certification label and the noise emission label are on the driver-side B-pillar. A Vehicle Emission Control Information label is on the driver-side door.",
+   "source_label": "Freightliner driver manual STI-455-6",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-component-information-label",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "Business Class M2",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The component information label lists the vehicle model, identification number and major component models. One copy is on the right side of the dash; another is inside the rear cover of the owner's warranty booklet.",
+   "source_label": "Freightliner driver manual STI-455-6",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cummins-isx-dataplate",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Cummins",
+   "model": "ISX",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The ISX engine dataplate is on top of the rocker lever cover and lists the engine serial number (ESN). If the dataplate is missing or can't be read, the ESN is on the engine block.",
+   "source_label": "Cummins QuickServe: finding your ESN",
+   "source_url": "https://quickserve.cummins.com/calibration/finding_esn.html",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "holland-fifth-wheel-tag",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "FWAL and XA-AL fifth wheels",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The model and serial tag is on the handle side of the fifth wheel top plate, above the bracket pin; it may also be on the pickup ramps. It lists the part number and serial number.",
+   "source_label": "SAF-Holland fifth wheel owner's manual XL-FW10049UM Rev E",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10049UM-en-US_RevE.pdf",
+   "source_date": "February 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "holland-mark-v-landing-gear-code",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Mark V and Heavy Duty Mark V landing gear",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The identification code is behind the grease fittings of each landing gear leg. The first number is the serial number; the second is the part number, which encodes the model, travel, footwear, grease type, mounting and axle type.",
+   "source_label": "SAF-Holland Mark V landing gear manual XL-LG20015UM Rev B",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-LG20015UM-en-US.pdf",
+   "source_date": "June 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meritor-drive-axle-tag",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Meritor",
+   "model": "Drive axles",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The ID tag is riveted on the axle housing or the differential carrier. It lists the model, customer number, serial number, plant, ratio and date.",
+   "source_label": "ArvinMeritor product identification guide TP-03167",
+   "source_url": "https://www.cummins.com/sites/default/files/2023-06/Meritor-Product-Identification-Guide.pdf",
+   "source_date": "March 2004",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meritor-trailer-axle-tag",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Meritor",
+   "model": "Trailer axles",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The trailer axle ID tag is at the center of the axle beam. It is stamped with the axle model number and also gives the serial number and date of manufacture.",
+   "source_label": "ArvinMeritor product identification guide TP-03167",
+   "source_url": "https://www.cummins.com/sites/default/files/2023-06/Meritor-Product-Identification-Guide.pdf",
+   "source_date": "March 2004",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-translead-vin-plate",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Hyundai Translead",
+   "model": "Original, Composite, HY-Cube and ThermoTech vans",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The VIN plate is on the lower part of the trailer's front wall. It lists the manufacture date, GVWR, GAWR for every axle, tire size, cold inflation pressure, rim size, VIN, material number, trailer model number and trailer type.",
+   "source_label": "Hyundai Translead dry van and reefer operator's manual",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/HT_manual_dry_van_reefer_trailer.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-translead-rear-guard-label",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Hyundai Translead",
+   "model": "Dry van and reefer trailers",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The label or plate certifying the rear impact guard is on the forward-facing surface of the guard's lower horizontal member. California Phase 2 trailers also carry a GHG plate next to the VIN plate.",
+   "source_label": "Hyundai Translead dry van and reefer operator's manual",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/HT_manual_dry_van_reefer_trailer.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-serial-plate-location",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "Truck bodies",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Morgan serial plate is on the roadside bottom rail, about 6 inches from the front wall. It shows the model code, sales agreement/serial number, series, model year, plant, height, width, length and month and year built. Morgan says to use it when ordering parts.",
+   "source_label": "Morgan parts catalog, version 15",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/Morgan-Parts-Catalog-15.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-sample-plate-code",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "Truck bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan's sample serial plate shows the model code GVFD 097 26 096 beside separate Height, Width and Length fields. The catalog does not explain what the digits in the code mean.",
+   "source_label": "Morgan parts catalog, version 15",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/Morgan-Parts-Catalog-15.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-gvsd-model-height-inches",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "GVSD dry freight bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan's dry freight table lists body models GVSD79 through GVSD109 next to heights of 79 to 109 inches, while lengths are given in feet (10 to 28 feet). The number in each model name equals the height in inches, though Morgan does not state that as a rule.",
+   "source_label": "Morgan: how to build a dry freight body",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/products/dry-freight/how-to-build-a-dry-freight-body-trifold-brochure.pdf",
+   "source_date": "June 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-pvsp-model-height-inches",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "PVSP City Max body on GM cutaway",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan lists models PVSP79, PVSP85, PVSP91 and PVSP97 with interior heights of 79-1/2, 85-1/2, 91-1/2 and 97-1/2 inches and an overall width of 96 inches. Lengths are listed separately in feet: 12, 14, 15 and 16 feet nominal.",
+   "source_label": "Morgan City Max aluminum specs for GM",
+   "source_url": "https://bailment.morgancorp.com/en/bailment-pool-program/gm/city-max-aluminum/specs.php",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-plate-removal",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "Van bodies",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Morgan's owner's manual states that federal law prohibits removing serial number plates or certification decals from a truck body or cab.",
+   "source_label": "Morgan van body owner's manual F7-5.011",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/vb_owners_man.pdf",
+   "source_date": "January 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "waltco-spec-tag",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Waltco",
+   "model": "C-Series and C-RM Series liftgates",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The specification tag is on the clevis. It gives the liftgate serial number (used for parts, service and warranty), model, rated capacity and month and year built. The cylinder serial is on the cylinder barrel; the pump model and serial are on the pump reservoir.",
+   "source_label": "Waltco C-Series and C-RM Series parts manual",
+   "source_url": "https://cms.hiab.com/globalassets/documents/brands/waltco/historical-manuals/pm_waltco_c_series_nav_parts_manual_en-us_110603_original_85580.pdf",
+   "source_date": "August 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thermo-king-t-series-serial-plate",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Thermo King",
+   "model": "T-590, T-690, T-890, T-1090",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The unit serial number plate is on the unit frame. The engine and compressor serial number locations are shown in figures in the manual's serial number locations section.",
+   "source_label": "Thermo King T-Series operator's manual TK 56703-1-OP-EN Rev E",
+   "source_url": "https://www.thermoking.com:443/content/dam/thermoking/documents/technical-literature/TK-56703-1-OP-EN-T-590-T-690-T-890-and-T-1090-Series.pdf",
+   "source_date": "September 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kkk-certification-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Under KKK-A-1822F, the final-stage ambulance maker's certification label goes inside the patient module in a conspicuous place. It gives the date of manufacture, maker name and address, VIN, chassis model and year, and vehicle type.",
+   "source_label": "Federal Specification KKK-A-1822F, section 1.1.3",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kkk-battery-conditioner-decal",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "component",
+   "fact": "KKK-A-1822F calls for a permanent decal or engraved plate in the cab saying the ambulance has a battery conditioner and must be plugged into 125-volt shore power when not in use.",
+   "source_label": "Federal Specification KKK-A-1822F, section 3.7.7.1",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kkk-oxygen-sign",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "handling",
+   "fact": "KKK-A-1822F requires a \"No Smoking Oxygen Equipped\" sign in both the cab and the patient compartment.",
+   "source_label": "Federal Specification KKK-A-1822F, section 3.15.2",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferno-inx-serial-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "iN∫X cot",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The iN∫X serial number label is on the patient-left main frame, under the battery cover.",
+   "source_label": "Ferno iN∫X users' manual 234-3622-00",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/user_manual_inx_eng-PDF-20200729161504.pdf",
+   "source_date": "March 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferno-proflexx-serial",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "PROFlexx 35X and 35X-ST",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The PROFlexx serial number is on the crosstube under the shock frame.",
+   "source_label": "Ferno PROFlexx users' manual 234-3346-02",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/FERNO_PROFlexx_Users.pdf",
+   "source_date": "August 2013",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "lion-garment-labels",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Structural turnout garments",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Garment information labels are on the shell inside the closure and on the liner. They give the model, size, fabric, date of manufacture, barcode and serial number. Shell and liner serials match except the last digit: 1 for the shell, 2 for the liner.",
+   "source_label": "LION structural turnout user guide",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3643_StructuralTurnout%20UG_11-10-21.pdf?hsLang=en",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "lion-garment-inspection-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Structural turnout garments",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Routine inspection is after each use or at least monthly, and advanced inspection at least once a year. Under NFPA 1850, garments are retired no more than 10 years from the date of manufacture.",
+   "source_label": "LION structural turnout user guide",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3643_StructuralTurnout%20UG_11-10-21.pdf?hsLang=en",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fire-dex-glove-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Fire-Dex",
+   "model": "Structural firefighter gloves",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Gloves are inspected at least once a month or after damage or contamination, and retired no more than 10 years from the date of manufacture.",
+   "source_label": "Fire-Dex glove user information guide Doc 7.5.5-26",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/resources/files/apparatus/fire_dex2016usagedoc.pdf",
+   "source_date": "Rev A",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "scott-cylinder-hydro-life",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "3M Scott",
+   "model": "Air-Pak X3 Pro",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "The manufacture date marked on an SCBA cylinder is also its first hydrostatic test date. Composite cylinders have a maximum life of 15 years from the date of manufacture. 3M recommends a service center inspection and test at least once a year.",
+   "source_label": "3M Scott Air-Pak X3 Pro inspection and cleaning P/N 595360-01 Rev G",
+   "source_url": "https://multimedia.3m.com/mws/media/1749397O/air-pak-x3-pro-inspection-cleaning-595360-01-f.pdf",
+   "source_date": "April 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "genesis-eforce-type-plate",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Genesis Rescue Systems",
+   "model": "E-FORCE battery hydraulic tools",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On every E-FORCE tool the type plate is on the body. It shows the serial number, production date, nominal pressure and device designation.",
+   "source_label": "Genesis E-FORCE battery hydraulic user guide",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Tool_Information/Eforce_2_User_Guide.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-lightning-hv-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Lightning, 2022 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Ford's guide disables the high-voltage system by removing the left underhood trim panel and cutting the wires next to the Low Voltage Service Disconnect, then cutting the 12-volt negative cable at two points 3 inches apart. The high-voltage battery is a 400-volt lithium-ion pack.",
+   "source_label": "Ford F-150 Lightning emergency response guide",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2022-2025_F-150_Lightning_Rescue_Card_v0725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-lightning-silent",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Lightning, 2022 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "An electric truck makes no engine noise, so silence does not mean it is off. Ford warns it can move silently or restart until fully shut down.",
+   "source_label": "Ford F-150 Lightning emergency response guide",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2022-2025_F-150_Lightning_Rescue_Card_v0725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-f150-hybrid-identify",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Hybrid, 2021 on",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The hybrid has PowerBoost badging on the door. In the VIN, an 8th character of D means the 3.5L V6 hybrid powertrain.",
+   "source_label": "Ford F-150 Hybrid rescue card",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_F-150_Hybrid_Rescue_Card_v0725.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-f150-hybrid-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Hybrid, 2021 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "For an urgent shutdown, Ford says to cut the wires at the underhood Low Voltage Service Disconnect, cut the 12-volt negative cable, and cut the auxiliary battery negative under the right rear seat if one is fitted. The non-urgent steps include waiting at least 5 minutes after opening the disconnect.",
+   "source_label": "Ford F-150 Hybrid rescue card",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_F-150_Hybrid_Rescue_Card_v0725.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-vin-compliance-label",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck",
+    "refuse-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt says the VIN is on the compliance label attached to the door jamb or cab door aperture. The chassis number, which is the last 6 digits of the VIN, appears on the frame rail and on a plate at the rear of the cab or sleeper.",
+   "source_label": "Peterbilt VIN summary Rev. BB (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-glider-vin",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Glider kits",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On a Peterbilt glider, the VIN appears only on the MCO or the NIVS card. The chassis number on the frame rail and the door tag is the 6-digit number followed by the letters GL.",
+   "source_label": "Peterbilt VIN summary Rev. BB (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-vin-structure",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck",
+    "refuse-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Peterbilt VIN, 1XP, 2XP or 3WP starts a complete vehicle and 1NP, 2NP or 3BP an incomplete one. Position 4 is the model, 5 the chassis configuration, 6 the engine type, 7 the GVWR and 8 vehicle or glider. Position 10 is the model year, 11 the plant and 12 to 17 the chassis number.",
+   "source_label": "Peterbilt VIN summary Rev. BB (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-incomplete-vehicle-label",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "389, 367, 365, 567 and 579",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Incomplete Vehicle Certification label is affixed to the driver's side door frame or edge, and an Incomplete Vehicle Document ships with the truck. When the body is done, the body builder affixes its own certification label.",
+   "source_label": "Peterbilt heavy duty body builder manual",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/peterbilt_heavy_duty_2.1m_vecu_body_builder_manual_2019.pdf",
+   "source_date": "January 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-certification-label-door-jamb",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "T680, T880 and W990",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Kenworth's operator manual says axle weight ratings are listed on the certification label on the driver's door jamb, and points to the Weight Ratings label on the driver's door edge.",
+   "source_label": "Kenworth operator's manual Y53-1200-1L1",
+   "source_url": "https://kenworth.com/media/rwofr2dy/y53-1200-1l1.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-k-series-door-labels",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "K270 and K370",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The VIN is on the Incomplete Vehicle Certification label on the driver's side door edge below the latch. The Tire/Rim and Weight Rating Data label, with GVWR, axle ratings and tire sizes and pressures, is on the driver's side door edge above the latch.",
+   "source_label": "Kenworth K270 and K370 body builder manual",
+   "source_url": "https://fr.kenworth.com/media/uhvduxsf/kenworth-k270-k370-body-builder-manual-produced-after-march-2012.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-k-series-chassis-stamp",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "K270 and K370",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The chassis number is the last six characters of the VIN. It is stamped on the underside of the right frame rail bottom flange, about 4 to 4.5 feet from the front end.",
+   "source_label": "Kenworth K270 and K370 body builder manual",
+   "source_url": "https://fr.kenworth.com/media/uhvduxsf/kenworth-k270-k370-body-builder-manual-produced-after-march-2012.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "navistar-vin-structure",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "International",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Navistar VIN, positions 4 and 5 give the model, series and cab type, 6 and 7 the engine, and 8 the brake system and GVWR range. Position 10 is the model year, 11 the plant and 12 to 17 the sequence number.",
+   "source_label": "Navistar VIN coding charts (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/e43fe870-0de0-47c8-b65f-38d4567e66a3",
+   "source_date": "March 15, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fccc-vin-structure",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Freightliner Custom Chassis",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Freightliner Custom Chassis VINs start with 4UZ, marking an incomplete vehicle. Position 4 is the chassis configuration, 5 and 6 the model, cab and GVWR class, 7 and 8 the engine and brakes, 10 the model year and 11 the plant, with C for Gaffney, South Carolina.",
+   "source_label": "Freightliner Custom Chassis VIN summary (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/032420a6-1a63-4664-930e-8d556d7da29f",
+   "source_date": "December 17, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-star-door-sill-labels",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Western Star",
+   "model": "4700, 4800, 4900 and 6900",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The incomplete vehicle label is on the left door sill, and the noise emission label on the left door sill below the striker. The tire and rim label is on the right door sill. The vehicle emission control label is inside the cab, and the component information label is in the warranty book and the dash storage compartment.",
+   "source_label": "Western Star bodybuilder book section 9",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/09-GeneralInformation_Aug2019.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-star-engine-emission-label",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Western Star",
+   "model": "4700, 4800, 4900 and 6900",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Western Star lists the engine emission certification label by engine maker: on a Cummins it is on the front gear housing, fuel pump side; on a Detroit Diesel it is on the valve cover.",
+   "source_label": "Western Star bodybuilder book section 9",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/09-GeneralInformation_Aug2019.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-certification-label-contents",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo",
+   "model": "VNL",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Volvo's certification label shows the truck's serial number, GVWR, front and rear axle ratings, and the original tire size and inflation pressures. Volvo says it must be part of the vehicle at all times.",
+   "source_label": "Volvo VNL body builder section 0",
+   "source_url": "https://www.volvotrucks.us/media/vtna/files/shared/body-builder/manuals/2025/section-0.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-altered-vehicle-label",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo",
+   "model": "VNL",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Volvo says that if the truck is changed from its original build specifications, the certification label must be updated to reflect the changes.",
+   "source_label": "Volvo VNL body builder section 0",
+   "source_url": "https://www.volvotrucks.us/media/vtna/files/shared/body-builder/manuals/2025/section-0.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-md-vin-frame-stamp",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Mack",
+   "model": "MD6 and MD7",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On the Mack MD, the VIN is stamped on the left frame rail near the front brake chamber. The incomplete vehicle document is supplied inside the cab and stays with the truck until it is certified as complete.",
+   "source_label": "Mack MD body builder section 0",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2025/md-section-0-final.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-md-paint-code-label",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Mack",
+   "model": "MD6 and MD7",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Mack paint code label is on the driver side, on the door hinge pillar, door latch post, door edge, inner door surface or outboard side of the instrument panel.",
+   "source_label": "Mack MD body builder section 0",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2025/md-section-0-final.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nicb-truck-vin-labels",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "NICB says a truck-tractor VIN label is usually inside the cab, on the driver's door, dash, seat base or the side of the cab behind the door, and that there is little consistency between makers. Most makers also stamp the VIN elsewhere, though the stamp may not show the full VIN.",
+   "source_label": "NICB Commercial Vehicle Identification Manual 2015",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nicb-cert-label-supporting",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "handling",
+   "fact": "NICB says the VIN shown on a certification label should serve as supporting identification evidence, alongside the VIN stamped elsewhere on the truck.",
+   "source_label": "NICB Commercial Vehicle Identification Manual 2015",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nicb-pre-1981-trailers",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Commercial trailers made after September 1, 1980 must have a 17-character VIN. NICB says many trailers made before then will not have the VIN plate in the usual locations.",
+   "source_label": "NICB Commercial Vehicle Identification Manual 2015",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wabash-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wabash",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA's decoder lists Wabash National's world manufacturer identifier as 1JJ, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA VIN decoder, Wabash National",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/14508",
+   "source_date": "May 24, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-serial-sticker",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Horton serial number is under \"vehicle type\" on the yellow Final Manufacturer sticker on the chassis driver's side door post. The first six digits of the serial number are the manufacture date.",
+   "source_label": "Horton warranty program overview",
+   "source_url": "https://legistar.granicus.com/hollywoodfl/attachments/afb87266-102f-4e1c-8c74-7d807bbda68f.pdf",
+   "source_date": "July 31, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-module-warranty",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Horton's module body is warranted for 30 years from the warranty start date. The conversion is covered for 2 years or 24,000 miles, and Horton's warranty does not include the chassis.",
+   "source_label": "Horton warranty program overview",
+   "source_url": "https://legistar.granicus.com/hollywoodfl/attachments/afb87266-102f-4e1c-8c74-7d807bbda68f.pdf",
+   "source_date": "July 31, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "msa-g1-cylinder-hydro",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "MSA",
+   "model": "G1 Industrial SCBA",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "MSA says to check the hydrostatic test date on the cylinder approval sticker on the cylinder neck. Cylinders must be tested every five years, and DOT requires composite cylinders to be removed from service after the 15th year.",
+   "source_label": "MSA G1 Industrial SCBA operating manual",
+   "source_url": "https://images.salsify.com/image/upload/q_100,fl_attachment/f40998084fb352da91b3bf4509893d905a4a36cd.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bolt-ev-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Bolt EV, 2022 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Bolt EV has a BOLT EV emblem on the liftgate. To disable it, press POWER, remove the keys, open the hood and double cut the low voltage cable marked with yellow tape, never an orange cable. Wait at least 10 seconds for the airbags and 1 minute for high voltage to discharge.",
+   "source_label": "Chevrolet Bolt EV first responder guide",
+   "source_url": "https://www.mass.gov/doc/chevrolet-bolt-ev-rescue-sheet-2022/download",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "silverado-ev-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Silverado EV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Silverado EV has badging on the front side doors and tailgate. Remove the front compartment sight shield and double cut the yellow-taped low voltage cable above the battery on the right side. The high-voltage battery is under the truck as part of the floor pan.",
+   "source_label": "Chevrolet Silverado EV emergency response guide",
+   "source_url": "https://www.mass.gov/doc/chevrolet-silverado-ev-2024-erg/download",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "silverado-ev-fire-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Silverado EV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM says to cool a burning Silverado EV battery with large amounts of water and not to use an ABC dry chemical extinguisher, since it can reignite. After a Battery Danger Detected alert or a thermal event, wait up to an hour before towing, and store the truck at least 50 feet from other vehicles.",
+   "source_label": "Chevrolet Silverado EV emergency response guide",
+   "source_url": "https://www.mass.gov/doc/chevrolet-silverado-ev-2024-erg/download",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "utility-trailer-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Utility Trailer Manufacturing's world manufacturer identifiers as 1UY and 3UT, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA VIN decoder, Utility Trailer",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/10289",
+   "source_date": "August 7, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "stoughton-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Stoughton",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Stoughton Trailers' world manufacturer identifier as 1DW, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA manufacturer database, Stoughton Trailers",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/13506",
+   "source_date": "July 21, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vanguard-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Vanguard",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Vanguard National Trailer's world manufacturer identifier as 5V8, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA manufacturer database, Vanguard National Trailer",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/16522",
+   "source_date": "March 8, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "demers-mx164-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MX 164 Type III",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Demers MX 164 Type III is built on a Chevrolet Express 3500/4500 or Ford E350/E450. Demers lists overall length as 271 to 278 inches, overall width as 95 inches without fenders, interior headroom as 72 inches and height as 106 inches, which varies by chassis.",
+   "source_label": "Demers MX 164 brochure",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MX164-T3-Brochure-8.5x11-web.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-traumahawk-module-size",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "AEV",
+   "model": "Traumahawk Type I",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "One town's AEV Traumahawk Type I order lists a 172 by 96 inch module with 72 inches of interior headroom, sides and back in .100 aluminum diamond plate, on a Ford F-450 4x4 chassis, built to the KKK Star of Life standard.",
+   "source_label": "Town of Woodstock CT ambulance specification",
+   "source_url": "https://www.woodstockct.gov/sites/g/files/vyhlif5481/f/news/ambulance_specs_0.pdf",
+   "source_date": "January 27, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wisconsin-final-stage-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Wisconsin's ambulance rules say the final stage manufacturer's certification label must be affixed to the ambulance body and clearly visible for inspection. The state inspects each ambulance at least every two years.",
+   "source_label": "Wisconsin DOT Trans 309 ambulance rules",
+   "source_url": "https://www.wisconsindot.gov/Documents/safety/veh-inspect/ambulance/ambinsp-manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "draeger-cylinder-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Dräger",
+   "model": "PSS 7000",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Dräger says carbon composite cylinders over 15 years old must be retired, and cylinder retesting follows the national rules of the country where it is used.",
+   "source_label": "Dräger PSS 7000 instructions for use",
+   "source_url": "https://www.draeger.com/Content/Documents/Products/pss-ifu-3703447-en-us.pdf",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honeywell-turnout-inspection",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Morning Pride turnout gear",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Honeywell says to inspect turnout gear before first use and after every use, and to give it a more thorough inspection at least every 12 months. Gear older than 3 years from its manufacture date also needs a full liner inspection, and the drag rescue device is checked at least every three months.",
+   "source_label": "Honeywell NFPA 1971 garment user guide",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-garments-nfpa-1971-user-guide.pdf",
+   "source_date": "March 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honeywell-turnout-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Morning Pride turnout gear",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Honeywell says a qualified person decides whether gear stays in service. If the wearer is burned or injured in it, the gear must be taken out of service and kept by the department. Gear that is no longer serviceable must be disposed of, for example cut into pieces, so it cannot be reused.",
+   "source_label": "Honeywell NFPA 1971 garment user guide",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-garments-nfpa-1971-user-guide.pdf",
+   "source_date": "March 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-r1t-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "R1T",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "An R1T has the Rivian Compass logo on the hood, stadium headlights, the Rivian name on the tailgate and front doors, and a Gear Tunnel. To disable high voltage, cut the red cut loop under the air intake cover in two places and remove a section. Wait one minute for the airbags to discharge.",
+   "source_label": "Rivian R1T emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/jCgAhQHoMJvC3qHS0LsiV/3810d358a627768848abab7ddaa52c6a/r1t-erg-en-ca-20240610.pdf",
+   "source_date": "June 10, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-r1t-fire-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "R1T",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Rivian says a battery fire needs 2,000 to 3,000 gallons of water. Afterward, store the truck outside at least 50 feet from vehicles, structures and anything combustible, and watch it for at least 24 hours, since the battery can reignite days later.",
+   "source_label": "Rivian R1T emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/jCgAhQHoMJvC3qHS0LsiV/3810d358a627768848abab7ddaa52c6a/r1t-erg-en-ca-20240610.pdf",
+   "source_date": "June 10, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-van-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "Electric Delivery Van and Commercial Van",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Rivian vans have round daytime running lights and the Rivian name on the panel behind the door. The high-voltage battery is under the floor. There are two cut loops, behind the lower side panels marked with a firefighter hat stamp. Cut each in two places and wait one minute.",
+   "source_label": "Rivian commercial van emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/5IJ9NmL3Ct2AwgXHsM4Ds9/5a7cad8a22c4a6ab3961b9908c2f3135/emergency-response-guide-commercial-vans-en-us-20240909.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ioniq5-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "IONIQ 5",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "An IONIQ 5 has the IONIQ 5 logo on the tailgate, and an A, B, C or D in the 8th VIN position marks it as electric. The battery under the floor is rated 653 or 588 volts. To shut down, remove the key 2 meters away, disconnect the 12V negative, then disconnect the high voltage cut-off switch under the junction block cover. Wait 5 minutes.",
+   "source_label": "Hyundai IONIQ 5 emergency response guide",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ioniq5-vin-location",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "IONIQ 5",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Hyundai says the IONIQ 5 VIN is under the front passenger or driver seat, or on the certification label on the driver's or passenger's center pillar.",
+   "source_label": "Hyundai IONIQ 5 emergency response guide",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ioniq5-fire",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "IONIQ 5",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Hyundai says to fight an IONIQ 5 battery fire with at least 2,650 gallons of water and never seawater. Store a damaged battery in the open with no exposures within 50 feet.",
+   "source_label": "Hyundai IONIQ 5 emergency response guide",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "leaf-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Nissan",
+   "model": "LEAF, 2023",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "A Z in the 5th VIN position marks an electric LEAF. The steel-encased battery is under the car, up to 420 volts. Turn the power off and disconnect the 12-volt negative cable under the hood. The guide also gives a fuse and a rear-floor service plug as alternates. Wait at least 10 minutes.",
+   "source_label": "2023 Nissan LEAF emergency response guide",
+   "source_url": "https://www.mass.gov/doc/2023-nissan-leaf-erg/download",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "leaf-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Nissan",
+   "model": "LEAF, 2023",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Nissan says not to store a damaged LEAF inside a structure and to keep it away from other vehicles if the battery is badly damaged, since a delayed fire is possible.",
+   "source_label": "2023 Nissan LEAF emergency response guide",
+   "source_url": "https://www.mass.gov/doc/2023-nissan-leaf-erg/download",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ev6-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Kia",
+   "model": "EV6",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The EV6 has its name emblem on the left side of the tailgate, and a C in the 4th VIN position marks it as electric. The battery under the floor is rated 697 or 523 volts. Turn it off, disconnect the 12V negative and pull up the yellow interlock lever. Wait 5 minutes.",
+   "source_label": "Kia EV6 emergency response guide",
+   "source_url": "https://kiatechinfo.snapon.com/Forms/2022%20-%20(CV)%20EV6_ERG_ISO%20Format_final.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-transit-identify",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "E-Transit, 2022 to 2024",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "A K in the 8th VIN position marks a battery electric E-Transit. It also has blue striping on the grille, a charging port and E-Transit badging on the left rear door. Ford says to wait at least 5 minutes after disconnecting high voltage.",
+   "source_label": "Ford E-Transit rescue card",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2024/08/2022-2024-E-Transit-Rescue-Card.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-m2-label-locations",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "Business Class M2 and Cascadia",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Freightliner's driver manual puts the FMVSS certification label, with tire and rim data, and the EPA noise label on the driver-side B-pillar, and the emission control label on the driver door. The component information label is on the right side of the dash, with a copy inside the rear cover of the warranty booklet.",
+   "source_label": "Freightliner driver's manual STI-455-6",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cascadia-cab-configurations",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Freightliner",
+   "model": "Cascadia",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Cascadia comes with a 116 or 126 inch bumper-to-back-of-cab length, as a day cab or with a 48, 60 or 72 inch mid roof or 60 or 72 inch raised roof sleeper. Freightliner lists Detroit DD13 and DD15 engines and 40,000 lb tandem drive axles.",
+   "source_label": "Freightliner Cascadia overview brochure",
+   "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/dam/enterprise/documents/15598-cascadia-overview-brochure.pdf",
+   "source_date": "April 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-body-warranty",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce",
+   "model": "Quantum",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a 2018 Carson City purchase, Pierce's apparatus body carried a 10 year or 100,000 mile structural integrity warranty.",
+   "source_label": "Carson City NV fire truck purchase packet",
+   "source_url": "https://www.carsoncity.gov/home/showpublisheddocument/59234/636591255933130000",
+   "source_date": "April 2018",
    "checked_on": "2026-12-25"
   }
  ]

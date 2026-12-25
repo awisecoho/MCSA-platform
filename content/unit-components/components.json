@@ -282,7 +282,8 @@
     "refuse-truck",
     "dump-truck",
     "plow-truck",
-    "tractor-trailer"
+    "tractor-trailer",
+    "straight-truck"
    ],
    "component": "Chassis",
    "maker": "Mack",
@@ -804,7 +805,7 @@
   {
    "slug": "great-dane-operator-manual",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Trailer",
    "maker": "Great Dane",
@@ -1044,7 +1045,8 @@
   {
    "slug": "bendix-adb22x-service-data",
    "unit_types": [
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer"
    ],
    "component": "Brakes",
    "maker": "Bendix",
@@ -1060,7 +1062,7 @@
   {
    "slug": "hendrickson-l977-id-guide",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Suspension",
    "maker": "Hendrickson",
@@ -1076,7 +1078,7 @@
   {
    "slug": "hendrickson-l427-bushing-replacement",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Suspension",
    "maker": "Hendrickson",
@@ -1092,7 +1094,7 @@
   {
    "slug": "thermo-king-precedent-multitemp-operator",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Refrigeration unit",
    "maker": "Thermo King",
@@ -2098,6 +2100,1000 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Hydraulic oil capacity 118.7 L (31.4 gal), changed every 4,000 hours. Return filter AT335977 and reservoir breather T225008 with their intervals, plus daily oil level checks and 500 hour oil samples. For the PIN range listed on the guide."
+  },
+  {
+   "slug": "freightliner-driver-manual-sti-455",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "Business Class M2 and Cascadia",
+   "resource_kind": "manual",
+   "title": "Freightliner driver manual STI-455-6 (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Part A24-01238-000. Gives the locations of the FMVSS certification, noise emission, emission control and component information labels."
+  },
+  {
+   "slug": "cummins-finding-esn",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Engine",
+   "maker": "Cummins",
+   "models": "ISX and ISF",
+   "resource_kind": "product_page",
+   "title": "Cummins QuickServe: finding your engine serial number",
+   "source_url": "https://quickserve.cummins.com/calibration/finding_esn.html",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Says where the dataplate sits on ISX and ISF engines and that the ESN is also on the engine block."
+  },
+  {
+   "slug": "holland-fwal-fifth-wheel-manual",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "FWAL and XA-AL aluminum low lube fifth wheels",
+   "resource_kind": "manual",
+   "title": "SAF-Holland AL aluminum low lube fifth wheel owner's manual (XL-FW10049UM)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10049UM-en-US_RevE.pdf",
+   "source_date": "Rev E, February 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operation, maintenance and troubleshooting. Shows where the model and serial tag sits on the top plate."
+  },
+  {
+   "slug": "meritor-product-identification-guide",
+   "unit_types": [
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
+   ],
+   "component": "Axles",
+   "maker": "Meritor",
+   "models": "Drive axles, trailer axles, brakes and transmissions",
+   "resource_kind": "spec_guide",
+   "title": "ArvinMeritor product identification guide (TP-03167)",
+   "source_url": "https://www.cummins.com/sites/default/files/2023-06/Meritor-Product-Identification-Guide.pdf",
+   "source_date": "March 2004",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows where the ID tag is on drive axles, trailer axles and other Meritor parts, and what each tag lists."
+  },
+  {
+   "slug": "holland-mark-v-landing-gear-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "SAF-Holland",
+   "models": "Mark V and Heavy Duty Mark V",
+   "resource_kind": "manual",
+   "title": "SAF-Holland Mark V landing gear installation, operation and maintenance manual (XL-LG20015UM)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-LG20015UM-en-US.pdf",
+   "source_date": "Rev B, June 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Model codes XA-S8, XA-S9, XA-H8 and XA-H9. Says where the identification code is and that its part number encodes the model and options."
+  },
+  {
+   "slug": "hyundai-translead-operator-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Hyundai Translead",
+   "models": "Original, Composite, CompositeXT, HY-Cube and ThermoTech vans",
+   "resource_kind": "manual",
+   "title": "Hyundai Translead dry van and reefer trailer operator's manual",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/HT_manual_dry_van_reefer_trailer.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the VIN plate location and everything the plate lists, including the trailer model number."
+  },
+  {
+   "slug": "morgan-parts-catalog-15",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "Morgan truck bodies",
+   "resource_kind": "parts_catalog",
+   "title": "Morgan fastest moving parts catalog (version 15)",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/Morgan-Parts-Catalog-15.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows the Morgan serial plate, where it is, and its fields. Many parts are ordered by model and serial number."
+  },
+  {
+   "slug": "morgan-van-body-owners-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "Van bodies",
+   "resource_kind": "manual",
+   "title": "Morgan van body owner's manual and maintenance procedures (F7-5.011)",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/vb_owners_man.pdf",
+   "source_date": "January 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Front page records body serial and model numbers plus liftgate and overhead door details. Does not say where the plate is."
+  },
+  {
+   "slug": "morgan-dry-freight-build-guide",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "GVSD dry freight bodies",
+   "resource_kind": "spec_guide",
+   "title": "Morgan how to build a dry freight body",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/products/dry-freight/how-to-build-a-dry-freight-body-trifold-brochure.pdf",
+   "source_date": "June 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dimension table for body models GVSD79 to GVSD109, with lengths, widths and heights."
+  },
+  {
+   "slug": "morgan-gm-cutaway-specs",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "PVSP City Max aluminum body on GM cutaway",
+   "resource_kind": "spec_guide",
+   "title": "Morgan City Max aluminum body specs for GM",
+   "source_url": "https://bailment.morgancorp.com/en/bailment-pool-program/gm/city-max-aluminum/specs.php",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dimension table for models PVSP79 to PVSP97, with interior heights in inches and lengths in feet."
+  },
+  {
+   "slug": "waltco-c-series-parts-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Waltco",
+   "models": "C-Series and C-RM Series",
+   "resource_kind": "parts_catalog",
+   "title": "Waltco C-Series and C-RM Series parts manual",
+   "source_url": "https://cms.hiab.com/globalassets/documents/brands/waltco/historical-manuals/pm_waltco_c_series_nav_parts_manual_en-us_110603_original_85580.pdf",
+   "source_date": "August 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows the specification tag and the cylinder and pump serial locations. Part numbers by assembly."
+  },
+  {
+   "slug": "thermo-king-t-series-basic-hmi-operator",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Thermo King",
+   "models": "T-590, T-690, T-890, T-1090",
+   "resource_kind": "manual",
+   "title": "Thermo King T-Series single temperature truck unit operator's manual (TK 56703-1-OP-EN)",
+   "source_url": "https://www.thermoking.com:443/content/dam/thermoking/documents/technical-literature/TK-56703-1-OP-EN-T-590-T-690-T-890-and-T-1090-Series.pdf",
+   "source_date": "Rev E, September 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Truck refrigeration units. Serial number locations section shows the unit plate on the frame, plus engine and compressor serials, in figures."
+  },
+  {
+   "slug": "hendrickson-primaax-ex-maintenance",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Hendrickson",
+   "models": "PRIMAAX EX",
+   "resource_kind": "manual",
+   "title": "Hendrickson PRIMAAX EX suspension maintenance manual (97117-212)",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/9510ede8-522d-41ca-93da-2055a942bf2e/97117-212-PRIMAAX-EX-Maintenance-Manual-Rev-E.pdf",
+   "source_date": "Rev E, May 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heavy-duty rear air suspension for trucks and tractors. Says the ride height is on the identification label; 8-1/2 and 10 inches are the most common."
+  },
+  {
+   "slug": "kkk-a-1822f-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Federal Specification KKK-A-1822F, Star-of-Life ambulance (Alabama Public Health copy)",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal purchase spec for ambulances. Sets the certification, payload, fuel, oxygen and electrical labels and where they go."
+  },
+  {
+   "slug": "ferno-inx-users-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "iN∫X integrated patient transport and loading system",
+   "resource_kind": "manual",
+   "title": "Ferno iN∫X users' manual (234-3622-00, Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/user_manual_inx_eng-PDF-20200729161504.pdf",
+   "source_date": "March 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the serial number label location, maintenance intervals and service life section."
+  },
+  {
+   "slug": "ferno-proflexx-35x-users-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "PROFlexx 35X and 35X-ST",
+   "resource_kind": "manual",
+   "title": "Ferno PROFlexx 35X series users' manual (234-3346-02, Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/FERNO_PROFlexx_Users.pdf",
+   "source_date": "August 2013",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the serial number location on the cot."
+  },
+  {
+   "slug": "lion-structural-turnout-user-guide",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "LION",
+   "models": "Structural firefighter garments",
+   "resource_kind": "manual",
+   "title": "LION structural turnout garment user instruction, safety and training guide",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3643_StructuralTurnout%20UG_11-10-21.pdf?hsLang=en",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Label locations and contents, inspection schedule, cleaning and the 10-year retirement rule."
+  },
+  {
+   "slug": "fire-dex-structural-glove-guide",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Fire-Dex",
+   "models": "Structural firefighter gloves",
+   "resource_kind": "manual",
+   "title": "Fire-Dex structural glove user information guide (Doc 7.5.5-26 Rev A, Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/resources/files/apparatus/fire_dex2016usagedoc.pdf",
+   "source_date": "Rev A",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Inspection schedule and the 10-year retirement rule for gloves."
+  },
+  {
+   "slug": "scott-x3-pro-inspection-cleaning",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "3M Scott",
+   "models": "Air-Pak X3 Pro",
+   "resource_kind": "manual",
+   "title": "3M Scott Air-Pak X3 Pro inspection and cleaning instructions (P/N 595360-01 Rev G)",
+   "source_url": "https://multimedia.3m.com/mws/media/1749397O/air-pak-x3-pro-inspection-cleaning-595360-01-f.pdf",
+   "source_date": "April 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Inspection schedule, cylinder hydrostatic test dates and cylinder service life. Does not say where the serial number is."
+  },
+  {
+   "slug": "genesis-eforce-user-guide",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "Genesis Rescue Systems",
+   "models": "E-FORCE battery hydraulic cutters, spreaders and rams",
+   "resource_kind": "manual",
+   "title": "Genesis E-FORCE battery hydraulic user guide (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Tool_Information/Eforce_2_User_Guide.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Type plate location and contents, specs by model, 28V Milwaukee battery."
+  },
+  {
+   "slug": "ford-f150-lightning-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "F-150 Lightning, 2022 on",
+   "resource_kind": "manual",
+   "title": "Ford F-150 Lightning emergency response guide",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2022-2025_F-150_Lightning_Rescue_Card_v0725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "How to shut down the high-voltage system and disconnect the 12-volt battery. Battery location is shown in a drawing."
+  },
+  {
+   "slug": "ford-f150-hybrid-rescue-card",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "F-150 Hybrid (PowerBoost), 2021 on",
+   "resource_kind": "manual",
+   "title": "Ford F-150 Hybrid rescue card",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_F-150_Hybrid_Rescue_Card_v0725.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Urgent and non-urgent shutdown steps, hybrid badging and the VIN code for the hybrid powertrain."
+  },
+  {
+   "slug": "toyota-prius-2026-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Toyota",
+   "models": "Prius, 2026 on",
+   "resource_kind": "manual",
+   "title": "Toyota Prius emergency response guide (PRIUSHV60, NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Prius-2026.pdf",
+   "source_date": "July 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Badge, battery and 12-volt access locations are shown in drawings, not words."
+  },
+  {
+   "slug": "peterbilt-hd-body-builder-manual-2019",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "389, 367, 365, 567 and 579",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt heavy duty body builder manual (2.1M VECU)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/peterbilt_heavy_duty_2.1m_vecu_body_builder_manual_2019.pdf",
+   "source_date": "January 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows the certification labels on the driver door and frame, the Incomplete Vehicle Document and what the body builder must label when the truck is finished."
+  },
+  {
+   "slug": "peterbilt-vin-summary-nhtsa",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck",
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Highway models 210 to 589, model years 1980 on",
+   "resource_kind": "spec_guide",
+   "title": "Peterbilt vehicle identification number summary (Rev. BB, filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt VIN position chart, where the VIN and chassis number are on the truck, and how glider VINs differ."
+  },
+  {
+   "slug": "kenworth-t680-t880-w990-operators-manual",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "T680, T880 and W990",
+   "resource_kind": "manual",
+   "title": "Kenworth T680, T880 and W990 operator's manual (Y53-1200-1L1)",
+   "source_url": "https://kenworth.com/media/rwofr2dy/y53-1200-1l1.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Safety, controls, driving and maintenance. Says the axle weight ratings are on the certification label on the driver door jamb."
+  },
+  {
+   "slug": "kenworth-t680e-operators-manual",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "T680E battery electric",
+   "resource_kind": "manual",
+   "title": "Kenworth T680E operator's manual (Y53-1334-1D1)",
+   "source_url": "https://www.kenworth.com/media/1wpfm4oz/y53-1334-1d1.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual for the battery electric T680E. Points to the weight ratings label on the driver door edge."
+  },
+  {
+   "slug": "kenworth-k270-k370-body-builder-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "K270 and K370, built after March 2012",
+   "resource_kind": "body_builder",
+   "title": "Kenworth K270 and K370 medium duty body builder manual",
+   "source_url": "https://fr.kenworth.com/media/uhvduxsf/kenworth-k270-k370-body-builder-manual-produced-after-march-2012.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the VIN, chassis number stamping and door edge label locations for the cab-over medium duty trucks."
+  },
+  {
+   "slug": "navistar-vin-decoder-2019",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International",
+   "models": "LT, LoneStar, HX, RH, HV, MV, WorkStar and others",
+   "resource_kind": "spec_guide",
+   "title": "Navistar VIN coding charts (filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/e43fe870-0de0-47c8-b65f-38d4567e66a3",
+   "source_date": "March 15, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on International trucks and IC buses, with chart references for model, engine, brakes, year and plant."
+  },
+  {
+   "slug": "international-tem-body-builder-resources",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International",
+   "models": null,
+   "resource_kind": "body_builder",
+   "title": "International TEM body builder resources",
+   "source_url": "https://www.international.com/products/resources/tem-body-builder",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Public index of International body builder material: integration guides, circuit diagrams, engine and transmission documents and the PTO calculator."
+  },
+  {
+   "slug": "fccc-vin-decoder",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner Custom Chassis",
+   "models": "MT step van, MB, XC and other chassis built from May 2000",
+   "resource_kind": "spec_guide",
+   "title": "Freightliner Custom Chassis VIN decoding summary (filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/032420a6-1a63-4664-930e-8d556d7da29f",
+   "source_date": "December 17, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN positions for FCCC incomplete chassis, WMI 4UZ, including model, GVWR class, engine, brakes, year and plant."
+  },
+  {
+   "slug": "western-star-bodybuilder-general-info",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Western Star",
+   "models": "4700, 4800, 4900 and 6900",
+   "resource_kind": "body_builder",
+   "title": "Western Star bodybuilder book, section 9 general information (Rev. 3.2)",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/09-GeneralInformation_Aug2019.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Label locations on the door sills and in the cab, engine emission label locations by engine maker, and VIN coding."
+  },
+  {
+   "slug": "volvo-vnl-body-builder-section-0",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Volvo",
+   "models": "VNL",
+   "resource_kind": "body_builder",
+   "title": "Volvo VNL body builder instructions, section 0: general guidelines and certification",
+   "source_url": "https://www.volvotrucks.us/media/vtna/files/shared/body-builder/manuals/2025/section-0.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What the certification label shows, the Incomplete Vehicle Document, and relabeling after the truck is altered."
+  },
+  {
+   "slug": "mack-md-body-builder-section-0",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "MD6 and MD7",
+   "resource_kind": "body_builder",
+   "title": "Mack MD body builder instructions, section 0: general information",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2025/md-section-0-final.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the VIN frame rail stamp, IVD and certification label rules, and the paint code label location."
+  },
+  {
+   "slug": "mack-digital-driver-guide",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "Anthem and Pioneer",
+   "resource_kind": "product_page",
+   "title": "Mack Digital Driver Guide announcement",
+   "source_url": "https://www.macktrucks.com/mack-news/2026/mack-trucks-introduces-mack-digital-driver-guide",
+   "source_date": "April 9, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chassis-specific online owner manual on macktrucks.com and the Mack app, built from the last six digits of the VIN."
+  },
+  {
+   "slug": "nicb-commercial-vehicle-id-manual-2015",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NICB Commercial Vehicle Identification Manual, 10th edition",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN charts for truck makers and general guidance on where truck-tractor VIN labels and stampings are found."
+  },
+  {
+   "slug": "nicb-commercial-vehicle-id-manual-trailers",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NICB Commercial Vehicle Identification Manual, 10th edition (trailer section)",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN charts for trailer makers such as Great Dane, and the rule for trailers built before September 1980."
+  },
+  {
+   "slug": "wabash-vin-decoder-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Wabash",
+   "models": "Dry Van DuraPlate, Sheet and Post, refrigerated, platforms and others",
+   "resource_kind": "spec_guide",
+   "title": "Wabash National on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/14508",
+   "source_date": "May 24, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Wabash: WMI 1JJ and the van, platform and dolly model names it decodes."
+  },
+  {
+   "slug": "horton-warranty-overview",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Horton",
+   "models": "Horton ambulances",
+   "resource_kind": "spec_guide",
+   "title": "Horton warranty program overview for end users (City of Hollywood FL copy)",
+   "source_url": "https://legistar.granicus.com/hollywoodfl/attachments/afb87266-102f-4e1c-8c74-7d807bbda68f.pdf",
+   "source_date": "July 31, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Where the Horton serial number is, how it shows the build date, and warranty terms for the module, conversion and parts."
+  },
+  {
+   "slug": "msa-g1-industrial-scba-manual",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "MSA",
+   "models": "G1 Industrial SCBA",
+   "resource_kind": "manual",
+   "title": "MSA G1 Industrial SCBA operating manual (10183894/03)",
+   "source_url": "https://images.salsify.com/image/upload/q_100,fl_attachment/f40998084fb352da91b3bf4509893d905a4a36cd.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Inspection schedule, cylinder approval sticker, hydrostatic test interval and cylinder service life. Industrial version of the G1."
+  },
+  {
+   "slug": "chevrolet-bolt-ev-2022-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Chevrolet",
+   "models": "Bolt EV, 2022 on",
+   "resource_kind": "manual",
+   "title": "Chevrolet Bolt EV first responder guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/chevrolet-bolt-ev-rescue-sheet-2022/download",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "How to identify a Bolt EV and the steps to disable the high-voltage system."
+  },
+  {
+   "slug": "chevrolet-silverado-ev-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Chevrolet",
+   "models": "Silverado EV",
+   "resource_kind": "manual",
+   "title": "Chevrolet Silverado EV emergency response guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/chevrolet-silverado-ev-2024-erg/download",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, high-voltage shutdown, battery location, water and fire handling and storage distance after a battery fire."
+  },
+  {
+   "slug": "ems-gov-ev-guidance",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "EMS guidance for crashes and fires involving electric and hybrid vehicles (EMS.gov)",
+   "source_url": "https://www.ems.gov/assets/EMS-Electric-Vehicle-Resource-Page-R4.pdf",
+   "source_date": "February 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Points to the NFPA collection of maker emergency response guides and to national EV responder training."
+  },
+  {
+   "slug": "utility-trailer-vin-record-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Utility",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Utility Trailer Manufacturing on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/10289",
+   "source_date": "August 7, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Utility Trailer: its world manufacturer identifiers and that it builds Class 8 trailers."
+  },
+  {
+   "slug": "stoughton-vin-record-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Stoughton",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Stoughton Trailers on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/13506",
+   "source_date": "July 21, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Stoughton Trailers, with its world manufacturer identifier."
+  },
+  {
+   "slug": "vanguard-vin-record-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Vanguard",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Vanguard National Trailer on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/16522",
+   "source_date": "March 8, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Vanguard National Trailer, with its world manufacturer identifier."
+  },
+  {
+   "slug": "demers-mx164-type-iii-brochure",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "MX 164 Type III",
+   "resource_kind": "product_page",
+   "title": "Demers MX 164 Type III ambulance brochure (PennCare copy)",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MX164-T3-Brochure-8.5x11-web.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chassis choices and overall length, width, height and interior headroom for the MX 164."
+  },
+  {
+   "slug": "aev-traumahawk-type-i-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "AEV",
+   "models": "Traumahawk Type I on Ford F-450",
+   "resource_kind": "spec_guide",
+   "title": "AEV Traumahawk Type I ambulance order specification (Town of Woodstock CT)",
+   "source_url": "https://www.woodstockct.gov/sites/g/files/vyhlif5481/f/news/ambulance_specs_0.pdf",
+   "source_date": "January 27, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "A town order for one AEV Traumahawk: module size, body materials, chassis and the KKK certification it was built to."
+  },
+  {
+   "slug": "wisconsin-trans-309-ambulance-rules",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Wisconsin DOT ambulance vehicle and equipment rules and inspection (Trans 309)",
+   "source_url": "https://www.wisconsindot.gov/Documents/safety/veh-inspect/ambulance/ambinsp-manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State rules for ambulance construction and equipment, the final stage certification label, and how often ambulances are inspected."
+  },
+  {
+   "slug": "draeger-pss-7000-ifu",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "Dräger",
+   "models": "PSS 7000 with Sentinel 7000",
+   "resource_kind": "manual",
+   "title": "Dräger PSS 7000 SCBA instructions for use (3703447, edition 04)",
+   "source_url": "https://www.draeger.com/Content/Documents/Products/pss-ifu-3703447-en-us.pdf",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Use, maintenance schedule and cylinder retirement for the PSS 7000 breathing apparatus."
+  },
+  {
+   "slug": "honeywell-morning-pride-turnout-user-guide",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Honeywell",
+   "models": "Morning Pride TAILS, VIPER, RANGER, EDGE and VE Gear",
+   "resource_kind": "manual",
+   "title": "Honeywell NFPA 1971 structural and proximity garment user guide (99-BK-S01)",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-garments-nfpa-1971-user-guide.pdf",
+   "source_date": "March 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Label, routine and advanced inspection schedule, liner checks and when gear comes out of service."
+  },
+  {
+   "slug": "rivian-r1t-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Rivian",
+   "models": "R1T",
+   "resource_kind": "manual",
+   "title": "Rivian R1T emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/jCgAhQHoMJvC3qHS0LsiV/3810d358a627768848abab7ddaa52c6a/r1t-erg-en-ca-20240610.pdf",
+   "source_date": "June 10, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, cut loop location, wait time, firefighting water volume and storage after a battery fire."
+  },
+  {
+   "slug": "rivian-commercial-van-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Rivian",
+   "models": "Electric Delivery Van 500 and 700, Commercial Van 500",
+   "resource_kind": "manual",
+   "title": "Rivian commercial van emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/5IJ9NmL3Ct2AwgXHsM4Ds9/5a7cad8a22c4a6ab3961b9908c2f3135/emergency-response-guide-commercial-vans-en-us-20240909.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, the two side cut loops, wait time and battery fire storage for Rivian vans."
+  },
+  {
+   "slug": "hyundai-ioniq5-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Hyundai",
+   "models": "IONIQ 5, 2022 model year",
+   "resource_kind": "manual",
+   "title": "Hyundai IONIQ 5 emergency response guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, VIN clues, battery voltage, high-voltage shutdown, wait time and battery fire guidance."
+  },
+  {
+   "slug": "nissan-leaf-2023-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Nissan",
+   "models": "LEAF, 2023",
+   "resource_kind": "manual",
+   "title": "2023 Nissan LEAF emergency response guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/2023-nissan-leaf-erg/download",
+   "source_date": "2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN clue for an electric LEAF, battery location and voltage, three ways to shut down high voltage, wait time and storage."
+  },
+  {
+   "slug": "kia-ev6-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Kia",
+   "models": "EV6, 2022",
+   "resource_kind": "manual",
+   "title": "Kia EV6 emergency response guide (2022, CV)",
+   "source_url": "https://kiatechinfo.snapon.com/Forms/2022%20-%20(CV)%20EV6_ERG_ISO%20Format_final.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, VIN clue, battery voltage, interlock lever and fuse shutdown, wait time and battery fire guidance."
+  },
+  {
+   "slug": "ford-e-transit-rescue-card",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "E-Transit, 2022 to 2024",
+   "resource_kind": "manual",
+   "title": "Ford E-Transit rescue card, 2022 to 2024 (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2024/08/2022-2024-E-Transit-Rescue-Card.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification by VIN and badging, high-voltage disconnect steps, wait time and fire guidance for the electric Transit van."
+  },
+  {
+   "slug": "freightliner-m2-cascadia-driver-manual",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "Business Class M2 and Cascadia",
+   "resource_kind": "manual",
+   "title": "Freightliner driver's manual STI-455-6 (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Driver manual with the locations of the certification, component information, noise and emission labels."
+  },
+  {
+   "slug": "freightliner-cascadia-overview-brochure",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "Cascadia",
+   "resource_kind": "product_page",
+   "title": "Freightliner Cascadia overview brochure",
+   "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/dam/enterprise/documents/15598-cascadia-overview-brochure.pdf",
+   "source_date": "April 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Cab configurations by bumper-to-back-of-cab length and roof height, Detroit engines and axle ratings."
+  },
+  {
+   "slug": "pierce-apparatus-warranty-carson-city",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "Pierce",
+   "models": "Quantum",
+   "resource_kind": "spec_guide",
+   "title": "Pierce apparatus warranties in a Carson City NV fire truck purchase (2018)",
+   "source_url": "https://www.carsoncity.gov/home/showpublisheddocument/59234/636591255933130000",
+   "source_date": "April 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City purchase packet with the Pierce body and cab warranties, plus Allison and Waterous warranties."
   }
  ]
 }
