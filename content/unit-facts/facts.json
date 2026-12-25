@@ -18630,6 +18630,171 @@
    "source_url": "https://ik.imagekit.io/rdktrucks/Catalogs/RDK_Mailer.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1042-philadelphia-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "SpartanERV heavy rescue SVI #1042 on Spartan Gladiator EMFD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI heavy rescue #1042 rides on a Spartan Gladiator EMFD 60 in 4-door cab with a 20 in raised roof. The walk-in body is 100 in wide with 76 in minimum interior height, 12 gauge 304 stainless panels and about 36 ft 6 in overall.",
+   "source_label": "SVI production spec #1042 (05/03/18)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2019/01/Philadelphia-1042-Specs.pdf",
+   "source_date": "2018-05-03",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1057-fort-worth-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Tandem heavy rescue SVI #1057 on Gladiator chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI tandem heavy rescue #1057 for Fort Worth, TX uses a Gladiator chassis with a Cummins X15 rated 505 hp at 1800 RPM, governed at 2100 RPM, and an aluminum cab.",
+   "source_label": "SVI production spec #1057 (10/18/17)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2018/10/Fort-Worth-1057-Specs.pdf",
+   "source_date": "2017-10-18",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1205-miami-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue SVI #1205 on Gladiator chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI heavy rescue #1205 for Miami, FL uses a Gladiator chassis with a Cummins X12 rated 500 hp at 1900 RPM and an aluminum cab of 5052-H32 plate and 6061-T6 extrusions.",
+   "source_label": "SVI production spec #1205 (03/08/22)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/01/Miami_FL_hr_1205_ProductionSpecification.pdf",
+   "source_date": "2022-03-08",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1163-houston-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue SVI #1163 on Gladiator chassis (2020)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI heavy rescue #1163 for Houston, TX uses a Gladiator chassis with a Cummins X15 rated 505 hp at 1800 RPM, governed at 2100 RPM.",
+   "source_label": "SVI production spec #1163 (11/11/20)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2021/07/Houston_TX_hr_1163_ProductionSpec.pdf",
+   "source_date": "2020-11-11",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-seminole-county-tanker-33534-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Elliptical tanker on Freightliner (job 33534)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce tanker 33534 (delivered Jan 24, 2020) is an elliptical tanker on a Freightliner with a 450 hp Cummins L9, a Waterous midship 1000 gpm pump and a 3,000 gallon water tank.",
+   "source_label": "Pierce delivery page 33534",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/seminole-county-fire-department-tanker-33534",
+   "source_date": "2020-01-24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-accord-fd-tanker-39087-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Commercial dry side tanker on Freightliner (job 39087)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce tanker 39087 (delivered Oct 2, 2024) is a commercial dry side tanker on a Freightliner with a 500 hp Cummins X12, a Darley midship 1500 gpm pump and a 3,000 gallon water tank.",
+   "source_label": "Pierce delivery page 39087",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/accord-fire-district-tanker-39087",
+   "source_date": "2024-10-02",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-cato-fd-bx-tanker-38484-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "BX tanker on Freightliner (job 38484)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce tanker 38484 (delivered Apr 12, 2024) is a BX tanker on a Freightliner with a 360 hp Cummins L9, a Waterous midship 1000 gpm pump and a 3,000 gallon water tank.",
+   "source_label": "Pierce delivery page 38484",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/cato-fire-department-tanker-38484",
+   "source_date": "2024-04-12",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-stock-dry-side-tanker-42540-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Commercial dry side tanker on Freightliner (stock 42540)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce stock tanker 42540 is a commercial dry side tanker on a Freightliner with a 375 hp Detroit Diesel, a Waterous midship 1500 GPM pump, a 3,000 gallon foam/water tank and a Husky 3 foam system.",
+   "source_label": "Pierce stock truck page 42540",
+   "source_url": "https://www.piercemfg.com/fire-trucks/stock/freightliner-dryside-tanker-42540",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "komatsu-pc360lc-11-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Komatsu",
+   "model": "PC360LC-11 and PC360LCi-11 hydraulic excavators",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Komatsu PC360LC-11 has a Tier 4 Final SAA6D114E-6 engine at 257 net hp, weighs 78,645 to 80,547 lb and digs to 23 ft 11 in (10 ft 5 in arm). The PC360LCi-11 adds intelligent Machine Control as standard.",
+   "source_label": "Komatsu brochure EN-PC360LC-LCi-11-BR01-1226-V2",
+   "source_url": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/excavators/pc360lc/EN-PC360LC-LCi-11-BR01-1226-V2.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kubota-u55-4-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Kubota",
+   "model": "U55-4 compact excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Kubota U55-4 has a Tier 4 V2607-CR-E4 engine at 47.6 gross hp, weighs about 11,915 to 12,755 lb and its counterweight protrudes only 2.5 in.",
+   "source_label": "Kubota U55-4 brochure 8869-01-US (11/2014)",
+   "source_url": "https://www.kubotausa.com/docs/default-source/brochure-sheets/u55.pdf",
+   "source_date": "2014-11",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "case-621g-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "CASE",
+   "model": "621G wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The CASE 621G wheel loader has a Tier 4 Final 6.7 L FPT engine at 162 hp peak net, weighs 28,254 lb with a Z-bar and 3.0 yd bucket and has a 3 year/3,000 hour full machine warranty.",
+   "source_label": "CASE 621G spec sheet (April 2021)",
+   "source_url": "https://das.nebraska.gov/materiel/purchasing/6746/6746%20OF%20Articulated%20AWD%20Loader-Min%202.7%20CY%20Bucket%20Titan%20Machinery%20Inc%20Bid.pdf",
+   "source_date": "2021-04",
+   "checked_on": "2026-12-25"
   }
  ]
 }

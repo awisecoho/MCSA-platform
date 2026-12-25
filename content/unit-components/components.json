@@ -17988,6 +17988,182 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "RDK Truck Sales dealer catalog of 2024-2026 refuse trucks: Battle Motors Pac-Tech bodies and Raider chassis, plus Pac-Mac rear loaders, grapple trucks and roll-offs on other chassis."
+  },
+  {
+   "slug": "svi-1042-philadelphia-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "SpartanERV heavy rescue SVI #1042 on Spartan Gladiator EMFD",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks heavy rescue production specification #1042 (City of Philadelphia Fire Department)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2019/01/Philadelphia-1042-Specs.pdf",
+   "source_date": "2018-05-03",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI production spec for a walk-in heavy rescue built for the City of Philadelphia Fire Department, dated 05/03/18. Cab, body, compartments and hydraulic tool reels."
+  },
+  {
+   "slug": "svi-1057-fort-worth-tandem-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Tandem heavy rescue SVI #1057 on Gladiator chassis",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks tandem heavy rescue production specification #1057 (Fort Worth Fire Department)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2018/10/Fort-Worth-1057-Specs.pdf",
+   "source_date": "2017-10-18",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI production spec for a tandem axle heavy rescue for the Fort Worth Fire Department, TX, dated 10/18/17. The spec names a Gladiator chassis and in one later section Spartan Chassis."
+  },
+  {
+   "slug": "svi-1205-miami-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue SVI #1205 on Gladiator chassis",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks heavy rescue production specification #1205 (City of Miami Fire Rescue)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/01/Miami_FL_hr_1205_ProductionSpecification.pdf",
+   "source_date": "2022-03-08",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI production spec for a heavy rescue for City of Miami Fire Rescue, FL, dated 03/08/22. Chassis, engine and cab construction."
+  },
+  {
+   "slug": "svi-1163-houston-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue SVI #1163 on Gladiator chassis (2020)",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks heavy rescue production specification #1163 (Houston Fire Department)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2021/07/Houston_TX_hr_1163_ProductionSpec.pdf",
+   "source_date": "2020-11-11",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI production spec for a heavy rescue for the Houston Fire Department, TX, dated 11/11/20. Chassis, engine, cab construction and 120/240 VAC power."
+  },
+  {
+   "slug": "pierce-seminole-county-tanker-33534",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "Elliptical tanker on Freightliner (job 33534)",
+   "resource_kind": "product_page",
+   "title": "Pierce delivery page: Seminole County Fire Department tanker 33534",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/seminole-county-fire-department-tanker-33534",
+   "source_date": "2020-01-24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Pierce delivery record for an elliptical tanker delivered to Seminole County Fire Department on January 24, 2020."
+  },
+  {
+   "slug": "pierce-accord-fd-tanker-39087",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Pierce Manufacturing",
+   "models": "Commercial dry side tanker on Freightliner (job 39087)",
+   "resource_kind": "product_page",
+   "title": "Pierce delivery page: Accord Fire District tanker 39087",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/accord-fire-district-tanker-39087",
+   "source_date": "2024-10-02",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Pierce delivery record for a commercial dry side tanker delivered to Accord Fire District on October 2, 2024."
+  },
+  {
+   "slug": "pierce-cato-fd-bx-tanker-38484",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "BX tanker on Freightliner (job 38484)",
+   "resource_kind": "product_page",
+   "title": "Pierce delivery page: Cato Fire Department tanker 38484",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/cato-fire-department-tanker-38484",
+   "source_date": "2024-04-12",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Pierce delivery record for a BX tanker delivered to Cato Fire Department on April 12, 2024."
+  },
+  {
+   "slug": "pierce-stock-dry-side-tanker-42540",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Pierce Manufacturing",
+   "models": "Commercial dry side tanker on Freightliner (stock 42540)",
+   "resource_kind": "product_page",
+   "title": "Pierce stock truck page: Freightliner dry side tanker 42540",
+   "source_url": "https://www.piercemfg.com/fire-trucks/stock/freightliner-dryside-tanker-42540",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Pierce stock unit listing, shown as in production. Chassis, engine, pump, tank and foam system."
+  },
+  {
+   "slug": "komatsu-pc360lc-11-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Komatsu",
+   "models": "PC360LC-11 and PC360LCi-11 hydraulic excavators",
+   "resource_kind": "spec_guide",
+   "title": "Komatsu PC360LC-11 / PC360LCi-11 brochure (EN-PC360LC-LCi-11-BR01-1226-V2)",
+   "source_url": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/excavators/pc360lc/EN-PC360LC-LCi-11-BR01-1226-V2.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Komatsu brochure in US units with EPA Tier 4 Final engine, weights, dig depth, bucket range and the intelligent Machine Control package on the LCi model."
+  },
+  {
+   "slug": "kubota-u55-4-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Kubota",
+   "models": "U55-4 compact excavator",
+   "resource_kind": "spec_guide",
+   "title": "Kubota U55-4 brochure (Catalog No. 8869-01-US)",
+   "source_url": "https://www.kubotausa.com/docs/default-source/brochure-sheets/u55.pdf",
+   "source_date": "2014-11",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Kubota US brochure for the U55-4 zero tail swing compact excavator, printed 11/2014. Engine, power, weight and tail swing."
+  },
+  {
+   "slug": "case-621g-spec-sheet-nebraska",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "CASE",
+   "models": "621G wheel loader",
+   "resource_kind": "spec_guide",
+   "title": "CASE 621G wheel loader spec sheet (Nebraska DAS procurement file copy)",
+   "source_url": "https://das.nebraska.gov/materiel/purchasing/6746/6746%20OF%20Articulated%20AWD%20Loader-Min%202.7%20CY%20Bucket%20Titan%20Machinery%20Inc%20Bid.pdf",
+   "source_date": "2021-04",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "CASE 621G spec sheet effective April 2021, posted in a Nebraska state procurement file. Engine, power, weight, bucket, breakout and warranty."
   }
  ]
 }
