@@ -9700,6 +9700,134 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State DOT spec for a tandem dump with pusher axle, 12 ft plow, underbody scraper and prewet spreader, with hoist, tailgate, tarp and hydraulics."
+  },
+  {
+   "slug": "modot-sweeper-spec-item1-air",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "Missouri DOT (bid spec)",
+   "models": "Three or four wheel vacuum or regenerative air sweeper (Item 1)",
+   "resource_kind": "spec_guide",
+   "title": "MoDOT street sweeper specifications, Item 1: vacuum or regenerative air sweeper",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/streetsweeperspecifications-item1.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a truck-mounted vacuum or regenerative air sweeper with chassis, sweeper engine, hopper and pickup head minimums."
+  },
+  {
+   "slug": "modot-sweeper-spec-item4-broom",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Hopper",
+   "maker": "Missouri DOT (bid spec)",
+   "models": "Truck-mounted mechanical broom sweeper with high dump (Item 4)",
+   "resource_kind": "spec_guide",
+   "title": "MoDOT street sweeper specifications, Item 4: mechanical broom truck-mounted sweeper",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/streetsweeperspecifications4wheel-item4.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a truck-mounted mechanical broom sweeper with chassis, auxiliary engine, hopper and high dump minimums."
+  },
+  {
+   "slug": "louisiana-dotd-mid-mount-broom-256-600c",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Brooms",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Self-propelled mid-mount broom (Superior Broom DT74 representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 256-600C: self-propelled mid-mount broom sweeper",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8928100-02.pdf",
+   "source_date": "Rev. 7/29/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a self-propelled mid-mount broom with engine, hydrostatic drive, water tank, broom core and cab."
+  },
+  {
+   "slug": "wa-ospi-ic-pb110-71-pass-2026-bid",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "IC Bus",
+   "models": "2028 PB110 Type C, 71 passenger (RWC Group bid)",
+   "resource_kind": "spec_guide",
+   "title": "Washington OSPI school bus bid: IC PB110 Type C 71 passenger, 2026 cycle (RWC Group)",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/rwc-1394-4-type-c-71-pass-2026-1.pdf",
+   "source_date": "Quote dated 7-31-26",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State school bus bid form for an IC PB110 Type C with engine, transmission, capacity, wheelbase, length and fuel tank."
+  },
+  {
+   "slug": "wa-ospi-thomas-c2-48-pass-2026-bid",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Thomas Built Buses",
+   "models": "2027 281TS on Freightliner B2106, Type C (Schetky bid)",
+   "resource_kind": "spec_guide",
+   "title": "Washington OSPI school bus bid: Thomas Built Type C 48 passenger, 2026 cycle (Schetky NW Sales)",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/schekty-1394-3-type-c-48-pass-2026.pdf",
+   "source_date": "Quote signed 7/31/2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State school bus bid form for a Thomas Built Type C on a Freightliner B2106 chassis with engine, transmission, capacity, wheelbase, length and fuel tank."
+  },
+  {
+   "slug": "louisiana-dotd-equipment-utility-trailers-520-530",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Tandem equipment hauler (Diamond C LPX representative) and 16 ft utility trailer (BigTex 14PI representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment specs 520-000A and 530-000N: equipment hauler and utility trailer",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8682800-02.pdf",
+   "source_date": "Rev. 2/14/2023 and 3/19/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT specs for a 20,000 lb equipment hauler and a 14,000 lb utility trailer with axles, suspension, brakes, deck, jack, hitch and ramps."
+  },
+  {
+   "slug": "georgia-doas-cutaway-cat-4-5-2022",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Georgia DOAS (bid spec)",
+   "models": "Light and medium duty cutaway transit vehicles, 18 to 38 ft",
+   "resource_kind": "spec_guide",
+   "title": "Georgia 2022 technical specifications: Category 4 and 5 light and medium duty cutaways",
+   "source_url": "https://doas.ga.gov/sites/default/files/assets/State%20Purchasing/2022%20Mass%20Transit%20Vehicles%20Specifications/Cat%204%20&%205-%202022%20GA%20LT%20&%20MED%20Duty%20Cutaway%20Tech%20Spec.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State transit spec for cutaway buses by length with GVWR, engine, fuel tank, wheelchair lift, doors and rear HVAC capacity."
+  },
+  {
+   "slug": "georgia-doas-commuter-coach-cat-1-2022",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Fire suppression",
+   "maker": "Georgia DOAS (bid spec)",
+   "models": "45 ft heavy-duty commuter coach, diesel or CNG",
+   "resource_kind": "spec_guide",
+   "title": "Georgia 2022 technical specifications: Category 1 commuter coach",
+   "source_url": "https://doas.ga.gov/sites/default/files/assets/State%20Purchasing/2022%20Mass%20Transit%20Vehicles%20Specifications/Cat%201%20Coach%20Technical%20Specificationns).pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State transit spec for 45 ft commuter coaches with dimensions, engine minimums, transmission, fire suppression controller and fuel tank markings."
   }
  ]
 }
