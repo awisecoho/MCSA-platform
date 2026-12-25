@@ -12562,6 +12562,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "I-CAR Repairability Technical Support article summarizing Tesla's position on pre- and post-repair scanning and the Tesla service tools used for diagnosis."
+  },
+  {
+   "slug": "pierce-2nd-gen-dry-side-tanker-bid-1535",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "2nd Gen dry side tanker on Freightliner M2-112 6x4, 2,500 gal poly tank",
+   "resource_kind": "spec_guide",
+   "title": "Pierce purchase agreement and option list for a Freightliner 4-door tanker pumper (bid 1535)",
+   "source_url": "https://fairfieldtownship79.in.gov/storage/app/media/board/2025/January/1535%20PURCHASE%20AGREEMENT%2012172024.pdf",
+   "source_date": "December 17, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Pierce Manufacturing purchase agreement and proposal option list posted on the Fairfield Township, Indiana board site for a build-to-order 2nd Gen dry side tanker on a Freightliner M2-112 6x4. Lists the chassis, engine, transmission, pump, tank, body, hose load and portable tank rack."
+  },
+  {
+   "slug": "pierce-enforcer-puc-st-johns-fl-2025",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "Pierce Manufacturing",
+   "models": "Enforcer 214 in PUC pumper, 70 in or 84 in cab, 500 gal",
+   "resource_kind": "spec_guide",
+   "title": "St. Johns County, FL Resolution 2025-15 with two Pierce Enforcer PUC pumper proposals",
+   "source_url": "https://stjohnsclerk.com/minrec/Resolutions/2025/RES2025-15.pdf",
+   "source_date": "January 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "St. Johns County, Florida commissioners' resolution authorizing two Pierce Enforcer PUC pumpers, with the dealer proposals and option lists for 70 in and 84 in cab versions. Lists the chassis, axles, engine, transmission, pump, foam system, tanks, body, hose bed and warranties."
+  },
+  {
+   "slug": "svi-spirit-lake-ia-mr22-1221-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Medium rescue 1221, walk-thru body on 2021 M2 106 conventional chassis",
+   "resource_kind": "spec_guide",
+   "title": "SVI Trucks production specification for Spirit Lake, IA medium rescue 1221",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/04/SpiritLake_IA_mr22_1221_Production-SpecificationReview.pdf",
+   "source_date": "September 13, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI Trucks production specification for a medium rescue with a walk-thru body for Spirit Lake, Iowa. Gives the chassis, engine, transmission, weights, body size and construction, compartments, electrical system and the data plates and labels required."
+  },
+  {
+   "slug": "svi-central-mat-su-ak-hr26t-1251-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Air/light heavy rescue 1251 on 2023 Gladiator 6x4 custom chassis",
+   "resource_kind": "spec_guide",
+   "title": "SVI Trucks production specification for Central Mat-Su Fire Department, AK air/light heavy rescue 1251",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2024/03/CentralMatSu_AK_hr26T_-Production-Specification.pdf",
+   "source_date": "February 3, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI Trucks production specification for an air/light heavy rescue for Central Mat-Su Fire Department, Alaska. Gives the custom chassis, engine, transmission, axles, cab, compartments, air brake system and multiplex electrical system."
   }
  ]
 }

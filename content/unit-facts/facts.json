@@ -13602,6 +13602,81 @@
    "source_url": "https://rts.i-car.com/crn-2117.html",
    "source_date": "June 7, 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-2nd-gen-dry-side-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "2nd Gen dry side tanker on Freightliner M2-112 6x4, 2,500 gal poly tank",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Pierce Manufacturing purchase agreement (bid 1535, December 2024), a build-to-order Pierce Florida 2nd Gen dry side tanker was built on a Freightliner M2-112 6x4 crew cab high-roof chassis with a 255 in wheelbase, 62,000 lb GVW rating, 16,000 lb front axle and Meritor RT46-164 46,000 lb rear axle. It had a DD13 Gen5 410 hp engine, an Allison 4000 EVS transmission, a Waterous CX 1250 GPM single stage midship split shaft pump, a 2,500 gallon poly water tank in an aluminum dry side body, a 3,000 gallon Fol-Da-Tank aluminum frame portable tank rack, a 60 MPH top speed and a 10 year body structure warranty.",
+   "source_label": "Pierce purchase agreement and option list (bid 1535)",
+   "source_url": "https://fairfieldtownship79.in.gov/storage/app/media/board/2025/January/1535%20PURCHASE%20AGREEMENT%2012172024.pdf",
+   "source_date": "December 17, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-enforcer-puc-2025-specs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Enforcer 214 in PUC pumper, 70 in or 84 in cab, 500 gal",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In Pierce proposals attached to St. Johns County, FL Resolution 2025-15 (January 2025), the Enforcer 214 in PUC pumper is on an Enforcer PUC-NG chassis with a 220 in wheelbase (70 in cab) or 234 in wheelbase (84 in cab), a 49,500 lb GVW rating, an Oshkosh TAK-4 19,500 lb front axle and a Dana S30-190 30,000 lb rear axle. It has a Paccar MX 510 hp engine, an Allison 6th Gen 4000 EVS P transmission, a Pierce 1750 GPM single stage PUC-NG pump, a Husky 3 single agent foam system with a 30 gallon foam cell, a 500 gallon poly water tank, an aluminum PUC pumper body with 92 in body height, and a 68 MPH top speed.",
+   "source_label": "Pierce proposals in St. Johns County, FL Resolution 2025-15",
+   "source_url": "https://stjohnsclerk.com/minrec/Resolutions/2025/RES2025-15.pdf",
+   "source_date": "January 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-spirit-lake-mr22-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Medium rescue 1221, walk-thru body on 2021 M2 106 conventional chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In an SVI Trucks production specification for Spirit Lake, IA medium rescue 1221 (September 2022), the chassis is a 2021 model year M2 106 conventional set-back axle chassis with 118 in cab to axle, 63 in rear frame overhang and 38,000 lb expected gross vehicle capacity (14,000 lb front, 24,000 lb rear), a Cummins L9 350 hp engine and an Allison 3000 EVS transmission. The walk-thru body is 100 in wide, all welded 3003H-14 aluminum smooth plate on a 6061T6 aluminum tube subframe, with an overall length of about 32 ft 11.5 in and overall height of about 11 ft 5 in.",
+   "source_label": "SVI Trucks production specification (Spirit Lake, IA 1221)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/04/SpiritLake_IA_mr22_1221_Production-SpecificationReview.pdf",
+   "source_date": "September 13, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-spirit-lake-mr22-data-plates",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Medium rescue 1221, walk-thru body on 2021 M2 106 conventional chassis",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The SVI Trucks production specification for Spirit Lake, IA medium rescue 1221 (September 2022) calls for a vehicle data plate with filter part numbers, engine and transmission serial numbers, delivered axle weights, paint brand and codes and the sales order number; a lubrication and tire data plate with fluid quantities, tire cold pressures and maximum tire speed ratings; a height, length and GVWR plate visible to the driver; and a personnel capacity label, a GVWR/GAWR certification label and a final-stage manufacturer certification label in the driver door jamb area.",
+   "source_label": "SVI Trucks production specification (Spirit Lake, IA 1221)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/04/SpiritLake_IA_mr22_1221_Production-SpecificationReview.pdf",
+   "source_date": "September 13, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-central-mat-su-hr26t-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Air/light heavy rescue 1251 on 2023 Gladiator 6x4 custom chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In an SVI Trucks production specification for Central Mat-Su Fire Department, AK air/light heavy rescue 1251 (February 2023), the chassis is a 2023 Gladiator 6x4 with a 21,000 lb front GAWR and a Meritor RT-46-160 tandem rear axle with a 48,000 lb fire service rating. It has a Cummins X15 500 hp diesel, an Allison EVS 4000 six speed transmission, a 6.14:1 rear axle ratio, about a 60 MPH top speed, a custom 24 in raised roof aluminum cab 99.40 in wide, a 100 gal fuel tank and a 12 V Weldon multiplex electrical system with two Vista IV displays.",
+   "source_label": "SVI Trucks production specification (Central Mat-Su, AK 1251)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2024/03/CentralMatSu_AK_hr26T_-Production-Specification.pdf",
+   "source_date": "February 3, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }
