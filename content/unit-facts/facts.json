@@ -15636,6 +15636,171 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V010-7298.PDF",
    "source_date": "May 16, 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "spartan-23v389-hoist-ring",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Spartan Fire",
+   "model": "Spartan Fire Gladiator and MetroStar, 2018 to 2021 (Crosby rope rescue anchor hoist ring)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-389 (Spartan Fire Part 573 report June 1, 2023, Charlotte, MI) covers 2018 to 2021 Spartan Fire Gladiator and MetroStar units built November 30, 2017 to October 21, 2021 with a Crosby HR-125/125M Frame 2 hoist ring, part 1016644, used as a rope rescue anchor point. A supplier manufacturing defect left out the retaining pins that secure the hinge pins on some rings, so a hinge pin can come out when the ring is unloaded, which could cause injury without warning. Spartan inspects and replaces the hoist rings and reimburses owners who replaced them before notification.",
+   "source_label": "NHTSA recall 23V-389 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V389-2554.PDF",
+   "source_date": "June 1, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hme-21v790-fuel-rail",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "HME (Ahrens-Fox)",
+   "model": "HME Ahrens-Fox Model 34 Type 3, Rescue Pumpers, Tanker, Aerial, CommFox, Wolf SA Tanker, 1871 series, AF1, 2017 to 2020 (fuel rail)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-790 (HME Part 573 report May 20, 2022, Wyoming, MI) covers 2017 to 2020 HME Ahrens-Fox Model 34 Type 3, Rescue Pumpers, Tanker, Aerial, CommFox, Wolf SA Tanker, 1871-SFO, 1871-W, 1871-Spectr and AF1 units built January 2, 2017 to December 31, 2020. The engine high pressure common rail fuel rail (listed as accumulator, part 4307377) may leak and cause an undetected, prolonged diesel spray because undersized pilot bores keep the sealing washer from seating; spray near an ignition source may raise the risk of fire. Technicians inspect the rail threads and replace the rail and fuel lines with a new design if damaged, or fit new crush washers with a special tool if not.",
+   "source_label": "NHTSA recall 21V-790 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V790-1405.PDF",
+   "source_date": "May 20, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "reading-22v006-hoist-pivot",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Reading Truck",
+   "model": "Reading Marauder Dump, 2017 to 2021 (hoist subframe rear pivot mount)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-006 (Reading Truck Body Part 573 report March 3, 2022, Reading, PA) covers 2017 to 2021 Reading Marauder Dump bodies with Champion hoists CS515T-09EMDAR, CS615T-11EMDAR, CS620T-15EMDAR or CTE 4867 (aluminum body). The rear pivot mount of the dump body hoist subframe, bolted and welded to the chassis frame, had inadequate welds and lacked a required fastener; a rear mount failure can cause injury, and weld cracking is the warning sign. Owners can have the truck inspected at any Reading location and repaired free, with all four mating joints of the rear subframe pivot mount welded.",
+   "source_label": "NHTSA recall 22V-006 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V006-5700.PDF",
+   "source_date": "March 3, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-26v641-battery-mount",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird All American and Vision electric school buses, 2018 to 2024 and 2026 (XALT battery mounts)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-641 (Blue Bird Part 573 report October 2, 2026, Fort Valley, GA) covers electric Blue Bird All American and Vision school buses, model years 2018 to 2024 and 2026, built July 11, 2018 to June 17, 2025. The XALT high voltage battery may have loose, broken or missing mounting bolts and nuts; a compromised mount could cause loss of propulsion or let the battery dislodge while moving, raising the risk of a crash. Dealers or owners inspect the bolts, replace damaged ones and reinstall them to a new torque range with thread locker, and service manuals will call for bolt service every 6 months or 10,000 miles.",
+   "source_label": "NHTSA recall 26V-641 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V641-5362.pdf",
+   "source_date": "October 2, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-26v519-zone-harness",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision school bus, 2021 to 2027, diesel, gas and electric (C and D zone harness)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-519 (Blue Bird Part 573 report August 10, 2026, Fort Valley, GA) covers 2021 to 2027 Blue Bird Vision school buses (diesel, gasoline and electric) built October 28, 2021 to July 23, 2026 with C-Zone and D-Zone harnesses, parts 10056355 and 10056356. An unfused 12V power wire can rub on body component edges and short to ground, overheating and heating nearby wires, which could disrupt the front and rear warning lights, marker lights, rear brake lights, reverse lights and license plate lights and raise crash risk. Dealers or owners add an in-line fuse to the harnesses and fix any rubbing found; a blown fuse means the harness is traced and repaired or replaced.",
+   "source_label": "NHTSA recall 26V-519 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V519-7229.pdf",
+   "source_date": "August 10, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-23v425-air-gauges",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision hybrid electric 2021 to 2022 and All American diesel 2021 to 2024 (instrument cluster air gauges)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-425 (Blue Bird Part 573 report June 13, 2023, Fort Valley, GA, manufacturer recall R23CH, School Bus) covers 2021 to 2022 Blue Bird Vision hybrid electric buses built October 25, 2021 to December 19, 2022 and 2021 to 2024 All American diesel buses built September 3, 2021 to January 13, 2023 with instrument clusters 10069519 or 10068500. On some units with pneumatic brakes, a cold sensitive signal can keep the cluster from registering ignition at or below 50 F (10 C), so the air pressure gauges and low air warnings stay inactive and a driver may not notice a loss of brake air pressure. The fix is an Ametek software update with no parts.",
+   "source_label": "NHTSA recall 23V-425 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V425-8693.PDF",
+   "source_date": "June 13, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-21v313-fuel-rail",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird All American, 2018 to 2022, Cummins diesel (high pressure fuel rail)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-313 (Blue Bird Part 573 report May 13, 2021, Fort Valley, GA) covers 2018 to 2022 Blue Bird All American buses built March 22, 2017 to December 8, 2020 with Cummins diesel engines using high pressure fuel rail parts 4307034 or 4307377; the report covers school bus and non-school bus vehicles. The fuel rail may leak and cause a prolonged, undetected diesel spray, and spray near an ignition source may increase fire risk. Cummins was developing the remedy; earlier service bulletin TSB210055 allowed replacing affected rails and their fuel lines.",
+   "source_label": "NHTSA recall 21V-313 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V313-1321.PDF",
+   "source_date": "May 13, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-17v510-qs11-seats",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision 2015 to 2019 and All American 2016 (HSM / CE White QS11 seats)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-510 (Blue Bird Part 573 report August 17, 2017, Fort Valley, GA) covers 2015 to 2019 Blue Bird Vision (gas) buses built July 18, 2014 to July 19, 2017 and 2016 All American (diesel) buses built November 18, 2016 to July 25, 2017 with QS11 Convertible School Bus Seats made by HSM Solutions / CE White. The seat back frame has integral D-ring mounting studs in its upper area without adequate padding between occupant and stud, so in a rear impact by a larger vehicle an occupant's head may strike the stud. HSM Solutions / CE White ships a repair kit and procedure, with parts and labor at no cost.",
+   "source_label": "NHTSA recall 17V-510 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V510-7663.PDF",
+   "source_date": "August 17, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-19v393-caliper",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision 2016 to 2020 and All American 2015 to 2020 (Bendix ADB22X left rear caliper)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-393 (Blue Bird Part 573 report May 24, 2019, Fort Valley, GA) covers Blue Bird Vision school buses, model years 2016 to 2020, built October 20, 2014 to March 28, 2019, and All American, 2015 to 2020, built July 20, 2014 to February 21, 2019, with a Bendix ADB22X brake caliper at the left rear wheel. The older adjustment mechanism can shrink the pad to rotor gap during operation, helped by wheel rotation direction and frequent parking brake use on school buses, causing a dragging brake; heat can bring smoke, a burning smell and rarely fire, and can damage the left rear ABS sensor wire and light the ABS warning. Bendix supplies replacement left rear calipers with an updated clearance adjustment mechanism, installed free at an authorized location.",
+   "source_label": "NHTSA recall 19V-393 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V393-8644.PDF",
+   "source_date": "May 24, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-21v253-ev-isolation",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision and All American electric, 2018 to 2021 (Cummins electric drivetrain isolation monitoring)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-253 (Blue Bird Part 573 report October 11, 2021, Fort Valley, GA) covers 2018 to 2021 Blue Bird Vision buses built January 19, 2019 to April 1, 2021 and All American buses built August 1, 2018 to April 1, 2021 with Cummins electric drivetrain systems sold in certain school buses. The drivetrain was designed without continuous isolation measurement, so it cannot detect isolation faults between high voltage parts and chassis ground while the high voltage contactors are closed; if a fault goes undetected and service staff do not follow the prescribed procedures, they may be exposed to high voltage and a shock risk. Cummins installs or updates the high voltage power distribution unit hardware, vehicle control unit software and battery software, in two groups by build period.",
+   "source_label": "NHTSA recall 21V-253 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V253-4228.PDF",
+   "source_date": "October 11, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-22v736-lpg-line",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Blue Bird Vision school buses with Ford 6.8L LPG engine, 2013 to 2021 (park brake cable vs propane line)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-736 (Blue Bird Part 573 report October 5, 2022, Fort Valley, GA) covers 2013 to 2021 Blue Bird Vision school buses built January 24, 2012 to December 11, 2019 with the Ford 6.8L LPG engine. If the right hand park brake cable is secured or routed wrong it can contact and wear the propane supply line, causing a fuel leak that could increase fire risk; there is no warning without inspecting the line. Dealers inspect the fuel lines and park brake cable and secure, re-secure or repair each bus as needed, with labor reimbursed by Blue Bird.",
+   "source_label": "NHTSA recall 22V-736 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V736-3821.PDF",
+   "source_date": "October 5, 2022",
+   "checked_on": "2026-12-25"
   }
  ]
 }
