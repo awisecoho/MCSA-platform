@@ -3841,6 +3841,166 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "What each VIN position means on a Ferrara custom fire chassis: engine horsepower, weight class, axles, model year and plant."
+  },
+  {
+   "slug": "deere-construction-fleet-guide-dkd1096",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "Backhoes, wheel loaders, excavators, dozers, motor graders, skid steers, compact track loaders, articulated dump trucks",
+   "resource_kind": "spec_guide",
+   "title": "John Deere Construction Equipment Fleet guide (DKD1096)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/industries/construction/John-Deere-Construction-Equipment-Fleet-Guide-DKD1096.pdf",
+   "source_date": "January 2022 (print code 22-01)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine power and operating weight for every Deere construction model, plus dig depth, bucket size, tipping load or payload by machine type."
+  },
+  {
+   "slug": "deere-l-series-backhoe-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "310L EP, 310L, 310SL, 310SL HL, 315SL, 410L, 710L backhoe loaders",
+   "resource_kind": "product_page",
+   "title": "John Deere L-Series backhoe loaders brochure",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/backhoes/backhoe-loaders-l-series-dkalbhl.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Net power, operating weight and dig depth (standard and extendable dipperstick) for each L-Series backhoe."
+  },
+  {
+   "slug": "deere-g-series-6wd-motor-grader-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "622G/GP, 672G/GP, 772G/GP, 872G/GP motor graders",
+   "resource_kind": "product_page",
+   "title": "John Deere G-Series 6WD motor graders brochure (DKAGGDR6)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/motor-graders/motor-graders-6wd-g-series-dkaggdr6.pdf",
+   "source_date": "February 2020 (print code 20-02)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Power, typical and maximum operating weight and moldboard size for the 6WD G-Series graders."
+  },
+  {
+   "slug": "deere-670g-motor-grader-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "670G/GP motor grader",
+   "resource_kind": "product_page",
+   "title": "John Deere 670G/GP 4WD motor grader brochure (DKAGGDR670)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/motor-graders/DKAGGDR670-670G-GP-4wd-motor-grader.pdf",
+   "source_date": "October 2023 (print code 23-10)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Power by gear, base and typical operating weight and the standard and optional moldboard sizes for the 670G/GP."
+  },
+  {
+   "slug": "cat-420-backhoe-spec-sheet-aehq8243",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "420 backhoe loader",
+   "resource_kind": "spec_guide",
+   "title": "Cat 420 backhoe loader specifications (AEHQ8243-04)",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-98db4-581f6",
+   "source_date": "March 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine ratings, operating weights and dig depths for the 420 with standard stick or E-Stick."
+  },
+  {
+   "slug": "cat-140-motor-grader-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "140 motor grader",
+   "resource_kind": "product_page",
+   "title": "Cat 140 motor grader product page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/motor-graders/motor-graders/15969811.html",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine, net power, operating weight and blade width for the current 140."
+  },
+  {
+   "slug": "case-backhoe-lineup-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "CASE",
+   "models": "580EV, 580SV, 580 Super N, 580 Super N WT, 590 Super N, 695SV backhoe loaders",
+   "resource_kind": "product_page",
+   "title": "CASE backhoe loaders lineup page (North America)",
+   "source_url": "https://CaseCE.com/northamerica/en-us/products/backhoe-loaders/overview/models/580n",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Horsepower and dig depth for each current CASE backhoe, with links to the CASE backhoe and EV brochures."
+  },
+  {
+   "slug": "versalift-vst-36-52-i-operators-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift (Time Manufacturing)",
+   "models": "VST-36-I, VST-40-I, VST-47-I, VST-52-I",
+   "resource_kind": "manual",
+   "title": "Versalift VST-36/40/47/52-I operator's manual 39014-03 (dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-36-40-47-52-I.pdf",
+   "source_date": "June 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Platform capacity, 46 kV insulation rating and operating instructions for the VST-I series. Hosted by a Versalift dealer, not by Time Manufacturing."
+  },
+  {
+   "slug": "versalift-vo-452-460-mhi-operators-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift (Time Manufacturing)",
+   "models": "VO-452, VO-455, VO-460 MHI",
+   "resource_kind": "manual",
+   "title": "Versalift VO-452/455/460-MHI operator's manual 39049-01 (dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VO-452_455_460-MHI.pdf",
+   "source_date": "January 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Platform capacities by platform setup and Category C (optional B or D) dielectric ratings for the VO-400 series. Hosted by a Versalift dealer."
+  },
+  {
+   "slug": "mcneilus-ifm-display-bulletin-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "McNeilus",
+   "models": "Rear Loader Model 10 and 12, Meridian Front Loader Model 78, Zero Radius Side Loader Model 48, 2020 to 2022",
+   "resource_kind": "service_bulletin",
+   "title": "McNeilus bulletin MISC-WI-011-A, 7 inch IFM display programming (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11014744-0001.pdf",
+   "source_date": "February 14, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "How dealers reload software on the 7 inch IFM display (McNeilus PN 1649565) on 2020 to 2022 McNeilus bodies."
   }
  ]
 }

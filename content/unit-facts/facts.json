@@ -3999,6 +3999,322 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24E036-1119.PDF",
    "source_date": "May 6, 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-310l-dkd1096-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "310L backhoe loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere's fleet guide (DKD1096) lists the 310L backhoe at 75 kW (100 net hp) at 1,600 rpm, 14,669 lb operating weight, 14 ft 1 in digging depth and 6,602 lb loader lift capacity at full height.",
+   "source_label": "John Deere fleet guide DKD1096",
+   "source_url": "https://www.deere.com/assets/pdfs/common/industries/construction/John-Deere-Construction-Equipment-Fleet-Guide-DKD1096.pdf",
+   "source_date": "January 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-644g-dkd1096-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "644 G-Tier wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere's fleet guide (DKD1096) lists the 644 G-Tier wheel loader at 169 kW (227 net hp) at 1,800 rpm, 39,537 to 41,209 lb operating weight and 4.0 to 4.25 cu yd buckets.",
+   "source_label": "John Deere fleet guide DKD1096",
+   "source_url": "https://www.deere.com/assets/pdfs/common/industries/construction/John-Deere-Construction-Equipment-Fleet-Guide-DKD1096.pdf",
+   "source_date": "January 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-l-series-backhoe-weights",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "310SL, 410L and 710L backhoe loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere's L-Series brochure lists the 310SL at 103 hp and 15,872 lb, the 410L at 116 hp and 17,786 lb (with a 340 kg counterweight), and the 710L at 148 hp and 25,588 lb, each with full fuel and an operator. Max dig depth with the standard dipperstick is 14 ft 3 in, 15 ft 11 in and 17 ft 3 in.",
+   "source_label": "John Deere L-Series backhoe brochure",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/backhoes/backhoe-loaders-l-series-dkalbhl.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-672g-grader-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "672G/GP motor grader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere lists the 672G/GP 6WD grader (Tier 4 Final) at 190 kW (255 hp) peak net power, 44,092 lb typical operating weight, 55,000 lb maximum, and a standard 12 ft by 24 in by 0.88 in moldboard. The 872G/GP has a 14 ft by 27 in moldboard.",
+   "source_label": "John Deere G-Series 6WD grader brochure",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/motor-graders/motor-graders-6wd-g-series-dkaggdr6.pdf",
+   "source_date": "February 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-670g-grader-weights",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "670G/GP motor grader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere lists the 670G/GP 4WD grader (Tier 4 Final) at 35,275 lb as a base machine and 42,395 lb typically equipped with push block and rear ripper, 55,000 lb maximum. Power runs from 180 hp in 1st gear to 235 hp in 8th.",
+   "source_label": "John Deere 670G/GP brochure DKAGGDR670",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/motor-graders/DKAGGDR670-670G-GP-4wd-motor-grader.pdf",
+   "source_date": "October 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-420-aehq8243-weights",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "420 backhoe loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cat's 420 spec sheet (AEHQ8243-04) gives a C3.6 engine at 91 or 101 net hp, an estimated 17,271 lb operating weight (16,279 lb minimum, 24,251 lb maximum set by the ROPS), and 14 ft 0 in dig depth with the standard stick or 17 ft 7 in with the E-Stick extended.",
+   "source_label": "Cat 420 spec sheet AEHQ8243-04",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-98db4-581f6",
+   "source_date": "March 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-140-grader-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "140 motor grader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cat lists the current 140 motor grader with a C9.3 six-cylinder engine at 250 net hp, 44,613 lb operating weight typically equipped and a 12 ft blade.",
+   "source_label": "Cat 140 product page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/motor-graders/motor-graders/15969811.html",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "case-580-super-n-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "CASE",
+   "model": "580 Super N and 590 Super N backhoe loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "CASE lists the 580 Super N at 97 hp with 17 ft 11 in dig depth, the 580 Super N WT at 110 hp with 18 ft 0 in, and the 590 Super N at 110 hp with 19 ft 6 in. The battery-electric 580EV weighs 19,947 lb with a 72.7 kWh battery.",
+   "source_label": "CASE backhoe loaders page",
+   "source_url": "https://CaseCE.com/northamerica/en-us/products/backhoe-loaders/overview/models/580n",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "versalift-vst-i-capacity",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Versalift",
+   "model": "VST-36-I, VST-40-I, VST-47-I, VST-52-I",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Time Manufacturing's manual (39014-03) gives the VST-36/40/47/52-I a 600 lb maximum platform capacity without jib or winch and 500 lb with, possibly lower by chassis and mounting. The boom is certified for work at 46 kV and below under ANSI A92.2; these units are not designed for gloving.",
+   "source_label": "Versalift manual 39014-03",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-36-40-47-52-I.pdf",
+   "source_date": "June 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "versalift-vo-400-capacity",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Versalift",
+   "model": "VO-452, VO-455, VO-460 MHI",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Time Manufacturing's manual (39049-01) rates the VO-452 and VO-455 at 400 lb for a single 1-man platform, 700 lb for a single 2-man platform and 350 lb per platform on dual platforms; the VO-460 single 2-man platform is 500 lb. The standard upper boom carries an ANSI A92.2 Category C rating at 46 kV and below, with Category B optional for gloving.",
+   "source_label": "Versalift manual 39049-01",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VO-452_455_460-MHI.pdf",
+   "source_date": "January 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexis-26v029-tanker-axle",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Alexis Fire Equipment",
+   "model": "Tanker on Freightliner M2, 2022 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-029 covers 2 Alexis Fire Equipment tankers on Freightliner M2 chassis, built October 18, 2022 to December 10, 2024. Axle clamp group fasteners may not have been torqued right at the chassis plant; if two or more fail the axle can shift out of alignment. A DTNA service facility inspects, torques and replaces clamp castings as needed.",
+   "source_label": "NHTSA recall report 26V-029",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V029-8067.pdf",
+   "source_date": "January 21, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "midwest-fire-25v558-hose-reel",
+   "unit_types": [
+    "water-tender",
+    "fire-engine"
+   ],
+   "builder": "Midwest Fire",
+   "model": "All-Poly Series pumper tanker, 2021 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-558 covers 36 Midwest Fire All-Poly Series units, 2021 to 2025, built April 1, 2021 to July 15, 2025. The 3/16 in 5052-H32 aluminum plate that holds the rear hose reel on the pumper tanker can crack at its bends and let the reel shift or come off. The remedy is a repair.",
+   "source_label": "NHTSA recall report 25V-558",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V558-6311.pdf",
+   "source_date": "August 28, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-26v089-aerofence",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "View and Navion, 2020 to 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-089 (Winnebago 202) covers 4,024 2020 to 2023 Winnebago View (2,722) and Navion (1,302) motorhomes built April 15, 2019 to May 31, 2022. The aerofence trim on the roof cap (part 3293700154A) can loosen or come off because of adhesive or surface prep. Dealers replace missing fasteners and add rivets on the brackets.",
+   "source_label": "NHTSA recall report 26V-089",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V089-7058.pdf",
+   "source_date": "March 18, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-24v824-entry-door-window",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "View and Navion, 2020 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-824 (Winnebago 191) covers 5,313 2020 to 2024 Winnebago View and Navion motorhomes built March 2, 2019 to August 22, 2023. The window in the Lippert entrance door (part 329933-01-06A) may not be bonded well and can loosen or come out. Dealers add clips and, if needed, more adhesive.",
+   "source_label": "NHTSA recall report 24V-824",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V824-2367.pdf",
+   "source_date": "July 9, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-25v320-patio-step",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "Commercial vehicle, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-320 (Winnebago 196) covers 57 2023 to 2024 Winnebago commercial vehicles built January 8, 2024 to March 28, 2025. Thread locker was left off some MORryde folding patio step bracket receivers (part STP57-515), so the step can fall while in use. Brackets are inspected and repaired or replaced.",
+   "source_label": "NHTSA recall report 25V-320",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V320-9663.pdf",
+   "source_date": "June 27, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thor-25v791-solar-washers",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Thor Motor Coach",
+   "model": "Dazzle, Tranquility, Freedom Elite Van, Sanctuary, Twist, Sequence, Tellaro, 2022 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-791 (Thor RC000336) covers 4,763 Thor Motor Coach vans and motorhomes, 2022 to 2024, built March 24, 2021 to March 28, 2024; Sequence (2,073) and Tellaro (799) are the largest groups. Washers were left off the roof solar panel brackets, so the panel can come loose. Dealers install the missing washers.",
+   "source_label": "NHTSA recall report 25V-791",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V791-4412.pdf",
+   "source_date": "December 17, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thor-25v792-solar-sealant",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Thor Motor Coach",
+   "model": "Dazzle, Sequence, Twist, Tellaro, Rize, Scope, 2022 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-792 (Thor RC000337) covers 1,792 Thor Motor Coach units, 2022 to 2024, built March 24, 2021 to March 26, 2024. The roof solar panel sealant (part 0134891) may not hold, so the panel can come off. Dealers remove it and reseal with a stronger exterior sealant.",
+   "source_label": "NHTSA recall report 25V-792",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V792-0251.pdf",
+   "source_date": "February 4, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-23v675-explorer-axle-bolt",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "Explorer, 2020 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-675 (Ford 23S55) covers 240,306 2020 to 2022 Ford Explorers built October 22, 2018 to July 6, 2022. The rear axle horizontal mounting bolt can break after repeated peak torque, with clunking or grinding, and the driveshaft or halfshafts can disconnect, so the vehicle can roll in park without the parking brake. Dealers replace the subframe bushing (L1MW-4B425-BA to -BB) and bolt and check the axle cover.",
+   "source_label": "NHTSA recall report 23V-675",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V675-8076.PDF",
+   "source_date": "January 19, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "toyota-24v128-camry-seatback",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Toyota",
+   "model": "Camry and Camry Hybrid, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-128 (Toyota 24TB04 / 24TA04) covers 4,212 2023 to 2024 Camry and Camry Hybrid sedans built July 25 to August 7, 2023 and November 3 to 9, 2023. The head restraint brackets on the 60% rear seat back frame may not be welded well, so the rear outboard head restraint may not meet FMVSS 202a. Dealers replace the 60% rear seat back frame.",
+   "source_label": "NHTSA recall report 24V-128",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V128-9324.PDF",
+   "source_date": "February 21, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honda-20v027-takata-driver",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Honda and Acura",
+   "model": "Accord, Civic, CR-V, Odyssey, Acura TL, CL, RL and MDX, 2000 to 2003",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-027 covers 875,966 Honda and Acura vehicles, 2000 to 2003 (Accord, Civic, CR-V, Odyssey and Acura 3.2TL, 3.2CL, 3.5RL and MDX), built January 1, 2000 to January 28, 2003. Certain Takata non-azide driver air bag inflators can take on moisture and deploy slowly or rupture and throw metal fragments. Dealers inspect the driver air bag and replace the inflator if needed.",
+   "source_label": "NHTSA recall report 20V-027",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V027-3420.PDF",
+   "source_date": "January 20, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "newway-25v782-cng-valve",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "New Way (Scranton Manufacturing)",
+   "model": "Side Loader and Front Loader CNG bodies, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-782 covers 38 2025 New Way bodies on CNG trucks (32 Side Loaders, 6 Front Loaders), built May 19, 2023 to February 10, 2025. The Agility Fuel Solutions manual cylinder valve (Agility part 10300466) can crack at its bottom plugged port and vent natural gas, a fire risk, with a loud hiss and white plume. Agility repairs it; 27 of 38 were done at the report.",
+   "source_label": "NHTSA recall report 25V-782",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V782-1960.pdf",
+   "source_date": "November 13, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
