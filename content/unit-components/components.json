@@ -13415,6 +13415,120 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "KME Part 573 report for recall 18V-746 on 2015 to 2017 Commercial Skid units whose Hale harness (label 200779, revisions A to C) has temperature and oil pressure warning lamps wired wrong."
+  },
+  {
+   "slug": "kme-18v622-whelen-brake-light",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "KME (Kovatch Mobile Equipment)",
+   "models": "Predator, Predator SS and Panther units plus Dodge, Ford, Freightliner, Kenworth, Navistar and Peterbilt commercial units, 2017 to 2019 (Whelen brake lights)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 18V-622 Part 573 report: KME Whelen brake light false activation",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V622-3242.PDF",
+   "source_date": "September 13, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME Part 573 report for recall 18V-622 on 2017 to 2019 KME custom and commercial apparatus with Whelen brake light assemblies (Whelen recall 18E-063) that can light from a transient voltage, with how to identify remedied assemblies by label."
+  },
+  {
+   "slug": "kme-23v818-weldon-8x16-node",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "KME (Kovatch Mobile Equipment)",
+   "models": "Severe Service and Predator 2020 to 2022, plus a 2021 Spartan MetroStar (Weldon 8x16 node)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-818 Part 573 report: KME Weldon 8x16 multiplex node current sensing firmware",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V818-7970.PDF",
+   "source_date": "January 22, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME Part 573 report for recall 23V-818 on 2020 to 2022 Severe Service and Predator apparatus and a 2021 Spartan MetroStar with a Weldon 8x16 input output node (part 6030-2000-00) whose firmware may not cut power on a short."
+  },
+  {
+   "slug": "kme-16v294-hale-intake-strainer",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "KME (Kovatch Mobile Equipment)",
+   "models": "KME apparatus, 2015 to 2016 (Hale 6 inch intake strainer)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-294 Part 573 report: KME Hale 6 inch pump intake strainer solder joints",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V294-1915.PDF",
+   "source_date": "May 6, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME Part 573 report for recall 16V-294 on 2015 to 2016 KME apparatus with Hale 6 inch intake strainers (part 010-0030-00-0) that may have poor solder joints, with the daily check owners are asked to do."
+  },
+  {
+   "slug": "kme-19v267-cover-gas-springs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "KME (Kovatch Mobile Equipment)",
+   "models": "Predator, Predator SS and Panther pumpers, commercial pumpers, rescues and wildland units, 2012 to 2019",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-267 Part 573 report: KME sliding lift-up cover gas spring sleeve lock",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V267-3767.PDF",
+   "source_date": "April 2, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME Part 573 report for recall 19V-267 on 2012 to 2019 KME pumpers, rescues and wildland units whose sliding lift-up cover is held open by gas springs with a sleeve lock that may not engage, listing each model build window."
+  },
+  {
+   "slug": "kme-19v577-reyco-shock-mount",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "KME (Kovatch Mobile Equipment)",
+   "models": "Predator TDA 2018, Predator SS Aerial 2019 and Predator Pumper 2019 (Reyco Granning front suspension)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-577 Part 573 report: KME Reyco Granning front suspension loose upper shock mount",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V577-7788.PDF",
+   "source_date": "August 6, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME Part 573 report for recall 19V-577 on 2018 to 2019 Predator TDA, SS Aerial and Pumper units whose Reyco Granning front shocks may separate from the upper mount (Reyco recall 19E-045), with the KME remedy part numbers."
+  },
+  {
+   "slug": "kme-21v100-tda-trailer-abs-wiring",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "KME (Kovatch Mobile Equipment)",
+   "models": "TDA (tractor drawn aerial), 2001 to 2020",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-100 Part 573 report: KME tractor drawn aerial ladder trailer ABS module wiring",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V100-1891.PDF",
+   "source_date": "March 1, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME Part 573 report for recall 21V-100 on 2001 to 2020 KME tractor drawn aerials whose ladder trailer ABS control module (kit part 11263640) may be wired incorrectly."
+  },
+  {
+   "slug": "kme-14v455-immi-l9-buckle",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "KME (Kovatch Mobile Equipment)",
+   "models": "Panther and Predator pumpers, aerials and tankers, 2013 to 2014 (IMMI L9 buckles)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-455 defect report: KME Panther and Predator IMMI L9 seat belt buckles",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V455-4010P.pdf",
+   "source_date": "July 22, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME defect report for recall 14V-455 on 2013 to 2014 Panther and Predator pumpers, aerials and tankers with IMMI L9 end-release seat belt buckles that may partly stay latched (FMVSS 209)."
   }
  ]
 }

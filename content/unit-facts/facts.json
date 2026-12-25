@@ -14417,6 +14417,113 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V746-6275.pdf",
    "source_date": "October 22, 2018",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-18v622-brake-light",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator, Predator SS and Panther units plus Dodge, Ford, Freightliner, Kenworth, Navistar and Peterbilt commercial units, 2017 to 2019 (Whelen brake lights)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-622 (KME Part 573 report September 13, 2018) covers KME apparatus built November 1, 2017 to August 31, 2018, including Predator, Predator SS and Panther aerials, pumpers, rescues, tankers and TDAs (2018 to 2019) and KME commercial pumpers, rescues, tankers and wildland units on Dodge, Ford, Freightliner, Kenworth, Navistar and Peterbilt chassis (2017 to 2019). The Whelen brake light assemblies (Whelen recall 18E-063) may light with a false steady signal when a transient voltage reaches the brake input line, which can confuse other drivers. Remedied assemblies carry a part number with the revision letter moved up one, for example 01-066B186-R1G becoming 01-066B186-R1H, or an Engineering Change Notice number on the label for reworked parts.",
+   "source_label": "NHTSA recall 18V-622 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V622-3242.PDF",
+   "source_date": "September 13, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-23v818-node",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Severe Service and Predator 2020 to 2022, plus a 2021 Spartan MetroStar (Weldon 8x16 node)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-818 (KME Part 573 report January 22, 2024) covers KME Severe Service and Predator apparatus (2020 to 2022) and a 2021 Spartan MetroStar built June 23, 2020 to July 2, 2020 with the Weldon (Akron Brass) 8 x 16 multiplex input output node, part 6030-2000-00. Its current sensing calibration was not made to specification, so the firmware may not shut off an output during a short from an external load or wiring failure, raising the risk of heat damage or fire without warning. Weldon updates the node firmware; versions 1.00 to 1.02 are recalled.",
+   "source_label": "NHTSA recall 23V-818 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V818-7970.PDF",
+   "source_date": "January 22, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-16v294-strainer",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "KME apparatus, 2015 to 2016 (Hale 6 inch intake strainer)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 16V-294 (KME Part 573 report May 6, 2016) covers 2015 to 2016 KME apparatus built May 1, 2015 to March 31, 2016 with a Hale 6 inch intake strainer, part 010-0030-00-0. The strainer joints may not be soldered around the full perimeter, so the strainer can come apart in use and pieces can be drawn into the pump intake, reducing firefighting effectiveness. Owners are asked to remove the strainer during daily checks and look at the back side for missing solder at the joint; a strainer missing solder is defective and is replaced with one soldered around the full joint, and the report says labor is not covered.",
+   "source_label": "NHTSA recall 16V-294 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V294-1915.PDF",
+   "source_date": "May 6, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-19v267-gas-springs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator, Predator SS and Panther pumpers, commercial pumpers, rescues and wildland units, 2012 to 2019",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-267 (KME Part 573 report April 2, 2019) covers KME Predator, Predator SS and Predator Panther pumpers, Predator rescues, Predator SS wildland units and KME commercial pumpers, rescues and wildland units, model years 2012 to 2019. Gas springs with an overlapping sleeve lock hold a sliding lift-up cover open, and the lock can be rotated by accident so it does not engage, letting the cover come down without warning on people working under it. KME or its dealers replace the gas springs at no cost, either with springs whose lock cannot be disabled or with springs without a lock plus a separate cover stay arm.",
+   "source_label": "NHTSA recall 19V-267 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V267-3767.PDF",
+   "source_date": "April 2, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-19v577-shock",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator TDA 2018, Predator SS Aerial 2019 and Predator Pumper 2019 (Reyco Granning front suspension)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-577 (KME Part 573 report August 6, 2019) covers a 2018 KME Predator TDA, a 2019 Predator SS Aerial and a 2019 Predator Pumper with Reyco Granning front suspensions (Reyco recall 19E-045). The front shocks may separate from their upper mount because the mounting pockets were made too wide and the bolt and nut had low clamp load, and a loose shock can damage the steering gear housing, leak steering fluid and cause loss of power steering assist. Reyco Granning and KME dealers inspect and repair the units with a new bolt and nut, a hardened washer and shims where needed (KME parts 085904V004 and 085904V011), and owners who already paid can ask KME for reimbursement.",
+   "source_label": "NHTSA recall 19V-577 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V577-7788.PDF",
+   "source_date": "August 6, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-21v100-tda-abs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "TDA (tractor drawn aerial), 2001 to 2020",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-100 (KME Part 573 report March 1, 2021) covers KME tractor drawn aerials (TDA), model years 2001 to 2020, built January 1, 2001 to February 11, 2020. The ABS control module on the ladder trailer (trailer ABS kit, ECU assembly part 11263640) may have mispinned connectors or use the wrong ports, so the trailer brakes may not work correctly during an ABS event and the driver could lose control. KME or its dealers inspect the wiring and connections and replace incorrect hardware at no cost, and owners who already paid can ask KME for reimbursement.",
+   "source_label": "NHTSA recall 21V-100 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V100-1891.PDF",
+   "source_date": "March 1, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-14v455-buckle",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Panther and Predator pumpers, aerials and tankers, 2013 to 2014 (IMMI L9 buckles)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-455 (KME defect report July 22, 2014) covers 2013 to 2014 KME Panther and Predator fire apparatus (pumper, aerial and tanker body styles) built October 2013 to March 2014 with IMMI model L9 end-release seat belt buckles. A large burr on the buckle locking pawl can catch the latch plate so the buckle stays partly engaged after release and may not meet FMVSS 209, which could delay an occupant getting out. KME arranges replacement buckles at the dealer or owner location and reimburses reasonable costs for repairs done on or after November 1, 2013.",
+   "source_label": "NHTSA recall 14V-455 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V455-4010P.pdf",
+   "source_date": "July 22, 2014",
+   "checked_on": "2026-12-25"
   }
  ]
 }
