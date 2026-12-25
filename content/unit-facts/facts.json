@@ -2212,6 +2212,433 @@
    "source_url": "https://www.carsoncity.gov/home/showpublisheddocument/59234/636591255933130000",
    "source_date": "April 2018",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-vin-positions",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "On a Blue Bird VIN, the 2nd character B means Blue Bird. The 4th character is the product line (B All American, K BB Conventional, P and R Commercial), the 7th is the engine (U is electric), the 8th is A for air or H for hydraulic brakes, and the 11th, F, is the Fort Valley plant.",
+   "source_label": "Blue Bird VIN definition chart",
+   "source_url": "https://vantage.blue-bird.com/Main/VIN-Definition-chart.aspx",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "new-flyer-id-plate",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "New Flyer",
+   "model": "Xcelsior",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "New Flyer says its vehicle identification plate is in the driver's area inside the bus. It shows the GVWR, the VIN and the GAWR for each axle.",
+   "source_label": "New Flyer XE60 operator's manual",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/electric-series-23500.pdf",
+   "source_date": "December 4, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "new-flyer-xe60-shutdown",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "New Flyer",
+   "model": "Xcelsior XE60",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The XE60 carries five battery enclosures on the roof and two at the rear. To shut it down in an emergency, set the Master Run switch to STOP-SYSTEM, turn the Battery Disconnect at the rear curbside to OFF, and turn the High Voltage Interlock switch to OFF.",
+   "source_label": "New Flyer XE60 operator's manual",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/electric-series-23500.pdf",
+   "source_date": "December 4, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-vin-tag-location",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "GILLIG",
+   "model": "Low Floor",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "GILLIG puts the VIN tag, which also shows the vehicle weight ratings, on the overhead console compartment door above the driver's seat. The battery disconnect switch is in the exterior battery compartment.",
+   "source_label": "GILLIG Low Floor CNG operator's manual",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/cng-gillig-operator-manual.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-ce-electric-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "CE Series electric",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The electric CE Series comes with a 210 kWh battery for about 135 miles or a 315 kWh battery for 200 or more miles. IC lists a GVWR up to 35,000 lbs, up to 78 passengers, and wheelbases of 217, 254, 276 or 289 inches.",
+   "source_label": "IC Bus electric CE Series spec sheet",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2020/12/MY-26-IC-CE-Electric-School-Bus-Spec-Sheet-260220.pdf",
+   "source_date": "January 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-serial-plate",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "DuraPack 5000",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil puts serial plates on the street side of the body and on the tailgate. The plate shows the model number, the unit's serial number, the body size in cubic yards and the date of manufacture as a year code and day of the year.",
+   "source_label": "Heil DuraPack 5000 operator's manual",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2024/12/TP1DP5-OM-1124.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "versalift-vst-data-plate",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Versalift",
+   "model": "VST-I series",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Versalift's data plate for the VST-I series gives a platform capacity of 500 lbs, and the manual says the boom is tested and certified for electrical work at 46 kV and below.",
+   "source_label": "Versalift VST-I operator's manual",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-Operators-Manual-VST-52-I-Skylift-Unit.pdf",
+   "source_date": "June 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "osha-aerial-lift-checks",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "OSHA says to check an aerial lift and its truck before each shift, tag out a lift with defective parts until it is repaired, and stay at least 10 feet from overhead power lines.",
+   "source_label": "OSHA aerial lifts fact sheet",
+   "source_url": "https://www.osha.gov/Publications/aerial-lifts-factsheet.pdf",
+   "source_date": "April 2011",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pelican-capacities",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Pelican",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin lists the Pelican hopper at 3.5 cubic yards and 9,000 lb, the water tank at 220 gallons, the main broom at 35 by 66 inches, gutter brooms at 36 inches, and a John Deere 4045 diesel.",
+   "source_label": "Elgin Pelican spec sheet",
+   "source_url": "https://www.federalsignal.com/hubfs/Pelican%20Brochure%202024%20web.pdf",
+   "source_date": "March 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-piu-2025-powertrains",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility, 2025",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2025 Police Interceptor Utility is all-wheel drive (code K8A) with a 3.3L V6 hybrid, a 3.3L V6 or a 3.0L EcoBoost V6, all with a 10-speed automatic. Ford warns that non-original equipment can hurt crash performance.",
+   "source_label": "2025 Ford Police Interceptor Utility specifications",
+   "source_url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/police/legacy/FordPro_Police_MY25PIU_guide.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-police-vin-codes-2015",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor, 2015",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Ford's 2015 police modifier guide says the VIN is stamped on a metal tab riveted to the top upper left of the dash. In the VIN, P2L marks a Taurus Police Interceptor and K8A an all-wheel drive Explorer police package.",
+   "source_label": "2015 Ford police modifier guide",
+   "source_url": "https://www.fordtechservice.dealerconnection.com/vdirs/quickref/2015PoliceModifierGuide1.pdf",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tahoe-9c1-2027-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "Tahoe 9C1, 2027",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2027 police Tahoe (9C1) is model CC10706 in 2WD and CK10706 in 4WD, with a 5.3L V8 (L84). GVWR is 7,400 lbs for 2WD and 7,600 lbs for 4WD.",
+   "source_label": "2027 Tahoe 9C1 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/08/2027-Police-Tahoe-9C1-Specification-Guide-081726.pdf",
+   "source_date": "August 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tahoe-9c1-upfit-rules",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "Tahoe 9C1, 2027",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM says a barrier behind the front seats must not put its ends in the side airbag deployment zones, airbag sensors must not be moved for added equipment, and wiring splices must be removed before the Tahoe returns to civilian use.",
+   "source_label": "2027 Tahoe 9C1 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/08/2027-Police-Tahoe-9C1-Specification-Guide-081726.pdf",
+   "source_date": "August 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-certification-label",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago attaches the certification label in the driver's door area: on the lower front of the driver's door, on the wall next to the driver's seat, or on the pillar in front of the driver's door. A copy is in the owner's InfoCase.",
+   "source_label": "Winnebago motorhome identification page",
+   "source_url": "https://winnebago.com/owners/owner-resources/identify-your-rv",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "international-lt-config",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "International",
+   "model": "LT Series",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "International builds the LT on a 125 inch BBC as a day cab or with a 56 or 73 inch sleeper, with an International S13 (400 to 515 hp) or Cummins X15 (400 to 565 hp). It lists front axles of 12,000 to 14,000 lb and tandem rears of 40,000 to 46,000 lb.",
+   "source_label": "International LT Series product page",
+   "source_url": "https://international.com/products/trucks/series/lt",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-star-49x-config",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "builder": "Western Star",
+   "model": "49X",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Western Star offers the 49X with Detroit DD13, DD15 or DD16 or Cummins X12 or X15 engines. Front axles run 12,000 to 23,000 lb single or 36,000 to 40,000 lb tandem steer, and rear axles reach 78,000 lb tridem or up to 126,000 lb planetary for heavy haul.",
+   "source_label": "Western Star 49X product page",
+   "source_url": "https://westernstartrucks.com/trucks/49X",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-granite-config",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck",
+    "straight-truck"
+   ],
+   "builder": "Mack",
+   "model": "Granite",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mack lists the Granite at 325 to 505 hp and a GVW of 35,000 to 92,000 lb, with set-forward or set-back front axles and Eaton-Fuller manual, mDRIVE automated or Allison automatic transmissions.",
+   "source_label": "Mack Granite specifications page",
+   "source_url": "https://www.macktrucks.com/trucks/granite-series/specs/",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-vnr-config",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Volvo",
+   "model": "VNR",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Volvo sells the VNR as the 300 day cab, 440 compact sleeper, 640 midroof and 660 high-roof sleepers, and a VNR Truck chassis for upfits. All have a 113 inch BBC, a D13 engine rated 405 to 455 hp and an I-Shift automated transmission.",
+   "source_label": "Volvo VNR specifications page",
+   "source_url": "https://www.volvotrucks.us/trucks/vnr/specifications/",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-567-config",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 567",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Peterbilt builds the 567 with a 115 or 121 inch BBC hood, a set-forward or set-back front axle, and 44, 58, 72 or 80 inch sleepers. It lists PACCAR MX-11 (335 to 430 hp) and MX-13 (405 to 510 hp) engines.",
+   "source_label": "Peterbilt Model 567 brochure",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/peterbilt567_brochure.pdf",
+   "source_date": "September 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-t880-hoods",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck",
+    "straight-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "T880",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Kenworth offers the T880 with a 116.5 inch BBC hood made for the PACCAR MX-13 or a standard 122.5 inch hood. The MX-13 tops out at 500 hp and 1,850 lb-ft.",
+   "source_label": "Kenworth T880 brochure",
+   "source_url": "https://kenworth.com/media/lpzjnm4u/kenworth_t880_brochure.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "boss-plow-axle-ballast",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "BOSS",
+   "model": "V-blade and straight-blade plows",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "BOSS says a plow truck must not exceed its front gross axle weight rating, which may mean weighing it and adding ballast. Ballast goes behind the rear axle toward the tailgate and must be secured, and it cuts into payload.",
+   "source_label": "BOSS snowplow owner's manual",
+   "source_url": "https://content.bossplow.com/content/servicecenter/documents/msc09741.pdf",
+   "source_date": "2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meyer-v68-serial-decal",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Meyer",
+   "model": "Super-V Plus V-68",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Meyer prints the V-68 serial number on a decal under the hydraulic unit's plastic cover. The truck's axle and gross weight ratings to check against are on the certification label in the driver's door opening.",
+   "source_label": "Meyer Super-V Plus V-68 manual",
+   "source_url": "https://www.meyerproducts.com/Portals/0/Meyer/PDFs/ownersmanuals/Super-V-Plus-V68-Owners-Manual-4-546.pdf",
+   "source_date": "2008",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tymco-600-capacities",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "TYMCO",
+   "model": "Model 600",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "TYMCO gives the Model 600 hopper a volume of 7.3 cubic yards and a standard 220 gallon water tank just below the auxiliary engine, which is turbocharged.",
+   "source_label": "TYMCO Model 600 operator's manual",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5bf65b30770ea11d4d1/1604052420178/600+Operator_s.pdf",
+   "source_date": "2008",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "labrie-expert-arm-prop",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Labrie",
+   "model": "Expert",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Labrie says the Expert automated arm reaches up to 10 feet and lifts up to 400 lb fully extended, and that the body safety prop must not be used to hold up a loaded body.",
+   "source_label": "Labrie Expert operator's manual",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/200273.pdf",
+   "source_date": "October 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-c2-2017-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner C2",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Thomas lists the C2 for 14 to 81 passengers on wheelbases from 158 to 279 inches and up to 33,000 lb GVWR, with a Cummins ISB (200 to 260 hp), an 8.0L propane V-8 (350 hp) or a CNG Cummins ISB 6.7 G, and 78 inches of headroom.",
+   "source_label": "Thomas Saf-T-Liner C2 specifications sheet",
+   "source_url": "https://thomasbuiltbuses.com/content/uploads/2017/09/specsheet-c2-school-winter-2017.pdf",
+   "source_date": "February 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-c2-gasoline-engine",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner C2 Gasoline",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Thomas offers the C2 with a Cummins B6.7 Octane gasoline engine running on 87 octane, rated up to 260 hp and 600 lb-ft, paired with an Allison 2000 transmission.",
+   "source_label": "Thomas Saf-T-Liner C2 Gasoline sell sheet",
+   "source_url": "https://thomasbuiltbuses.com/content/uploads/2026/08/TBB_C2_Gasoline_SellSheet.pdf",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-raised-body-rule",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "Pneumatic cleaning and jet rodding units",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Vactor says never go under a raised debris body unless it is securely propped, and the body must be empty. It also warns that high pressure water can cause serious injury or death.",
+   "source_label": "Vactor safety manual",
+   "source_url": "https://www.federalsignal.com/hubfs/SafetyManual%20(1).pdf",
+   "source_date": "February 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-line-capacities",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "Combination sewer cleaners and water jetters",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Vactor lists its combination sewer cleaners with 5, 10, 12 or 15 cubic yard debris bodies, 1,000 to 1,500 gallon water tanks and a 3,500 cfm blower. Its compact combination units carry 3 or 5 cubic yards and 500 or 750 gallons, and its jetters carry 1,500 to 3,000 gallons.",
+   "source_label": "Vactor sewer cleaning product guidebook",
+   "source_url": "https://www.federalsignal.com/hubfs/2023%20Product%20Guidebook%20-%20Web.pdf",
+   "source_date": "September 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

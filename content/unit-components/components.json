@@ -3094,6 +3094,445 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City purchase packet with the Pierce body and cab warranties, plus Allison and Waterous warranties."
+  },
+  {
+   "slug": "blue-bird-vin-definition-chart",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Blue Bird",
+   "models": "All American, BB Conventional, Commercial",
+   "resource_kind": "spec_guide",
+   "title": "Blue Bird VIN definition chart",
+   "source_url": "https://vantage.blue-bird.com/Main/VIN-Definition-chart.aspx",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on a Blue Bird bus: product line, engine, brakes, model year and plant."
+  },
+  {
+   "slug": "new-flyer-xe60-operator-manual",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "New Flyer",
+   "models": "Xcelsior XE60 battery electric, 2023",
+   "resource_kind": "manual",
+   "title": "New Flyer XE60 operator's manual (Miami-Dade Transit copy, Rev. A)",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/electric-series-23500.pdf",
+   "source_date": "December 4, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual with the identification plate location, battery locations and the emergency shutdown order."
+  },
+  {
+   "slug": "new-flyer-xn40-operator-manual",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "New Flyer",
+   "models": "Xcelsior XN40 CNG, 2019",
+   "resource_kind": "manual",
+   "title": "New Flyer XN40 CNG operator's manual (Miami-Dade Transit copy, Rev. B)",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/cng-flyer-operator-manual.pdf",
+   "source_date": "September 13, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual for a CNG Xcelsior with the identification plate location and emergency shutdown steps."
+  },
+  {
+   "slug": "gillig-low-floor-cng-operator-manual",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "GILLIG",
+   "models": "Low Floor CNG, 2019",
+   "resource_kind": "manual",
+   "title": "GILLIG Low Floor CNG operator's manual (Miami-Dade Transit copy)",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/cng-gillig-operator-manual.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual with the VIN tag location, battery disconnect and fuel shutoff valve locations."
+  },
+  {
+   "slug": "ic-bus-ce-electric-spec-sheet",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "IC Bus",
+   "models": "CE Series electric",
+   "resource_kind": "product_page",
+   "title": "IC Bus electric CE Series school bus spec sheet (California HVIP copy)",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2020/12/MY-26-IC-CE-Electric-School-Bus-Spec-Sheet-260220.pdf",
+   "source_date": "January 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Battery sizes, range, GVWR, seating and wheelbases for the electric CE Series."
+  },
+  {
+   "slug": "heil-durapack-5000-operator-manual",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "DuraPack 5000 rear loader",
+   "resource_kind": "manual",
+   "title": "Heil DuraPack 5000 rear loader operator's manual (TP1DP5-OM-1124)",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2024/12/TP1DP5-OM-1124.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual with the serial plate locations and what the plate shows, plus lockout and prop rules."
+  },
+  {
+   "slug": "versalift-vst-operators-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift",
+   "models": "VST-36, 40, 47 and 52-I",
+   "resource_kind": "manual",
+   "title": "Versalift VST-I series operator's manual 39014-03 (Custom Truck copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-Operators-Manual-VST-52-I-Skylift-Unit.pdf",
+   "source_date": "June 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual with the data plate, platform capacity and the voltage rating the boom is tested to."
+  },
+  {
+   "slug": "osha-aerial-lifts-factsheet",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "OSHA aerial lifts fact sheet",
+   "source_url": "https://www.osha.gov/Publications/aerial-lifts-factsheet.pdf",
+   "source_date": "April 2011",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal safety points for vehicle-mounted aerial lifts: pre-shift checks, work zone and fall protection."
+  },
+  {
+   "slug": "elgin-pelican-brochure-2024",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin",
+   "models": "Pelican three-wheel mechanical sweeper",
+   "resource_kind": "product_page",
+   "title": "Elgin Pelican sweeper brochure and spec sheet (P/N 0705031-J)",
+   "source_url": "https://www.federalsignal.com/hubfs/Pelican%20Brochure%202024%20web.pdf",
+   "source_date": "March 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hopper and water tank capacity, broom sizes, sweeping path and engine for the Pelican."
+  },
+  {
+   "slug": "ford-piu-2025-spec-guide",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "Police Interceptor Utility, 2025",
+   "resource_kind": "product_page",
+   "title": "2025 Ford Police Interceptor Utility specifications",
+   "source_url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/police/legacy/FordPro_Police_MY25PIU_guide.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Powertrains, drive code, police equipment provisions and upfit notes for the 2025 Police Interceptor Utility."
+  },
+  {
+   "slug": "ford-police-modifier-guide-2015",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "Police Interceptor Sedan and Utility, 2015",
+   "resource_kind": "spec_guide",
+   "title": "2015 Ford Police Interceptor sedan and utility modifier guide",
+   "source_url": "https://www.fordtechservice.dealerconnection.com/vdirs/quickref/2015PoliceModifierGuide1.pdf",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford's guide for police upfitters: VIN codes for police models, VIN plate location, airbag deployment zones and equipment tray."
+  },
+  {
+   "slug": "chevrolet-tahoe-9c1-2027-spec-guide",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "Tahoe 9C1 police package, 2027",
+   "resource_kind": "spec_guide",
+   "title": "2027 Chevrolet Tahoe 9C1 police package specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/08/2027-Police-Tahoe-9C1-Specification-Guide-081726.pdf",
+   "source_date": "August 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Model codes, engine, GVWR and upfit rules on airbag zones and wiring for the 2027 police Tahoe."
+  },
+  {
+   "slug": "winnebago-motorhome-identification",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Winnebago motorhome identification page",
+   "source_url": "https://winnebago.com/owners/owner-resources/identify-your-rv",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Where Winnebago puts each motorhome's certification label and how to read its option codes."
+  },
+  {
+   "slug": "international-lt-series-page",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "International",
+   "models": "LT Series",
+   "resource_kind": "product_page",
+   "title": "International LT Series product page",
+   "source_url": "https://international.com/products/trucks/series/lt",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engines, cab and sleeper choices, wheelbases and axle ratings for the LT highway tractor."
+  },
+  {
+   "slug": "western-star-49x-page",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Western Star",
+   "models": "49X",
+   "resource_kind": "product_page",
+   "title": "Western Star 49X product page",
+   "source_url": "https://westernstartrucks.com/trucks/49X",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engines, transmissions and front and rear axle ratings for the 49X vocational and heavy haul truck."
+  },
+  {
+   "slug": "mack-granite-specs-page",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "Granite",
+   "resource_kind": "product_page",
+   "title": "Mack Granite specifications page",
+   "source_url": "https://www.macktrucks.com/trucks/granite-series/specs/",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Horsepower and torque range, GVW, transmission choices and axle positions for the Granite."
+  },
+  {
+   "slug": "volvo-vnr-specs-page",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Volvo",
+   "models": "VNR 300, 440, 640, 660 and VNR Truck",
+   "resource_kind": "product_page",
+   "title": "Volvo VNR specifications page",
+   "source_url": "https://www.volvotrucks.us/trucks/vnr/specifications/",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VNR cab models, D13 engine ratings, I-Shift transmission and bumper-to-back-of-cab length."
+  },
+  {
+   "slug": "peterbilt-567-brochure",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Model 567",
+   "resource_kind": "product_page",
+   "title": "Peterbilt Model 567 brochure (PETE-9919)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/peterbilt567_brochure.pdf",
+   "source_date": "September 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hood lengths, axle positions, sleeper sizes and PACCAR engine ratings for the 567."
+  },
+  {
+   "slug": "kenworth-t880-brochure",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "T880",
+   "resource_kind": "product_page",
+   "title": "Kenworth T880 brochure",
+   "source_url": "https://kenworth.com/media/lpzjnm4u/kenworth_t880_brochure.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hood lengths and the standard PACCAR MX-13 engine for the T880 vocational truck."
+  },
+  {
+   "slug": "boss-v-straight-blade-owners-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "BOSS",
+   "models": "V-blade and straight-blade plows",
+   "resource_kind": "manual",
+   "title": "BOSS V-blade and straight-blade snowplow owner's manual (MSC09741 rev. C)",
+   "source_url": "https://content.bossplow.com/content/servicecenter/documents/msc09741.pdf",
+   "source_date": "2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Owner manual with where the model and serial numbers are, and the axle weight and ballast rules for the truck."
+  },
+  {
+   "slug": "meyer-super-v-plus-owners-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Meyer",
+   "models": "Super-V Plus V-68",
+   "resource_kind": "manual",
+   "title": "Meyer Super-V Plus V-68 operation and maintenance manual (Form 4-546R1)",
+   "source_url": "https://www.meyerproducts.com/Portals/0/Meyer/PDFs/ownersmanuals/Super-V-Plus-V68-Owners-Manual-4-546.pdf",
+   "source_date": "2008",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Where the serial number decal is, and the truck weight rating and ballast rules for this V-plow."
+  },
+  {
+   "slug": "tymco-600-operators-manual",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "TYMCO",
+   "models": "Model 600",
+   "resource_kind": "manual",
+   "title": "TYMCO Model 600 operator's manual (2008 edition)",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5bf65b30770ea11d4d1/1604052420178/600+Operator_s.pdf",
+   "source_date": "2008",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual for the Model 600 regenerative air sweeper, with hopper and water tank sizes."
+  },
+  {
+   "slug": "labrie-expert-operators-manual",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Labrie",
+   "models": "Expert",
+   "resource_kind": "manual",
+   "title": "Labrie Expert side loader operator's manual (200273)",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/200273.pdf",
+   "source_date": "October 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual for the Expert automated side loader, with arm reach and body prop rules."
+  },
+  {
+   "slug": "thomas-c2-spec-sheet-2017",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Thomas Built Buses",
+   "models": "Saf-T-Liner C2",
+   "resource_kind": "product_page",
+   "title": "Thomas Saf-T-Liner C2 specifications sheet",
+   "source_url": "https://thomasbuiltbuses.com/content/uploads/2017/09/specsheet-c2-school-winter-2017.pdf",
+   "source_date": "February 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Passenger range, engine choices, wheelbases and GVWR for the C2 conventional school bus."
+  },
+  {
+   "slug": "thomas-c2-gasoline-sell-sheet",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Thomas Built Buses",
+   "models": "Saf-T-Liner C2 Gasoline",
+   "resource_kind": "product_page",
+   "title": "Thomas Saf-T-Liner C2 Gasoline sell sheet",
+   "source_url": "https://thomasbuiltbuses.com/content/uploads/2026/08/TBB_C2_Gasoline_SellSheet.pdf",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine, power and transmission for the gasoline C2."
+  },
+  {
+   "slug": "vactor-safety-manual",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor",
+   "models": "Pneumatic cleaning and jet rodding units",
+   "resource_kind": "manual",
+   "title": "Vactor safety manual (500646 Rev AA)",
+   "source_url": "https://www.federalsignal.com/hubfs/SafetyManual%20(1).pdf",
+   "source_date": "February 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Safety rules for Vactor vacuum and jetting trucks, including raised debris bodies, hoses and high pressure water."
+  },
+  {
+   "slug": "vactor-sewer-cleaning-guidebook-2023",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "Vactor",
+   "models": "2100i, iMPACT and water jetters",
+   "resource_kind": "product_page",
+   "title": "Vactor sewer cleaning product guidebook",
+   "source_url": "https://www.federalsignal.com/hubfs/2023%20Product%20Guidebook%20-%20Web.pdf",
+   "source_date": "September 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Debris body, water tank and blower sizes across the Vactor combination and jetter lines."
   }
  ]
 }
