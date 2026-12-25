@@ -10965,6 +10965,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "List of 30 Ferrara base apparatus covering aerials, pumpers, rescues and tankers, giving cab, axle, body, ladder height and pump or tank size for each."
+  },
+  {
+   "slug": "fsa23-vef17-fire-rescue-vehicles-packet",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Florida Sheriffs Association cooperative contract (FSA23-VEF17.0)",
+   "models": "E-ONE, Ferrara, Pierce, Rosenbauer and Spartan ER aerials, pumpers, rescues and tenders; Type I, II and III ambulances",
+   "resource_kind": "spec_guide",
+   "title": "Florida Sheriffs Association FSA23-VEF17.0: fire and rescue vehicles, boats and equipment bid packet",
+   "source_url": "https://flsheriffs.org/wp-content/uploads/2024/03/Fire__Rescue_Boats_Vehicles__Equipment_Packet.pdf",
+   "source_date": "Term April 1, 2023 to March 31, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Statewide cooperative contract packet listing awarded base models by category, from initial attack and pumpers to rear-mount, mid-mount and tractor-drawn aerials, rescues, tenders and ambulances."
+  },
+  {
+   "slug": "rosenbauer-lamas-4400017445-base-models",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Rosenbauer America (base model list, Louisiana LaMAS contract)",
+   "models": "Custom pumper, 100+ ft aerial ladder, 85 ft and 101 ft platforms, rescues, wildland and ARFF",
+   "resource_kind": "product_page",
+   "title": "Rosenbauer America base model list, Louisiana LaMAS contract 4400017445",
+   "source_url": "https://doa.louisiana.gov/media/ufdjk4ty/4400017445-base-model-price-list-pages-1-3-revised.pdf",
+   "source_date": "October 18, 2021 (page 1); July 1, 2018 (pages 2 and 3)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Maker base model list on a state contract, giving model numbers with chassis, GVWR, pump and tank size and aerial height."
   }
  ]
 }

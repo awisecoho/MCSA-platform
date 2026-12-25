@@ -11578,6 +11578,66 @@
    "source_url": "https://www.procurement.sc.gov/files/attach/1643167842_Ferrara%20Base%20Model%20Prices%20%283%29.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fsa23-vef17-aerial-model-lineup",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE, Ferrara, Pierce, Rosenbauer, Spartan ER",
+   "model": "Aerials on the FSA23-VEF17.0 contract",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Florida Sheriffs Association 2023 to 2025 fire apparatus contract lists rear-mount aerials as E-ONE Cyclone II (100 and 137 ft) and Typhoon (75 and 78 ft), Ferrara Cinder, Igniter and Inferno XD (77 ft, plus 107 ft on Inferno), Pierce Enforcer (75, 100, 105 and 107 ft) and Saber 75 ft, Rosenbauer Commander 78 ft, and Spartan ER Gladiator (110, 105 and 125 ft) and Metro (75 ft). Mid-mounts are Rosenbauer Commander 75 ft, E-ONE Typhoon 95 ft, Ferrara Inferno 100 ft, Pierce Ascendant 100 ft tower and Spartan ER Gladiator MMP at 85, 93 and 100 ft. Tractor-drawn aerials are Ferrara Inferno 100 ft, Pierce Enforcer 107 ft, Rosenbauer Commander 100 ft and Spartan ER Gladiator TDA 105 ft.",
+   "source_label": "Florida Sheriffs Association contract FSA23-VEF17.0 packet",
+   "source_url": "https://flsheriffs.org/wp-content/uploads/2024/03/Fire__Rescue_Boats_Vehicles__Equipment_Packet.pdf",
+   "source_date": "Term April 1, 2023 to March 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fsa23-vef17-ambulance-chassis-and-builders",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Florida Sheriffs Association contract",
+   "model": "Type I, II and III ambulances (FSA23-VEF17.0)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Florida Sheriffs Association 2023 to 2025 contract lists Type I regular cab diesel ambulances on Chevrolet, Ford, Ram, Dodge and Freightliner chassis and Type I medium duty on Chevrolet CV5500, Freightliner M2 and International MV or CV, from Braun, Crestline, Demers, ETR/AEV, Excellance, Horton, Osage, Road Rescue and Wheeled Coach, with modules from 145 x 92 x 68 in. up to 173 x 96.25 x 72 in. Type II vans are on Ford Transit, Ram ProMaster and Chevrolet vans, and Type III cutaways on Chevrolet G3500 and G4500, Ford E-350 and E-450 and Ram Sprinter, with modules 145 to 172 in. long.",
+   "source_label": "Florida Sheriffs Association contract FSA23-VEF17.0 packet",
+   "source_url": "https://flsheriffs.org/wp-content/uploads/2024/03/Fire__Rescue_Boats_Vehicles__Equipment_Packet.pdf",
+   "source_date": "Term April 1, 2023 to March 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fsa23-vef17-rescue-model-lineup",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "E-ONE, Ferrara, Pierce, Rosenbauer, Spartan ER, Frontline",
+   "model": "Rescues on the FSA23-VEF17.0 contract",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Florida Sheriffs Association 2023 to 2025 contract lists heavy rescues on E-ONE Cyclone II and Typhoon, Ferrara Cinder XD96, Pierce Enforcer HDR, Rosenbauer Commander (31 ft 3 in.) and Spartan ER Gladiator and Metro, and walk-in rescues on E-ONE Typhoon, Frontline Communications C30, C35 and C40 on Freightliner and Saber, Pierce Enforcer walk-in HDR, Rosenbauer Commander (35 ft 11 in.) and Spartan ER Metro. Medium duty rescues are on Freightliner M2 or FL 106 and International chassis.",
+   "source_label": "Florida Sheriffs Association contract FSA23-VEF17.0 packet",
+   "source_url": "https://flsheriffs.org/wp-content/uploads/2024/03/Fire__Rescue_Boats_Vehicles__Equipment_Packet.pdf",
+   "source_date": "Term April 1, 2023 to March 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-lamas-aerial-and-rescue-model-numbers",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Rosenbauer America",
+   "model": "Base models on Louisiana LaMAS 4400017445",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rosenbauer's Louisiana LaMAS base model list gives model numbers RBA1103-2L for a 100+ ft four-section steel aerial ladder on a Rosenbauer custom cab (1,250 GPM minimum, 300 gal), RBA1405 for an 85 ft platform (1,500 GPM, 400 gal, 83,000 lb GVWR) and RBA1179 for a 101 ft aerial platform on a custom 4-door cab (2,000 GPM, 500 gal, 81,000 lb GVWR). The same list shows RBA1341 light rescue on a Ford F550 4WD, RBA1245X two-door and RBA1247 custom 4-door heavy rescues at 47,000 lb GVWR, and RBA1131-1L custom pumper.",
+   "source_label": "Rosenbauer America base model list, Louisiana LaMAS contract 4400017445",
+   "source_url": "https://doa.louisiana.gov/media/ufdjk4ty/4400017445-base-model-price-list-pages-1-3-revised.pdf",
+   "source_date": "October 18, 2021 (page 1); July 1, 2018 (pages 2 and 3)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
