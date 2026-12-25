@@ -12163,6 +12163,21 @@
    "source_url": "https://hoffmanestates.org/home/showpublisheddocument/28375/638406528751370000",
    "source_date": "Spec dated Oct 13, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tiffin-2026-wayfarer-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin Motorhomes",
+   "model": "2026 Wayfarer",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Tiffin's 2026 Wayfarer manual puts the Federal Motor Vehicle Standards Label inside the doorway of the coach, the Motorhome Weight Information Label (with weight and GCWR) in the bedroom closet, the RVIA label on the outside of the motorhome, an LP warning label near the LP gas container, and the Tiffin serial number on the side of the dashboard.",
+   "source_label": "Tiffin Motorhomes 2026 Wayfarer owner's manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/2026-Wayfarer-Owner-Manual_Final.pdf",
+   "source_date": "2026 model year (no print date)",
+   "checked_on": "2026-12-25"
   }
  ]
 }

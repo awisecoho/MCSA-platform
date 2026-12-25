@@ -11381,6 +11381,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Village committee packet with the Horton ambulance chassis specification on a Freightliner M2 106, covering engine, transmission, axles, suspension, batteries, jump start post location and the EPA label location."
+  },
+  {
+   "slug": "tiffin-2026-wayfarer-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Tiffin Motorhomes",
+   "models": "2026 Wayfarer",
+   "resource_kind": "manual",
+   "title": "Tiffin Motorhomes 2026 Wayfarer owner's manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/2026-Wayfarer-Owner-Manual_Final.pdf",
+   "source_date": "2026 model year (no print date)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder owner's manual for the 2026 Wayfarer, with where the federal standards label, weight information label, RVIA label, LP warning label and Tiffin serial number are found, and a Lippert hydraulic leveling section."
   }
  ]
 }
