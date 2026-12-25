@@ -5680,6 +5680,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Collins sales sheet for its all-electric Type A school bus on the MOTIV EPIC E-450 chassis. Lists battery size, range, charging, GVWR and seating by model."
+  },
+  {
+   "slug": "winnebago-view-2026-operators-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago Industries",
+   "models": "View 24D2, 24R2, 24T2 on Mercedes-Benz Sprinter 4500",
+   "resource_kind": "manual",
+   "title": "Winnebago View operator's manual (Part No. 161500-26-009)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202027/26View.pdf",
+   "source_date": "Rev. 2605260202 (2026)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual for the View Class C on the Mercedes-Benz 4500 Sprinter cab chassis. Gives specifications and capacities by floorplan and explains the vehicle certification label and occupant and cargo carrying capacity label."
+  },
+  {
+   "slug": "tiffin-zephyr-2026-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Tiffin Motorhomes",
+   "models": "Zephyr on Freightliner chassis",
+   "resource_kind": "manual",
+   "title": "Tiffin Motorhomes Zephyr 2026 Owner's Manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/Zephyr-Owners-Manual-2026-Final-01.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tiffin owner's manual for the Zephyr diesel pusher on a Freightliner chassis. Covers specification labels, structural features, systems and towing."
+  },
+  {
+   "slug": "hwh-spacemaker-room-extension-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Slide-outs",
+   "maker": "HWH Corporation",
+   "models": "Hydraulic Spacemaker room extension and generator slide",
+   "resource_kind": "manual",
+   "title": "HWH Operator's Manual: hydraulic Spacemaker room extension (ML17127/MP05.9424)",
+   "source_url": "https://knowledge.tiffinmotorhomes.com/Owner_Hub/Cornerstone_Manuals/Cornerstone_Component_Manuals/2027_Cornerstone_Component_Manuals/HWH_Operator's_Manual",
+   "source_date": "16MAR01 (Tiffin page modified 2026-06-15)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "HWH operator manual for hydraulic room extensions and generator slides, posted on Tiffin's owner knowledge base. Covers extend and retract conditions, manual winch retraction and the approved hydraulic oil."
   }
  ]
 }

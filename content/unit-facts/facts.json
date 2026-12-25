@@ -6383,6 +6383,51 @@
    "source_url": "https://www.collinsbus.com/resources/themes/collins/assets/brocurePdfs/CollinsElectricSchoolBusSalesSheet_1.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-view-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "View 24D2, 24R2, 24T2",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's View operator's manual (Part No. 161500-26-009) says the Vehicle Certification Label, which carries the VIN and the Winnebago serial number for the completed vehicle, is affixed to the lower driver side armrest panel, the driver door or the driver side door jamb depending on model. The Occupant and Cargo Carrying Capacity Label is in the driver's area next to or near the certification label. The View is built on the Mercedes-Benz 4500 Sprinter cab chassis.",
+   "source_label": "Winnebago View operator's manual Part No. 161500-26-009",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202027/26View.pdf",
+   "source_date": "Rev. 2605260202 (2026)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tiffin-zephyr-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin",
+   "model": "Zephyr",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Tiffin's 2026 Zephyr owner's manual says the coach serial number is on the side of the dashboard and the FMVSS weight label is at the motorhome door entry. Towing weight and GCWR information is on a sticker inside the motorhome closet. The chassis is built and warranted by Freightliner.",
+   "source_label": "Tiffin Zephyr 2026 Owner's Manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/Zephyr-Owners-Manual-2026-Final-01.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hwh-room-extension-conditions",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "HWH",
+   "model": "Hydraulic Spacemaker room extension",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "HWH's room extension manual (ML17127/MP05.9424) says not to run the room unless the coach is at proper ride height with the leveling jacks retracted, the parking brake set, the ignition off and the bay doors under the room closed. The manual retract winch is for retraction only, after opening both solenoid T handles. It calls for HWH hydraulic oil, allows Dexron transmission fluid in an emergency, and says brake fluid or jack fluid can damage the seals.",
+   "source_label": "HWH Operator's Manual ML17127/MP05.9424 (Tiffin knowledge base)",
+   "source_url": "https://knowledge.tiffinmotorhomes.com/Owner_Hub/Cornerstone_Manuals/Cornerstone_Component_Manuals/2027_Cornerstone_Component_Manuals/HWH_Operator's_Manual",
+   "source_date": "16MAR01 (Tiffin page modified 2026-06-15)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
