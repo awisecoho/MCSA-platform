@@ -10453,6 +10453,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Dealer proposal with Labrie and Wittke spec sheets on Mack chassis: engines, transmissions, arm reach and lift, body capacity and packer. Prices left out."
+  },
+  {
+   "slug": "boston-ems-type-i-ambulance-rfi-2026",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Boston EMS (RFI reference configuration)",
+   "models": "Liberty Type I 156 in. module on Ford F-450 4x2, 169 in. wheelbase",
+   "resource_kind": "spec_guide",
+   "title": "Boston Public Health Commission / Boston EMS Type I ambulance request for information",
+   "source_url": "https://www.boston.gov/sites/default/files/file/2026/11/Boston%20EMS%20Ambulance%20RFI.pdf",
+   "source_date": "Issued November 16, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "RFI with Boston EMS's current Type I reference build: chassis, Liberty module construction, electrical, Stryker cot mount, standards and where the certification, load and payload stickers go."
+  },
+  {
+   "slug": "jefferson-county-wv-type-i-4wd-ambulance-2022",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Jefferson County WV (bid spec)",
+   "models": "Type I 4WD ambulance on Ford F450, 150 in. module",
+   "resource_kind": "spec_guide",
+   "title": "Jefferson County Commission (WV) Type I 4WD ambulance bid specification",
+   "source_url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/21876/637901258425370000",
+   "source_date": "Bids due June 8, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid spec for a Type I 4WD ambulance with module size and aluminum framing, Stryker cot mount, oxygen and suction, inverter and Whelen warning equipment."
+  },
+  {
+   "slug": "sacramento-2025-braun-northwest-north-star-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Northwest",
+   "models": "North Star 165-3 module on Ford E-450 (Sacramento Fire)",
+   "resource_kind": "spec_guide",
+   "title": "City of Sacramento File 2025-00566: Braun Northwest fire ambulances (HGAC contract AM10-23)",
+   "source_url": "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2025-00566%20Cooperative%20Purchase%20Agreement%20Fire%20Ambulances%20Publish%20for%2010-Day%20Review%20on%2004-10-2025.pdf",
+   "source_date": "Published April 10, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City council item with Braun Northwest's detailed build spec for Sacramento Fire ambulances: chassis, electrical, cot mount, HVAC, standards and label locations."
   }
  ]
 }

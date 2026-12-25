@@ -11098,6 +11098,51 @@
    "source_url": "https://public.destinyhosted.com/fortpdocs/2026/CCREG/20260706_4784/29224_Exhbit_B.pdf",
    "source_date": "Proposals dated 7-22-25",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "boston-ems-type-i-certification-sticker-locations",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Liberty",
+   "model": "Type I 156 in. module on Ford F-450 (Boston EMS reference build)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Boston EMS's November 2026 RFI describes its current Type I as a Liberty 156 in. module with 72 in. headroom, built of 5052-H32 aluminum at least .125 in. thick, on a Ford F-450 4x2 diesel with a 169 in. wheelbase, dual rear wheels and liquid spring suspension, with a Stryker Power-LOAD floor plate and five Optima batteries. It puts the KKK-A-1822F certification sticker, the electrical load analysis sticker and the payload sticker in the oxygen compartment, another KKK-A-1822F label in the cab, a KEEP BACK 300 FEET label on the rear kick plate, and a step warning sticker on the underside of the rear bumper.",
+   "source_label": "Boston EMS Type I ambulance RFI",
+   "source_url": "https://www.boston.gov/sites/default/files/file/2026/11/Boston%20EMS%20Ambulance%20RFI.pdf",
+   "source_date": "Issued November 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jefferson-county-wv-type-i-module-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Jefferson County WV",
+   "model": "Type I 4WD on Ford F450 (2022 bid)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jefferson County WV's 2022 bid asks for a current year Ford F450 4WD from a Ford QVM builder with a patient module at least 150 in. long, 96 in. wide and 72 in. headroom, framed in 6061-T6 aluminum extrusions on 14 in. centers with 0.125 in. 3003 aluminum walls, bolted to the frame on Ford rubber body mounts, a Stryker Performance-LOAD cot fastener, a Vanner 1,050 W inverter with a 55 A charger, a Kussmaul 20 A shore inlet, and a 32 in. Star of Life decal on the module roof.",
+   "source_label": "Jefferson County Commission (WV) ambulance bid specification",
+   "source_url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/21876/637901258425370000",
+   "source_date": "Bids due June 8, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sacramento-braun-nw-north-star-label-locations",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Northwest",
+   "model": "North Star 165-3 on Ford E-450",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Braun Northwest's 2025 spec for Sacramento Fire's North Star 165-3 ambulances, on a Ford E-450 with the 7.3 L gas V8 and a 14,500 lb GVWR, puts the FMVSS certification label next to the chassis OEM stickers, typically on the B pillar, the Braun Northwest paint label inside the electrical cabinet door, the overall height and GVWR label where the seated driver can see it, the medical gas test certificate near the gas cylinder and the shore power rating near the inlet. The build uses a Power-LOAD mount with a Stryker floor plate, a 1,200 W Samlex inverter with a 60 A charger and three Group 31 batteries.",
+   "source_label": "City of Sacramento File 2025-00566 (Braun Northwest spec)",
+   "source_url": "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2025-00566%20Cooperative%20Purchase%20Agreement%20Fire%20Ambulances%20Publish%20for%2010-Day%20Review%20on%2004-10-2025.pdf",
+   "source_date": "Published April 10, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
