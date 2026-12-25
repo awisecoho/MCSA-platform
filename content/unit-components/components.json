@@ -4052,6 +4052,174 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Ford position statement hosted on I-CAR's OEM information portal. Calls for new Ford-approved fascias on ADAS vehicles, bars fillers, tape, staples and plastic welding, and caps topcoat-only refinish at 12 mils."
+  },
+  {
+   "slug": "gm-collision-position-statement-scans-2026",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "General Motors",
+   "models": "All GM vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "GM collision position statement: pre- and post-collision diagnostic scans",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/pre-and-post-collision-diagnostic-scans.pdf",
+   "source_date": "March 9, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM's own position statement on GM Parts. Requires a pre-scan at estimate and a post-scan after repairs, calibrations and learns per GMSi, and names GM Techline software and SPS."
+  },
+  {
+   "slug": "nissan-pre-post-scan-statement-2025",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Nissan North America",
+   "models": "2008 and newer Nissan",
+   "resource_kind": "service_bulletin",
+   "title": "Nissan collision position statement: pre- and post-repair scanning, calibrations (NPSB/25-946)",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/nissan/position-statements/24715.pdf",
+   "source_date": "November 1, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Nissan position statement hosted on I-CAR's OEM information portal. Requires pre- and post-repair scans on 2008 and newer Nissans with CONSULT and lists the scan platforms Nissan approves."
+  },
+  {
+   "slug": "infiniti-pre-post-scan-statement-2025",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "INFINITI Americas",
+   "models": "2008 and newer INFINITI",
+   "resource_kind": "service_bulletin",
+   "title": "INFINITI position statement: revised pre- and post-repair scanning, calibration (ISPB/25-707)",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/infiniti/position-statements/25484x.pdf",
+   "source_date": "November 1, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "INFINITI position statement hosted on I-CAR's OEM information portal. Requires pre- and post-repair scans on 2008 and newer INFINITI with CONSULT, with calibrations at the end of the repair."
+  },
+  {
+   "slug": "fca-scan-tool-usage-statement-2025",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "FCA US LLC (Stellantis)",
+   "models": "Chrysler, Dodge, Jeep, Ram",
+   "resource_kind": "service_bulletin",
+   "title": "FCA US position statement: scan tool usage",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/chrysler/position-statements/24540.pdf",
+   "source_date": "December 1, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "FCA US position statement hosted on I-CAR's OEM information portal. Requires safety and security systems to be checked for stored and active codes with the Mopar wiTECH tool before and after collision repair."
+  },
+  {
+   "slug": "fca-aftermarket-parts-statement-2025",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "FCA US LLC (Stellantis)",
+   "models": "Chrysler, Dodge, Jeep, Ram",
+   "resource_kind": "service_bulletin",
+   "title": "FCA US position statement: use of aftermarket parts",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/chrysler/position-statements/39778x.pdf",
+   "source_date": "December 1, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "FCA US position statement hosted on I-CAR's OEM information portal. Says FCA does not approve aftermarket, recycled, salvaged or reconditioned parts and that its leases call for genuine Mopar parts in collision repairs."
+  },
+  {
+   "slug": "subaru-pre-post-scan-statement-2020",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Subaru of America",
+   "models": "2004 and newer Subaru",
+   "resource_kind": "service_bulletin",
+   "title": "Subaru position statement: pre- and post-scanning of collision vehicles",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/subaru/position-statements/29235.pdf",
+   "source_date": "August 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Subaru position statement hosted on I-CAR's OEM information portal. Requires pre- and post-repair scans on 2004 and newer Subarus with the Subaru Diagnostic System (SSM3 or SSM4 with a Denso DST-i)."
+  },
+  {
+   "slug": "subaru-structural-repairs-statement-2020",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Subaru of America",
+   "models": "All Subaru",
+   "resource_kind": "service_bulletin",
+   "title": "Subaru position statement: structural repairs",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/subaru/position-statements/60000.pdf",
+   "source_date": "March 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Subaru position statement hosted on I-CAR's OEM information portal. Calls for genuine Subaru parts and published procedures for structural repairs, and says parts with no published procedure are not repairable."
+  },
+  {
+   "slug": "rivian-pre-post-scan-statement-2026",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Rivian Automotive",
+   "models": "All Rivian",
+   "resource_kind": "service_bulletin",
+   "title": "Rivian RCI-98-22-007-2: pre and post repair scan requirements",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/rivian/position-statements/71359x.pdf",
+   "source_date": "April 28, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rivian position statement hosted on I-CAR's OEM information portal. Requires pre- and post-repair scans with the Rivian Diagnostic Engine (RiDE), done by Rivian Certified Technicians."
+  },
+  {
+   "slug": "lucid-pre-post-scan-statement-2024",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Lucid Group",
+   "models": "All Lucid",
+   "resource_kind": "service_bulletin",
+   "title": "Lucid pre and post scan position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/lucid/position-statements/78572.pdf",
+   "source_date": "July 17, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Lucid position statement hosted on I-CAR's OEM information portal. Requires pre- and post-repair scans with Lucid Diagnostic System software on a laptop holding a Lucid security certificate."
+  },
+  {
+   "slug": "volvo-scanning-diagnostics-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Volvo Car USA",
+   "models": "All Volvo",
+   "resource_kind": "service_bulletin",
+   "title": "Volvo position statement: scanning and diagnostics",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/75868.pdf",
+   "source_date": "Undated (I-CAR posted November 21, 2024)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Volvo position statement hosted on I-CAR's OEM information portal. Requires a scan before any work and a post-repair scan after any work, using VIDA with a battery maintainer connected."
   }
  ]
 }

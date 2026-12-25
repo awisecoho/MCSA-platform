@@ -4563,6 +4563,164 @@
    "source_url": "https://rts.i-car.com/images/pdf/oem-info/ford/statements/44470.pdf",
    "source_date": "October 1, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-pre-post-scan-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "General Motors",
+   "model": "All GM vehicles",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "GM's March 9, 2026 collision position statement says every vehicle assessed for collision repair must be scanned for trouble codes during estimating and rescanned after repairs. Safety and security parts that need calibration or learns after replacement follow GM procedures in GMSi. GM names its Techline diagnostic software and SPS programming and says it does not recommend other scan tools.",
+   "source_label": "GM collision position statement",
+   "source_url": "https://www.gmparts.com/content/dam/gmparts/na/us/en/index/trade-professionals/position-statements/02-pdfs/pre-and-post-collision-diagnostic-scans.pdf",
+   "source_date": "March 9, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nissan-infiniti-pre-post-scan-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Nissan and INFINITI",
+   "model": "2008 and newer",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Nissan and INFINITI position statements dated November 1, 2025 require pre- and post-repair diagnostic scans on all 2008 and newer vehicles, and recommend a post-repair scan on 2007 and older vehicles with an OBD2 port. Both require the CONSULT scan tool with current software. Nissan lists asTech, AirPro, OPUS (all running CONSULT software) and Hunter ADAS with WinAlign as approved platforms.",
+   "source_label": "Nissan NPSB/25-946 and INFINITI ISPB/25-707",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/nissan/position-statements/24715.pdf",
+   "source_date": "November 1, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fca-wtech-scan-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "FCA US (Chrysler, Dodge, Jeep, Ram)",
+   "model": "All",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "FCA US's December 1, 2025 scan tool position statement says safety and security systems must be tested for active or stored codes after a collision with the Mopar wiTECH scan tool, before and after repair. Systems named include ABS, airbags and the occupant restraint controller, seat belts, active head restraints, forward camera and radar, and blind spot monitoring.",
+   "source_label": "FCA US scan tool usage position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/chrysler/position-statements/24540.pdf",
+   "source_date": "December 1, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "subaru-pre-post-scan-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Subaru",
+   "model": "2004 and newer",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Subaru's August 2020 position statement requires pre- and post-repair scans on 2004 and newer Subarus after a collision, defined as damage beyond minor outer body panel cosmetic distortion. Subaru says only the Subaru Diagnostic System (SSM3 or SSM4 software with a Denso DST-i interface) accurately shows pre- and post-collision status, and it does not validate other scan tools.",
+   "source_label": "Subaru pre- and post-scanning position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/subaru/position-statements/29235.pdf",
+   "source_date": "August 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-pre-post-scan-requirement",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "All",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Rivian's April 28, 2026 statement (RCI-98-22-007-2) requires a pre-repair and post-repair scan with the Rivian Diagnostic Engine (RiDE), done by Rivian Certified Technicians. It calls for evaluating high and low voltage components before and after repair, and a post-repair scan after any collision, mechanical, electrical, high-voltage or low-voltage repair.",
+   "source_label": "Rivian RCI-98-22-007-2",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/rivian/position-statements/71359x.pdf",
+   "source_date": "April 28, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "lucid-pre-post-scan-requirement",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Lucid",
+   "model": "All",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Lucid's July 17, 2024 position statement requires every vehicle in collision repair to get a pre-repair and post-repair scan report. The scan needs a laptop with Lucid Diagnostic System (LDS) software and a valid Lucid Software Security System certificate to connect to the vehicle.",
+   "source_label": "Lucid pre and post scan position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/lucid/position-statements/78572.pdf",
+   "source_date": "July 17, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-pre-post-scan-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Volvo",
+   "model": "All",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Volvo Car USA's scanning statement requires a pre-repair scan before any work on the vehicle and a post-repair scan after any work, whether or not the cluster shows a fault. It names windshield replacement, bumper and sensor work, and a disconnected battery as examples, and says a battery maintainer must be connected while the car is on VIDA.",
+   "source_label": "Volvo scanning and diagnostics position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/75868.pdf",
+   "source_date": "Undated (I-CAR posted November 21, 2024)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "toyota-health-check-scan",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Toyota and Lexus",
+   "model": "All",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "I-CAR's summary of Toyota's position, citing Toyota CRIB 191 (July 2021), says repairers should run a Health Check diagnostic scan before and after any repair on a vehicle with collision damage, because collision damage can set trouble codes without lighting the check engine lamp.",
+   "source_label": "I-CAR RTS article on Toyota/Lexus scanning (cites CRIB 191)",
+   "source_url": "https://rts.i-car.com/crn-429.html",
+   "source_date": "July 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-kia-genesis-scan-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai, Kia and Genesis",
+   "model": "All",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "I-CAR's summaries of the brands' statements say Hyundai (updated June 2025) and Genesis (updated March 2026) require a pre-repair scan and a post-repair scan that shows all systems working, calibrated and communicating with no codes, whether or not a warning light is on. Kia's statement says pre- and post-repair scans of all systems are imperative after a collision because a code may not light the dash.",
+   "source_label": "I-CAR RTS articles on Hyundai, Genesis and Kia scanning",
+   "source_url": "https://rts.i-car.com/crn-2296.html",
+   "source_date": "June 23, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "subaru-no-procedure-not-repairable",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Subaru",
+   "model": "All",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Subaru's March 2020 structural repairs statement says repairs should use genuine Subaru parts and Subaru's published procedures, that it does not support salvaged or recycled parts, and that if Subaru provides no specifications and repair procedure for a component, that component is not repairable.",
+   "source_label": "Subaru structural repairs position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/subaru/position-statements/60000.pdf",
+   "source_date": "March 2020",
+   "checked_on": "2026-12-25"
   }
  ]
 }
