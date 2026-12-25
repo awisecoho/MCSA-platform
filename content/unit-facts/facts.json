@@ -12518,6 +12518,171 @@
    "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/9617",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "silverado-3500-life-line-ambulance-ratings",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Life Line Emergency Vehicles",
+   "model": "Type III on 2011 Chevrolet Silverado 3500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 701, a 2011 Chevrolet Silverado 3500 cab-chassis built as an incomplete unit in 2010 was completed as a Type III ambulance in April 2011 by Life Line Emergency Vehicle, Inc. of Sumner, IA. Ratings were GVWR 13,200 lb, front GAWR 5,600 lb and rear GAWR 9,750 lb. The manufacturer's label could not be documented because of crush damage at the left-front corner.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 701 (2011 Chevrolet Silverado 3500 Type III ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/87607/dot_87607_DS1.pdf",
+   "source_date": "November 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-medix-module-dimensions-rollover",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medix Specialty Vehicles",
+   "model": "Type III on 2019 Ford E-350",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 691, a 2019 Ford E-350 completed as a Type III ambulance by Medix Specialty Vehicles of Elkhart, IN in September 2019 had a patient compartment measuring 145.6 x 90.1 x 82.6 in outside and 67.7 x 45.2 x 67.7 in inside, with plastic slide-door cabinets trimmed in aluminum on the left side. GVWR was 11,500 lb (3,340 lb front and 9,070 lb rear axle ratings). The certification label could not be read because the left front door was jammed shut.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 691 (2019 Ford E-350 Type III ambulance rollover)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/87608/dot_87608_DS1.pdf",
+   "source_date": "November 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-medix-rollover-cot-module-damage",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medix Specialty Vehicles",
+   "model": "Type III on 2019 Ford E-350",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 691, the patient compartment of a Medix Type III ambulance had no structural damage after a rollover, only surface abrasions, while the cab roof rail welds fractured on both sides. The Stryker Power-Pro XT 6506 cot stayed latched in its Performance-Load mount with no frame damage, but the stitching on the foot and thigh strap buckles tore from loading.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 691 (2019 Ford E-350 Type III ambulance rollover)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/87608/dot_87608_DS1.pdf",
+   "source_date": "November 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-m2-medtec-weight-sticker-location",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medtec",
+   "model": "Type I on 2012 Freightliner M2",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "In NHTSA crash investigation DOT HS 813 290, the Medtec vehicle weight and payload certification sticker on a 2012 Freightliner M2 Type I ambulance was on the interior surface of the forward-most exterior compartment door, and a Medtec placard stated the ambulance conformed to KKK-A-1822F. It listed a certified curb weight of 14,440 lb and payload of 3,560 lb, on a chassis GVWR of 18,000 lb (8,000 lb front, 10,000 lb rear).",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 290 (2012 Freightliner M2 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813290",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-m2-medtec-module-shift",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medtec",
+   "model": "Type I on 2012 Freightliner M2",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 290, the Medtec patient compartment module on a 2012 Freightliner M2 Type I ambulance shifted 14.2 in to the left on the chassis after a series of impacts and a quarter-turn rollover, and the rear doors jammed. The Stryker Power-Pro XT cot had minimal damage and the Stryker Power-LOAD floor fastener had none.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 290 (2012 Freightliner M2 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813290",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f450-horton-remount-no-weight-placard",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Type I remount on 2016 Ford F-450",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "In NHTSA crash investigation DOT HS 812 848, a previously used Horton patient compartment was remounted on a new 2016 Ford F-450 chassis in May 2016, and the remounted unit had no total vehicle weight placard. The chassis maker's placard gave GVWR 16,500 lb (7,000 lb front, 12,000 lb rear). Investigators estimated the module at up to 5,000 lb.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 812 848 (2016 Ford F-450 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812848",
+   "source_date": "December 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f450-horton-module-construction-separation",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Type I remount on 2016 Ford F-450",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 812 848, the Horton module's cabinets were plywood and aluminum joined with glue, wooden pegs and metal screws, with laminate or vinyl-covered foam surfaces. In the crash, the module walls separated from the floor on the right, front and rear and the top and sides rolled off the frame to the left. The Stryker 6370 cot fastener rail clamp was found unlocked and released.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 812 848 (2016 Ford F-450 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812848",
+   "source_date": "December 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "silverado-3500-rev-cot-harness-anchors",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Type I on 2018 Chevrolet Silverado 3500",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 767, the Stryker Power-Pro 2 cot in a 2018 Chevrolet Silverado 3500 Type I ambulance stayed in its electronic floor-mounted loading system, but its shoulder restraint anchors had been attached to the back-support hinge and back-support frame rather than the cot frame. The back-support piston was bent and the oxygen cylinder mount broke. The patient compartment had no intrusion, with moderate damage to the right cabinets and front bulkhead.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 767 (2018 Chevrolet Silverado 3500 Type I ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/89589/dot_89589_DS1.pdf",
+   "source_date": "March 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "silverado-3500-rev-module-ratings",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Type I on 2018 Chevrolet Silverado 3500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 767, the patient compartment of a 2018 Chevrolet Silverado 3500 Type I ambulance was made by REV Ambulance Group Orlando, Inc. in May 2018 and certified as a Star of Life ambulance conforming to KKK-A-1822F. The chassis had a 6.6 L diesel, four-wheel drive, a 167.7 in wheelbase and GVWR 13,200 lb (5,600 lb front, 9,750 lb rear).",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 767 (2018 Chevrolet Silverado 3500 Type I ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/89589/dot_89589_DS1.pdf",
+   "source_date": "March 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-wheeled-coach-body-construction",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Wheeled Coach",
+   "model": "Type III on 2014 Ford E-350",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 133, a 2014 Ford E-350 cutaway with a Wheeled Coach Type III body built in May 2015 had an all-aluminum body with a one-piece seamless roof, three exterior compartments per side, two rear out-swing doors and a right-side crew door. GVWR was 11,500 lb (4,600 lb front, 7,800 lb rear). The Stryker 6082 MX-PRO cot (650 lb capacity) used an antler bracket and rail clamp, and the clamp was found jammed open.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 133 (2014 Ford E-350 Type III ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813133",
+   "source_date": "July 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-osage-ratings-wheelbase-shift",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Osage Industries",
+   "model": "Type III on 2008 Ford E-350",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 412, a 2008 Ford E-350 cutaway completed as a Type III ambulance by Osage Industries in May 2008 had a Ford chassis placard GVWR of 11,500 lb, with 2,550 lb payload and 765 lb of stated optional equipment. After a frontal and right-side crash, the left wheelbase shortened 5.1 in and the right lengthened 5.5 in, while the cot stayed clamped in its Stryker rail clamp and antler stabilizer with no visible damage.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 412 (2008 Ford E-350 Type III ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813412",
+   "source_date": "February 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

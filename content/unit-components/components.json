@@ -11677,6 +11677,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA Special Crash Investigation of a fatal Georgia crash in November 2022 involving a Type III ambulance whose patient compartment had been remounted on a new chassis. Covers the remount history, labels, crush and intrusion measurements, and how the cab and module separated in the rollover."
+  },
+  {
+   "slug": "nhtsa-sci-813701-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Life Line Emergency Vehicles",
+   "models": "Type III on 2011 Chevrolet Silverado 3500",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2011 Chevrolet Silverado 3500 Type III ambulance (DOT HS 813 701)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/87607/dot_87607_DS1.pdf",
+   "source_date": "November 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Life Line-built ambulance on a Chevrolet Silverado 3500 cab-chassis in a Pennsylvania crash in November 2022. Covers the weight ratings, patient compartment seating and belts, crush profiles and cab intrusion."
+  },
+  {
+   "slug": "nhtsa-sci-813691-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Medix Specialty Vehicles",
+   "models": "Type III on 2019 Ford E-350",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2019 Ford E-350 Type III ambulance rollover (DOT HS 813 691)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/87608/dot_87608_DS1.pdf",
+   "source_date": "November 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Medix-built Type III ambulance that rolled over in North Carolina in January 2022. Covers module dimensions, cabinetry, the Stryker cot and Performance-Load mount, restraints and damage by event."
+  },
+  {
+   "slug": "nhtsa-sci-813290-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Medtec",
+   "models": "Type I on 2012 Freightliner M2",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2012 Freightliner M2 Type I ambulance (DOT HS 813 290)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813290",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Medtec Type I ambulance on a Freightliner M2 chassis in a Missouri crash in July 2020. Covers the KKK-A-1822F placard, the weight and payload sticker location, module layout, Stryker cot and Power-LOAD fastener, and how the module shifted on the chassis."
+  },
+  {
+   "slug": "nhtsa-sci-812848-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Horton Emergency Vehicles",
+   "models": "Type I remount on 2016 Ford F-450",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2016 Ford F-450 Type I ambulance (DOT HS 812 848)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812848",
+   "source_date": "December 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Virginia crash in February 2018 involving a used Horton patient compartment remounted on a new Ford F-450 chassis. Covers the remount, cabinet construction, module weight, cot and fastener, airbags and how the module came apart."
+  },
+  {
+   "slug": "nhtsa-sci-813767-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Type I on 2018 Chevrolet Silverado 3500",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2018 Chevrolet Silverado 3500 Type I ambulance (DOT HS 813 767)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/89589/dot_89589_DS1.pdf",
+   "source_date": "March 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Type I ambulance with a REV Ambulance Group Orlando patient compartment on a Silverado 3500 chassis in a Kentucky crash in April 2024. Covers the module, the Stryker Power-Pro 2 cot and loading system, restraints, front crush and cab intrusion."
+  },
+  {
+   "slug": "nhtsa-sci-813133-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Wheeled Coach",
+   "models": "Type III on 2014 Ford E-350",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2014 Ford E-350 Type III ambulance (DOT HS 813 133)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813133",
+   "source_date": "July 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Wheeled Coach Type III ambulance in an Ohio crash and rollover in March 2018. Covers the body construction and layout, the Stryker MX-PRO cot and antler mount, weight ratings, roof crush and door intrusion."
+  },
+  {
+   "slug": "nhtsa-sci-813412-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Osage Industries",
+   "models": "Type III on 2008 Ford E-350",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2008 Ford E-350 Type III ambulance (DOT HS 813 412)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813412",
+   "source_date": "February 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of an Osage Type III ambulance on a 2008 Ford E-350 diesel cutaway. Covers the chassis placard ratings, patient compartment seating, cot fastening, crush on two planes, wheelbase change and cab intrusion."
   }
  ]
 }
