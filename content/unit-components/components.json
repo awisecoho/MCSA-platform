@@ -12353,6 +12353,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Dealer proposal in a Colchester, Connecticut agenda for a Life Line Emergency Vehicles 171 in Superliner Type I-AD crawl-thru on a 2021 Ford F-550 4x4 diesel. Lists the chassis, GVWR upgrade, body construction, insulation, electrical and inverter, power load, headroom, seating and HVAC."
+  },
+  {
+   "slug": "jefferson-wv-2025-type-i-4wd-rfp",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Jefferson County WV (bid spec)",
+   "models": "Type I 4WD on Ford F-550 XLT 7.3L gas, 170 x 96 in module",
+   "resource_kind": "spec_guide",
+   "title": "Jefferson County, WV RFP 2025-715-01 for Type I 4WD ambulances",
+   "source_url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/27248/638760775543370000",
+   "source_date": "February 27, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jefferson County Commission, West Virginia request for proposals for Type I 4WD ambulances over five years on Ford F-550 gas chassis. Gives the minimum module size, welded aluminum body construction, separate body electrical circuits, inverter, shoreline, power load, KKK-A-1822 and Ford QVM requirements, and warranty terms."
+  },
+  {
+   "slug": "horton-603f-i-franklin-twp-oh-2021",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Horton Emergency Vehicles",
+   "models": "603F-I Type I on 2022 Ford F-550 4x4 diesel, 167 in body",
+   "resource_kind": "spec_guide",
+   "title": "Franklin Township, OH resolution 2021-062 with a Horton 603F-I preliminary build specification",
+   "source_url": "https://franklin-townshipohio.gov/wp-content/uploads/2023/11/2021-062-Purchase-of-Fire-Apparatus-EMS-with-Exhibit.pdf",
+   "source_date": "April 8, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Franklin Township, Ohio trustees' resolution approving a Horton Emergency Vehicles sales agreement, with Horton's draft preliminary build specification for a 603F-I Type I medic unit on a 2022 Ford F-550 4x4 diesel. Covers the crawl-through conversion, body length and headroom, compartments, cabinets, electrical system, shoreline, cot mount, condenser and suspension."
+  },
+  {
+   "slug": "green-lake-wi-2025-aev-type-iii-quote",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "American Emergency Vehicles",
+   "models": "Type III custom 172 x 96 x 74 in on 2025 Ford E-450 cutaway gas, 158 in WB",
+   "resource_kind": "spec_guide",
+   "title": "Green Lake County, WI EMS Committee packet with an AEV Type III quote (dealer copy)",
+   "source_url": "https://www.greenlakecountywi.gov/wp-content/uploads/2025/02/March-PACKET.pdf",
+   "source_date": "March 13, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Green Lake County, Wisconsin EMS Committee meeting packet with a dealer quote for an AEV Type III custom ambulance on a 2025 Ford E-450 cutaway. Lists the module size, electrical system, inverter, HVAC, cot mount prep, body warranty and quoted delivery time."
+  },
+  {
+   "slug": "green-lake-wi-2025-life-line-victoryliner",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Life Line Emergency Vehicles",
+   "models": "167 x 96 in Victoryliner Type I pass-thru on 2025 Ford F-550 4WD gas",
+   "resource_kind": "spec_guide",
+   "title": "Green Lake County, WI EMS Committee packet with a Life Line Victoryliner Type I quote (dealer copy)",
+   "source_url": "https://www.greenlakecountywi.gov/wp-content/uploads/2025/02/March-PACKET.pdf",
+   "source_date": "March 13, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Green Lake County, Wisconsin EMS Committee meeting packet with a dealer quote and production order for a Life Line Emergency Vehicles 167 in Victoryliner Type I pass-thru on a 2025 Ford F-550 4WD gas chassis. Lists the module, headroom, electrical system, inverter, seating, power load, oxygen, suction, paint and body warranty."
+  },
+  {
+   "slug": "braun-chief-xl-humboldt-2021-demo",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Chief XL Type I, 169 in module, on Ford F-450 4x4 diesel",
+   "resource_kind": "spec_guide",
+   "title": "Humboldt General Hospital District board packet with Braun Chief XL and Demers MXP170 demonstrator proposals (May 2021)",
+   "source_url": "https://res.cloudinary.com/dpmykpsih/image/upload/humboldt-site-391/media/bb8b3a8a1f1044ca9f07a68987967045/board-packet-542021.pdf",
+   "source_date": "May 4, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Humboldt General Hospital District trustees' board packet with an updated dealer proposal for two Type I demonstrator ambulances, a Braun Chief XL and a Demers MXP170, both on Ford F-450 4x4 diesel chassis, plus the Braun dealer demo quote and the Demers specification summary."
   }
  ]
 }
