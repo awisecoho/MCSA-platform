@@ -12283,6 +12283,22 @@
    "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/1086",
    "source_date": "July 17, 2025 (latest filing)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "american-lafrance-wmi",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "American LaFrance",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists American LaFrance, LLC (Summerville, SC) with world manufacturer identifiers 4Z3, 1AF, 5SX and 1A9749 for trucks in Class 7 and Class 8 and trailers in Class 8. Registered model names include Alpha, Argus, Condor, Eagle, Eagle Mid Engine, Liberty, Metropolitan, Pioneer, Protector and Sentron; the latest filing on the record is dated February 20, 2012.",
+   "source_label": "NHTSA manufacturer database, American LaFrance",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/11914",
+   "source_date": "February 20, 2012 (latest filing)",
+   "checked_on": "2026-12-25"
   }
  ]
 }

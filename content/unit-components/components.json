@@ -11509,6 +11509,23 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA record for Thomas Built Buses: its world manufacturer identifiers and the bus weight classes it builds."
+  },
+  {
+   "slug": "american-lafrance-vin-record-nhtsa",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "American LaFrance",
+   "models": "Eagle, Metropolitan, Liberty, Pioneer, Condor and others",
+   "resource_kind": "spec_guide",
+   "title": "American LaFrance on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/11914",
+   "source_date": "February 20, 2012 (latest filing)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for American LaFrance, LLC of Summerville, SC: its world manufacturer identifiers, weight classes and the model names it registered."
   }
  ]
 }
