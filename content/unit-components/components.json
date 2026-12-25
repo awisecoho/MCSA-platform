@@ -5552,6 +5552,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Labrie operator manual for the Optimizer front loader. Describes a 36 to 40 cubic yard body with hopper, packer and tailgate, arm and fork controls, and says the VIN plate is in the cab."
+  },
+  {
+   "slug": "carrier-x4-7300-7500-om",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Carrier Transicold",
+   "models": "X4 7300 and X4 7500 trailer refrigeration units",
+   "resource_kind": "manual",
+   "title": "Operator's Manual X4 7300 / 7500 Trailer and Rail Refrigeration Units (62-11644-00)",
+   "source_url": "https://locator.ttdealers.carrier.com/upload/62-11644-00_J.pdf",
+   "source_date": "Rev J, June 4, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Carrier Transicold operator manual for the X4 7300 and 7500 trailer reefer units, hosted on Carrier's dealer site. Covers controls, pretrip, defrost and maintenance, and says where the unit ID decal sits."
+  },
+  {
+   "slug": "holmatro-hbc050a10-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "Holmatro",
+   "models": "HBC050A10 battery cutter",
+   "resource_kind": "spec_guide",
+   "title": "Holmatro HBC050A10 Battery Cutter technical specification sheet",
+   "source_url": "https://www.holmatro.com/app/uploads/2025/12/G0028905_0001-1.pdf",
+   "source_date": "2025-11-06",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Holmatro spec sheet for the HBC050A10 battery-powered rescue cutter, article 101.003.234. Lists cutting force, opening, weight ready for use and the two included batteries."
+  },
+  {
+   "slug": "holmatro-hbc050a30-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "Holmatro",
+   "models": "HBC050A30 battery cutter",
+   "resource_kind": "spec_guide",
+   "title": "Holmatro HBC050A30 Battery Cutter technical specification sheet",
+   "source_url": "https://www.holmatro.com/app/uploads/2026/01/G0028917_0001.pdf",
+   "source_date": "2026-01-17",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Holmatro spec sheet for the HBC050A30 battery-powered rescue cutter, article 101.003.237. Lists cutting force, opening and weight ready for use."
+  },
+  {
+   "slug": "dorsey-trailer-operators-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Dorsey Trailer",
+   "models": "Van, platform, chip van, extendable, lowbed, tipper, moving floor and open top trailers",
+   "resource_kind": "manual",
+   "title": "Dorsey Trailer LLC Operators Manual",
+   "source_url": "https://dorseytrailer.net/wp-content/uploads/2023/04/operators-manual.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dorsey Trailer operator manual covering its van, platform, lowbed and specialty trailers. Covers coupling, landing gear, sliding and air suspensions, inspections and the serial number and certification plate."
+  },
+  {
+   "slug": "landoll-440b-455b-om",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Landoll Corporation",
+   "models": "440B and 455B traveling axle semitrailers",
+   "resource_kind": "manual",
+   "title": "Landoll Model 440B/455B Series Semitrailer Operator's Manual (F-1013-1118)",
+   "source_url": "https://zips.com/document-finder/attachment/3081/landoll-440b-455b-semitrailer-operators-manual-112018.pdf",
+   "source_date": "Undated (form F-1013-1118)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Landoll operator manual for the 440B tandem and 455B triple axle tilt deck semitrailers. Distributor copy hosted on zips.com. Gives load ratings, tilt angles and the VIN plate location."
   }
  ]
 }

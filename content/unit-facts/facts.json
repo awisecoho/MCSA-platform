@@ -6276,6 +6276,66 @@
    "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/FL/OM/90320.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "carrier-x4-unit-decal-location",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Carrier Transicold",
+   "model": "X4 7300, X4 7500",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Carrier's X4 7300 / 7500 operator manual (62-11644-00 rev J, June 4, 2021) says each unit is identified by a decal attached to the frame of the unit inside the roadside side door, on the bottom vertical frame next to the display. The sample nameplate shows R404A refrigerant.",
+   "source_label": "Carrier Transicold X4 7300/7500 Operator's Manual 62-11644-00",
+   "source_url": "https://locator.ttdealers.carrier.com/upload/62-11644-00_J.pdf",
+   "source_date": "Rev J, June 4, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "holmatro-hbc050-cutter-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Holmatro",
+   "model": "HBC050A10, HBC050A30",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Holmatro's spec sheets list the HBC050A10 battery cutter (article 101.003.234) at 99,141 lbf maximum cutting force, 4.7 in maximum opening and 34.8 lb ready for use, and the HBC050A30 (article 101.003.237) at 98,466 lbf, 6.7 in opening and 33.7 lb. Both come with two batteries; the A10 sheet lists chargers for US, EU and UK power.",
+   "source_label": "Holmatro HBC050A10 and HBC050A30 technical specification sheets",
+   "source_url": "https://www.holmatro.com/app/uploads/2025/12/G0028905_0001-1.pdf",
+   "source_date": "2025-11-06",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dorsey-serial-certification-plate",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Dorsey",
+   "model": "All trailers",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Dorsey's trailer operators manual says the Serial Number/Certification Plate carries the VIN, GVWR and GAWR, and should never be removed unless needed during repairs, after which it goes back in the same location on the trailer. It says damaged parts should be replaced with manufacturer-recommended parts and damaged or illegible decals replaced right away.",
+   "source_label": "Dorsey Trailer LLC Operators Manual",
+   "source_url": "https://dorseytrailer.net/wp-content/uploads/2023/04/operators-manual.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "landoll-440b-455b-vin-and-ratings",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Landoll",
+   "model": "440B, 455B",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Landoll's 440B/455B semitrailer manual (form F-1013-1118) says the VIN (serial number) plate is on the front of the semitrailer. It rates the tandem axle 440B at 80,000 lb distributed or 50,000 lb concentrated in 10 ft, and the triple axle 455B at 110,000 lb distributed or 70,000 lb in 10 ft, with a 15 degree maximum tilt and hydraulic tilt gooseneck.",
+   "source_label": "Landoll 440B/455B Semitrailer Operator's Manual F-1013-1118 (distributor copy)",
+   "source_url": "https://zips.com/document-finder/attachment/3081/landoll-440b-455b-semitrailer-operators-manual-112018.pdf",
+   "source_date": "Undated (form F-1013-1118)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
