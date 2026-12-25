@@ -6160,6 +6160,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Montgomery County, Maryland Fire and Rescue driver training presentation for its 2022 Pierce Ascendant mid-mount aerial towers. Gives dimensions, weight, reach, tip load, outrigger spread and where the load charts are."
+  },
+  {
+   "slug": "versalift-vst-7500-i-operators-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Time Manufacturing (Versalift)",
+   "models": "VST-7500-I insulated aerial device",
+   "resource_kind": "manual",
+   "title": "Versalift Aerial Device Operator's Manual, VST-7500-I (Part 29084-05)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-7500-I.pdf",
+   "source_date": "03/17",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Versalift operator's manual for the VST-7500-I aerial device, dealer copy on Custom Truck One Source's site. Covers ratings, insulation categories, decals and operation."
+  },
+  {
+   "slug": "terex-hi-ranger-xml-hrx-operators-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Terex (Hi-Ranger)",
+   "models": "XML and HRX Series overcenter material handling articulating aerial devices",
+   "resource_kind": "manual",
+   "title": "Terex Hi-Ranger XML / HRX Series Operator's Manual (Part 474678)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/HRX-OPERATORS-MANUAL.pdf",
+   "source_date": "03/2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Terex operator's manual for the Hi-Ranger XML and HRX Series aerial devices, dealer copy on Custom Truck One Source's site. Covers controls, decals and where the ID plaque is."
+  },
+  {
+   "slug": "terex-hi-ranger-tl-series-operators-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Terex Telelect (Hi-Ranger)",
+   "models": "TL Series articulating aerial devices",
+   "resource_kind": "manual",
+   "title": "Terex Hi-Ranger TL Series Articulating Aerial Device Operator's Manual (Part 463109)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Hi-Ranger-TL-Series-Operations-Manual.pdf",
+   "source_date": "8/20/02",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Terex Telelect operator's manual for the Hi-Ranger TL Series, dealer copy on Custom Truck One Source's site. Useful for older units; capacities and voltage limits are on the unit's load chart and nameplate."
+  },
+  {
+   "slug": "georgia-2022-transit-bus-specification",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "State of Georgia (Department of Administrative Services)",
+   "models": "30, 35, 40 and 45 ft transit buses and 60 ft articulated; diesel, CNG, hybrid and battery electric",
+   "resource_kind": "spec_guide",
+   "title": "Georgia 2022 Technical and Performance Specifications for Transit Buses (Category 2, based on the APTA specification)",
+   "source_url": "https://doas.ga.gov/sites/default/files/assets/State%20Purchasing/2022%20Mass%20Transit%20Vehicles%20Specifications/Cat%202%20Transit%20Bus%20Specification.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Georgia state purchasing specification for transit buses, built on the APTA standard bus specification. Covers lengths, propulsion types, fire suppression, gas detection, accessibility and Altoona testing."
+  },
+  {
+   "slug": "gillig-psta-electric-bus-proposal-2021",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "GILLIG",
+   "models": "Low Floor battery electric, 35 and 40 ft",
+   "resource_kind": "spec_guide",
+   "title": "GILLIG technical proposal to Pinellas Suncoast Transit Authority, RFP 21-980369 (Florida electric transit buses)",
+   "source_url": "https://psta.net/media/5716/gillig-technical-qualifications-no-price.pdf",
+   "source_date": "September 21, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GILLIG technical proposal for battery electric Low Floor buses, posted by the Pinellas Suncoast Transit Authority with prices removed. Gives battery, weight and supplier details."
   }
  ]
 }

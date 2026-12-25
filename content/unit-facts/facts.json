@@ -6818,6 +6818,66 @@
    "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2022PierceAllSteerMidMount/2022%20Pierce%20All-Steer%20Mid-Mount%20Aerial%20Towers.pdf",
    "source_date": "Revised 6/07/2022",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "versalift-vst-7500-i-ratings",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Versalift",
+   "model": "VST-7500-I",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Versalift's VST-7500-I operator's manual (29084-05) gives an 80 ft working height, 46 ft 10 in horizontal reach and a standard platform capacity of 800 lb (700 lb with the optional jib and winch). The standard boom is tested for electrical work at 46 kV and below under ANSI A92.2, and the insulation rating is the rated line voltage on the ANSI A92.2 data plate. The jib capacity decal is near the jib pole pivot.",
+   "source_label": "Versalift VST-7500-I Operator's Manual (29084-05)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-7500-I.pdf",
+   "source_date": "03/17",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "terex-hi-ranger-hrx-id-plaque",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex Hi-Ranger",
+   "model": "XML and HRX Series",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Terex's XML/HRX Series operator's manual says the serial number is on the ID plaque, which may be on the turntable, pedestal or lower boom depending on options, and that the ID plaque gives the capacity and dielectric rating.",
+   "source_label": "Terex Hi-Ranger XML / HRX Operator's Manual (474678)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/HRX-OPERATORS-MANUAL.pdf",
+   "source_date": "03/2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "georgia-transit-spec-fire-suppression",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Any builder",
+   "model": "Transit buses to the 2022 Georgia specification",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Georgia's 2022 transit bus specification requires a fire suppression system in the areas the agency asks for on diesel, CNG and hybrid buses, and none on battery electric buses, which along with CNG buses carry gas detection requirements. It requires each fuel tank to be permanently marked with its capacity, date and place of manufacture and maker's name.",
+   "source_label": "Georgia 2022 Transit Bus Specification",
+   "source_url": "https://doas.ga.gov/sites/default/files/assets/State%20Purchasing/2022%20Mass%20Transit%20Vehicles%20Specifications/Cat%202%20Transit%20Bus%20Specification.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-low-floor-bev-battery-weight",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "GILLIG",
+   "model": "Low Floor battery electric (2021 proposal)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "GILLIG's 2021 proposal to Pinellas Suncoast Transit Authority lists 98 kWh battery packs in 5, 6 or 7 pack sets (490, 588 or 686 kWh), a design GVWR of 47,180 lb and a curb weight of 32,900 lb for the 40 ft 5-pack bus, and a Thermo King TE18 unit for HVAC and battery thermal management. It says its CNG bus comes in 29, 35 and 40 ft lengths.",
+   "source_label": "GILLIG proposal to PSTA, RFP 21-980369",
+   "source_url": "https://psta.net/media/5716/gillig-technical-qualifications-no-price.pdf",
+   "source_date": "September 21, 2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }
