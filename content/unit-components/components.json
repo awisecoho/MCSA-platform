@@ -5068,6 +5068,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Washington State's contract vehicle spec page for the 2026 Durango Pursuit AWD, listing the standard engine, GVWR, payload and police package equipment."
+  },
+  {
+   "slug": "kubota-kx040-4-spec-sheet",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Kubota",
+   "models": "KX040-4 compact excavator",
+   "resource_kind": "spec_guide",
+   "title": "Kubota KX040-4 compact excavator spec sheet, Cat. No. 8867-01-US",
+   "source_url": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf",
+   "source_date": "Cat. No. 8867-01-US, '14-11",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Kubota USA's spec sheet for the KX040-4 compact excavator: engine, weights, dig depth, breakout forces and fuel capacity."
+  },
+  {
+   "slug": "volvo-l90h-product-guide",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Volvo Construction Equipment",
+   "models": "L90H wheel loader (Tier 4f / Stage V)",
+   "resource_kind": "spec_guide",
+   "title": "Volvo L90H wheel loader product guide, Ref. No. 20062177_C",
+   "source_url": "https://volvoce.com/-/media/aprimo/pdf/large-wheel-loaders/l90h/product-guide-l90h-t4f-en-22-20062177-c.pdf",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Volvo CE's product guide for the L90H wheel loader: engine, operating weight, bucket range and tipping loads by bucket."
+  },
+  {
+   "slug": "jcb-3cx-4cx-us-spec-sheet",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "JCB",
+   "models": "3CX, 3CX PLUS, 3CX PRO and 4CX PRO backhoe loaders",
+   "resource_kind": "spec_guide",
+   "title": "JCB North America 3CX and 4CX backhoe loader specifications, 32122 Issue 1 (dealer copy)",
+   "source_url": "https://www.aisequip.com/wp-content/uploads/en-US3CX3CXPlus3CXPRO4CXPROBackhoerLoaderLRSpecificationsP995-B.pdf",
+   "source_date": "January 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "JCB North America's US spec sheet for the 3CX and 4CX backhoe family, as posted by a JCB dealer: engine, weights, dig depths, breakout and fuel tank."
   }
  ]
 }

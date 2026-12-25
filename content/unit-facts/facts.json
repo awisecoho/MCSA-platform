@@ -5788,6 +5788,51 @@
    "source_url": "https://apps.des.wa.gov/cars/VehicleSpecifications.aspx?id=3094",
    "source_date": "Model year 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kubota-kx040-4-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Kubota",
+   "model": "KX040-4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Kubota's KX040-4 spec sheet (Cat. No. 8867-01-US) lists a Kubota D1803-CR-TE4 engine at 40.4 gross hp, about 9,195 lb operating weight with canopy and 9,500 lb with cab, 11 ft 2.7 in maximum dig depth, 9,535 lbf bucket breakout and a 9.2 gallon fuel tank.",
+   "source_label": "Kubota KX040-4 spec sheet 8867-01-US",
+   "source_url": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf",
+   "source_date": "Cat. No. 8867-01-US, '14-11",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-l90h-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Volvo Construction Equipment",
+   "model": "L90H",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Volvo CE's L90H product guide (Ref. 20062177_C, October 2024) lists a 5.7 L Volvo D6J engine rated 184 hp, about 36,696 lb operating weight with the standard boom and 20.5R25 tires, and buckets from 2.9 to 9.2 cubic yards heaped. Volvo notes that not every product is sold in every market.",
+   "source_label": "Volvo L90H product guide 20062177_C",
+   "source_url": "https://volvoce.com/-/media/aprimo/pdf/large-wheel-loaders/l90h/product-guide-l90h-t4f-en-22-20062177-c.pdf",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jcb-3cx-4cx-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "JCB",
+   "model": "3CX and 4CX backhoe loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "JCB North America's 3CX and 4CX spec sheet (32122, January 2025) lists a 4.4 L JCB EcoMAX Tier 4 Final engine at 74 to 109 gross hp across the range, operating weights of 16,820 to 20,940 lb, up to 21 ft 4 in dig depth with the extendable dipper, 13,603 to 14,528 lbf loader breakout and a 34 gallon fuel tank.",
+   "source_label": "JCB 3CX and 4CX specifications 32122 (dealer copy)",
+   "source_url": "https://www.aisequip.com/wp-content/uploads/en-US3CX3CXPlus3CXPRO4CXPROBackhoerLoaderLRSpecificationsP995-B.pdf",
+   "source_date": "January 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
