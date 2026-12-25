@@ -4871,6 +4871,262 @@
    "source_url": "https://assets.fcacanada.ca/fleet/medias/fleet/medias/pdf/en/vehicles/law-enforcement/charger-upfitter-2020.7f4db786289162ca.pdf",
    "source_date": "December 2, 2019",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aquatech-b10-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Aquatech",
+   "model": "B10",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A dealer copy of the Aquatech B10 spec sheet lists a 10 cu yd cylindrical debris tank that dumps at 45 degrees, a positive displacement exhauster rated at 2700 cfm and 204 in water column, a triplex pump rated at 80 gpm and 2500 psi, and a top mounted boom that turns 360 degrees with an 8 in intake hose reaching 20 ft.",
+   "source_label": "Aquatech B10 spec sheet (Custom Truck One Source copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/04/Aquatech-B10-Combo-Spec-Sheet.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "camel-max-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Super Products",
+   "model": "Camel Max 900 and 1200",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A dealer copy of the Super Products Camel Max brochure lists the Camel 900 with a 9 yd debris body and 1,000 gal water on a single rear axle, and the Camel 1200 with a 12 yd body and 1,500 gal water on a tandem. Both have a 3,600 cfm positive displacement blower (options to 5,500), a pump designed for 100 gpm at 3,000 psi, a front hose reel for up to 1,000 ft of 1 in hose, and an 8 in boom. Dump bodies raise to 50 degrees, eject bodies to 8.5 degrees.",
+   "source_label": "Super Products Camel Max brochure (Vac2Go copy)",
+   "source_url": "https://vac2go.com/wp-content/uploads/2022/10/Camel-2022-Version_2.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-vision-diesel-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Vision (BBCV) diesel",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Blue Bird's Vision diesel spec sheet (SB-VISIONDIESEL0621) lists a Cummins B6.7 at 200 to 260 hp, Allison 2500 or 3000 PTS automatics, up to 83 passengers, GVWR up to 33,000 lb, wheelbases of 169 to 280 in, a 96 in exterior width, 121 to 128 in overall height, and a 60 gal fuel tank (100 gal optional).",
+   "source_label": "Blue Bird Vision diesel spec sheet",
+   "source_url": "https://d20zhcxsm1cs5t.cloudfront.net/uploads/documents/type-c-blue-bird-vision/Blue-Bird-BBCV-Diesel-Spec-Sheet.pdf",
+   "source_date": "2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-ce-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "CE Series (diesel and gasoline)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "IC Bus's June 2025 NextGen CE brochure lists a Cummins B6.7 diesel or Octane gasoline engine at 200 to 300 hp, Allison 2000 or 3000 series transmissions, up to 83 passengers, GVWR up to 33,000 lb, wheelbases of 158 to 276 in, and Bendix Fusion 3 driver assistance with pedestrian detection and automatic emergency braking as standard.",
+   "source_label": "IC Bus NextGen CE brochure (Model 1 copy)",
+   "source_url": "https://www.model1.com/wp-content/uploads/2026/08/IC-Bus-NextGen-CE-Diesel-Gas-Standard-Features-Brochure.pdf",
+   "source_date": "June 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-25v851-wheelchair-retractor",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Vision and All American",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V851 (report dated Jan 6, 2026) covers 2026 to 2027 Blue Bird Vision (electric, diesel and gasoline) and All American diesel school buses built May 19 to Nov 26, 2025. Q'Straint QRT-MAX and QRT-Deluxe wheelchair retractors may not lock. The remedy is to inspect for suspect retractors and replace them at no cost.",
+   "source_label": "NHTSA Part 573 report 25V851",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V851-6885.pdf",
+   "source_date": "January 6, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-25v635-ev-parking-brake",
+   "unit_types": [
+    "school-bus",
+    "electric-vehicle"
+   ],
+   "builder": "Blue Bird",
+   "model": "Vision electric (BBCV EV)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V635 (Sept 24, 2025) covers 2021 to 2026 Blue Bird Vision electric school buses with the Accelera PowerDrive built through Sept 15, 2025. The brake interlock could set the parking brake at any speed when a seatbelt was unbuckled or the entrance door opened. The remedy is a multiplex module software update that adds a vehicle speed condition to the interlock.",
+   "source_label": "NHTSA Part 573 report 25V635",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V635-6818.pdf",
+   "source_date": "September 24, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-25v289-seat-bolts",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Vision and All American",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V289 (May 2025) covers 2026 Blue Bird Vision gasoline and All American diesel school buses built April 1 to 15, 2025. Seat bolts with defective threads may give a false torque reading, leaving seats not properly secured to the floor. Blue Bird replaces the affected seat nuts and bolts.",
+   "source_label": "NHTSA Part 573 report 25V289",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V289-3975.PDF",
+   "source_date": "May 5, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-26v032-window-dot-marking",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "Vision and All American",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V032 (Jan 22, 2026) covers 2026 to 2027 Blue Bird Vision and All American school buses with Lippert window assemblies whose DOT glazing markings are partly or fully illegible (FMVSS 205). The remedy is inspection, with parts re-etched as needed under Lippert's plan.",
+   "source_label": "NHTSA Part 573 report 26V032",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V032-2396.pdf",
+   "source_date": "January 22, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-26v533-powerview-display",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton (Halcore Group)",
+   "model": "All models",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V533 covers 2025 to 2026 Horton ambulances (all models) built Oct 1, 2024 to June 30, 2026. Certain PowerView 700 displays may become unresponsive, which can prevent switching on emergency lighting or equipment. The repair is a firmware update and an added watchdog so the screen starts up.",
+   "source_label": "NHTSA Part 573 report 26V533",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V533-3479.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "coach-equipment-26v333-wheelchair-retractor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Coach and Equipment",
+   "model": "Phoenix and Metrolite",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V333 (May 22, 2026) covers 2025 to 2026 Coach and Equipment Phoenix and 2026 Metrolite buses. Q'Straint QRT-360 wheelchair retractors can intermittently fail to auto-lock. Owners inspect and replace the retractors free of charge.",
+   "source_label": "NHTSA Part 573 report 26V333",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V333-4875.pdf",
+   "source_date": "May 22, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "coach-equipment-26v472-ricon-lift",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Coach and Equipment",
+   "model": "Phoenix and Metrolite",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V472 (July 22, 2026) covers 2024 to 2025 Coach and Equipment Phoenix and 2025 to 2026 Metrolite buses with Ricon S-Series wheelchair lifts. A failed contactor can leave the lift platform motor running after the operator commands it to stop. Ricon adds diodes to the lift electrical system at no cost.",
+   "source_label": "NHTSA Part 573 report 26V472",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V472-2397.pdf",
+   "source_date": "July 22, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "arboc-26v349-wheelchair-retractor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ARBOC Specialty Vehicles",
+   "model": "Spirit of Freedom, Independence, Mobility, Equess",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V349 (May 28, 2026) covers 2026 ARBOC Spirit of Freedom, Spirit of Independence and Spirit of Mobility and 2025 Spirit of Equess buses. Q'Straint wheelchair restraint retractors may not lock because the auto release can stick. The remedy is to inspect and replace as needed.",
+   "source_label": "NHTSA Part 573 report 26V349",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V349-6008.pdf",
+   "source_date": "May 28, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-26v640-wheel-weld",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Rosenbauer",
+   "model": "Warrior and Commander",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V640 (Oct 2, 2026) covers 2024 Rosenbauer Warrior and 2024 to 2025 Commander fire apparatus built March 2024 to August 2025. Wheels Now 22.5 x 9.00 steel wheels can crack at the rim weld, letting the wheel separate and the tire deflate. The wheels, and tires if affected, are replaced with another supplier's equivalent.",
+   "source_label": "NHTSA Part 573 report 26V640",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V640-9880.pdf",
+   "source_date": "October 2, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jayco-class-c-occc-label",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Jayco",
+   "model": "2025 Class C motorhomes",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Jayco's 2025 Class C owner's manual says the occupant and cargo carrying capacity labels are on the inward facing surface of the main entry door and on the lower sidewall to the left of the driver's seat. It says the federal certification label lists the manufacturer, the VIN, GVWR, GAWR, tire and rim sizes and cold tire pressures, and that each coach also has an 8 digit Jayco serial number.",
+   "source_label": "Jayco 2025 Class C owner's manual",
+   "source_url": "https://jayco.com/uploads/rvs/manuals/642-2025-Jayco-C-Manual---WEB-REDUCED.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tiffin-allegro-serial-label",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin",
+   "model": "Allegro Open Road 2026",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Tiffin's 2026 Allegro Open Road owner's manual says the Tiffin serial number is on the side of the dashboard, on the same label as the VIN. It shows the federal motor vehicle safety standards label at the entrance and says the motorhome weight label is in the bedroom closet.",
+   "source_label": "Tiffin Allegro Open Road 2026 owner's manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/Allegro-Open-Road-Owners-Manual-2026-Final-02.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-minnie-winnie-cert-label",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "Minnie Winnie (Ford E350/E450)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's Minnie Winnie operator's manual (Ford E350 and E450 chassis) says the Vehicle Certification Label, which carries the chassis VIN and the Winnebago serial number, is on the lower driver side armrest panel, the driver door or the driver door jamb, depending on model. The Occupant and Cargo Carrying Capacity Label is in the driver's area next to it.",
+   "source_label": "Winnebago Minnie Winnie operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/20MinnieWinnie.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "stryker-power-pro-2-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO 2 (Model 6507)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Stryker's January 2026 Power-PRO 2 operations manual gives a 700 lb (318 kg) safe working load, counting patient, mattress and accessories, and a cot weight of 130 lb (59 kg) with one battery. The manual shows separate serial number locations for the cot, the battery and the charger.",
+   "source_label": "Stryker Power-PRO 2 operations manual 6507-009-001",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6507/2108/Operation/6507-009-001AJ.0.pdf",
+   "source_date": "January 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -4428,6 +4428,150 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "FCA bulletin on NHTSA's site: some 2022 Durango Pursuits were shipped without the three VSIM jumper harnesses used to wire lights and sirens."
+  },
+  {
+   "slug": "aquatech-b10-combo-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Aquatech",
+   "models": "B10",
+   "resource_kind": "spec_guide",
+   "title": "Aquatech B10 combination cleaner spec sheet (Custom Truck One Source dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/04/Aquatech-B10-Combo-Spec-Sheet.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer copy of the B10 sheet: 10 cu yd cylindrical debris tank, 2700 cfm positive displacement exhauster, 80 gpm at 2500 psi triplex water pump, 360 degree boom."
+  },
+  {
+   "slug": "super-products-camel-max-brochure",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "Super Products",
+   "models": "Camel Max 900 and 1200",
+   "resource_kind": "spec_guide",
+   "title": "Super Products Camel Max Series combination sewer cleaner brochure (Vac2Go dealer copy)",
+   "source_url": "https://vac2go.com/wp-content/uploads/2022/10/Camel-2022-Version_2.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer copy of the Camel Max brochure: 9 and 12 yd debris bodies, 1,000 and 1,500 gal water, 3,600 cfm blower, 100 gpm at 3,000 psi pump, 1,000 ft hose reel."
+  },
+  {
+   "slug": "blue-bird-vision-diesel-spec",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Blue Bird",
+   "models": "Vision (BBCV) diesel",
+   "resource_kind": "spec_guide",
+   "title": "Blue Bird Vision diesel spec sheet SB-VISIONDIESEL0621 (dealer-hosted copy)",
+   "source_url": "https://d20zhcxsm1cs5t.cloudfront.net/uploads/documents/type-c-blue-bird-vision/Blue-Bird-BBCV-Diesel-Spec-Sheet.pdf",
+   "source_date": "2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Blue Bird's Vision diesel sheet: Cummins B6.7, Allison transmissions, up to 83 passengers, up to 33,000 lb GVWR, wheelbases and exterior dimensions."
+  },
+  {
+   "slug": "ic-bus-ce-nextgen-features-2025",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "IC Bus",
+   "models": "CE Series (diesel and gasoline)",
+   "resource_kind": "spec_guide",
+   "title": "IC Bus NextGen CE Series diesel and gas standard features brochure (Model 1 dealer copy)",
+   "source_url": "https://www.model1.com/wp-content/uploads/2026/08/IC-Bus-NextGen-CE-Diesel-Gas-Standard-Features-Brochure.pdf",
+   "source_date": "June 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "IC Bus brochure dated 06/2025: engines, Allison transmissions, wheelbases, axle ratings, fuel tanks and standard safety systems for the CE Series."
+  },
+  {
+   "slug": "jayco-class-c-om-2025",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "2025 Class C motorhomes",
+   "resource_kind": "manual",
+   "title": "Jayco 2025 Class C motorhome owner's manual (part 25.2050807)",
+   "source_url": "https://jayco.com/uploads/rvs/manuals/642-2025-Jayco-C-Manual---WEB-REDUCED.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco's owner's manual for its 2025 Class C motorhomes; shows where the occupant and cargo carrying capacity labels are and what the federal certification label lists."
+  },
+  {
+   "slug": "tiffin-allegro-open-road-om-2026",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Tiffin Motorhomes",
+   "models": "Allegro Open Road 2026",
+   "resource_kind": "manual",
+   "title": "Tiffin Allegro Open Road 2026 owner's manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/Allegro-Open-Road-Owners-Manual-2026-Final-02.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tiffin's 2026 owner's manual; shows the Tiffin VIN and serial number label, the federal safety standards label at the entrance and the weight label in the bedroom closet."
+  },
+  {
+   "slug": "winnebago-minnie-winnie-om",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago",
+   "models": "Minnie Winnie (Ford E350/E450)",
+   "resource_kind": "manual",
+   "title": "Winnebago Minnie Winnie operator's manual (part 161500-20-002)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/20MinnieWinnie.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago's Minnie Winnie operator's manual for Ford E350 and E450 based Class C coaches; covers label locations and VIN decoding."
+  },
+  {
+   "slug": "stryker-power-pro-2-om-6507",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO 2 (Model 6507)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-PRO 2 cot operations manual 6507-009-001 Rev AJ.0",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6507/2108/Operation/6507-009-001AJ.0.pdf",
+   "source_date": "January 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stryker's operations manual for the Power-PRO 2 powered cot; shows the cot, battery and charger serial number locations, a 700 lb safe working load and a 130 lb cot weight."
+  },
+  {
+   "slug": "stryker-power-pro-it-om-6516",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO IT (Model 6516)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-PRO IT incubator transport cot operations manual 6516-209-001 Rev AB.2",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6516/1604/Operations/6516-209-001AB.pdf",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stryker's operations manual for the Power-PRO IT neonatal incubator transport cot; shows the serial number location and a 700 lb safe working load."
   }
  ]
 }
