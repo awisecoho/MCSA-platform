@@ -5456,6 +5456,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "TRUVAC sell sheet for the HXX hydro excavator. Lists a 50 degree tilting 12 or 15 cubic yard debris body, positive displacement blower options, an 8 in vacuum boom reaching 22 ft with 320 degree rotation, and 10 to 25 gpm water pump options."
+  },
+  {
+   "slug": "proterra-zx5-40-duopower-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Proterra",
+   "models": "ZX5 40 DuoPower electric transit bus, 2020 on",
+   "resource_kind": "manual",
+   "title": "Proterra Emergency Response Guide: ZX5 40 DuoPower",
+   "source_url": "https://morongocsd.specialdistrict.org/files/f7cc667d6/Proterra+ZX5+40+DuoPower.pdf",
+   "source_date": "Version 01, 04/06/2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Proterra first responder guide. Copy hosted by the Morongo Valley Community Services District (a California fire and services district). Covers the three-point high-voltage shutdown, the 2 minute de-energize wait, air suspension and seat stored energy, emergency exits, lift and tow points, and battery fire guidance."
+  },
+  {
+   "slug": "proterra-catalyst-35-frg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Proterra",
+   "models": "Catalyst 35 electric transit bus",
+   "resource_kind": "manual",
+   "title": "First Response Guide: Proterra Catalyst 35 Electric Transit Bus",
+   "source_url": "https://morongocsd.specialdistrict.org/files/de028612c/Proterra+Bus+Catalyst+35+EV+2018-2018.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Proterra first responder guide. Copy hosted by the Morongo Valley Community Services District (a California fire and services district). Covers the master switch and 12/24 V master disconnect shutdown, the 2 minute de-energize wait, orange no-cut zones and battery fire guidance."
+  },
+  {
+   "slug": "collins-type-a-school-sales-sheet",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Collins Bus (REV Group)",
+   "models": "Type A: SL, SH, DH, DE, TL and TH series on Chevy/GM, Ford E-Series and Ford Transit",
+   "resource_kind": "spec_guide",
+   "title": "Collins Bus Type A School Buses sales sheet",
+   "source_url": "https://www.collinsbus.com/resources/themes/collins/assets/brocurePdfs/CBC_School_sales_sheet.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Collins sales sheet for its Type A school buses. Gives each model's passenger count, overall length and width, GVWR by chassis, and engine and fuel tank options."
+  },
+  {
+   "slug": "labrie-automizer-om-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Labrie Environmental Group",
+   "models": "Automizer automated side loader",
+   "resource_kind": "manual",
+   "title": "Labrie AUTOMIZER Operator's Manual (Part # 208143)",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/208143.pdf",
+   "source_date": "Rev. 01.05.2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Labrie operator manual for the Automizer straight-frame automated side loader. Covers controls, start-up, arm operation and daily checks; lists a 12 ft arm extension and 1,000 lb lift at full extension."
+  },
+  {
+   "slug": "labrie-automizer-helping-hand-om",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Labrie Enviroquip Group",
+   "models": "Automizer Helping-Hand side loader",
+   "resource_kind": "manual",
+   "title": "Labrie AUTOMIZER HELPING-HAND Operator Manual",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/177568R2.pdf",
+   "source_date": "January 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Labrie operator manual for the Automizer Helping-Hand side loader. Lists a 10 ft arm reach and 400 lb lift at full extension, and says the VIN plate is in the cab."
+  },
+  {
+   "slug": "labrie-optimizer-om",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Labrie Environmental Group",
+   "models": "Optimizer front loader",
+   "resource_kind": "manual",
+   "title": "Labrie OPTIMIZER Operator Manual (Part # 90320)",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/FL/OM/90320.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Labrie operator manual for the Optimizer front loader. Describes a 36 to 40 cubic yard body with hopper, packer and tailgate, arm and fork controls, and says the VIN plate is in the cab."
   }
  ]
 }

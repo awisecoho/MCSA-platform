@@ -6184,6 +6184,98 @@
    "source_url": "https://www.vactor.com/hubfs/TRUVAC_HXX_SellSheet_WEB.pdf",
    "source_date": "Effective 6/21",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "proterra-zx5-hv-shutdown",
+   "unit_types": [
+    "transit-bus",
+    "electric-vehicle"
+   ],
+   "builder": "Proterra",
+   "model": "ZX5 40 DuoPower, 2020 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Proterra's ZX5 40 DuoPower emergency response guide (version 01, 04/06/2021) gives a three-point high-voltage shutdown: the Master Switch at the driver's workplace to OFF, the Vehicle Master Disconnect behind the curbside rear upper access panel to OFF, and the HV junction box disconnect inside the rear access panel to OFF. Allow 2 minutes for the high-voltage system to de-energize. Lowering the bus with the ride height control reduces air suspension stored energy, and the guide calls for a 20 ft safety zone and large amounts of water on a battery fire.",
+   "source_label": "Proterra ZX5 40 DuoPower Emergency Response Guide (copy hosted by Morongo Valley CSD)",
+   "source_url": "https://morongocsd.specialdistrict.org/files/f7cc667d6/Proterra+ZX5+40+DuoPower.pdf",
+   "source_date": "Version 01, 04/06/2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "proterra-catalyst35-hv-shutdown",
+   "unit_types": [
+    "transit-bus",
+    "electric-vehicle"
+   ],
+   "builder": "Proterra",
+   "model": "Catalyst 35",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Proterra's Catalyst 35 first response guide says to set the parking brake, turn the Master Switch at the driver's left dash to OFF, and turn the 12/24 V Vehicle Master Disconnect behind the curbside rear access panel to OFF, then allow 2 minutes for the high-voltage system to de-energize. Orange marks the high-voltage no-cut zones. It warns against ABC extinguishers on a battery fire, calls for abundant water on the battery enclosure, and notes battery fires can burn for up to 24 hours.",
+   "source_label": "Proterra Catalyst 35 First Response Guide (copy hosted by Morongo Valley CSD)",
+   "source_url": "https://morongocsd.specialdistrict.org/files/de028612c/Proterra+Bus+Catalyst+35+EV+2018-2018.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "collins-type-a-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Collins",
+   "model": "Type A school buses",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Collins' Type A sales sheet lists models on three chassis: Chevy/GM (GVWR 9,900 to 14,200 lb, 4.8L or 6.0L gas, 33 gallon tank), Ford E-Series (10,050 to 14,500 lb, 6.2L or 6.8L gas, 40 gallon tank) and Ford Transit (9,000 to 10,360 lb, 3.7L gas or 3.2L diesel, 25 gallon tank). Overall lengths run 240 to 290 in and widths are 83 or 96 in, seating 16 to 34 passengers depending on model, with wheelchair (WR) layouts available.",
+   "source_label": "Collins Bus Type A School Buses sales sheet",
+   "source_url": "https://www.collinsbus.com/resources/themes/collins/assets/brocurePdfs/CBC_School_sales_sheet.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "labrie-automizer-arm-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Labrie",
+   "model": "Automizer",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Labrie's Automizer operator manual (Part # 208143, rev. 01.05.2025) describes a straight-frame automated side loader with a 12 ft arm extension and a 1,000 lb lift capacity at full extension. The earlier Automizer Helping-Hand manual (January 2017) lists a 10 ft reach and 400 lb at full extension, so check which arm the truck has before pricing.",
+   "source_label": "Labrie AUTOMIZER Operator's Manual Part # 208143",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/208143.pdf",
+   "source_date": "Rev. 01.05.2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "labrie-vin-plate-in-cab",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Labrie",
+   "model": "Automizer Helping-Hand, Optimizer",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Labrie's Automizer Helping-Hand and Optimizer operator manuals both say the serial number is the vehicle's VIN plate, located in the cab, and that the information on it is needed for technical support and parts orders.",
+   "source_label": "Labrie Automizer Helping-Hand and Optimizer operator manuals",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/177568R2.pdf",
+   "source_date": "January 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "labrie-optimizer-body",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Labrie",
+   "model": "Optimizer",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Labrie's Optimizer operator manual (Part # 90320) describes a front-loading refuse body of 36 to 40 cubic yards depending on model, built with a hopper, a packer that compresses the load and a tailgate, that lifts containers of about 2 to 10 cubic yards. Cab controls include one or two joysticks for the arms and forks plus hopper roof gate and tailgate switches.",
+   "source_label": "Labrie OPTIMIZER Operator Manual Part # 90320",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/FL/OM/90320.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
   }
  ]
 }
