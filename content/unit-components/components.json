@@ -17636,6 +17636,246 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Equipment recall on a multiplex node in Spartan Fire vehicles. Can make alarms, HVAC, pump mode and lights unresponsive."
+  },
+  {
+   "slug": "nhtsa-26v412-report",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Appliances",
+   "maker": "Tiffin Motorhomes",
+   "models": "Zephyr, Wayfarer, Phaeton, Open Trail, GT1, Allegro Red, Open Road, Bus, Bay (2026-2027); Midas, Byway, Allegro Breeze (2026)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V412 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V412-4418.pdf",
+   "source_date": "2026-06-29",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Motorhome recall on the MaxxAir roof fan circuit board."
+  },
+  {
+   "slug": "nhtsa-26v477-report",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Appliances",
+   "maker": "Forest River",
+   "models": "OG Luxury Coach and Pause (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V477 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V477-5150.pdf",
+   "source_date": "2026-07-23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "RV recall on the Airxcel MaxxAir fan circuit board. The OG Luxury Coach is listed as a recreational vehicle and the Pause as a recreational trailer."
+  },
+  {
+   "slug": "nhtsa-25v905-report",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Generator",
+   "maker": "Tiffin Motorhomes",
+   "models": "Open Trail (2025-2026) with optional diesel or propane generator",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V905 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V905-2879.pdf",
+   "source_date": "2025-12-23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Motorhome recall on the battery to inverter wire harness, generator equipped units only."
+  },
+  {
+   "slug": "nhtsa-26v264-report",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Generator",
+   "maker": "REV Recreation Group",
+   "models": "Holiday Rambler Vacationer, Admiral; Fleetwood Flair, Fortis, Bounder (2026)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V264 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V264-2613.pdf",
+   "source_date": "2026-04-23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Class A gas motorhome recall on the Onan/Cummins 7000i generator relay harness."
+  },
+  {
+   "slug": "nhtsa-26v602-report",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "REV Recreation Group",
+   "models": "American Coach American Dream (2025-2026), Fleetwood Palisade, Holiday Rambler Armada (2026), Fleetwood Discovery LXE (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V602 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V602-1963.pdf",
+   "source_date": "2026-09-18",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Motorhome recall on Freightliner RoadWatch Safety parameters after wheelbase changes."
+  },
+  {
+   "slug": "tymco-dst-4-operators-manual",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Auxiliary engine",
+   "maker": "TYMCO",
+   "models": "DST-4 (Dustless Sweeping Technology) regenerative air sweeper",
+   "resource_kind": "manual",
+   "title": "TYMCO Model DST-4 Operator's Manual (2019 edition)",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5545ade2b74d8131955/1604052316179/DST-4.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "TYMCO operator's manual for the DST-4 regenerative air sweeper, 2019 edition, with technical information letters TIL-064 and TIL-099. Controls, auxiliary engine, dustless filter and maintenance."
+  },
+  {
+   "slug": "elgin-pelican-cng-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin Sweeper",
+   "models": "Pelican single-engine CNG",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Pelican single-engine alternative fuel spec sheet (P/N 0705362-C)",
+   "source_url": "https://www.elginsweeper.com/hubfs/elgin/pdf/pelican/PelicanCNG_SpecSheet_WEB_9.20.pdf",
+   "source_date": "2021-04",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin spec sheet for the CNG Pelican three-wheel mechanical sweeper, effective 4/21."
+  },
+  {
+   "slug": "elgin-broom-bear-cng-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Hopper",
+   "maker": "Elgin Sweeper",
+   "models": "Broom Bear CNG on Freightliner M2 or Autocar Xpert",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Broom Bear CNG spec sheet (P/N 0705320-H)",
+   "source_url": "https://www.elginsweeper.com/hubfs/Elgin_August2020/Docs/BroomBearCNG.pdf",
+   "source_date": "2019-06",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin spec sheet for the single-engine CNG Broom Bear mechanical sweeper, effective 6/19."
+  },
+  {
+   "slug": "global-m4-ze-brochure",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Hopper",
+   "maker": "Global Environmental Products",
+   "models": "M4 ZE-Series hydrogen fuel cell sweeper",
+   "resource_kind": "product_page",
+   "title": "Global M4 ZE-Series street sweeper brochure",
+   "source_url": "https://files.constantcontact.com/18b9549b001/02f7bc05-8560-4fb6-80c1-d14f2aefadd3.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Global Environmental Products brochure for the hydrogen fuel cell M4 ZE heavy duty street sweeper."
+  },
+  {
+   "slug": "deere-310-p-tier-spec-mb310pau",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "310 P-Tier backhoe loader",
+   "resource_kind": "spec_guide",
+   "title": "John Deere 310 P-Tier backhoe loader specifications (MB310PAU 23-05)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/MB310PAU-310-p-tier-backhoe-loader.pdf",
+   "source_date": "2023-05",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Deere spec sheet for the 310 P-Tier backhoe, Final Tier 4 and non-Tier 4 versions."
+  },
+  {
+   "slug": "deere-310-g-tier-spec-mb310gau",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "310 G-Tier backhoe loader",
+   "resource_kind": "spec_guide",
+   "title": "John Deere 310 G-Tier backhoe loader specifications (MB310GAU 23-03)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/MB310GAU-310-g-tier-backhoe-loader.pdf",
+   "source_date": "2023-03",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Deere spec sheet for the 310 G-Tier backhoe."
+  },
+  {
+   "slug": "deere-544e-h-loader-1989",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Attachments",
+   "maker": "John Deere",
+   "models": "544E-H wheel loader",
+   "resource_kind": "spec_guide",
+   "title": "John Deere 544E-H loader specifications (DKSMP1108, 9-89)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/wheel-loaders/wheel-loader-544e-544eh-with-coupler.pdf",
+   "source_date": "1989-09",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Deere archive spec sheet for the 544E-H loader with coupler, printed September 1989. The cover and inside pages give different horsepower figures."
+  },
+  {
+   "slug": "cat-926m-specalog-aehq7361",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "926M wheel loader",
+   "resource_kind": "spec_guide",
+   "title": "Cat 926M Wheel Loader specalog (AEHQ7361-03)",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141121-41396-49385",
+   "source_date": "2020-06",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Caterpillar specalog for the 926M, 06-2020, standard and high lift."
+  },
+  {
+   "slug": "cat-420f-specalog-aehq6846",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "420F and 420F IT backhoe loaders",
+   "resource_kind": "spec_guide",
+   "title": "Cat 420F/420F IT backhoe loader specalog (AEHQ6846)",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/C765293",
+   "source_date": "2012-08",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Caterpillar specalog for the 420F and 420F IT (integrated toolcarrier) backhoes, 08-2012."
+  },
+  {
+   "slug": "cat-420-xe-specalog-aehq8244",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Hydraulics",
+   "maker": "Caterpillar",
+   "models": "420 XE backhoe loader (build 07A)",
+   "resource_kind": "spec_guide",
+   "title": "Cat 420 XE backhoe loader specalog (AEHQ8244-04)",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-635ab-bc58f",
+   "source_date": "2026-03",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Caterpillar specalog for the North America 420 XE, 03-2026. Load-sensing hydraulics with a variable-flow pump."
   }
  ]
 }

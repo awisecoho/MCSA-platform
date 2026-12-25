@@ -18299,6 +18299,231 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E081-5787.pdf",
    "source_date": "2026-11-16",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v412-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin Motorhomes",
+   "model": "Zephyr, Wayfarer, Phaeton, Open Trail, GT1, Allegro Red, Open Road, Bus, Bay (2026-2027); Midas, Byway, Allegro Breeze (2026)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "On 2026-2027 Tiffin motorhomes with a MaxxAir fan built Jan 12 to Jun 19, 2026, the fan PC board can overheat and start a fire; dealers replace the board with an updated one.",
+   "source_label": "NHTSA recall 26V412 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V412-4418.pdf",
+   "source_date": "2026-06-29",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v477-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Forest River",
+   "model": "OG Luxury Coach and Pause (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "The Airxcel MaxxAir fan PC board in 2026-2027 Forest River OG Luxury Coach and Pause units can overheat and cause a fire; Forest River dealers inspect and replace the fan or board.",
+   "source_label": "NHTSA recall 26V477 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V477-5150.pdf",
+   "source_date": "2026-07-23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-25v905-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin Motorhomes",
+   "model": "Open Trail (2025-2026) with optional diesel or propane generator",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "On 2025-2026 Tiffin Open Trail motorhomes with an optional generator, the battery to inverter harness uses 2 gauge wire where 2/0 is called for and can overheat; Tiffin fits a 2/0 harness.",
+   "source_label": "NHTSA recall 25V905 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V905-2879.pdf",
+   "source_date": "2025-12-23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v264-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "REV Recreation Group",
+   "model": "Holiday Rambler Vacationer, Admiral; Fleetwood Flair, Fortis, Bounder (2026)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Furnace line noise in 2026 Holiday Rambler and Fleetwood Class A gas motorhomes can start or stop the Onan/Cummins 7000i generator unexpectedly; REV dealers fit relay harness F48-10240.",
+   "source_label": "NHTSA recall 26V264 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V264-2613.pdf",
+   "source_date": "2026-04-23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v602-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "REV Recreation Group",
+   "model": "American Coach American Dream (2025-2026), Fleetwood Palisade, Holiday Rambler Armada (2026), Fleetwood Discovery LXE (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "On REV motorhomes whose Freightliner chassis wheelbase was lengthened or shortened, RoadWatch Safety may not work because length settings were wrong; Freightliner dealers reprogram it.",
+   "source_label": "NHTSA recall 26V602 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V602-1963.pdf",
+   "source_date": "2026-09-18",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tymco-dst-4-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "TYMCO",
+   "model": "DST-4 (Dustless Sweeping Technology) regenerative air sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The TYMCO DST-4 regenerative air sweeper uses a Kubota V2403-CR-TE4B Final Tier 4 diesel auxiliary engine, two 38.5 gallon water tanks, a four-cartridge dustless filter and dumps up to 72 inches high.",
+   "source_label": "TYMCO DST-4 Operator's Manual (2019)",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5545ade2b74d8131955/1604052316179/DST-4.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-pelican-cng-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper",
+   "model": "Pelican single-engine CNG",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The CNG Elgin Pelican uses a Cummins B6.7N rated 200 hp, 122.8 gal CNG tanks, a 3.6 yd hopper and 220 gal water tank, and sweeps 8 ft with one side broom or 10 ft with two.",
+   "source_label": "Elgin Pelican CNG spec sheet (effective 4/21)",
+   "source_url": "https://www.elginsweeper.com/hubfs/elgin/pdf/pelican/PelicanCNG_SpecSheet_WEB_9.20.pdf",
+   "source_date": "2021-04",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-broom-bear-cng-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper",
+   "model": "Broom Bear CNG on Freightliner M2 or Autocar Xpert",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The CNG Elgin Broom Bear runs a Cummins Westport L9N rated 260 hp on a Freightliner M2 or Autocar Xpert, with a 4.5 yd hopper, 360 gal water and a 120 inch path with two side brooms.",
+   "source_label": "Elgin Broom Bear CNG spec sheet (effective 6/19)",
+   "source_url": "https://www.elginsweeper.com/hubfs/Elgin_August2020/Docs/BroomBearCNG.pdf",
+   "source_date": "2019-06",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "global-m4-ze-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Global Environmental Products",
+   "model": "M4 ZE-Series hydrogen fuel cell sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Global M4 ZE street sweeper runs on a hydrogen fuel cell driving an electric motor, with a 5.2 yd hopper, a 91 or 125 inch sweep path and a 130 inch wheelbase.",
+   "source_label": "Global M4 ZE-Series brochure",
+   "source_url": "https://files.constantcontact.com/18b9549b001/02f7bc05-8560-4fb6-80c1-d14f2aefadd3.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-310-p-tier-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "310 P-Tier backhoe loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Deere 310 P-Tier backhoe has a PowerTech EWL 4.5L at 100 hp net, a 4-speed PowerShift, a 34 gal tank and digs 14 ft 1 in, or 17 ft 10 in with the extendable dipperstick.",
+   "source_label": "Deere 310 P-Tier spec sheet MB310PAU (23-05)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/MB310PAU-310-p-tier-backhoe-loader.pdf",
+   "source_date": "2023-05",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-310-g-tier-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "310 G-Tier backhoe loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Deere 310 G-Tier backhoe has a Yanmar 4TNV98CT 3.3L at 69 hp net, a 4-speed manual range transmission and digs 13 ft 8 in, or 17 ft 4 in with the extendable dipperstick.",
+   "source_label": "Deere 310 G-Tier spec sheet MB310GAU (23-03)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/MB310GAU-310-g-tier-backhoe-loader.pdf",
+   "source_date": "2023-03",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-544e-h-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "544E-H wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 1989 Deere 544E-H loader has a 6359T 5.9L turbo diesel, a 2.50 yd general purpose bucket, 20,558 lb breakout force and a 55 gal fuel tank.",
+   "source_label": "Deere 544E-H spec sheet DKSMP1108 (9-89)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/wheel-loaders/wheel-loader-544e-544eh-with-coupler.pdf",
+   "source_date": "1989-09",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-926m-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "926M wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Cat 926M wheel loader has a C7.1 at 156 hp (163 hp performance mode), 2.5 to 3.2 yd general purpose buckets, a 51.5 gal tank and comes in standard or high lift.",
+   "source_label": "Cat 926M specalog AEHQ7361-03 (06-2020)",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141121-41396-49385",
+   "source_date": "2020-06",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-420f-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "420F and 420F IT backhoe loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Cat 420F and 420F IT backhoes have a C4.4 ACERT at 93 hp, a 44 gal tank and dig 14 ft 4 in, or 17 ft 11 in with the extended E-stick.",
+   "source_label": "Cat 420F specalog AEHQ6846 (08-2012)",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/C765293",
+   "source_date": "2012-08",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-420-xe-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "420 XE backhoe loader (build 07A)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Cat 420 XE backhoe has a C3.6 at 91 or 101 hp, load-sensing hydraulics, a 42.3 gal tank and digs 14 ft 0 in, or 17 ft 7 in with the extendible stick.",
+   "source_label": "Cat 420 XE specalog AEHQ8244-04 (03-2026)",
+   "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-635ab-bc58f",
+   "source_date": "2026-03",
+   "checked_on": "2026-12-25"
   }
  ]
 }
