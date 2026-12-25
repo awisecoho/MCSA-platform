@@ -13677,6 +13677,81 @@
    "source_url": "https://www.svitrucks.com/wp-content/uploads/2024/03/CentralMatSu_AK_hr26T_-Production-Specification.pdf",
    "source_date": "February 3, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fontaine-25v560-abs-cables",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fontaine Trailer Company",
+   "model": "Forklift trailer HCIFL12SAT and HCIFL82CTA, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-560 (acknowledged September 3, 2025) covers certain 2025 to 2026 Fontaine forklift trailers, models HCIFL12SAT and HCIFL82CTA. The auto lift axle cables may not be installed in the correct ports, which can disable the anti-lock brake system, so the trailers fail to comply with FMVSS 121. Fontaine will rewire the cable connections free of charge.",
+   "source_label": "NHTSA recall 25V-560 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V560-7556.pdf",
+   "source_date": "September 3, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fontaine-23v368-reflectors",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fontaine Trailer Company",
+   "model": "HACCFON51CTS 40 ft container chassis, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-368 (Part 573 report May 25, 2023) covers Fontaine HACCFON51CTS 40 ft container chassis, model years 2023 to 2024, built between August 22, 2022 and April 13, 2023. The rear red reflex reflectors on the rear corners were omitted during production, and side reflectors may also have been omitted on some units, so the chassis do not comply with FMVSS 108. Fontaine will supply four red reflex reflectors per unit for installation.",
+   "source_label": "NHTSA recall 23V-368 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V368-7719.PDF",
+   "source_date": "May 25, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "big-tex-25v136-winch",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Big Tex Trailer Manufacturing",
+   "model": "14RB, 14RD, 16RB and 16RD, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-136 (acknowledged March 6, 2025) covers certain 2025 Big Tex 14RB, 14RD, 16RB and 16RD trailers. The winch mounting hardware may be undersized and allow the winch to detach from the winch mount, which can let cargo fall onto the road. Dealers will inspect and repair the winch at no charge.",
+   "source_label": "NHTSA recall 25V-136 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V136-2435.pdf",
+   "source_date": "March 6, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "turtle-top-26v318-retractor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Turtle Top",
+   "model": "Terra Transit and Odyssey, 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-318 (Part 573 report May 20, 2026) covers 2026 Turtle Top Terra Transit and Odyssey buses built December 1, 2025 to April 1, 2026 with Q'Straint QRT-360 wheelchair restraint retractors (PLI and SnC fittings, part numbers Q-10007 and Q-10008). Certain retractors may intermittently fail to auto-lock when a wheelchair is installed. Affected retractors carry part number Q011002 with a manufacturing month of AUG-25 or SEP-25 on the label, and owners get a free replacement retractor.",
+   "source_label": "NHTSA recall 26V-318 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V318-3938.pdf",
+   "source_date": "May 20, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "turtle-top-26v462-lift-motor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Turtle Top",
+   "model": "Terra on Ford Transit, 2026 (Ricon wheelchair lift)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-462 (Part 573 report July 17, 2026) covers 2026 Turtle Top Terra Ford Transit buses built January 1 through April 30, 2026 with a Ricon wheelchair lift. The Ricon lift motor can stay energized and move unintentionally, including while the bus is moving. The filing ties it to Ricon equipment recall 26E038, says Ricon lifts were installed only on Terra Transit buses, and lists the remedy as not yet determined.",
+   "source_label": "NHTSA recall 26V-462 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V462-2941.pdf",
+   "source_date": "July 17, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

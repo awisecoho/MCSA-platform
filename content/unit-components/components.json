@@ -12626,6 +12626,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "SVI Trucks production specification for an air/light heavy rescue for Central Mat-Su Fire Department, Alaska. Gives the custom chassis, engine, transmission, axles, cab, compartments, air brake system and multiplex electrical system."
+  },
+  {
+   "slug": "fontaine-25v560-forklift-trailer-abs",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Fontaine Trailer Company",
+   "models": "Forklift trailer HCIFL12SAT and HCIFL82CTA, 2025 to 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-560 acknowledgment: Fontaine forklift trailer auto lift axle cables disabling ABS",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V560-7556.pdf",
+   "source_date": "September 3, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Fontaine Trailer recall 25V-560 on 2025 to 2026 forklift trailers, covering the defect, the FMVSS 121 noncompliance and the remedy."
+  },
+  {
+   "slug": "fontaine-23v368-container-chassis-reflectors",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Fontaine Trailer Company",
+   "models": "HACCFON51CTS 40 ft container chassis, 2023 to 2024",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-368 Part 573 report: Fontaine container chassis missing red reflex reflectors",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V368-7719.PDF",
+   "source_date": "May 25, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fontaine Trailer Part 573 defect report for recall 23V-368 on 40 ft container chassis built without rear red reflex reflectors, covering the build window, the FMVSS 108 noncompliance and the remedy."
+  },
+  {
+   "slug": "big-tex-25v136-winch-mount",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Big Tex Trailer Manufacturing",
+   "models": "14RB, 14RD, 16RB and 16RD, 2025",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-136 acknowledgment: Big Tex trailer winch mounting hardware",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V136-2435.pdf",
+   "source_date": "March 6, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Big Tex Trailers recall 25V-136 on 2025 model year 14RB, 14RD, 16RB and 16RD trailers with undersized winch mounting hardware."
+  },
+  {
+   "slug": "turtle-top-26v318-wheelchair-retractor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Turtle Top",
+   "models": "Terra Transit and Odyssey, 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V-318 Part 573 report: Turtle Top Q'Straint QRT-360 wheelchair restraint retractors",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V318-3938.pdf",
+   "source_date": "May 20, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Turtle Top Part 573 defect report for recall 26V-318 on 2026 Terra Transit and Odyssey buses with Q'Straint QRT-360 wheelchair retractors that may not auto-lock, including how to identify affected retractors."
+  },
+  {
+   "slug": "turtle-top-26v462-ricon-lift-motor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Turtle Top",
+   "models": "Terra on Ford Transit, 2026 (Ricon wheelchair lift)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V-462 Part 573 report: Turtle Top Terra Ford Transit buses with Ricon wheelchair lift motors",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V462-2941.pdf",
+   "source_date": "July 17, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Turtle Top Part 573 defect report for recall 26V-462 on 2026 Terra Ford Transit buses whose Ricon wheelchair lift motor can stay energized, tied to Ricon recall 26E038."
   }
  ]
 }
