@@ -7205,6 +7205,111 @@
    "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/Allegro-Bus-Owners-Manual-2026-Final.pdf",
    "source_date": "2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "terex-aerial-id-plaque",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex (Hi-Ranger)",
+   "model": "XT PRO, TM Series, TL80/TL100",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Terex South Dakota's XT PRO and TM Series operator's manuals say the aerial device serial number is on the ID plaque, which may be on the turntable, pedestal or lower boom depending on options, and that this serial number is not the vehicle VIN. The XT PRO manual says the ID plaque also shows whether the unit is insulated, its ANSI category, qualification voltage and test date.",
+   "source_label": "Terex XT PRO Series (611446) and Hi-Ranger TM Series (472797) Operator's Manuals",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Terex-XT-PRO-Series-Operators-Manual.pdf",
+   "source_date": "08/17",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elliott-e160-insulation",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Elliott Equipment",
+   "model": "E160",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elliott's E160 operation manual says the aerial platform is not insulated unless the insulated jib is properly deployed.",
+   "source_label": "Elliott E160 Operation Manual",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Elliott-E160-Operators-Manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "terex-tl80-tl100-slope-limit",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex (Hi-Ranger)",
+   "model": "TL80, TL100",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Terex's TL80/TL100 operator's manual says the unit may be operated on firm, flat, non-level surfaces up to a 5 degree slope, and refers to the ID plaque for capacity and dielectric information.",
+   "source_label": "Terex TL80 / TL100 Operator's Manual 622971",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/09/Terex-TL-80-100.pdf",
+   "source_date": "2/19",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tbb-26v086-heater-hose-clamps",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner HDX, HDX CNG, EFX",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 26V086 (Daimler Trucks North America, F1030): 2023-2026 Thomas Built Saf-T-Liner HDX (including CNG) and EFX buses built Aug 28, 2022 to Dec 13, 2024 may have heater hose clamps that were not installed to the required procedure. Remedy: inspect the clamps and heater hoses and replace any clamp not installed to specification.",
+   "source_label": "NHTSA Part 573 report 26V086",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V086-4406.pdf",
+   "source_date": "Mar 02, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tbb-26v250-driver-seat-tether",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner HDX2",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 26V250 (Daimler Trucks North America, F1033): 2026-2027 Thomas Built Saf-T-Liner HDX2 school buses built Mar 5, 2025 to Jan 27, 2026 may have the driver seat tether belt anchorage installed without the correct hardware, which may not meet FMVSS 210. Remedy: inspect the fastener assembly and replace missing parts.",
+   "source_label": "NHTSA Part 573 report 26V250",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V250-9241.pdf",
+   "source_date": "Apr 23, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tbb-25v694-body-joints",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner HDX / HDX2",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 25V694 (Daimler Trucks North America, F1026): model year 2026 Thomas Built Saf-T-Liner HDX2 school buses built Mar 5 to Apr 8, 2025 may have exterior body panel joints that do not meet FMVSS 221 school bus body joint strength. Remedy: add mechanical fasteners to the affected joints.",
+   "source_label": "NHTSA Part 573 report 25V694",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V694-6262.pdf",
+   "source_date": "Oct 10, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tbb-22v271-battery-cable",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner HDX",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 22V-271 (Daimler Trucks North America): 2019-2023 Thomas Built HDX school buses built Mar 8, 2018 to Mar 24, 2022 may have the positive battery cable routed where it can rub on the transmission oil cooler hoses. Remedy: inspect and repair the cable routing.",
+   "source_label": "NHTSA Part 573 report 22V-271",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V271-1602.PDF",
+   "source_date": "JUN 10, 2022",
+   "checked_on": "2026-12-25"
   }
  ]
 }

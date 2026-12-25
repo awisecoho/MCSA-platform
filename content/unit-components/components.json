@@ -6703,6 +6703,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Tiffin owner's manual for the 2026 Allegro Bus diesel pusher on a Freightliner chassis, with serial number, FMVSS label and weight sticker locations."
+  },
+  {
+   "slug": "terex-xt-pro-operators-manual-611446",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Terex (Hi-Ranger)",
+   "models": "XT PRO Series overcenter articulating aerial devices",
+   "resource_kind": "manual",
+   "title": "Terex XT PRO Series Operator's Manual 611446 (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Terex-XT-PRO-Series-Operators-Manual.pdf",
+   "source_date": "08/17",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Terex South Dakota operator's manual for XT PRO Series overcenter articulating aerial devices. It explains the ID plaque, which carries the serial number, insulated or non-insulated status, ANSI category, qualification voltage and test date."
+  },
+  {
+   "slug": "terex-hi-ranger-tm-operators-manual-472797",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Terex (Hi-Ranger)",
+   "models": "TM Series non-overcenter material handling aerial devices (including TM125)",
+   "resource_kind": "manual",
+   "title": "Hi-Ranger TM Series Operator's Manual 472797 (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/HI-RANGER-TM-OPERATORS.pdf",
+   "source_date": "01/15",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Terex South Dakota operator's manual for the Hi-Ranger TM Series material handling aerial device. It says the aerial device serial number is on the ID plaque and differs from the vehicle VIN."
+  },
+  {
+   "slug": "terex-tl80-tl100-operators-manual-622971",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Terex (Hi-Ranger)",
+   "models": "TL80, TL100 non-overcenter telescoping articulating aerial devices",
+   "resource_kind": "manual",
+   "title": "Terex TL80 / TL100 Operator's Manual 622971 (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/09/Terex-TL-80-100.pdf",
+   "source_date": "2/19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Terex South Dakota operator's manual for the TL80 and TL100 telescoping articulating aerial devices, covering safety, operation and maintenance, with capacity and dielectric information on the ID plaque."
+  },
+  {
+   "slug": "elliott-e160-operation-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Elliott Equipment",
+   "models": "E160 aerial platform",
+   "resource_kind": "manual",
+   "title": "Elliott E160 Operation Manual (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Elliott-E160-Operators-Manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elliott Equipment operation manual for the E160 truck-mounted aerial platform, with platform range diagrams for 600 lb and 1,200 lb main boom ratings."
   }
  ]
 }
