@@ -6743,6 +6743,81 @@
    "source_url": "https://fordcrashparts.com/wp-content/uploads/2022/01/HV-Battery-Inspection-Job-Aid-12-10-2021.pdf",
    "source_date": "12/2021",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "truvac-serial-plate-location",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor (TRUVAC)",
+   "model": "Paradigm and APXX vacuum excavators",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Vactor's TRUVAC Paradigm and APXX manuals say the unit serial plate is in the same general place on all units, on the passenger side near the controls or the water heater if equipped, and that options may block a direct view. The unit serial number is also on the chassis door tag.",
+   "source_label": "TRUVAC Paradigm (509036A) and APXX (514288) manuals",
+   "source_url": "https://www.vactor.com/hubfs/6860826/512372_TV_Paradigm%20manual_r13.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "truvac-paradigm-vacuum-water-ratings",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor (TRUVAC)",
+   "model": "Paradigm",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The TRUVAC Paradigm manual says it uses a positive displacement blower that can move material more than 600 ft, its automatic vacuum relief valve opens at about 14 in-hg, and its standard water system is rated at 10 gpm at 3,000 psi. Debris body size and capacity vary by model.",
+   "source_label": "TRUVAC Paradigm Operation and Maintenance Manual (509036A Rev 13)",
+   "source_url": "https://www.vactor.com/hubfs/6860826/512372_TV_Paradigm%20manual_r13.pdf",
+   "source_date": "Rev 13, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "labrie-automizer-rh-vin-and-limits",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Labrie",
+   "model": "Automizer Right-Hand (2019)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Labrie's February 2019 Automizer Right-Hand operator manual says the vehicle serial number, needed for support and parts, is on the VIN plate in the cab. It also says a 5 lb fire extinguisher is in the cab (20 lb optional), right-hand driving is limited to 20 mph where permitted, and air pressure should be at least 70 psi before the pump is engaged.",
+   "source_label": "Labrie AUTOMIZER Operator Manual (183222, February 2019)",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/183222.pdf",
+   "source_date": "February 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-ascendant-tda-2021-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce",
+   "model": "Ascendant 107 ft TDA (2021, MCFRS)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Montgomery County, MD Fire and Rescue's guide for its 2021 Pierce Ascendant tractor-drawn aerial lists a 107 ft aerial with 100 ft horizontal reach and a 750 lb tip load, overall length 59 ft 8 in, height 11 ft 2.5 in, width 96 in, GVW 72,540 lb, a 17 ft wide stabilizer footprint, a 1,500 gpm waterway and a Cummins X12 500 hp engine. The load chart is a digital display on the pedestal.",
+   "source_label": "2021 Pierce Ascendant TDA guide (Montgomery County, MD Fire and Rescue)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2021PierceTDA/PierceAscendantTDA2021.pdf",
+   "source_date": "Revised 12/06/2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-ascendant-midmount-2022-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce",
+   "model": "Ascendant mid-mount tower (2022, MCFRS)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Montgomery County, MD Fire and Rescue's training for its 2022 Pierce Ascendant mid-mount towers lists 100 ft vertical height and 93 ft horizontal reach, a 1,000 lb dry and 500 lb wet tip load, overall length 511 in (42 ft 7 in), height 132 in, width 100 in, GVW 76,640 lb and an outrigger spread of 19 ft 1.5 in. It says the load charts are on the basket and the turntable.",
+   "source_label": "2022 Pierce All-Steer Mid-Mount Aerial Towers training (Montgomery County, MD Fire and Rescue)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2022PierceAllSteerMidMount/2022%20Pierce%20All-Steer%20Mid-Mount%20Aerial%20Towers.pdf",
+   "source_date": "Revised 6/07/2022",
+   "checked_on": "2026-12-25"
   }
  ]
 }

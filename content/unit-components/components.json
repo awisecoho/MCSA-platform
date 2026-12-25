@@ -6080,6 +6080,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Ford job aid on Ford's crash parts site for inspecting the HV battery of a Ford or Lincoln battery electric vehicle after a collision, with storage rules and repair or replace criteria by zone."
+  },
+  {
+   "slug": "truvac-paradigm-om-manual",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor (TRUVAC)",
+   "models": "TRUVAC Paradigm vacuum excavator",
+   "resource_kind": "manual",
+   "title": "TRUVAC PARADIGM Operation and Maintenance Manual (Part 509036A, Rev 13)",
+   "source_url": "https://www.vactor.com/hubfs/6860826/512372_TV_Paradigm%20manual_r13.pdf",
+   "source_date": "Rev 13, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor operation and maintenance manual for the TRUVAC Paradigm vacuum excavator, on Vactor's site. Covers controls, the PD blower vacuum system, the water system and where the unit serial plate is."
+  },
+  {
+   "slug": "truvac-apxx-om-manual",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor (TRUVAC)",
+   "models": "TRUVAC APXX vacuum excavator",
+   "resource_kind": "manual",
+   "title": "TRUVAC APXX Operation and Maintenance Manual (Part 514288, Release 5)",
+   "source_url": "https://www.vactor.com/hubfs/6860826/514288_TV_APXX_manual_r5.pdf",
+   "source_date": "April 4, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor operation and maintenance manual for the TRUVAC APXX vacuum excavator, on Vactor's site. Covers PD blower and fan versions, boom and body position, controls and where the unit serial plate is."
+  },
+  {
+   "slug": "labrie-automizer-right-hand-om-2019",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Labrie Enviroquip Group",
+   "models": "Automizer Right-Hand automated side loader (2019 edition)",
+   "resource_kind": "manual",
+   "title": "Labrie AUTOMIZER Operator Manual (Part # 183222, Right-Hand, February 2019)",
+   "source_url": "https://d2zdbv4cy42z95.cloudfront.net/manuals/SL/OM/183222.pdf",
+   "source_date": "February 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Labrie operator manual for the Automizer Right-Hand automated side loader, February 2019 edition, on Labrie's manual file host. Useful for older units; a newer Automizer manual is also listed."
+  },
+  {
+   "slug": "mcfrs-pierce-ascendant-tda-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Pierce Manufacturing",
+   "models": "Ascendant 107 ft tractor-drawn aerial, 2021",
+   "resource_kind": "spec_guide",
+   "title": "2021 Pierce Ascendant TDA driver training guide (Montgomery County, MD Fire and Rescue)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2021PierceTDA/PierceAscendantTDA2021.pdf",
+   "source_date": "Revised 12/06/2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Montgomery County, Maryland Fire and Rescue driver training guide for its 2021 Pierce Ascendant tractor-drawn aerial. Gives dimensions, weight, aerial reach, tip load and stabilizer footprint."
+  },
+  {
+   "slug": "mcfrs-pierce-ascendant-midmount-tower-2022",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Pierce Manufacturing",
+   "models": "Ascendant mid-mount aerial tower, 2022",
+   "resource_kind": "spec_guide",
+   "title": "2022 Pierce All-Steer Mid-Mount Aerial Towers driver training (Montgomery County, MD Fire and Rescue)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2022PierceAllSteerMidMount/2022%20Pierce%20All-Steer%20Mid-Mount%20Aerial%20Towers.pdf",
+   "source_date": "Revised 6/07/2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Montgomery County, Maryland Fire and Rescue driver training presentation for its 2022 Pierce Ascendant mid-mount aerial towers. Gives dimensions, weight, reach, tip load, outrigger spread and where the load charts are."
   }
  ]
 }
