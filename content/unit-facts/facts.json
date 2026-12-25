@@ -4315,6 +4315,254 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V782-1960.pdf",
    "source_date": "November 13, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fca-22v866-pursuit-shifter",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "Charger Pursuit and Durango Pursuit, 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-866 (FCA ZB3) covers 5,834 2022 Dodge Charger Pursuit (3,420) and Durango Pursuit (2,414) police vehicles built February 6 to June 30, 2022. Shifter pawls were not heat-treated right and can bend, so the shifter may not fully engage DRIVE and can slip out of gear. Dealers replace the shifter assembly (68466147AB / 68582129AA).",
+   "source_label": "NHTSA recall report 22V-866",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V866-3094.PDF",
+   "source_date": "November 23, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fca-23v640-durango-pursuit-boot",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "Durango Pursuit, 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-640 (FCA 94A) covers 125 2023 Dodge Durango Pursuit police SUVs built April 26 to May 4, 2023. The shifter boot can keep the instrument panel shifter from seating fully in drive, so the vehicle can lose motive power. Dealers replace the shifter boot.",
+   "source_label": "NHTSA recall report 23V-640",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V640-3449.PDF",
+   "source_date": "September 18, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "eone-26v454-transfer-case",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "E-ONE",
+   "model": "Commercial, Typhoon N and Cyclone N, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-454 covers 159 E-ONE trucks: 2026 Commercial (47), Typhoon N (55 for 2026, 29 for 2025) and Cyclone N (18 for 2026, 10 for 2025). The drive/pump mode transfer case can disengage while driving and cut power to the rear wheels without warning. The fix is an IDEX VMUX program change that keeps air on the shift actuator (solenoid valve E-ONE 1144349).",
+   "source_label": "NHTSA recall report 26V-454",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V454-2299.pdf",
+   "source_date": "July 15, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "eone-26v537-outrigger-valve",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "Typhoon N, Cyclone N and Cyclone II aerials, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-537 covers 59 E-ONE aerial trucks on 2025 to 2026 Typhoon N, Cyclone N and Cyclone II chassis built April 30, 2025 to June 30, 2026. The outrigger control valve handle can unscrew from the spool because of threadlocker, so the outriggers may not extend or retract. E-ONE replaces the valve (1143595 or 1153695), about 8 hours.",
+   "source_label": "NHTSA recall report 26V-537",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V537-6169.pdf",
+   "source_date": "August 19, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "eone-26v652-busbar",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "Typhoon N, Cyclone N and Cyclone II, 2024 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-652 covers 301 E-ONE Typhoon N, Cyclone N and Cyclone II custom chassis, 2024 to 2026, most built October 31, 2025 to September 29, 2026. The positive power busbar on the wire harness (577-7974 / 15305-5-0-6C) may not be riveted right and can overheat, with a burning plastic smell in the cab. E-ONE supplies a new harness with busbar, about 2 hours.",
+   "source_label": "NHTSA recall report 26V-652",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V652-3537.pdf",
+   "source_date": "October 6, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-26v060-steering-bolt",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Pierce",
+   "model": "Enforcer, Impel, Saber, Arrow XT and Velocity, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-060 (Pierce 74B343) covers 51 2025 Pierce custom chassis (Enforcer 27, Saber 17, Impel 4, Arrow XT 2, Velocity 1) built March 3 to December 18, 2025. A steering linkage arm bolt (82-0233-0450, nut 82-3016-008) may be under-torqued and can loosen, letting the arm separate from the steering motor; signs are noise and loose steering. Pierce issues a retorque procedure.",
+   "source_label": "NHTSA recall report 26V-060",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V060-1528.pdf",
+   "source_date": "February 4, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-26v217-aerial-stabilizer",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce",
+   "model": "Single rear axle aerials on Impel, Enforcer, Arrow XT and Velocity, 2015 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-217 (Pierce 74B344) covers 674 single rear axle Pierce aerial trucks, 2015 to 2026 (Enforcer 475, Velocity 93, Impel 88, Arrow XT 18), built June 1, 2015 to March 30, 2026. On some uphill grades a manual adjustment after auto-leveling can lift the rear stabilizer off the ground while the firm-on-ground lamps stay lit. Fix is a software update and aerial function check.",
+   "source_label": "NHTSA recall report 26V-217",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V217-1793.pdf",
+   "source_date": "April 7, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "smeal-25v742-aerial-hose",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Smeal",
+   "model": "125 ft aerial, rear mount and mid mount platforms, 2024 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-742 (Smeal 25011) covers 29 Smeal aerials: 125 ft aerials (4), rear mount platforms (11) and mid mount platforms (14), 2024 to 2026, built September 30, 2024 to September 30, 2025. Hydraulic hose crimps (hose 777TC-16, Smeal HY-10724) may be out of spec and the hose can pull out of the fitting, leaving the aerial and outriggers inoperable. Dealers inspect and replace hose assemblies.",
+   "source_label": "NHTSA recall report 25V-742",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V742-7681.pdf",
+   "source_date": "November 6, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactron-20v368-reflectors",
+   "unit_types": [
+    "sewer-truck",
+    "trailer"
+   ],
+   "builder": "Vac-Tron (Vermeer)",
+   "model": "CVGT, CVGTLC, CVSGT, LPSDT, LPSGT, LPXDT and MINICOMBO vacuum trailers, 2020",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-368 (Vac-Tron VVK0010) covers 100 2020 Vac-Tron vacuum excavator trailers (CVGT, CVGTLC, CVSGT, LPSDT, LPSGT, LPXDT, MINICOMBO) built March 31 to June 1, 2020. They were built without rear and rear side reflex reflectors required by FMVSS 108. Vermeer dealers install a field kit.",
+   "source_label": "NHTSA recall report 20V-368",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V368-6094.PDF",
+   "source_date": "April 6, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-25v594-silverado-ev-esc",
+   "unit_types": [
+    "electric-vehicle",
+    "passenger-car"
+   ],
+   "builder": "Chevrolet and GMC",
+   "model": "Silverado EV and Sierra EV, 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-594 (GM N252515340) covers 1,191 2026 Chevrolet Silverado EV (567) and GMC Sierra EV (624) trucks built February 12 to June 23, 2025. After an ESC fault the ESC telltale may not stay lit on the next key cycle, so the trucks may not meet FMVSS 126. Dealers or an over-the-air update reflash the brake control module (EBCM) software.",
+   "source_label": "NHTSA recall report 25V-594",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V594-0234.pdf",
+   "source_date": "September 11, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-25v309-f150-ishaft",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "F-150, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-309 (Ford 25S46) covers 9,181 2025 Ford F-150 trucks built February 23 to March 7, 2025. The fastener joining the lower steering intermediate shaft to the steering gear (N808684-S101) may not be torqued, and the steering parts can separate. Dealers inspect and replace a loose or missing fastener.",
+   "source_label": "NHTSA recall report 25V-309",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V309-4173.PDF",
+   "source_date": "May 9, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-25v512-f150-axle-hub-bolt",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "F-150, 2023 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-512 (Ford 25S82) covers 103,174 2023 to 2025 Ford F-150 trucks built January 2, 2023 to May 21, 2025. The rear axle hub bolt can break from fatigue and the hub splines can strip, so the truck can roll away in park without the parking brake or lose power in 4x2. Dealers replace both rear axle shafts (ML3W-4725-C left, ML3W-4234-C right).",
+   "source_label": "NHTSA recall report 25V-512",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V512-5521.pdf",
+   "source_date": "August 8, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-25v198-35-gtdi-cup-plug",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Ford and Lincoln",
+   "model": "F-150 and Expedition 2024 to 2025, Navigator 2024, 3.5L GTDI",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-198 (Ford 25S30) covers 4,356 vehicles with the 3.5L GTDI engine: 2024 to 2025 F-150 (3,247), Expedition (1,012) and 2024 Lincoln Navigator (97), built September 12, 2024 to March 27, 2025. A misaligned cylinder head cup plug can cause a fast oil leak, a fire and stall risk. Dealers check plugs in holes 431 and 641 and replace any that fail with a shorter plug.",
+   "source_label": "NHTSA recall report 25V-198",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V198-6224.pdf",
+   "source_date": "July 25, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honda-acura-scan-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Honda and Acura",
+   "model": "All model years with a diagnostic port",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "American Honda's July 2025 position statement (Version 6) requires a preliminary scan during estimating and a post-repair scan after any collision beyond minor outer panel cosmetic damage; replacing body parts always requires a post-repair scan. The front passenger seat weight sensor must be checked with a scan tool after any collision, even with no airbag deployment. Honda says dash warning lights are not an acceptable way to decide whether a scan is needed, and names i-HDS as the only accurate scan tool.",
+   "source_label": "Honda/Acura position statement, Version 6",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/honda/position-statements/24823x.pdf",
+   "source_date": "July 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-adas-scan-calibration-requirement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Ford and Lincoln",
+   "model": "ADAS-equipped vehicles",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Ford's May 1, 2026 ADAS position statement requires a pre-repair scan on all damaged vehicles and a post-repair scan, and calibration after ADAS-related repairs following Workshop Manual procedures with FDRS or IDS, even when no trouble code is set. Ford says it has not approved recycled, salvaged, aftermarket or reconditioned ADAS sensors, or non-sanctioned lift kits, lowering kits and wheel and tire sizes.",
+   "source_label": "Ford ADAS position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/ford/statements/85186.pdf",
+   "source_date": "May 1, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-bumper-fascia-adas-repair-limits",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Ford and Lincoln",
+   "model": "ADAS-equipped vehicles",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Ford's October 1, 2025 position statement says front and rear bumper fascias on ADAS-equipped vehicles should be repaired or replaced with new Ford-approved parts. Fillers, reinforcement tape, hot staples, plastic welding and sonic welding are not approved, a fascia with substrate damage is replaced, and topcoat-only refinish is limited to 12 mils (300 microns) total, checked with an ultrasonic gauge.",
+   "source_label": "Ford bumper fascia position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/ford/statements/44470.pdf",
+   "source_date": "October 1, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }

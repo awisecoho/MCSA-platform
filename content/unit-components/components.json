@@ -4001,6 +4001,57 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "How dealers reload software on the 7 inch IFM display (McNeilus PN 1649565) on 2020 to 2022 McNeilus bodies."
+  },
+  {
+   "slug": "honda-acura-post-collision-scan-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "American Honda",
+   "models": "All Honda and Acura with a diagnostic port",
+   "resource_kind": "service_bulletin",
+   "title": "Honda/Acura position statement: post-collision diagnostic scan and calibration requirements (Version 6, document 28870)",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/honda/position-statements/24823x.pdf",
+   "source_date": "July 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "American Honda position statement hosted on I-CAR's OEM information portal. Requires a preliminary scan at estimate, a post-repair scan, and system inspections or calibrations (ACC, CMBS, LKAS, BSI) after collision repairs."
+  },
+  {
+   "slug": "ford-adas-integrity-statement-2026",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Ford Motor Company",
+   "models": "Ford and Lincoln with ADAS",
+   "resource_kind": "service_bulletin",
+   "title": "Ford collision position statement: ADAS integrity and repair technical imperatives",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/ford/statements/85186.pdf",
+   "source_date": "May 1, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford position statement hosted on I-CAR's OEM information portal. Requires pre- and post-repair scans and calibration per the Ford Workshop Manual using FDRS or IDS, and approves only Ford Genuine ADAS sensors."
+  },
+  {
+   "slug": "ford-bumper-fascia-adas-statement-2025",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Ford Motor Company",
+   "models": "Ford and Lincoln with ADAS",
+   "resource_kind": "service_bulletin",
+   "title": "Ford collision position statement: bumper fascia repair on ADAS-equipped vehicles",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/ford/statements/44470.pdf",
+   "source_date": "October 1, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford position statement hosted on I-CAR's OEM information portal. Calls for new Ford-approved fascias on ADAS vehicles, bars fillers, tape, staples and plastic welding, and caps topcoat-only refinish at 12 mils."
   }
  ]
 }
