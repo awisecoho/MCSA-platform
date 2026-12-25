@@ -4721,6 +4721,156 @@
    "source_url": "https://rts.i-car.com/images/pdf/oem-info/subaru/position-statements/60000.pdf",
    "source_date": "March 2020",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-broom-bear-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Broom Bear",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's December 2023 Broom Bear spec sheet lists a 4.5 cu yd hopper (5.4 cu yd optional), 360 gallon water, a 120 in sweep path (144 in with both gutter brooms pinned out) and a variable dump height up to 11 ft 2 in. Chassis offered are Freightliner M2, International Durastar, Peterbilt 537 and Autocar Xpert, with a Cummins L9 260 hp single engine (Cummins ISL G for CNG).",
+   "source_label": "Elgin Broom Bear spec sheet",
+   "source_url": "https://www.federalsignal.com/hubfs/Broom%20Bear%20Brochure%202023%20Web%2012.2023.pdf",
+   "source_date": "December 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-eagle-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Eagle",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's April 2024 Eagle brochure lists a 4.5 cu yd hopper, 360 gallon water, a 10 ft sweep path, a variable dump height up to 11 ft 2 in and a 74 hp Cummins auxiliary engine, on a cab-over or conventional chassis (Freightliner or International conventional).",
+   "source_label": "Elgin Eagle brochure",
+   "source_url": "https://www.federalsignal.com/hubfs/Eagle%20Brochure%2003%202024%20WEB.pdf",
+   "source_date": "April 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-broom-badger-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Broom Badger",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's January 2024 Broom Badger spec sheet lists a 4 cu yd hopper, a 220 gallon dust control tank, a 10 ft sweep path with two side brooms, dump height up to 10 ft, and a Kubota V2403 2.4 L auxiliary engine on a 19,500 lb GVWR Class 5 cab-over chassis.",
+   "source_label": "Elgin Broom Badger spec sheet",
+   "source_url": "https://www.federalsignal.com/hubfs/2024%2001%20Broom%20Badger%20Brochure%20Web.pdf",
+   "source_date": "January 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-halfpack-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Half/Pack, Sierra, LowRider",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil's 2026 Half/Pack brochure lists Half/Pack bodies of 20, 23, 28 and 33 cu yd (about 17,589 to 20,100 lb), Sierra and LowRider bodies of 20, 23 and 28 cu yd, an 11 cu yd hopper, and an 8,000 lb arm lift (LowRider 5,500 lb, 8,000 lb optional). Packer cycle is 18 to 22 seconds.",
+   "source_label": "Heil Half/Pack brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2023/04/HalfPack-Brochure-2026.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-python-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "DuraPack Python",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil's DuraPack Python brochure lists 23, 28 and 33 cu yd models with 9 ft arm reach, up to 800 lb lift and an 8 second grip-dump-return-release cycle. Chassis need a minimum GVWR of 58,000 lb (64,000 lb for the 33), an 18,000 lb front axle, and cab-to-axle of about 172, 192 or 207 in by size.",
+   "source_label": "Heil DuraPack Python brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/DuraPack-Python-Brochure-2025-3.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-python-serial-plate",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "DuraPack Python",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's January 2026 DuraPack Python operation manual shows the body serial plate on the street side (driver's side) of the body. The plate carries a body size field in cubic yards.",
+   "source_label": "Heil DuraPack Python operation manual TP1DPPY-OM-0126",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2026/02/TP1DPPY-OM-0126.pdf",
+   "source_date": "January 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-lowrider-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Half/Pack LowRider",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil's LowRider sheet lists 20, 23 and 28 cu yd bodies with a 10 cu yd hopper, approximate weights of 13,750 to 15,350 lb, an 11 ft 8 in working height (12 ft 8 in for a standard front loader), 13 ft 6 in travel height, an 83 x 95 in hopper opening and 117,000 lb compaction force.",
+   "source_label": "Heil LowRider product sheet",
+   "source_url": "https://heil.com/wp-content/uploads/2021/09/LowRider-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-stock-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Rosenbauer",
+   "model": "Stock commercial tankers",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rosenbauer's stock commercial tanker sheets show a 3000 gallon unit on a Freightliner M2 106+ with a Darley 500 gpm pump, and a 2500 gallon unit on a Kenworth T480 with a Hale DSD 1250 gpm pump. Both use the FX 1/8 in aluminum body, a rear square dump with swivel, 16,000 lb front and 40,000 lb rear axles, and carry a 3000 gallon folding tank.",
+   "source_label": "Rosenbauer stock commercial tanker sheets",
+   "source_url": "https://rosenbaueramerica.com/wp-content/uploads/2024/05/STOCK-3000-GAL-COMMERCIAL-500-GPM-TANKER-FX.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-sprinter-certification-label",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "Navion and Revel (Mercedes-Benz Sprinter)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's Navion and 2026 Revel operator's manuals say the Vehicle Certification Label, which carries the VIN and the Winnebago serial number for the completed vehicle, is on the lower driver side armrest panel, the driver door or the driver door jamb, depending on model. The Occupant and Cargo Carrying Capacity Label is in the driver's area next to it. The 10th VIN digit gives the chassis model year.",
+   "source_label": "Winnebago Navion operator manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202025/24Navion.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "charger-pursuit-airbag-zone-upfit",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "Charger Pursuit 2011 to 2020",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "FCA's Charger Pursuit upfitter guide says no equipment or fasteners may be placed in airbag deployment zones or where they could interfere with side curtain airbags, roof fasteners must not reach into the passenger compartment, and only partitions designed to be compatible with side curtain airbags should be installed. Equipment outputs from the VSIM must drive a relay, not the device directly.",
+   "source_label": "Dodge Charger Pursuit upfitter guide",
+   "source_url": "https://assets.fcacanada.ca/fleet/medias/fleet/medias/pdf/en/vehicles/law-enforcement/charger-upfitter-2020.7f4db786289162ca.pdf",
+   "source_date": "December 2, 2019",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -4220,6 +4220,214 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Volvo position statement hosted on I-CAR's OEM information portal. Requires a scan before any work and a post-repair scan after any work, using VIDA with a battery maintainer connected."
+  },
+  {
+   "slug": "elgin-broom-bear-spec-2023",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin (Federal Signal)",
+   "models": "Broom Bear",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Broom Bear single-engine mechanical sweeper specifications (P/N 0705286-I)",
+   "source_url": "https://www.federalsignal.com/hubfs/Broom%20Bear%20Brochure%202023%20Web%2012.2023.pdf",
+   "source_date": "December 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin's spec sheet: 4.5 cu yd hopper (5.4 optional), 360 gal water, chassis choices and Cummins L9 engine."
+  },
+  {
+   "slug": "elgin-eagle-spec-2024",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin (Federal Signal)",
+   "models": "Eagle",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Eagle mechanical sweeper brochure (P/N 070594 D)",
+   "source_url": "https://www.federalsignal.com/hubfs/Eagle%20Brochure%2003%202024%20WEB.pdf",
+   "source_date": "April 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin's brochure: 4.5 cu yd hopper, 360 gal water, 10 ft sweep path, 74 hp Cummins auxiliary engine, cab-over or conventional chassis."
+  },
+  {
+   "slug": "elgin-broom-badger-spec-2024",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin (Federal Signal)",
+   "models": "Broom Badger",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Broom Badger truck-mounted mechanical sweeper specifications (P/N 0705391-G)",
+   "source_url": "https://www.federalsignal.com/hubfs/2024%2001%20Broom%20Badger%20Brochure%20Web.pdf",
+   "source_date": "January 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin's spec sheet: 4 cu yd hopper, 220 gal dust control tank, Kubota V2403 auxiliary engine, 19,500 lb Class 5 cab-over chassis."
+  },
+  {
+   "slug": "vactor-2100i-water-recycler-sheet",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor (Federal Signal)",
+   "models": "2100i",
+   "resource_kind": "product_page",
+   "title": "Vactor 2100i water recycling system sell sheet (P/N 00156-D)",
+   "source_url": "https://www.vactor.com/hubfs/vactor/files/2100i_water_recycler_7.20.pdf",
+   "source_date": "July 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor's sheet on the optional 2100i water recycler: 100 micron filtration, JetRodder pump, stainless valves and piping, positive displacement blower units only."
+  },
+  {
+   "slug": "heil-halfpack-brochure-2026",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "Half/Pack, Half/Pack Sierra, Half/Pack LowRider",
+   "resource_kind": "spec_guide",
+   "title": "Heil Half/Pack front loader brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2023/04/HalfPack-Brochure-2026.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil's brochure with body sizes, gross weights, hopper size, arm lift capacity and cycle times for the Half/Pack family."
+  },
+  {
+   "slug": "heil-durapack-python-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Heil",
+   "models": "DuraPack Python",
+   "resource_kind": "spec_guide",
+   "title": "Heil DuraPack Python automated side loader brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/DuraPack-Python-Brochure-2025-3.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil's brochure with body capacities, 9 ft arm reach, 800 lb lift, cycle time and chassis requirements (GVWR, CT, wheelbase)."
+  },
+  {
+   "slug": "heil-durapack-python-om-0126",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "DuraPack Python",
+   "resource_kind": "manual",
+   "title": "Heil DuraPack Python operation manual TP1DPPY-OM-0126",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2026/02/TP1DPPY-OM-0126.pdf",
+   "source_date": "January 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil (Terex ESG) operation manual for the Python side loader; shows the body serial plate location and lift ratings."
+  },
+  {
+   "slug": "heil-lowrider-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "Half/Pack LowRider",
+   "resource_kind": "spec_guide",
+   "title": "Heil LowRider front loader product sheet",
+   "source_url": "https://heil.com/wp-content/uploads/2021/09/LowRider-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil's LowRider sheet: body and hopper capacities, gross weights, working and travel heights, hopper opening and compaction force."
+  },
+  {
+   "slug": "rosenbauer-stock-3000-tanker",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Rosenbauer America",
+   "models": "Stock commercial tanker, Freightliner M2 106+",
+   "resource_kind": "spec_guide",
+   "title": "Rosenbauer stock commercial tanker: 3000 gal, 500 gpm, FX body",
+   "source_url": "https://rosenbaueramerica.com/wp-content/uploads/2024/05/STOCK-3000-GAL-COMMERCIAL-500-GPM-TANKER-FX.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer stock unit sheet: Freightliner M2 106+, 3000 gal tank, Darley 500 gpm pump, FX aluminum body, rear square dump with swivel."
+  },
+  {
+   "slug": "rosenbauer-stock-2500-tanker",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Rosenbauer America",
+   "models": "Stock commercial tanker, Kenworth T480",
+   "resource_kind": "spec_guide",
+   "title": "Rosenbauer stock commercial tanker: 2500 gal, 1250 gpm, FX body",
+   "source_url": "https://rosenbaueramerica.com/wp-content/uploads/2024/02/STOCK-2500-GAL-COMMERCIAL-1250-GPM-TANKER-FX.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer stock unit sheet: Kenworth T480, 2500 gal tank, Hale DSD 1250 gpm pump, FX aluminum body, rear square dump with swivel."
+  },
+  {
+   "slug": "rosenbauer-tankers-brochure",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Dump valve",
+   "maker": "Rosenbauer America",
+   "models": "Custom and commercial tankers",
+   "resource_kind": "product_page",
+   "title": "Rosenbauer tankers brochure: custom and commercial tankers, dump valve and drop tank options",
+   "source_url": "https://rosenbaueramerica.com/wp-content/uploads/2022/01/Edited_Tankers_black_FINAL.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer brochure showing tanker builds from 1800 to 4850 gal, pump sizes, 10 in power dump valve positions and drop tank storage styles."
+  },
+  {
+   "slug": "dodge-charger-pursuit-upfitter-guide",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Console and mounts",
+   "maker": "FCA Canada (Dodge)",
+   "models": "Charger Pursuit 2011 to 2020",
+   "resource_kind": "body_builder",
+   "title": "Dodge Charger Pursuit upfitter guide (revision Dec 2, 2019)",
+   "source_url": "https://assets.fcacanada.ca/fleet/medias/fleet/medias/pdf/en/vehicles/law-enforcement/charger-upfitter-2020.7f4db786289162ca.pdf",
+   "source_date": "December 2, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "FCA's upfitter guide on its Canadian fleet site: VSIM outputs, power distribution centers, side curtain airbag zones and partition compatibility."
+  },
+  {
+   "slug": "fca-tsb-08-193-22-durango-pursuit-vsim",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "FCA US (Dodge)",
+   "models": "Durango Pursuit 2022",
+   "resource_kind": "service_bulletin",
+   "title": "FCA TSB 08-193-22: Durango Pursuit VSIM jumper harnesses missing",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10227749-9999.pdf",
+   "source_date": "October 19, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "FCA bulletin on NHTSA's site: some 2022 Durango Pursuits were shipped without the three VSIM jumper harnesses used to wire lights and sirens."
   }
  ]
 }
