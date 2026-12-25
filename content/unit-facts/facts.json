@@ -11818,6 +11818,36 @@
    "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/j_labels.pdf",
    "source_date": "October 7, 2009",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-10-p-series-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "10 P Series motorhome",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's label drawing 170144 for the 10 P Series shows a VIN label installed to be viewed from inside, one weight spec sheet on the inside of the wardrobe or a similar door, the refueling warning and LPG 80% capacity labels on the inside of the door, the LPG odor warning inside the galley cabinet door, the Norcold combustion air label inside the refrigerator vent, the electric step warning on the inside of the screen door and the CO detector test label on the side of the detector. Chassis-supplied labels include the chassis identification data, oil capacity, cooling system fill and ultra low sulfur diesel labels, with Freightliner-supplied Allison and auxiliary air supply labels.",
+   "source_label": "Winnebago Industries label location drawing 170144, 10 P Series",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/p_labels.pdf",
+   "source_date": "March 11, 2010",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-10-r-series-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "10 R Series motorhome",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's label drawing 170145 for the 10 R Series shows a VIN label installed to be viewed from inside, one weight spec sheet on the inside of the wardrobe or a similar door, the LP gas only label at the LP tank inside the left engine compartment, the gas refueling warning on the seal plane or an alternate spot, the generator labels at the 12V and 110V access location and generator start switch, and the Norcold combustion air label inside the refrigerator vent. The Freightliner chassis brings its own chassis identification data, component information and incomplete vehicle labels, with the ultra low sulfur diesel label on the inside of the door.",
+   "source_label": "Winnebago Industries label location drawing 170145, 10 R Series",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/r_labels.pdf",
+   "source_date": "March 11, 2010",
+   "checked_on": "2026-12-25"
   }
  ]
 }

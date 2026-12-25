@@ -11141,6 +11141,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Winnebago service drawing showing where each factory label goes on the 10 J-Series coach, from the VIN and weight labels to propane, appliance and generator warnings."
+  },
+  {
+   "slug": "winnebago-10-p-series-label-location-drawing",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago Industries",
+   "models": "10 P Series motorhome",
+   "resource_kind": "manual",
+   "title": "Winnebago 10 P Series label location drawing (170144)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/p_labels.pdf",
+   "source_date": "March 11, 2010",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago service drawing showing where each factory and chassis-supplied label goes on the 10 P Series coach."
+  },
+  {
+   "slug": "winnebago-10-r-series-label-location-drawing",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago Industries",
+   "models": "10 R Series motorhome (Freightliner chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago 10 R Series label location drawing (170145)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/r_labels.pdf",
+   "source_date": "March 11, 2010",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago service drawing showing where each factory and chassis-supplied label goes on the 10 R Series coach."
   }
  ]
 }
