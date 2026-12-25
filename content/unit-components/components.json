@@ -11493,6 +11493,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Norstar's VIN chart filed with NHTSA, decoding trailer model, hitch type, length in feet, axle count, model year and plant."
+  },
+  {
+   "slug": "thomas-built-vin-record-nhtsa",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Thomas Built Buses",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Thomas Built Buses on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/1086",
+   "source_date": "July 17, 2025 (latest filing)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Thomas Built Buses: its world manufacturer identifiers and the bus weight classes it builds."
   }
  ]
 }

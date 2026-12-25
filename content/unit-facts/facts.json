@@ -12268,6 +12268,21 @@
    "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/7dfd7d6f-7f35-4d32-beb7-ff5c4831783a",
    "source_date": "March 19, 2019",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-built-wmi",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Thomas Built Buses with world manufacturer identifiers 1T7, 1T8 and 5P0, the first three characters of its VINs, for buses in Class 6 (19,501 to 26,000 lb) through Class 8 (33,001 lb and above).",
+   "source_label": "NHTSA manufacturer database, Thomas Built Buses",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/1086",
+   "source_date": "July 17, 2025 (latest filing)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
