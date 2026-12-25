@@ -7873,6 +7873,134 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "District request for proposals for a custom 75 ft rear-mount aerial ladder quint with a 1,500 gpm pump."
+  },
+  {
+   "slug": "forest-ms-regenerative-air-sweeper-spec-2025",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "City of Forest, MS (bid spec)",
+   "models": "Regenerative air sweeper on Isuzu cabover chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Forest: 2025 street sweeper specifications",
+   "source_url": "https://www.cityofforest.com/wp-content/uploads/2025/07/2025-Street-Sweeper-Specs.pdf",
+   "source_date": "No date printed (2025 model or newer required)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City specification for a truck-mounted regenerative air sweeper with hopper, water tank, gutter broom, auxiliary engine and chassis requirements."
+  },
+  {
+   "slug": "florida-school-bus-specs-2026",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Florida Department of Education",
+   "models": "Type A, C and D school buses",
+   "resource_kind": "spec_guide",
+   "title": "Florida School Bus Specifications (Rule 6A-3.003, F.A.C.)",
+   "source_url": "https://www.fldoe.org/file/7585/2026FLSchoolBusSpec.pdf",
+   "source_date": "Effective January 1, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State school bus body and chassis specifications, including data plate and emergency exit labeling."
+  },
+  {
+   "slug": "texas-school-bus-specs-2025",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Texas Department of Public Safety",
+   "models": "Type A, B, C and D school buses",
+   "resource_kind": "spec_guide",
+   "title": "2025 Texas School Bus Specifications",
+   "source_url": "https://www.dps.texas.gov/sites/default/files/documents/schoolbus/txschoolbusspecs/2025txschoolbusspecs.pdf",
+   "source_date": "Effective October 29, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State school bus specifications, including the body plate, fire extinguisher and first aid kit requirements."
+  },
+  {
+   "slug": "heil-durapack-4060-operation-manual-2017",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil Environmental",
+   "models": "DuraPack 4060 split-body rear loader",
+   "resource_kind": "manual",
+   "title": "DuraPack 4060 split-body rear loader operation manual (TP1D40-OM-0917)",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2017/09/TP1D40-OM-0917.pdf",
+   "source_date": "September 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil operation manual on its own support site, with serial plate locations and hydraulic system basics."
+  },
+  {
+   "slug": "autocar-acx-refuse-sales-aid",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Autocar",
+   "models": "ACX severe-duty refuse chassis",
+   "resource_kind": "product_page",
+   "title": "Autocar ACX severe-duty refuse truck sales aid (file host linked from autocartruck.com)",
+   "source_url": "https://d3w5dxa1iffln.cloudfront.net/media/1946/acx-refuse-sales-aid-5202021-compressed.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Autocar sales aid on the file server its own ACX page links to, listing body types, axle layouts, Cummins engine choices and cab safety features."
+  },
+  {
+   "slug": "autocar-acx-tech-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Autocar",
+   "models": "ACX 4x2, 6x4 and 8x4",
+   "resource_kind": "spec_guide",
+   "title": "Autocar ACX 4x2, 6x4 and 8x4 tech spec sheets (file host linked from autocartruck.com)",
+   "source_url": "https://d3w5dxa1iffln.cloudfront.net/media/1947/acx-tech-specs-combinedcompressed.pdf",
+   "source_date": "No date printed (file stamp 4/13/21)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Autocar spec sheets on the file server its own ACX page links to, with axle ratings, Allison transmissions, frame and wheelbase ranges."
+  },
+  {
+   "slug": "cat-320-excavator-product-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "320 medium hydraulic excavator",
+   "resource_kind": "product_page",
+   "title": "Cat 320 medium hydraulic excavator",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/excavators/medium-excavators/126532.html",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Caterpillar's US product page for the 320, with engine, power, weight and dig depth, and a link to its technical specifications."
+  },
+  {
+   "slug": "case-cx220e-excavator-product-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "CASE",
+   "models": "CX220E large crawler excavator",
+   "resource_kind": "product_page",
+   "title": "CASE CX220E large crawler excavator",
+   "source_url": "https://www.casece.com/en-us/northamerica/products/excavators/large-excavators/cx220e",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "CASE's North American product page for the CX220E, with engine, power and key features."
   }
  ]
 }

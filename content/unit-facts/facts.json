@@ -8498,6 +8498,126 @@
    "source_url": "https://fffpd.specialdistrict.org/files/b12e7e9a0/FFFPD+75+Quint+Fire+Truck+RFP+2023_05.pdf",
    "source_date": "2023 (due September 11, 2023)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "forest-sweeper-build",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "City of Forest, MS (bid spec)",
+   "model": "Regenerative air sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Forest's 2025 sweeper spec calls for a regenerative air sweeper on a low cab forward tilt-cab chassis with a 17,950 lb minimum GVWR and 132.5 in. maximum wheelbase (Isuzu named), a hopper of at least 4.0 cubic yards, a 72.5 gallon polyethylene water tank, twin 36 in. steel gutter brooms and a Final Tier 4 auxiliary diesel of at least 56 hp.",
+   "source_label": "City of Forest: 2025 street sweeper specifications",
+   "source_url": "https://www.cityofforest.com/wp-content/uploads/2025/07/2025-Street-Sweeper-Specs.pdf",
+   "source_date": "No date printed (2025 model or newer required)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "florida-school-bus-data-plate",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Florida Department of Education",
+   "model": "Type A, C and D school buses",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Florida's school bus specifications effective January 1, 2026 require a durable data plate mounted inside the body in a clearly visible location, listing the Maximum Design Capacity and the Equipped Capacity (for example 28 + 3 WC). EMERGENCY DOOR must appear in 2 in. letters at the top of or directly above the door, visible inside and out.",
+   "source_label": "Florida School Bus Specifications, Rule 6A-3.003",
+   "source_url": "https://www.fldoe.org/file/7585/2026FLSchoolBusSpec.pdf",
+   "source_date": "Effective January 1, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "texas-school-bus-body-plate",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Texas Department of Public Safety",
+   "model": "Type A, B, C and D school buses",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The 2025 Texas School Bus Specifications require a body plate attached with rivets in the driver's area showing the manufacturer, body manufacture date, body serial number, Maximum Design Capacity and Equipped Capacity (decals and glue are not acceptable). The fire extinguisher and a hard plastic first aid kit are mounted in the driver's compartment.",
+   "source_label": "2025 Texas School Bus Specifications",
+   "source_url": "https://www.dps.texas.gov/sites/default/files/documents/schoolbus/txschoolbusspecs/2025txschoolbusspecs.pdf",
+   "source_date": "Effective October 29, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-durapack-4060-serial-plates",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil Environmental",
+   "model": "DuraPack 4060",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's DuraPack 4060 operation manual (TP1D40-OM-0917) shows the body serial plate and the tailgate serial plate on the street side (left side, facing forward) of the unit. The body serial plate lists the body size in cubic yards.",
+   "source_label": "Heil DuraPack 4060 operation manual",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2017/09/TP1D40-OM-0917.pdf",
+   "source_date": "September 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "autocar-acx-configurations",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Autocar",
+   "model": "ACX",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Autocar's ACX refuse sales aid lists rear loader, automated side loader, roll-off and front loader bodies on 4x2 through 12x6 layouts in straight or drop frame, with diesel or CNG Cummins engines (L9, X12, ISX12N, L9N), a right-hand stand-up or standard door cab of galvannealed steel, and a 28 ft turning radius on a 204 in. wheelbase test truck.",
+   "source_label": "Autocar ACX refuse truck sales aid",
+   "source_url": "https://d3w5dxa1iffln.cloudfront.net/media/1946/acx-refuse-sales-aid-5202021-compressed.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "autocar-acx-axles-wheelbase",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Autocar",
+   "model": "ACX 4x2, 6x4, 8x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Autocar's ACX tech spec sheets list front axles of 16,500 to 22,000 lb, rear axles of 23,000 to 31,000 lb (4x2), 40,000 to 52,000 lb (6x4) and 40,000 to 85,000 lb (8x4), Allison 3000, 4000, 4500 and 4700 RDS transmissions, and wheelbases of 138 to 258 in. (4x2), 144 to 264 in. (6x4) and 264 to 360 in. (8x4) in 3 in. steps.",
+   "source_label": "Autocar ACX tech spec sheets",
+   "source_url": "https://d3w5dxa1iffln.cloudfront.net/media/1947/acx-tech-specs-combinedcompressed.pdf",
+   "source_date": "No date printed (file stamp 4/13/21)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-320-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "320",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Caterpillar's US page for the 320 medium hydraulic excavator lists a Cat C4.4 engine rated 172 hp net (EPA Tier 4 Final), an operating weight of 49,800 lb, a 22 ft maximum digging depth, and standard Cat Grade with 2D and Cat Payload onboard weighing.",
+   "source_label": "Cat 320 product page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/excavators/medium-excavators/126532.html",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "case-cx220e-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "CASE",
+   "model": "CX220E",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "CASE's page for the CX220E large crawler excavator lists an FPT NEF6 six-cylinder turbocharged diesel rated 162 hp (Tier 4 Final), over 34,000 lb of bucket breakout force, standard myCASEConstruction telematics, and an optional three-camera 270 degree Max View monitor.",
+   "source_label": "CASE CX220E product page",
+   "source_url": "https://www.casece.com/en-us/northamerica/products/excavators/large-excavators/cx220e",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }
