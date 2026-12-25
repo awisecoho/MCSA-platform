@@ -11368,6 +11368,66 @@
    "source_url": "https://ucnj.org/vendor-opportunities/wp-content/uploads/sites/9/2022/09/BA-25-2022-ambulances-specs.pdf",
    "source_date": "Bids due October 13, 2022",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "owosso-mi-type-iii-e450-build-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "City of Owosso MI",
+   "model": "Type III on 2022 Ford E-450 (bid)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Owosso MI's 2021 Type III bid asks for a 2022 Ford E-450 cutaway with dual rear wheels, a 158 in. wheelbase, 14,500 lb GVWR, the 7.3 L gas V-8 and ambulance prep package 47H. The body is 168 in. long, 96 in. wide and 87 in. high outside, 158 in. by 90 in. with 72 in. headroom inside, with a 32.5 in. load height, 0.125 in. 3003-H14 aluminum skin, 6061-T6 roof box beams and Ford rubber body mounts. It lists a Stryker Power-LOAD and Power-Pro XT cot, Weldon V-MUX, two 750 CCA batteries, a 225 A Ford alternator and a Vanner 20-1050-CUL inverter, and cites KKK-A-1822F change notice 8 and CAAS GVS v2.0.",
+   "source_label": "City of Owosso MI Type III ambulance bid",
+   "source_url": "https://www.ci.owosso.mi.us/Portals/0/Files/Bids/Type%20111%20Ford%20E%20450%20Ambulance%20Bid.pdf",
+   "source_date": "July 8, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nc-oems-permit-decal-and-cert-label-location",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "North Carolina Office of EMS",
+   "model": "EMS ground vehicles (state inspection)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "North Carolina's EMS vehicle inspection manual says the vehicle permit goes in the lower right section of the windshield, and tells inspectors to check an outside compartment for the CAAS or NFPA certification label. It also asks for the EMS provider's name permanently displayed on each side of the vehicle, reflective markings on all sides, and the fire extinguisher in a quick-release bracket.",
+   "source_label": "NC Office of EMS Vehicle Inspection Manual",
+   "source_url": "https://oems.nc.gov/wp-content/uploads/2022/11/Vehicle-Inspection-Manual-Updated-August-2022.pdf",
+   "source_date": "Revised August 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gapvax-mc1510-build-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "GapVax",
+   "model": "MC1510 (2024, dealer quote)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A 2023 dealer quote for a 2024 GapVax MC1510 posted by San Clemente lists a Western Star 47X 6x4 with a Cummins X12 and 66,000 lb GVWR, a 10 cu. yd. usable debris tank (upgraded to stainless), an 8 in. vacuum system with a split-shaft transfer case and an optional Roots pump rated 4,500 CFM at 18 in. Hg, a 1,500 gal stainless water tank with a General MKS pump at 80 GPM and 2,500 PSI, an 8 in. front telescoping boom with 26 ft reach, and a front hose reel for 800 ft of hose at 3,000 PSI.",
+   "source_label": "GapVax quote, City of San Clemente posting",
+   "source_url": "https://san-clemente.org/home/showpublisheddocument/75594/638297840730670000",
+   "source_date": "August 3, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-2100i-sandpoint-build-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i (2024 dealer proposal)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A 2024 dealer proposal for a Vactor 2100i in a Sandpoint council packet lists a customer-supplied 2025 Kenworth T480 6x4, a Roots 824-18 blower with high-temperature shutdown, a 70 GPM at 3,000 PSI jet pump, a 1,300 gal aluminum water tank, a 12 cu. yd. cylindrical debris tank with a 60 in. dump height, a 180 degree telescoping boom, and a hydraulic extending, rotating hose reel for 1 in. by 800 ft hose.",
+   "source_label": "Vactor proposal, City of Sandpoint council packet",
+   "source_url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/sndpointid-meet-ae70dbde0da6404ea9e8e13f5a2ff9c6/ITEM-Attachment-001-04e97ec53b104d4aadd0244a9bdac9ff.pdf",
+   "source_date": "December 10, 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -10741,6 +10741,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "County bid spec for five modular ambulances with module dimensions, aluminum construction, sled testing and where the weight statement goes."
+  },
+  {
+   "slug": "owosso-mi-type-iii-e450-ambulance-bid-2021",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "City of Owosso MI (bid spec)",
+   "models": "Type III on 2022 Ford E-450, 168 in. body",
+   "resource_kind": "spec_guide",
+   "title": "City of Owosso MI: Type III 2022 Ford E-450 ambulance bid",
+   "source_url": "https://www.ci.owosso.mi.us/Portals/0/Files/Bids/Type%20111%20Ford%20E%20450%20Ambulance%20Bid.pdf",
+   "source_date": "July 8, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a Type III ambulance with chassis, body dimensions and construction, Stryker power load, Weldon multiplex electrical and standards."
+  },
+  {
+   "slug": "nc-oems-vehicle-inspection-manual-2022",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "North Carolina Office of EMS (state agency)",
+   "models": "EMS ground vehicles, all permit levels",
+   "resource_kind": "spec_guide",
+   "title": "NC Office of EMS: Vehicle Inspection Manual (revised August 2022)",
+   "source_url": "https://oems.nc.gov/wp-content/uploads/2022/11/Vehicle-Inspection-Manual-Updated-August-2022.pdf",
+   "source_date": "Revised August 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State EMS vehicle inspection manual listing automatic failure items, required equipment and where the vehicle permit decal and certification label are checked."
+  },
+  {
+   "slug": "gapvax-mc1510-dealer-quote-san-clemente-2023",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "GapVax (dealer quote, Plumbers Depot)",
+   "models": "MC1510 combination jet vac on Western Star 47X",
+   "resource_kind": "spec_guide",
+   "title": "GapVax MC1510-3S3S combination unit: dealer quote posted by the City of San Clemente",
+   "source_url": "https://san-clemente.org/home/showpublisheddocument/75594/638297840730670000",
+   "source_date": "August 3, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer quote for a GapVax combination unit listing chassis, debris tank, vacuum pump options, water pump, boom and hose reel."
+  },
+  {
+   "slug": "vactor-2100i-dealer-proposal-sandpoint-2024",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor (dealer proposal, Owen Equipment)",
+   "models": "2100i single engine on 2025 Kenworth T480",
+   "resource_kind": "spec_guide",
+   "title": "Vactor 2100i dealer proposal: City of Sandpoint council packet",
+   "source_url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/sndpointid-meet-ae70dbde0da6404ea9e8e13f5a2ff9c6/ITEM-Attachment-001-04e97ec53b104d4aadd0244a9bdac9ff.pdf",
+   "source_date": "December 10, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer proposal for a Vactor 2100i in a city council packet, listing blower, jet pump, water tank, debris body, boom and hose reels."
   }
  ]
 }
