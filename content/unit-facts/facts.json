@@ -5988,6 +5988,67 @@
    "source_url": "https://rts.i-car.com/crn-2405.html",
    "source_date": "March 17, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-ev-welding-rules",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Volvo",
+   "model": "Electric vehicles",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Volvo Car USA's EV welding statement says to disconnect the 12 V battery and have a certified technician de-energize the high-voltage battery before welding. If welding must happen near an electronic unit or the high-voltage battery, that unit or battery must be removed; Volvo names the inner and outer rocker panels and the passenger floor pan among those areas. A battery with visible casing damage goes to an authorized Volvo workshop.",
+   "source_label": "Volvo Car USA EV welding position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/75862.pdf",
+   "source_date": "Undated (I-CAR posted December 13, 2024)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-no-reconditioned-wheels",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "All models",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Rivian's reconditioned wheels statement (RCI-22-22-001-3, April 28, 2026) says Rivian does not approve damaged and repaired wheels and that wheels should be replaced with Rivian original equipment. Only surface sanding and cosmetic refinishing are allowed, and the lug nut seats and hub mating surfaces must not be refinished.",
+   "source_label": "Rivian RCI-22-22-001-3 reconditioned wheels",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/rivian/position-statements/71355x.pdf",
+   "source_date": "April 28, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-bumper-radar-sensor-repair",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Hyundai",
+   "model": "Models with corner radar or ultrasonic sensors",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Hyundai's January 30, 2025 statement says bumpers with corner radar may be refinished but plastic repairs there are not recommended, and radar-optimized paint should be used where available because high aluminum content can interfere with radar. Ultrasonic sensors must be removed before refinishing and must not be painted. A damaged, contaminated or oversprayed corner radar is replaced and recalibrated per the shop manual.",
+   "source_label": "Hyundai bumper corner radar and ultrasonic sensor position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/hyundai/position-statements/77402.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nissan-ariya-radar-zone-bumper",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Nissan",
+   "model": "ARIYA",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Nissan's ARIYA bumper statement (NPSB/26-970, January 1, 2026) says fillers or putties may not be used in the bumper's side radar zones and that repairs in those zones require a new genuine Nissan bumper. It warns that excessive paint thickness or a bumper painted more than once can hurt ADAS accuracy, and requires a post-repair scan, noting only CONSULT 4 and VI3 can be used on ARIYA.",
+   "source_label": "Nissan ARIYA bumper refinishing position statement NPSB/26-970",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/nissan/position-statements/50757.pdf",
+   "source_date": "January 1, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -5247,6 +5247,71 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "I-CAR's summary of Hyundai's position statement on inspecting the high-voltage battery after structural damage, with damage signs and storage advice."
+  },
+  {
+   "slug": "volvo-ev-welding-statement",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Volvo Car USA",
+   "models": "Volvo electric vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "Volvo Car USA position statement: electric vehicle (EV) welding",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/75862.pdf",
+   "source_date": "Undated (I-CAR posted December 13, 2024)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Volvo Car USA position statement hosted on I-CAR's OEM information portal. Covers disconnecting the 12 V battery, de-energizing the high-voltage battery and when the battery must come out before welding."
+  },
+  {
+   "slug": "rivian-reconditioned-wheels-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Rivian",
+   "models": "All Rivian",
+   "resource_kind": "service_bulletin",
+   "title": "Rivian RCI-22-22-001-3: reconditioned wheels",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/rivian/position-statements/71355x.pdf",
+   "source_date": "April 28, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rivian position statement hosted on I-CAR's OEM information portal. Says Rivian does not approve damaged and repaired wheels and limits wheel work to cosmetic refinishing."
+  },
+  {
+   "slug": "hyundai-bumper-radar-sensor-statement",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": "Hyundai Motor America",
+   "models": "Hyundai models with corner radar or ultrasonic sensors",
+   "resource_kind": "service_bulletin",
+   "title": "Hyundai position statement: repairing front and rear bumpers with corner radar units or ultrasonic sensors",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/hyundai/position-statements/77402.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai position statement hosted on I-CAR's OEM information portal. Covers refinishing and repair limits on bumpers with corner radar and ultrasonic parking sensors."
+  },
+  {
+   "slug": "nissan-ariya-bumper-refinish-statement",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Nissan North America",
+   "models": "Nissan ARIYA",
+   "resource_kind": "service_bulletin",
+   "title": "Nissan position statement NPSB/26-970: ARIYA bumper refinishing requirements",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/nissan/position-statements/50757.pdf",
+   "source_date": "January 1, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Nissan position statement hosted on I-CAR's OEM information portal. Restricts repairs in the ARIYA's side radar zones and requires a post-repair scan with CONSULT 4 and VI3."
   }
  ]
 }
