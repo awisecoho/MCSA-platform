@@ -10452,6 +10452,156 @@
    "source_url": "https://doas.ga.gov/sites/default/files/assets/State%20Purchasing/2022%20Mass%20Transit%20Vehicles%20Specifications/Cat%201%20Coach%20Technical%20Specificationns).pdf",
    "source_date": "2022",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fort-bend-stafford-pierce-saber-specs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Saber FR pumper, 2nd Gen",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A January 2026 Siddons-Martin proposal for Stafford Fire Department lists a Pierce Saber FR pumper (2nd Gen) on a Saber FR 7000 cab with a Paccar MX13 rated 510 hp and 1,850 lb-ft, a 194 in. wheelbase, a 43,500 lb GVW rating, a Hale QMAX-200 single stage pump rated 2,000 GPM, a 500 gallon poly water tank with a 20 gallon Class A foam cell, and 24 ft, 14 ft roof and 10 ft folding ground ladders.",
+   "source_label": "Siddons-Martin proposal for Stafford Fire Department (Fort Bend County agenda)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2026/CCTR/20260226_4070/67099%5FSiddons%2DMartin%5FEmergency%5FGroup%5FPROPOSAL%2Epdf",
+   "source_date": "Proposal dated January 12, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "roanoke-county-aerial-ladder-placards",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Roanoke County VA",
+   "model": "Rear-mount aerial ladder (RFP 2021-096)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Roanoke County RFP 2021-096 (May 2021) for a rear-mount aerial of at least 100 ft requires a placard in the driver's side area that names the third-party certifying agency, date, standard and certificate number, and a plate highly visible to the seated driver that shows overall height, length and gross vehicle weight rating. A pump of at least 1,500 GPM and a 300 gallon tank are options.",
+   "source_label": "Roanoke County RFP 2021-096",
+   "source_url": "https://roanokecountyva.gov/DocumentCenter/View/21106",
+   "source_date": "Issued May 11, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sacramento-pierce-velocity-107-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Velocity Ascendant 107 ft ladder",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Sacramento's 2025 proposal lists a Pierce 107 ft tandem heavy-duty ladder on a Velocity chassis with a Velocity FR 7000 cab, a Cummins X15 rated 525 hp and 1,850 lb-ft, no pump, a 248.5 in. wheelbase, a 141 in. maximum overall height and a 68,050 lb GVWR. It calls for a plate the seated driver can see with overall height, length and GVWR, a permanent plate in the driver's compartment listing fluid quantities and types, and a driver's side placard naming the third-party audit agency, date, standard and certificate number.",
+   "source_label": "City of Sacramento contract supplement 2025-01166",
+   "source_url": "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2025-01166%20Contract%20Supplement%20No.%203%20-%20FY26%20Replacement%20Fire%20Apparatus.pdf",
+   "source_date": "Proposal 05/07/2025; supplement 05/21/2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-rfx-3000025167-aa55-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AA55 on Freightliner M2-106",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana RFx 3000025167 names a Freightliner M2-106 4x2 cab and chassis with a 190 in. wheelbase, a 250 hp Cummins B6.7 and an Allison 3500 RDS with left and right PTO openings, and an Altec AA55 articulating non-over-center aerial (or equal) with a fiberglass upper boom and lower boom insulator. The two-man platform is 24 x 48 x 42 in., rated 700 lb, with a 50 kV liner. The steel utility body is 170 in. long and 94 in. wide, and the front A-frame outrigger spreads 149 in.",
+   "source_label": "Louisiana RFx 3000025167 Attachment B",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8843600-02.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexandria-la-bid-2100-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "City of Alexandria LA",
+   "model": "40 ft telescopic articulating aerial (bid 2100)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Alexandria's 2016 bid 2100 asks for a 2017 Ford F550 4x4 regular cab (or equal) with at least a 6.8 L gas engine and a 19,500 lb GVWR, carrying a telescopic articulating aerial with about 40.6 ft to the platform bottom, at least 45 ft working height and about 29.7 ft side reach. The 24 x 30 x 42 in. platform is rated 400 lb, the H-frame outriggers spread 85.5 in., and a vehicle height placard goes in the cab. It names no aerial maker.",
+   "source_label": "City of Alexandria bid 2100",
+   "source_url": "https://www.cityofalexandriala.com/sites/default/files/docs/rfp/Bid%20%232100%20-%2040%20Foot%20Telescopic%20Articulating%20Aerial%20Device%20%28Bucket%20Truck%29.pdf",
+   "source_date": "Specs prepared July 29, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "flagstaff-altec-at48m-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AT48M on Ford F600",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "An Altec quote for the City of Flagstaff (January 2026) lists an AT48M articulating telescopic aerial with a fiberglass upper boom and articulating arm insulator, an LGSS-132-84 low-side steel service body, and a Ford F600 4x4 regular cab with the 6.7 L Power Stroke rated 330 hp, a 10-speed TorqShift with PTO provision, a 169 in. wheelbase, 84 in. CA and a 22,000 lb GVWR. It puts the vehicle height placard in the cab and the completed service sticker next to the DOT sticker.",
+   "source_label": "Altec quote for City of Flagstaff (Sourcewell)",
+   "source_url": "https://public.destinyhosted.com/flagsdocs/2026/CCMTG/20260217_4584/9781_City_of_Flagstaff_Sourcewell_quote_with_specs.pdf",
+   "source_date": "Quote dated 1/28/2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "port-of-la-ev-aerial-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Port of Los Angeles",
+   "model": "Zero-emission aerial truck (spec 260-98)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Port of Los Angeles spec 260-98 (November 2024) asks for a Class 5 or 6 zero-emission aerial truck with a 22,000 lb GVWR, 169 in. wheelbase and 84 in. CA, a drive battery that lasts a full workday, J1772 charging, at least 47.5 ft to the bucket bottom and 31.2 ft reach, a 400 lb bucket, fiberglass booms rated for work below 46 kV and tested at 100 kV AC to ANSI A92.2, and an aluminum body 132 in. long. Bucket capacity is painted on the rear in 6 in. black numbers.",
+   "source_label": "Port of Los Angeles bid F-1236",
+   "source_url": "https://kentico.portoflosangeles.org/getmedia/37b716bb-7769-42c4-895f-a170311e126a/F-1236-(REQ2304)-EV-Aerial-Trucks-012225",
+   "source_date": "Spec dated November 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honolulu-sheriff-police-utility-upfit",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Hawaii Sheriff Division",
+   "model": "FY 2026 police utility, patrol",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Hawaii's FY 2026 patrol utility spec asks for a 4WD police package SUV with at least an 8 cylinder, 300 hp engine and 7,000 lb GVW, upfit with a Whelen 9XT2P3HIDLE 54 in. lightbar, a Whelen C399SH CORE-S siren with CCTL6 controller and SA315 speaker, a Setina PB400 push bumper, a Troy CC25TH-0912-OS console, Setina PK1156TAH21 front partition and QK2041TAH21 rear partition and seat, and a department-supplied Motorola APX8500 radio.",
+   "source_label": "Hawaii FY 2026 police utility vehicle specifications (patrol)",
+   "source_url": "https://hiepro.ehawaii.gov/resources/186279/Vehicle%20Specifications%20FY%202026%20Police%20Utility%20Vehicles%20patrol%20rev2.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "maine-le-vehicle-setup-console",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "State of Maine",
+   "model": "Ford Utility Interceptor set-up (2027 contract)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Maine's 2026 to 2027 law enforcement set-up contract for the Ford Utility Interceptor puts a vehicle-specific center console holding a Panasonic Toughbook dock, Harris and Kenwood radios, a Whelen or Federal control unit, a WatchGuard camera system and Stalker radar, and mounts the Harris M7300 radio brain behind the passenger rear cargo panel on a floor base plate.",
+   "source_label": "State of Maine contract MA 260107-0066",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/MA%20260107-0066%20Law%20Enforcement%20Vehicle%20Set-Up%202027.pdf",
+   "source_date": "Term Nov 1, 2026 to Oct 31, 2027",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "oelwein-2025-backhoe-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "City of Oelwein IA",
+   "model": "19 ft dig tractor loader backhoe (2025)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Oelwein's 2025 backhoe spec names the Case 590SN, Cat 430 and Deere 410 as comparable and asks for a turbocharged four cylinder diesel of at least 105 net hp (Tier 4 Final), a 4 forward, 3 reverse power shift with at least 24 mph top speed, MFWD, a 19 ft dig depth, an 11 ft 4 in. loader hinge pin height with 7,200 lb lift at full height and a 1.2 cubic yard bucket, an extendable stick with pilot controls, a hydraulic thumb and coupler, and an enclosed cab with heat and A/C.",
+   "source_label": "City of Oelwein 2025 backhoe bid specs",
+   "source_url": "https://www.cityofoelwein.org/sites/default/files/fileattachments/public_works/page/3471/2025_backhoe_bid_specs.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }

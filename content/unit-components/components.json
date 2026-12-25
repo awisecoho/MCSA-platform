@@ -9828,6 +9828,166 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State transit spec for 45 ft commuter coaches with dimensions, engine minimums, transmission, fire suppression controller and fuel tank markings."
+  },
+  {
+   "slug": "fort-bend-stafford-pierce-saber-pumper-2026",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "Pierce Manufacturing",
+   "models": "Saber FR pumper, 2nd Gen, Hale QMAX-200",
+   "resource_kind": "spec_guide",
+   "title": "Pierce Saber FR pumper proposal for Stafford Fire Department (Siddons-Martin, via Fort Bend County agenda)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2026/CCTR/20260226_4070/67099%5FSiddons%2DMartin%5FEmergency%5FGroup%5FPROPOSAL%2Epdf",
+   "source_date": "Proposal dated January 12, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer proposal hosted on a county agenda site for a Pierce Saber FR custom pumper with cab, engine, wheelbase, pump, tank and ground ladders."
+  },
+  {
+   "slug": "roanoke-county-rfp-2021-096-aerial-ladder",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Roanoke County VA (bid spec)",
+   "models": "Heavy-duty rear-mount aerial ladder, 100 ft minimum",
+   "resource_kind": "spec_guide",
+   "title": "Roanoke County RFP 2021-096: heavy duty aerial ladder fire apparatus",
+   "source_url": "https://roanokecountyva.gov/DocumentCenter/View/21106",
+   "source_date": "Issued May 11, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County RFP for a custom rear-mount aerial ladder with pre-piped waterway, with an optional pump and tank and required cab placards."
+  },
+  {
+   "slug": "sacramento-fy26-pierce-velocity-107-ladder",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Pierce Manufacturing",
+   "models": "Velocity Ascendant 107 ft tandem heavy-duty ladder; Enforcer 1500 GPM engine",
+   "resource_kind": "spec_guide",
+   "title": "City of Sacramento FY26 replacement fire apparatus (Golden State Fire Apparatus proposal)",
+   "source_url": "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2025-01166%20Contract%20Supplement%20No.%203%20-%20FY26%20Replacement%20Fire%20Apparatus.pdf",
+   "source_date": "Proposal 05/07/2025; supplement 05/21/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City contract supplement with a dealer proposal for a Pierce 107 ft tandem ladder truck and a Pierce Enforcer engine, including cab plates and placards."
+  },
+  {
+   "slug": "louisiana-rfx-3000025167-altec-aa55",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec",
+   "models": "AA55 articulating aerial on Freightliner M2-106 (representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana RFx 3000025167 Attachment B: articulating aerial device with utility body",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8843600-02.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State bid spec for a non-over-center articulating aerial with fiberglass booms, a utility body and an A-frame outrigger on a Freightliner M2-106 chassis."
+  },
+  {
+   "slug": "alexandria-la-bid-2100-40ft-bucket",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "City of Alexandria LA (bid spec)",
+   "models": "40 ft telescopic articulating aerial on Ford F550 4x4",
+   "resource_kind": "spec_guide",
+   "title": "City of Alexandria bid 2100: 40 ft telescopic articulating aerial device (bucket truck)",
+   "source_url": "https://www.cityofalexandriala.com/sites/default/files/docs/rfp/Bid%20%232100%20-%2040%20Foot%20Telescopic%20Articulating%20Aerial%20Device%20%28Bucket%20Truck%29.pdf",
+   "source_date": "Specs prepared July 29, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a 40 ft telescopic articulating aerial on a Ford F550 4x4 with H-frame outriggers, platform and service body minimums."
+  },
+  {
+   "slug": "flagstaff-altec-at48m-f600-2026",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Utility body",
+   "maker": "Altec",
+   "models": "AT48M on Ford F600 4x4 with LGSS-132-84 body",
+   "resource_kind": "spec_guide",
+   "title": "Altec AT48M quote with specs for the City of Flagstaff (Sourcewell contract)",
+   "source_url": "https://public.destinyhosted.com/flagsdocs/2026/CCMTG/20260217_4584/9781_City_of_Flagstaff_Sourcewell_quote_with_specs.pdf",
+   "source_date": "Quote dated 1/28/2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec quote on a city council agenda listing the AT48M aerial, LGSS low-side service body, Ford F600 chassis, engine, ratings and decal locations."
+  },
+  {
+   "slug": "port-of-la-f1236-ev-aerial-truck",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Port of Los Angeles (bid spec)",
+   "models": "Class 5 or 6 zero-emission aerial truck",
+   "resource_kind": "spec_guide",
+   "title": "Port of Los Angeles bid F-1236, spec 260-98: zero-emission aerial trucks",
+   "source_url": "https://kentico.portoflosangeles.org/getmedia/37b716bb-7769-42c4-895f-a170311e126a/F-1236-(REQ2304)-EV-Aerial-Trucks-012225",
+   "source_date": "Spec dated November 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Port bid spec for a battery electric aerial truck with boom height, insulation rating, bucket capacity, body, ePTO and J1772 charging."
+  },
+  {
+   "slug": "honolulu-sheriff-fy26-police-utility-patrol",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "Hawaii Sheriff Division (bid spec)",
+   "models": "Police package 4WD utility, model year 2026 or later",
+   "resource_kind": "spec_guide",
+   "title": "Hawaii FY 2026 police utility vehicle specifications, patrol (rev 2)",
+   "source_url": "https://hiepro.ehawaii.gov/resources/186279/Vehicle%20Specifications%20FY%202026%20Police%20Utility%20Vehicles%20patrol%20rev2.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State bid spec for a police package utility listing the Whelen lighting and siren, Setina partition and push bumper, and Troy console to be installed."
+  },
+  {
+   "slug": "maine-ma-260107-0066-le-vehicle-setup",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Console and mounts",
+   "maker": "State of Maine (contract)",
+   "models": "Ford Utility Interceptor law enforcement set-up",
+   "resource_kind": "spec_guide",
+   "title": "State of Maine contract MA 260107-0066: law enforcement vehicle set-up 2027",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/MA%20260107-0066%20Law%20Enforcement%20Vehicle%20Set-Up%202027.pdf",
+   "source_date": "Term Nov 1, 2026 to Oct 31, 2027",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State upfit contract listing the console contents, radio mounting location and control units for a Ford Utility Interceptor set-up."
+  },
+  {
+   "slug": "oelwein-2025-backhoe-bid-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "City of Oelwein IA (bid spec)",
+   "models": "19 ft dig, 110 hp tractor loader backhoe (Case 590SN, Cat 430, Deere 410 or comparable)",
+   "resource_kind": "spec_guide",
+   "title": "City of Oelwein 2025 backhoe bid specs",
+   "source_url": "https://www.cityofoelwein.org/sites/default/files/fileattachments/public_works/page/3471/2025_backhoe_bid_specs.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid form for a 4WD tractor loader backhoe with engine, transmission, loader, backhoe, cab and electrical minimums."
   }
  ]
 }
