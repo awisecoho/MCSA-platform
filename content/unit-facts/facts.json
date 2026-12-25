@@ -10196,6 +10196,142 @@
    "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2421",
    "source_date": "2024 model year",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bme-flagstaff-cascade-tender-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "BME Fire Trucks",
+   "model": "Cascade tender (Flagstaff, AZ)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "BME's 2024 proposal to Flagstaff Fire Department covers two 3,000 gallon Cascade tenders on a 2025 Freightliner 114SD Plus with a Cummins X12 rated 500 hp at 1900 RPM and 1,700 lb-ft at 1000 RPM, a 234 in. (5950 mm) wheelbase, a Waterous CSUC22 1500 GPM single stage pump, and a Waterous intake dump valve. It says a data plaque shall be installed on the inside of the cab, and another plaque shall show the truck serial and production number.",
+   "source_label": "BME proposal EM10673-0003 (Flagstaff Fire Department)",
+   "source_url": "https://public.destinyhosted.com/flagsdocs/2024/CCMTG/20240826_4040/8140_Exhibit_A_-_Quote_%26_Specs.pdf",
+   "source_date": "Proposal dated 6/11/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "stainless-repair-princeton-tanker-tags",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Stainless & Repair, Inc.",
+   "model": "3,000 gal tanker (Princeton, WI)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Stainless & Repair's proposal 160873C describes a 3,000 gallon tank with a 12-gauge type 304L stainless inner shell, a Hale APS-500 midship pump rated 500 GPM at 150 PSI, Newton 10 in. Kwik-Dump valves (model 1070-34), and a Zico powered rack on the passenger side for a 3,500 gallon portable pool. It says the tank will have a serial tag on the driver's side certifying capacity, and the pump maker's identification plate with serial number, model number and performance goes on the pump operator panel.",
+   "source_label": "Stainless & Repair proposal 160873C",
+   "source_url": "https://townofmecanwi.gov/wp-content/uploads/2023/01/160873C-Princeton-Proposal.pdf",
+   "source_date": "December 4, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexis-demo-2647-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Alexis Fire Equipment",
+   "model": "Demo #2647 3,000 gal tanker",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Alexis's proposal for demo #2647 lists a 2025 International HX620 6x4 with a 242 in. wheelbase and 173 in. CA, a Cummins X15 rated 500 hp at 1900 RPM, a Waterous CXVC20 pump rated 1500 GPM at 150 psi, a 3,000 gallon polypropylene tank, a rear 10 x 10 in. Newton swivel dump (model 6012SW-34), and a Ziamatic hydraulic fold-a-tank bracket (model PTS-HA). It calls for a fluid plate in the driving compartment, a GVWR and GAWR certification label on the vehicle, and a pump test plate at the pump operator's position.",
+   "source_label": "Alexis proposal AFE-2647",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2647/afe_2647_binder.pdf",
+   "source_date": "Proposal dated 05/10/24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-sewer-226-000a-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Combination vacuum/jet sewer truck (226-000A)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 226-000A (rev. 2/13/2024) asks for a chassis of at least 66,000 lb GVWR with a diesel of at least 410 hp, an Allison 4500RDS, a 15 cubic yard steel debris tank, 1,500 gallons of water, a positive displacement blower of 4,500 CFM, a high-pressure pump of 80 GPM at 2,500 PSI, a reel with 400 ft of 1 in. hose, and an 8 in. boom with 24 ft reach. It names a Freightliner 114SD with a Vactor 2100i as representative.",
+   "source_label": "Louisiana DOTD spec 226-000A",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8792900-02.pdf",
+   "source_date": "Rev. 2/13/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "whitestown-vactor-2100i-pd-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i PD (Whitestown, IN proposal)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The dealer proposal in Whitestown's 2022 bid packet offers a Vactor 2100i PD on a Kenworth T880 tandem with an MX-13 rated 455 hp and an Allison automatic, a 12 cubic yard Ex-Ten steel debris body, a 1,300 gallon aluminum water tank, a jet pump of 80 GPM at 2,500 PSI, a Roots 1024 blower rated 3,450 CFM at 18 in. Hg, a reel holding 800 ft of 1 in. hose, and a 10 ft telescoping boom with 180 degree rotation. The town's spec had asked for 100 GPM at 2,500 PSI.",
+   "source_label": "Town of Whitestown combination sewer cleaner bid packet",
+   "source_url": "https://whitestown.in.gov/wp-content/uploads/2022/12/Town-of-Whitestown-Request-for-Proposals-Combination-Sewer-Cleaner-Complete-Bid-Submission.pdf",
+   "source_date": "November 17, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "county-connection-heavy-duty-bus-2025",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "County Connection",
+   "model": "Heavy-duty low-floor bus (RFP 2025-MA-02)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "County Connection's 2025 heavy-duty bus spec covers 30, 35 and 40 ft low-floor buses 102 in. wide, with a Cummins ISL diesel of at least 280 BHP, a Voith four-speed automatic with integral retarder, two DEKA 8D batteries outside the engine compartment, a 34 in. clear front door, and an Amerex AVT dry chemical fire suppression system. It leaves the location of the metal emergency exit decals for the agency to decide.",
+   "source_label": "County Connection technical specifications, RFP 2025-MA-02",
+   "source_url": "https://countyconnection.com/wp-content/uploads/2025/06/Tech-Specs-Heavy-Duty-Bus-2025.pdf",
+   "source_date": "2025 (no day printed)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jackson-county-ia-tandem-dump-fy26",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Jackson County, IA",
+   "model": "Tandem axle dump chassis (FY26)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jackson County's March 2025 bid asks for two tandem axle trucks of at least 64,000 lb GVWR with an inline six diesel of at least 450 hp and 1,700 lb-ft, an Allison 4500 RDS, a 20,000 lb front axle and 46,000 lb rear tandem with lockers, a wheelbase of about 180 in., and 135 to 145 in. cab to tandem for a 14 to 15 ft dump body bought separately. It requires the title to list the owner as Jackson County.",
+   "source_label": "Jackson County, IA request for bids, FY26 tandem trucks",
+   "source_url": "https://jacksoncounty.iowa.gov/files/bid_notices/rfb_dump_truck_fy26_091907.pdf",
+   "source_date": "March 20, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-140-000e-spec",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Class 5 dump with crane (140-000E)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 140-000E (rev. 12/12/2024) asks for a 19,500 lb GVWR cab and chassis with a 6.6 L diesel of 350 hp and 700 lb-ft, an Allison 1750 RDS, a 3 cubic yard (water level) high tensile steel dump body with a 3/16 in. floor, an 8 ton NTEA Class 20 scissor hoist, and a double-acting tailgate. It names an International CV chassis, Warren U-11 body and Davit OZ1000DAV-DCW crane as representative.",
+   "source_label": "Louisiana DOTD spec 140-000E",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8615400-02.pdf",
+   "source_date": "Rev. 12/12/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-156-200d-spec",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Tandem dump with snow equipment (156-200D)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 156-200D (rev. 8/3/2026) asks for a tandem dump of 78,000 lb GVWR with a removable pusher axle (58,000 lb without), a 15 L diesel of 450 hp, an Allison 4500 RDS, a 12 cubic yard body 15 ft long inside, a Mailhot CS 140-5.5-3DA or equal trunnion hoist, a high-lift tailgate, an Aero Series 575 tarp, a 12 ft plow, a 10 ft underbody scraper and a 10.5 cubic yard spreader with two 225 gallon prewet tanks. It places the fuel tank on the left side under the cab and calls for metal tags on hydraulic couplers.",
+   "source_label": "Louisiana DOTD spec 156-200D",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/9046200-02.pdf",
+   "source_date": "Rev. 8/3/2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

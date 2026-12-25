@@ -9555,6 +9555,151 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State vehicle contract spec page for the 2024 Tahoe PPV with engine, power, transmission, police alternator, auxiliary battery and police package items."
+  },
+  {
+   "slug": "bme-flagstaff-cascade-tender-proposal",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "BME Fire Trucks",
+   "models": "Cascade 3,000 gal tender on 2025 Freightliner 114SD Plus",
+   "resource_kind": "spec_guide",
+   "title": "BME proposal EM10673-0003: two Freightliner 114SD Cascade tenders for Flagstaff Fire Department, AZ",
+   "source_url": "https://public.destinyhosted.com/flagsdocs/2024/CCMTG/20240826_4040/8140_Exhibit_A_-_Quote_%26_Specs.pdf",
+   "source_date": "Proposal dated 6/11/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder proposal for 3,000 gallon tenders with chassis, engine, wheelbase, Waterous pump, intake dump valve and data plaque placement."
+  },
+  {
+   "slug": "stainless-repair-princeton-tanker-160873c",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Stainless & Repair, Inc.",
+   "models": "3,000 gal stainless tanker (proposal 160873C)",
+   "resource_kind": "spec_guide",
+   "title": "Stainless & Repair proposal 160873C: 3,000 gallon tanker for Princeton Volunteer Fire and Rescue, WI",
+   "source_url": "https://townofmecanwi.gov/wp-content/uploads/2023/01/160873C-Princeton-Proposal.pdf",
+   "source_date": "December 4, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder proposal for a stainless 3,000 gallon tanker with Hale pump, Newton dump valves, powered portable tank rack and tag placement."
+  },
+  {
+   "slug": "alexis-demo-2647-tanker-binder",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Dump valve",
+   "maker": "Alexis Fire Equipment",
+   "models": "Demo #2647 3,000 gal tanker on 2025 International HX620",
+   "resource_kind": "spec_guide",
+   "title": "Alexis proposal AFE-2647: 3,000 gallon tanker demo unit",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2647/afe_2647_binder.pdf",
+   "source_date": "Proposal dated 05/10/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder spec binder for a 3,000 gallon poly tanker with chassis, engine, Waterous pump, Newton swivel dump, Ziamatic tank rack and required plates."
+  },
+  {
+   "slug": "louisiana-dotd-combination-sewer-226-000a",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Combination vacuum/jet sewer truck (Freightliner 114SD with Vactor 2100i representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 226-000A: sewer cleaning truck, combination vacuum/jet",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8792900-02.pdf",
+   "source_date": "Rev. 2/13/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a Class 8 combination sewer cleaner with chassis, debris tank, water tanks, blower, high-pressure pump, hose reel and boom."
+  },
+  {
+   "slug": "whitestown-in-vactor-2100i-pd-proposal",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor (dealer proposal)",
+   "models": "2100i PD on Kenworth T880 tandem",
+   "resource_kind": "spec_guide",
+   "title": "Town of Whitestown, IN combination sewer cleaner RFP with Vactor 2100i PD dealer proposal",
+   "source_url": "https://whitestown.in.gov/wp-content/uploads/2022/12/Town-of-Whitestown-Request-for-Proposals-Combination-Sewer-Cleaner-Complete-Bid-Submission.pdf",
+   "source_date": "November 17, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town bid packet with a dealer proposal for a Vactor 2100i PD giving debris body, water tank, jet pump, blower, hose reel and boom figures."
+  },
+  {
+   "slug": "county-connection-heavy-duty-bus-2025-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "County Connection (bid spec)",
+   "models": "30, 35 and 40 ft heavy-duty low-floor bus (RFP 2025-MA-02)",
+   "resource_kind": "spec_guide",
+   "title": "County Connection technical specifications: heavy-duty bus, RFP 2025-MA-02",
+   "source_url": "https://countyconnection.com/wp-content/uploads/2025/06/Tech-Specs-Heavy-Duty-Bus-2025.pdf",
+   "source_date": "2025 (no day printed)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Transit agency spec for heavy-duty low-floor buses with engine, transmission, batteries, doors, fire suppression and decal rules."
+  },
+  {
+   "slug": "jackson-county-ia-tandem-dump-chassis-fy26",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Jackson County, IA (bid spec)",
+   "models": "Tandem axle truck chassis, 64,000 lb GVWR (dump body bought separately)",
+   "resource_kind": "spec_guide",
+   "title": "Jackson County, IA request for bids: two tandem axle trucks, FY26",
+   "source_url": "https://jacksoncounty.iowa.gov/files/bid_notices/rfb_dump_truck_fy26_091907.pdf",
+   "source_date": "March 20, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid for tandem axle dump truck chassis with GVWR, engine, transmission, axles, wheelbase and cab to tandem."
+  },
+  {
+   "slug": "louisiana-dotd-class5-dump-crane-140-000e",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "19,500 lb GVWR cab and chassis with 3 to 4 cu. yd. dump body and crane (International CV, Warren U-11 representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 140-000E: cab and chassis with dump body and crane",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8615400-02.pdf",
+   "source_date": "Rev. 12/12/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a Class 5 dump with crane giving chassis, engine, body steel, hoist class and tailgate."
+  },
+  {
+   "slug": "louisiana-dotd-tandem-dump-plow-156-200d",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Tandem dump with pusher axle, plow, scraper and spreader (Freightliner 114SD or International HX, Viking Cives body representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 156-200D: tandem dump truck with snow and ice equipment",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/9046200-02.pdf",
+   "source_date": "Rev. 8/3/2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a tandem dump with pusher axle, 12 ft plow, underbody scraper and prewet spreader, with hoist, tailgate, tarp and hydraulics."
   }
  ]
 }
