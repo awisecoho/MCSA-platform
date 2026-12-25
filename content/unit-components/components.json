@@ -12433,6 +12433,135 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Humboldt General Hospital District trustees' board packet with an updated dealer proposal for two Type I demonstrator ambulances, a Braun Chief XL and a Demers MXP170, both on Ford F-450 4x4 diesel chassis, plus the Braun dealer demo quote and the Demers specification summary."
+  },
+  {
+   "slug": "sewer-equipment-900-eco-cleaner-2017",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Sewer Equipment",
+   "models": "Model 900 ECO jet vac combination unit",
+   "resource_kind": "product_page",
+   "title": "Cleaner magazine product focus on the Sewer Equipment Model 900 ECO (trade press)",
+   "source_url": "https://www.cleaner.com/g/product-focus/2017/10/jet-vac-combo-units-sewer-equipment-model-900-eco",
+   "source_date": "October 23, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trade publication product focus on the Sewer Equipment Model 900 ECO combination jet vac, giving debris body sizes, water tank capacity, pump options and blower rating."
+  },
+  {
+   "slug": "versalift-sst-40-eih-whitestown-2022",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift (dealer quote)",
+   "models": "SST-40-EIH insulated on 2022 Ford F-550 4x4, 84 in CA",
+   "resource_kind": "spec_guide",
+   "title": "Versalift SST-40-EIH dealer sales quote for Whitestown Municipal Utility, IN",
+   "source_url": "https://whitestown.in.gov/wp-content/uploads/2022/12/JDC-Bucket-Truck.pdf",
+   "source_date": "November 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer sales quote posted by the Town of Whitestown, Indiana for a Versalift SST-40-EIH insulated articulating telescopic aerial on a 2022 Ford F-550 4x4. Lists working height, insulation, ANSI category, platform size and capacity, hydraulics, chassis and service body."
+  },
+  {
+   "slug": "mobile-al-bid-5193-40ft-aerial",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "City of Mobile AL (bid spec)",
+   "models": "VST-40 insulated articulated telescopic or equivalent on Ford F550 4x2, 84 in CA",
+   "resource_kind": "spec_guide",
+   "title": "City of Mobile, AL bid 5193 for a 40 ft insulated aerial device on a 4x2 chassis",
+   "source_url": "https://www.cityofmobile.org/bids_files/bid_5193_copy.pdf",
+   "source_date": "August 14, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City of Mobile, Alabama Motor Pool bid sheet for a 40 ft insulated articulated telescopic aerial device (VST-40 or equivalent) on a Ford F550 4x2 or equal. Gives working and platform heights, travel height, rotation, hydraulic pressure, outriggers, service body and lighting requirements."
+  },
+  {
+   "slug": "schwarze-a4-a7-contract-sw04-18a",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Schwarze Industries",
+   "models": "A4 Storm, A7 Tornado and A7 Zephyr regenerative air sweepers",
+   "resource_kind": "spec_guide",
+   "title": "Sweeping equipment contract SW04-18A listing for Schwarze regenerative air sweepers (city council packet)",
+   "source_url": "https://public.destinyhosted.com/hidaldocs/2019/CC/20191008_3411/72541_SW-04-18A.pdf",
+   "source_date": "Contract term April 1, 2018 to March 31, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sweeping equipment contract SW04-18A product listing found in a city council packet, giving the auxiliary engine, hopper size, water tank and sweep path for the Schwarze A4 Storm, A7 Tornado and A7 Zephyr."
+  },
+  {
+   "slug": "genesis-bumper-radar-sensor-statement",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": "Genesis Motor America",
+   "models": "Genesis vehicles with corner radar or ultrasonic sensors",
+   "resource_kind": "service_bulletin",
+   "title": "Genesis position statement: repairing front and rear bumpers with corner radar units or ultrasonic sensors",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/genesis/position-statements/77403.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Genesis position statement hosted on I-CAR's OEM information portal. Covers refinishing and repair limits on bumpers with corner radar units and ultrasonic sensors."
+  },
+  {
+   "slug": "hyundai-use-of-heat-statement-2025",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Hyundai Motor America",
+   "models": "All Hyundai models",
+   "resource_kind": "service_bulletin",
+   "title": "Hyundai position statement: use of heat while repairing damaged structural and non-structural components",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/hyundai/position-statements/77401.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai position statement hosted on I-CAR's OEM information portal. Covers where heat may be used, which steels may be cold straightened, and which parts must be replaced."
+  },
+  {
+   "slug": "genesis-use-of-heat-statement-2025",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Genesis Motor America",
+   "models": "All Genesis models",
+   "resource_kind": "service_bulletin",
+   "title": "Genesis position statement: use of heat while repairing damaged structural and non-structural components",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/genesis/position-statements/77400.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Genesis position statement hosted on I-CAR's OEM information portal. Covers where heat may be used, which steels may be cold straightened, and which parts must be replaced."
+  },
+  {
+   "slug": "icar-tesla-scanning-position-2024",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Tesla",
+   "models": "Tesla vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "I-CAR RTS article: Tesla position on pre- and post-repair system scanning (update)",
+   "source_url": "https://rts.i-car.com/crn-2117.html",
+   "source_date": "June 7, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "I-CAR Repairability Technical Support article summarizing Tesla's position on pre- and post-repair scanning and the Tesla service tools used for diagnosis."
   }
  ]
 }

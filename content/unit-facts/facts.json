@@ -13481,6 +13481,127 @@
    "source_url": "https://res.cloudinary.com/dpmykpsih/image/upload/humboldt-site-391/media/bb8b3a8a1f1044ca9f07a68987967045/board-packet-542021.pdf",
    "source_date": "May 4, 2021",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sewer-equipment-900-eco-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Sewer Equipment",
+   "model": "Model 900 ECO jet vac combination unit",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A Cleaner magazine product focus (October 2017) says the Sewer Equipment Model 900 ECO is available in 9, 12 or 15 yard debris capacities, carries 900 to 2,000 gallons of water in Duraprolene tanks, offers single-piston and triplex pump options at 55 to 80 gpm at 2,000 to 3,000 psi, uses a 4,400 cfm blower at 18 inches Hg, and has a Hydro Drive powertrain that eliminates the need for a transfer case.",
+   "source_label": "Cleaner magazine product focus (trade press)",
+   "source_url": "https://www.cleaner.com/g/product-focus/2017/10/jet-vac-combo-units-sewer-equipment-model-900-eco",
+   "source_date": "October 23, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "versalift-sst-40-eih-f550-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Versalift",
+   "model": "SST-40-EIH insulated on 2022 Ford F-550 4x4, 84 in CA",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a dealer sales quote for Whitestown Municipal Utility, IN (November 2022), a Versalift SST-40-EIH insulated 40 ft articulating telescopic aerial had a 45 ft working height, a fiberglass inner boom with a 42 in gap fully retracted and a 12 in chassis insulating gap, ANSI A92.2 Category C rating for 46 kV and below, a 350 lb platform capacity on an end-mounted 24 x 30 x 42 in fiberglass platform with 180 degree hydraulic rotator, continuous rotation, and a 5 GPM open center hydraulic system with a 15 gal reservoir and 12 V DC backup pump. The chassis was a 2022 Ford F-550 4x4 with 84 in CA, 19,500 lb GVWR and 6.7L Power Stroke diesel, with a 132 x 40 x 94 in service body.",
+   "source_label": "Dealer sales quote posted by the Town of Whitestown, IN",
+   "source_url": "https://whitestown.in.gov/wp-content/uploads/2022/12/JDC-Bucket-Truck.pdf",
+   "source_date": "November 15, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mobile-al-bid-5193-aerial-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "City of Mobile AL (bid spec)",
+   "model": "VST-40 insulated articulated telescopic or equivalent on Ford F550 4x2, 84 in CA",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "City of Mobile, AL bid 5193 (August 2018) asks for a VST-40 insulated articulated telescopic aerial device or equivalent on a 2018 or newer Ford F550 4x2 or equal with 84 in cab to axle. Among its listed figures are a 45 ft 4 in working height, a 40 ft 4 in height to the bottom of the platform, a 10 ft 6 in stowed travel height, 360 degree continuous rotation and a 3000 psi hydraulic system, with one set of outriggers mounted behind the cab and an insulated bucket with rain cover.",
+   "source_label": "City of Mobile, AL bid 5193 bid sheet and specifications",
+   "source_url": "https://www.cityofmobile.org/bids_files/bid_5193_copy.pdf",
+   "source_date": "August 14, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "schwarze-a4-a7-sweeper-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Schwarze Industries",
+   "model": "A4 Storm, A7 Tornado and A7 Zephyr regenerative air sweepers",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A sweeping equipment contract SW04-18A listing (term April 2018 to March 2020) gives the Schwarze A4 Storm regenerative air sweeper a Yanmar 4TN98C 68 hp diesel auxiliary engine, a 4.5 cu yd hopper, a 130 gal water tank and a 120 in maximum standard sweep path. The A7 Tornado and A7 Zephyr each have a Deere 4045T 115 hp diesel auxiliary engine, an 8.4 cu yd hopper, a 250 gal water tank and a 144 in maximum standard sweep path.",
+   "source_label": "Sweeping equipment contract SW04-18A product listing (city council packet)",
+   "source_url": "https://public.destinyhosted.com/hidaldocs/2019/CC/20191008_3411/72541_SW-04-18A.pdf",
+   "source_date": "Contract term April 1, 2018 to March 31, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "genesis-bumper-radar-sensor-repair",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Genesis",
+   "model": "Genesis vehicles with corner radar or ultrasonic sensors",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Genesis's January 30, 2025 statement says touch-up paint may be used on bumpers in the areas in front of corner radar units, with the radar optimized paint formula used if available, but plastic repairs to the front and rear bumpers are not recommended. Radars are masked off or removed during bumper work, and a damaged, contaminated or oversprayed radar is replaced and recalibrated. Ultrasonic sensors are removed before refinishing, must not be painted, and are replaced with pre-painted parts if damaged, contaminated or oversprayed.",
+   "source_label": "Genesis bumper corner radar and ultrasonic sensor position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/genesis/position-statements/77403.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-use-of-heat-limits",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Hyundai",
+   "model": "All models",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Hyundai's January 30, 2025 statement says heat up to 752 F (400 C) may be used to straighten damaged mild and high strength structural steel, but the heated areas must then be replaced and may not be reused. No heat may be used on ultra-high strength steel structural parts or on non-structural parts such as doors, hood, roof, outer fenders, trunk or tailgate and outer quarter panels. Mild and high strength structural steel may be cold straightened, while damaged ultra-high strength parts are replaced at factory seams.",
+   "source_label": "Hyundai use of heat position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/hyundai/position-statements/77401.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "genesis-use-of-heat-limits",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Genesis",
+   "model": "All models",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Genesis's January 30, 2025 statement says heat up to 752 F (400 C) may be used to straighten damaged mild and high strength structural steel, but the heated areas must then be replaced and may not be reused. No heat may be used on ultra-high strength steel structural parts or on non-structural parts such as doors, hood, roof, outer fenders, trunk or tailgate and outer quarter panels. Mild and high strength structural steel may be cold straightened, while damaged ultra-high strength parts are replaced at factory seams.",
+   "source_label": "Genesis use of heat position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/genesis/position-statements/77400.pdf",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tesla-scanning-position",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Tesla vehicles",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "An I-CAR RTS article (updated June 7, 2024) says Tesla does not have a position statement requiring a pre- and post-repair scan, but scanning is part of the OEM repair procedures. Tesla uses event-based alerts rather than diagnostic trouble codes, so without Toolbox software and wiring adaptors an OBDII connector may not give normal access to vehicle data. The tools named are Service Mode on the touchscreen, Service Mode Plus with a Toolbox subscription, and Toolbox diagnostic software.",
+   "source_label": "I-CAR RTS article on Tesla pre- and post-repair scanning",
+   "source_url": "https://rts.i-car.com/crn-2117.html",
+   "source_date": "June 7, 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }
