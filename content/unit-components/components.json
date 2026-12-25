@@ -8001,6 +8001,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "CASE's North American product page for the CX220E, with engine, power and key features."
+  },
+  {
+   "slug": "boston-ems-ambulance-rfi-2026",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Boston Public Health Commission (RFI)",
+   "models": "Type I module on Ford F-450 4x2 diesel",
+   "resource_kind": "spec_guide",
+   "title": "Boston EMS ambulance design and procurement RFI",
+   "source_url": "https://www.boston.gov/sites/default/files/file/2026/11/Boston%20EMS%20Ambulance%20RFI.pdf",
+   "source_date": "Issued November 16, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Boston EMS request for information describing its current reference Type I ambulance build, module, electrical and power cot setup. Market research only, not a solicitation."
+  },
+  {
+   "slug": "canton-ct-type-i-ambulance-rfp-2021",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Town of Canton, CT (RFP)",
+   "models": "Type I, Class I module on Chevrolet Silverado 4500HD 4x4",
+   "resource_kind": "spec_guide",
+   "title": "Town of Canton Volunteer Fire and EMS: 2021 Type I ambulance RFP",
+   "source_url": "https://townofcantonct.gov/filestorage/19342/20467/20469/Final_2021_Ambulance_RFP.pdf",
+   "source_date": "Proposals due May 7, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town specification for a Type I ambulance with module dimensions, KKK-A-1822F change notices, AMD and SAE test standards, and power cot mount."
+  },
+  {
+   "slug": "modot-mechanical-broom-sweeper-spec-item2",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Missouri DOT (bid spec)",
+   "models": "Mechanical broom sweeper with vacuum-assist filtration",
+   "resource_kind": "spec_guide",
+   "title": "MoDOT: mechanical broom with vacuum-assist filtration street sweeper (Item #2)",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/streetsweeperspecifications-item2.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT purchase specification for a mechanical broom sweeper, with hopper, water system, engine and chassis minimums."
+  },
+  {
+   "slug": "kentucky-school-bus-specs-2024",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Kentucky Department of Education",
+   "models": "Type A, C and D school buses",
+   "resource_kind": "spec_guide",
+   "title": "2024 Kentucky Minimum Specifications for School Buses",
+   "source_url": "https://education.ky.gov/districts/trans/Documents/2024%20Kentucky%20Minimum%20Specifications%20for%20School%20Buses.pdf",
+   "source_date": "No date printed (2024 edition)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State minimum specifications for school bus chassis and bodies, including special needs and alternative fuel buses."
+  },
+  {
+   "slug": "heil-pt1100-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil Environmental",
+   "models": "PT1100 rear loader",
+   "resource_kind": "spec_guide",
+   "title": "Heil PT1100 rear loader brochure",
+   "source_url": "https://heil.com/wp-content/uploads/2021/09/PT1100-US-brochure-2025.pdf",
+   "source_date": "Copyright 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil brochure with body capacities, hopper size, cycle time, hydraulics and minimum chassis ratings for each body size."
+  },
+  {
+   "slug": "heil-durapack-5000-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil Environmental",
+   "models": "DuraPack 5000 high-compaction rear loader",
+   "resource_kind": "spec_guide",
+   "title": "Heil DuraPack 5000 rear loader brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/DuraPack-5000-brochure-2025.pdf",
+   "source_date": "Copyright 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil brochure with body capacities, hopper size, cycle times, hydraulics and minimum chassis ratings."
+  },
+  {
+   "slug": "xl-fleet-electric-curbtender-quantum-flyer",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "XL Fleet with Curbtender",
+   "models": "XLE Curbtender Quantum battery electric rear loader",
+   "resource_kind": "product_page",
+   "title": "XL Electric Curbtender Quantum flyer (hosted on the California HVIP site)",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2022/02/XLE_CurbtenderQuantum_Flyer.pdf",
+   "source_date": "Copyright 2021 (preliminary specifications)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Maker flyer for a battery electric small rear loader on a Ford F-600 chassis cab, hosted on California's HVIP voucher program site."
   }
  ]
 }

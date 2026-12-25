@@ -8618,6 +8618,126 @@
    "source_url": "https://www.casece.com/en-us/northamerica/products/excavators/large-excavators/cx220e",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "boston-ems-reference-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Boston Public Health Commission (RFI)",
+   "model": "Type I on Ford F-450",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Boston EMS's November 2026 RFI describes its current reference build as a Liberty Type I 156 in. module with 72 in. interior headroom on a Ford F-450 4x2 diesel chassis with a 169 in. wheelbase, full-seam-welded aluminum body of .125 in. minimum, KKK-A-1822F, and a customer-supplied Stryker Power-LOAD in the module floor. It says this is a reference, not a required spec.",
+   "source_label": "Boston EMS ambulance RFI",
+   "source_url": "https://www.boston.gov/sites/default/files/file/2026/11/Boston%20EMS%20Ambulance%20RFI.pdf",
+   "source_date": "Issued November 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "boston-ems-electrical",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Boston Public Health Commission (RFI)",
+   "model": "Type I on Ford F-450",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The Boston EMS RFI lists five Optima Yellowtop D34/78 batteries (a sealed, vented fifth for the mobile data terminal), a 20 amp shoreline inlet, a 45 amp battery converter, nine Whelen LED dome lights, and a 24,000 BTU condenser with a 30,000 BTU evaporator.",
+   "source_label": "Boston EMS ambulance RFI",
+   "source_url": "https://www.boston.gov/sites/default/files/file/2026/11/Boston%20EMS%20Ambulance%20RFI.pdf",
+   "source_date": "Issued November 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "canton-ct-ambulance-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Town of Canton, CT (RFP)",
+   "model": "Type I on Chevrolet Silverado 4500HD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Canton's 2021 Type I, Class I ambulance RFP calls for a Chevrolet Silverado 4500HD diesel 4x4 with a 165 in. wheelbase and 84 in. cab to axle, a 156 in. module with at least 72.0 in. interior height, 286.75 in. overall length, 98 in. width and no more than 112 in. height, built to KKK-A-1822F with change notices 8, 9 and 10 and SAE J3026, J3027, J3043 and J3058.",
+   "source_label": "Town of Canton 2021 ambulance RFP",
+   "source_url": "https://townofcantonct.gov/filestorage/19342/20467/20469/Final_2021_Ambulance_RFP.pdf",
+   "source_date": "Proposals due May 7, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "modot-broom-sweeper-minimums",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Missouri DOT (bid spec)",
+   "model": "Mechanical broom sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "MoDOT's Item #2 spec for a mechanical broom sweeper with vacuum-assist filtration calls for a hopper of at least 4 cubic yards, a water reservoir of at least 300 gallons, a turbocharged diesel sweeper engine of at least four cylinders, a chassis engine of at least 200 hp, and a chassis of at least 32,000 lb GVWR, painted highway yellow.",
+   "source_label": "MoDOT street sweeper spec Item #2",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/streetsweeperspecifications-item2.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kentucky-school-bus-paint",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Kentucky Department of Education",
+   "model": "Type A, C and D school buses",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Kentucky's 2024 minimum school bus specifications have the chassis maker paint the chassis and front bumper black, and the front fenders, cowl and hood National School Bus Chrome (yellow), Federal Standard 595A color 13432, with lead-free paint.",
+   "source_label": "2024 Kentucky Minimum Specifications for School Buses",
+   "source_url": "https://education.ky.gov/districts/trans/Documents/2024%20Kentucky%20Minimum%20Specifications%20for%20School%20Buses.pdf",
+   "source_date": "No date printed (2024 edition)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-pt1100-chassis-minimums",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil Environmental",
+   "model": "PT1100",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil's 2025 PT1100 brochure lists 13, 16, 18, 20 and 26 cubic yard bodies with a 3.0 cubic yard hopper and a 15 to 17 second cycle. Minimum chassis GVWR runs from 29,000 lb (13 yd) to 48,000 lb (26 yd), and Heil says chassis below these minimums will not be mounted. Only the 26 yd body cannot be single axle.",
+   "source_label": "Heil PT1100 brochure",
+   "source_url": "https://heil.com/wp-content/uploads/2021/09/PT1100-US-brochure-2025.pdf",
+   "source_date": "Copyright 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-durapack-5000-chassis-minimums",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil Environmental",
+   "model": "DuraPack 5000",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil's 2025 DuraPack 5000 brochure lists 18, 20, 25, 27 and 32 cubic yard bodies with a 3.94 cubic yard hopper and compaction of 1,000+ lb per cubic yard. Minimum chassis GVWR runs from 48,000 lb (18 yd) to 62,000 lb (32 yd), and approximate body weight from 14,300 to 17,200 lb.",
+   "source_label": "Heil DuraPack 5000 brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/DuraPack-5000-brochure-2025.pdf",
+   "source_date": "Copyright 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "xl-curbtender-quantum-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "XL Fleet with Curbtender",
+   "model": "XLE Curbtender Quantum",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The XL Electric Curbtender Quantum flyer describes a small battery electric rear loader on a Ford F-600 chassis cab with a 22,000 lb GVWR, 6,000 to 6,500 lb refuse payload, a 176 kWh pack mounted on top of the body, DC fast charging up to 150 kW, and a 169 in. wheelbase. The flyer calls the specifications preliminary.",
+   "source_label": "XL Electric Curbtender Quantum flyer",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2022/02/XLE_CurbtenderQuantum_Flyer.pdf",
+   "source_date": "Copyright 2021 (preliminary specifications)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
