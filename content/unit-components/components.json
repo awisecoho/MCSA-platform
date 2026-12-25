@@ -17876,6 +17876,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Caterpillar specalog for the North America 420 XE, 03-2026. Load-sensing hydraulics with a variable-flow pump."
+  },
+  {
+   "slug": "mcneilus-volterra-fel-spec",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "McNeilus",
+   "models": "Volterra electric front loader refuse collection vehicle",
+   "resource_kind": "spec_guide",
+   "title": "McNeilus Volterra RCV front loader spec sheet (California HVIP copy)",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2024/01/AL-MY25-McNeilus-Volterra-RCV-Spec-Sheet-250911.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "McNeilus spec sheet for the fully electric Volterra front loading refuse and recycling vehicle, posted by California HVIP. Battery, body capacity, charging and route capability."
+  },
+  {
+   "slug": "alexis-demo-2557-pumper-binder",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "Alexis Fire Equipment",
+   "models": "RIV pumper demo 2557 on Spartan FC-94 MFD (2024)",
+   "resource_kind": "body_builder",
+   "title": "Alexis Fire Equipment demo unit 2557 proposal binder (AFE-2557)",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2557/afe_demo2557_binder.pdf",
+   "source_date": "2023-11-01",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Alexis proposal and drawings for a 2024 stainless pumper demo on a Spartan FC-94 chassis, dated 11/01/23."
+  },
+  {
+   "slug": "alexis-demo-2588-pumper-binder",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "Alexis Fire Equipment",
+   "models": "Side control pumper demo 2588 on Spartan Metro Star MFD",
+   "resource_kind": "body_builder",
+   "title": "Alexis Fire Equipment demo unit 2588 proposal binder (AFE-2588)",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2588/afe_demo2588_binder.pdf",
+   "source_date": "2023-11-03",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Alexis proposal and drawings for a side control pumper demo on a Spartan Metro Star chassis, dated 11/03/23."
+  },
+  {
+   "slug": "alexis-demo-2589-pumper-binder",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Alexis Fire Equipment",
+   "models": "Pumper demo 2589 on Spartan FC-94 MFD 4x2 (2024)",
+   "resource_kind": "body_builder",
+   "title": "Alexis Fire Equipment demo unit 2589 proposal binder (AFE-2589 rev 01)",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2589/afe_demo2589_binder.pdf",
+   "source_date": "2023-11-03",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Alexis proposal and drawings for a 2024 pumper demo on a Spartan FC-94 chassis, dated 11/03/23. The drawing and the detailed spec name different pump makers, so check the pump plate."
+  },
+  {
+   "slug": "grand-junction-smeal-pumper-2011",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "Smeal Fire Apparatus",
+   "models": "Freedom custom pumper (2012) on Spartan MetroStar",
+   "resource_kind": "body_builder",
+   "title": "City of Grand Junction, CO fire engine purchase order and bid response (RFP-3312-11-SH)",
+   "source_url": "https://trim22-web.gjcity.org/GJ_WebDrawer/Record/40212/File/document",
+   "source_date": "2011-09-22",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Grand Junction, Colorado purchase order dated 09/22/2011 with the Smeal bid response for a 2012 fire engine pumper. The purchase order names a Spartan MetroStar chassis while one drawing names a Smeal Sirius cab."
+  },
+  {
+   "slug": "fcam-2015-kme-pumpers-quote",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "KME Fire Apparatus",
+   "models": "Panther and Predator custom pumpers; commercial flex pumpers (MAPC/FCAM 1-5)",
+   "resource_kind": "price_list",
+   "title": "MAPC/FCAM 2015 pumpers KME quote and warranties",
+   "source_url": "https://www.mapc.org/wp-content/uploads/2017/09/FCAM-2015-Pumpers-KME-Warranties.pdf",
+   "source_date": "2015-11-11",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Metropolitan Area Planning Council (MA) cooperative fire truck contract quote from KME, 11/11/2015. Base models and warranty terms."
+  },
+  {
+   "slug": "rdk-battle-motors-pac-tech-catalog",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Battle Motors (Crane Carrier)",
+   "models": "Pac-Tech front, rear and side loaders on Raider LET2 chassis",
+   "resource_kind": "product_page",
+   "title": "RDK Truck Sales refuse truck catalog (dealer copy)",
+   "source_url": "https://ik.imagekit.io/rdktrucks/Catalogs/RDK_Mailer.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "RDK Truck Sales dealer catalog of 2024-2026 refuse trucks: Battle Motors Pac-Tech bodies and Raider chassis, plus Pac-Mac rear loaders, grapple trucks and roll-offs on other chassis."
   }
  ]
 }

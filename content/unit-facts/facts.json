@@ -18524,6 +18524,112 @@
    "source_url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-635ab-bc58f",
    "source_date": "2026-03",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mcneilus-volterra-fel-specs",
+   "unit_types": [
+    "refuse-truck",
+    "electric-vehicle"
+   ],
+   "builder": "McNeilus",
+   "model": "Volterra electric front loader refuse collection vehicle",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The McNeilus Volterra electric front loader has a 499 kWh battery (665 kWh optional), a 27 or 31 yd body, up to 12 tons payload and charges to 90% in 4 hours at 150 kW through a CCS1 port.",
+   "source_label": "McNeilus Volterra RCV spec sheet (2025)",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2024/01/AL-MY25-McNeilus-Volterra-RCV-Spec-Sheet-250911.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexis-demo-2557-pumper-build",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Alexis Fire Equipment",
+   "model": "RIV pumper demo 2557 on Spartan FC-94 MFD (2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Alexis demo pumper 2557 (2024) is a stainless 304 body on a Spartan FC-94 MFD with a Waterous CXVC20 split shaft pump rated 1500 GPM at 150 psi and a 1,000 gallon tank.",
+   "source_label": "Alexis proposal AFE-2557 (11/01/23)",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2557/afe_demo2557_binder.pdf",
+   "source_date": "2023-11-01",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexis-demo-2588-pumper-build",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Alexis Fire Equipment",
+   "model": "Side control pumper demo 2588 on Spartan Metro Star MFD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Alexis demo pumper 2588 is a side control stainless pumper on a Spartan Metro Star MFD with a midship Hale QMAX-XS 150 pump rated 1500 GPM and a 750 gallon polypropylene tank.",
+   "source_label": "Alexis proposal AFE-2588 (11/03/23)",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2588/afe_demo2588_binder.pdf",
+   "source_date": "2023-11-03",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexis-demo-2589-pumper-build",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Alexis Fire Equipment",
+   "model": "Pumper demo 2589 on Spartan FC-94 MFD 4x2 (2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Alexis demo pumper 2589 (2024) rides on a Spartan FC-94 MFD 4x2 with a 450 hp Cummins L9, a 1500 GPM pump and a 1,000 gallon polypropylene tank in a stainless body.",
+   "source_label": "Alexis proposal AFE-2589 rev 01 (11/03/23)",
+   "source_url": "https://www.alexisfire.com/global_assets/uploads/demo_units/demo_2589/afe_demo2589_binder.pdf",
+   "source_date": "2023-11-03",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "grand-junction-smeal-freedom-pumper",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Smeal Fire Apparatus",
+   "model": "Freedom custom pumper (2012) on Spartan MetroStar",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2012 Smeal Freedom custom pumper bought by Grand Junction, CO has a Waterous 1500 GPM pump with Eclipse CAFS, a 1,000 gallon poly tank, a 25 gallon foam cell and a Cummins ISM.",
+   "source_label": "Grand Junction, CO purchase order RFP-3312-11-SH (09/22/2011)",
+   "source_url": "https://trim22-web.gjcity.org/GJ_WebDrawer/Record/40212/File/document",
+   "source_date": "2011-09-22",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fcam-2015-kme-pumper-models",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME Fire Apparatus",
+   "model": "Panther and Predator custom pumpers; commercial flex pumpers (MAPC/FCAM 1-5)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Under the 2015 MAPC/FCAM contract KME offered two and four door commercial flex pumpers and Panther and Predator custom pumpers, with a 5 year KME warranty and 10 years on Cummins engines in custom pumpers.",
+   "source_label": "MAPC/FCAM 2015 KME pumpers quote (11/11/2015)",
+   "source_url": "https://www.mapc.org/wp-content/uploads/2017/09/FCAM-2015-Pumpers-KME-Warranties.pdf",
+   "source_date": "2015-11-11",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "battle-motors-pac-tech-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Battle Motors (Crane Carrier)",
+   "model": "Pac-Tech front, rear and side loaders on Raider LET2 chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Battle Motors Pac-Tech refuse bodies come as a 40 or 43 yd front loader (Cummins X12), a 25 or 28 yd rear loader or a 28 or 31 yd side loader (Cummins L9), all with Allison RDS automatics.",
+   "source_label": "RDK Truck Sales dealer catalog",
+   "source_url": "https://ik.imagekit.io/rdktrucks/Catalogs/RDK_Mailer.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
   }
  ]
 }
