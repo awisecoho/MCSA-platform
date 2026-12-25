@@ -52,7 +52,9 @@
     "tractor-trailer",
     "rv",
     "transit-bus",
-    "school-bus"
+    "school-bus",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -67,7 +69,7 @@
   {
    "slug": "trailer-label-location",
    "unit_types": [
-    "tractor-trailer",
+    "trailer",
     "rv"
    ],
    "builder": null,
@@ -97,7 +99,8 @@
     "school-bus",
     "transit-bus",
     "rv",
-    "tractor-trailer"
+    "tractor-trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -146,7 +149,9 @@
     "tractor-trailer",
     "rv",
     "transit-bus",
-    "school-bus"
+    "school-bus",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -175,7 +180,9 @@
     "school-bus",
     "transit-bus",
     "rv",
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -631,7 +638,9 @@
   {
    "slug": "cmv-annual-inspection",
    "unit_types": [
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -646,7 +655,9 @@
   {
    "slug": "cmv-inspection-decal",
    "unit_types": [
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
    ],
    "builder": null,
    "model": null,
@@ -1003,6 +1014,250 @@
    "source_label": "Cat 416D to 442D Backhoe Loaders Operation and Maintenance Manual SEBU7821-08 (dealer copy, gawest.com)",
    "source_url": "https://www.gawest.com/assets/uploads/CAT-420D.pdf",
    "source_date": "January 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-fmvss-label-b-pillar",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "Business Class M2",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The FMVSS certification label and the noise emission label are on the driver-side B-pillar. A Vehicle Emission Control Information label is on the driver-side door.",
+   "source_label": "Freightliner driver manual STI-455-6",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-component-information-label",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "Business Class M2",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The component information label lists the vehicle model, identification number and major component models. One copy is on the right side of the dash; another is inside the rear cover of the owner's warranty booklet.",
+   "source_label": "Freightliner driver manual STI-455-6",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cummins-isx-dataplate",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Cummins",
+   "model": "ISX",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The ISX engine dataplate is on top of the rocker lever cover and lists the engine serial number (ESN). If the dataplate is missing or can't be read, the ESN is on the engine block.",
+   "source_label": "Cummins QuickServe: finding your ESN",
+   "source_url": "https://quickserve.cummins.com/calibration/finding_esn.html",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "holland-fifth-wheel-tag",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "FWAL and XA-AL fifth wheels",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The model and serial tag is on the handle side of the fifth wheel top plate, above the bracket pin; it may also be on the pickup ramps. It lists the part number and serial number.",
+   "source_label": "SAF-Holland fifth wheel owner's manual XL-FW10049UM Rev E",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10049UM-en-US_RevE.pdf",
+   "source_date": "February 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "holland-mark-v-landing-gear-code",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Mark V and Heavy Duty Mark V landing gear",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The identification code is behind the grease fittings of each landing gear leg. The first number is the serial number; the second is the part number, which encodes the model, travel, footwear, grease type, mounting and axle type.",
+   "source_label": "SAF-Holland Mark V landing gear manual XL-LG20015UM Rev B",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-LG20015UM-en-US.pdf",
+   "source_date": "June 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meritor-drive-axle-tag",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Meritor",
+   "model": "Drive axles",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The ID tag is riveted on the axle housing or the differential carrier. It lists the model, customer number, serial number, plant, ratio and date.",
+   "source_label": "ArvinMeritor product identification guide TP-03167",
+   "source_url": "https://www.cummins.com/sites/default/files/2023-06/Meritor-Product-Identification-Guide.pdf",
+   "source_date": "March 2004",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meritor-trailer-axle-tag",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Meritor",
+   "model": "Trailer axles",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The trailer axle ID tag is at the center of the axle beam. It is stamped with the axle model number and also gives the serial number and date of manufacture.",
+   "source_label": "ArvinMeritor product identification guide TP-03167",
+   "source_url": "https://www.cummins.com/sites/default/files/2023-06/Meritor-Product-Identification-Guide.pdf",
+   "source_date": "March 2004",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-translead-vin-plate",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Hyundai Translead",
+   "model": "Original, Composite, HY-Cube and ThermoTech vans",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The VIN plate is on the lower part of the trailer's front wall. It lists the manufacture date, GVWR, GAWR for every axle, tire size, cold inflation pressure, rim size, VIN, material number, trailer model number and trailer type.",
+   "source_label": "Hyundai Translead dry van and reefer operator's manual",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/HT_manual_dry_van_reefer_trailer.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-translead-rear-guard-label",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Hyundai Translead",
+   "model": "Dry van and reefer trailers",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The label or plate certifying the rear impact guard is on the forward-facing surface of the guard's lower horizontal member. California Phase 2 trailers also carry a GHG plate next to the VIN plate.",
+   "source_label": "Hyundai Translead dry van and reefer operator's manual",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/HT_manual_dry_van_reefer_trailer.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-serial-plate-location",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "Truck bodies",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Morgan serial plate is on the roadside bottom rail, about 6 inches from the front wall. It shows the model code, sales agreement/serial number, series, model year, plant, height, width, length and month and year built. Morgan says to use it when ordering parts.",
+   "source_label": "Morgan parts catalog, version 15",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/Morgan-Parts-Catalog-15.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-sample-plate-code",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "Truck bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan's sample serial plate shows the model code GVFD 097 26 096 beside separate Height, Width and Length fields. The catalog does not explain what the digits in the code mean.",
+   "source_label": "Morgan parts catalog, version 15",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/Morgan-Parts-Catalog-15.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-gvsd-model-height-inches",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "GVSD dry freight bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan's dry freight table lists body models GVSD79 through GVSD109 next to heights of 79 to 109 inches, while lengths are given in feet (10 to 28 feet). The number in each model name equals the height in inches, though Morgan does not state that as a rule.",
+   "source_label": "Morgan: how to build a dry freight body",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/products/dry-freight/how-to-build-a-dry-freight-body-trifold-brochure.pdf",
+   "source_date": "June 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-pvsp-model-height-inches",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "PVSP City Max body on GM cutaway",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan lists models PVSP79, PVSP85, PVSP91 and PVSP97 with interior heights of 79-1/2, 85-1/2, 91-1/2 and 97-1/2 inches and an overall width of 96 inches. Lengths are listed separately in feet: 12, 14, 15 and 16 feet nominal.",
+   "source_label": "Morgan City Max aluminum specs for GM",
+   "source_url": "https://bailment.morgancorp.com/en/bailment-pool-program/gm/city-max-aluminum/specs.php",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-plate-removal",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "Van bodies",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Morgan's owner's manual states that federal law prohibits removing serial number plates or certification decals from a truck body or cab.",
+   "source_label": "Morgan van body owner's manual F7-5.011",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/vb_owners_man.pdf",
+   "source_date": "January 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "waltco-spec-tag",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Waltco",
+   "model": "C-Series and C-RM Series liftgates",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The specification tag is on the clevis. It gives the liftgate serial number (used for parts, service and warranty), model, rated capacity and month and year built. The cylinder serial is on the cylinder barrel; the pump model and serial are on the pump reservoir.",
+   "source_label": "Waltco C-Series and C-RM Series parts manual",
+   "source_url": "https://cms.hiab.com/globalassets/documents/brands/waltco/historical-manuals/pm_waltco_c_series_nav_parts_manual_en-us_110603_original_85580.pdf",
+   "source_date": "August 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thermo-king-t-series-serial-plate",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Thermo King",
+   "model": "T-590, T-690, T-890, T-1090",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The unit serial number plate is on the unit frame. The engine and compressor serial number locations are shown in figures in the manual's serial number locations section.",
+   "source_label": "Thermo King T-Series operator's manual TK 56703-1-OP-EN Rev E",
+   "source_url": "https://www.thermoking.com:443/content/dam/thermoking/documents/technical-literature/TK-56703-1-OP-EN-T-590-T-690-T-890-and-T-1090-Series.pdf",
+   "source_date": "September 2026",
    "checked_on": "2026-12-25"
   }
  ]

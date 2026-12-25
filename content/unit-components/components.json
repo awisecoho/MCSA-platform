@@ -282,7 +282,8 @@
     "refuse-truck",
     "dump-truck",
     "plow-truck",
-    "tractor-trailer"
+    "tractor-trailer",
+    "straight-truck"
    ],
    "component": "Chassis",
    "maker": "Mack",
@@ -804,7 +805,7 @@
   {
    "slug": "great-dane-operator-manual",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Trailer",
    "maker": "Great Dane",
@@ -1044,7 +1045,8 @@
   {
    "slug": "bendix-adb22x-service-data",
    "unit_types": [
-    "tractor-trailer"
+    "tractor-trailer",
+    "trailer"
    ],
    "component": "Brakes",
    "maker": "Bendix",
@@ -1060,7 +1062,7 @@
   {
    "slug": "hendrickson-l977-id-guide",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Suspension",
    "maker": "Hendrickson",
@@ -1076,7 +1078,7 @@
   {
    "slug": "hendrickson-l427-bushing-replacement",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Suspension",
    "maker": "Hendrickson",
@@ -1092,7 +1094,7 @@
   {
    "slug": "thermo-king-precedent-multitemp-operator",
    "unit_types": [
-    "tractor-trailer"
+    "trailer"
    ],
    "component": "Refrigeration unit",
    "maker": "Thermo King",
@@ -2098,6 +2100,218 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Hydraulic oil capacity 118.7 L (31.4 gal), changed every 4,000 hours. Return filter AT335977 and reservoir breather T225008 with their intervals, plus daily oil level checks and 500 hour oil samples. For the PIN range listed on the guide."
+  },
+  {
+   "slug": "freightliner-driver-manual-sti-455",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "Business Class M2 and Cascadia",
+   "resource_kind": "manual",
+   "title": "Freightliner driver manual STI-455-6 (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Part A24-01238-000. Gives the locations of the FMVSS certification, noise emission, emission control and component information labels."
+  },
+  {
+   "slug": "cummins-finding-esn",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Engine",
+   "maker": "Cummins",
+   "models": "ISX and ISF",
+   "resource_kind": "product_page",
+   "title": "Cummins QuickServe: finding your engine serial number",
+   "source_url": "https://quickserve.cummins.com/calibration/finding_esn.html",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Says where the dataplate sits on ISX and ISF engines and that the ESN is also on the engine block."
+  },
+  {
+   "slug": "holland-fwal-fifth-wheel-manual",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "FWAL and XA-AL aluminum low lube fifth wheels",
+   "resource_kind": "manual",
+   "title": "SAF-Holland AL aluminum low lube fifth wheel owner's manual (XL-FW10049UM)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10049UM-en-US_RevE.pdf",
+   "source_date": "Rev E, February 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operation, maintenance and troubleshooting. Shows where the model and serial tag sits on the top plate."
+  },
+  {
+   "slug": "meritor-product-identification-guide",
+   "unit_types": [
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
+   ],
+   "component": "Axles",
+   "maker": "Meritor",
+   "models": "Drive axles, trailer axles, brakes and transmissions",
+   "resource_kind": "spec_guide",
+   "title": "ArvinMeritor product identification guide (TP-03167)",
+   "source_url": "https://www.cummins.com/sites/default/files/2023-06/Meritor-Product-Identification-Guide.pdf",
+   "source_date": "March 2004",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows where the ID tag is on drive axles, trailer axles and other Meritor parts, and what each tag lists."
+  },
+  {
+   "slug": "holland-mark-v-landing-gear-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "SAF-Holland",
+   "models": "Mark V and Heavy Duty Mark V",
+   "resource_kind": "manual",
+   "title": "SAF-Holland Mark V landing gear installation, operation and maintenance manual (XL-LG20015UM)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-LG20015UM-en-US.pdf",
+   "source_date": "Rev B, June 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Model codes XA-S8, XA-S9, XA-H8 and XA-H9. Says where the identification code is and that its part number encodes the model and options."
+  },
+  {
+   "slug": "hyundai-translead-operator-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Hyundai Translead",
+   "models": "Original, Composite, CompositeXT, HY-Cube and ThermoTech vans",
+   "resource_kind": "manual",
+   "title": "Hyundai Translead dry van and reefer trailer operator's manual",
+   "source_url": "https://www.hyundaitranslead.com/wp-content/uploads/HT_manual_dry_van_reefer_trailer.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the VIN plate location and everything the plate lists, including the trailer model number."
+  },
+  {
+   "slug": "morgan-parts-catalog-15",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "Morgan truck bodies",
+   "resource_kind": "parts_catalog",
+   "title": "Morgan fastest moving parts catalog (version 15)",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/Morgan-Parts-Catalog-15.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows the Morgan serial plate, where it is, and its fields. Many parts are ordered by model and serial number."
+  },
+  {
+   "slug": "morgan-van-body-owners-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "Van bodies",
+   "resource_kind": "manual",
+   "title": "Morgan van body owner's manual and maintenance procedures (F7-5.011)",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/vb_owners_man.pdf",
+   "source_date": "January 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Front page records body serial and model numbers plus liftgate and overhead door details. Does not say where the plate is."
+  },
+  {
+   "slug": "morgan-dry-freight-build-guide",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "GVSD dry freight bodies",
+   "resource_kind": "spec_guide",
+   "title": "Morgan how to build a dry freight body",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/products/dry-freight/how-to-build-a-dry-freight-body-trifold-brochure.pdf",
+   "source_date": "June 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dimension table for body models GVSD79 to GVSD109, with lengths, widths and heights."
+  },
+  {
+   "slug": "morgan-gm-cutaway-specs",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "PVSP City Max aluminum body on GM cutaway",
+   "resource_kind": "spec_guide",
+   "title": "Morgan City Max aluminum body specs for GM",
+   "source_url": "https://bailment.morgancorp.com/en/bailment-pool-program/gm/city-max-aluminum/specs.php",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dimension table for models PVSP79 to PVSP97, with interior heights in inches and lengths in feet."
+  },
+  {
+   "slug": "waltco-c-series-parts-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Waltco",
+   "models": "C-Series and C-RM Series",
+   "resource_kind": "parts_catalog",
+   "title": "Waltco C-Series and C-RM Series parts manual",
+   "source_url": "https://cms.hiab.com/globalassets/documents/brands/waltco/historical-manuals/pm_waltco_c_series_nav_parts_manual_en-us_110603_original_85580.pdf",
+   "source_date": "August 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows the specification tag and the cylinder and pump serial locations. Part numbers by assembly."
+  },
+  {
+   "slug": "thermo-king-t-series-basic-hmi-operator",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Thermo King",
+   "models": "T-590, T-690, T-890, T-1090",
+   "resource_kind": "manual",
+   "title": "Thermo King T-Series single temperature truck unit operator's manual (TK 56703-1-OP-EN)",
+   "source_url": "https://www.thermoking.com:443/content/dam/thermoking/documents/technical-literature/TK-56703-1-OP-EN-T-590-T-690-T-890-and-T-1090-Series.pdf",
+   "source_date": "Rev E, September 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Truck refrigeration units. Serial number locations section shows the unit plate on the frame, plus engine and compressor serials, in figures."
+  },
+  {
+   "slug": "hendrickson-primaax-ex-maintenance",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Hendrickson",
+   "models": "PRIMAAX EX",
+   "resource_kind": "manual",
+   "title": "Hendrickson PRIMAAX EX suspension maintenance manual (97117-212)",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/9510ede8-522d-41ca-93da-2055a942bf2e/97117-212-PRIMAAX-EX-Maintenance-Manual-Rev-E.pdf",
+   "source_date": "Rev E, May 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heavy-duty rear air suspension for trucks and tractors. Says the ride height is on the identification label; 8-1/2 and 10 inches are the most common."
   }
  ]
 }
