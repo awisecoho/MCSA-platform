@@ -7702,6 +7702,66 @@
    "source_url": "https://www.marysvillefiredistrict.org/app/download/7250426592/2024+4x4+Ambulance+Specs.pdf",
    "source_date": "April 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "union-county-horton-553-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "553 Type III on Ford E-450 4x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Union County, NJ's BA#8-2026 specification calls for Horton 553 Type III ambulances on a Ford E-450 4x4 cutaway with a 169 in. body and 72 in. headroom. It requires the converter-added electrical system to be owned by the vehicle manufacturer, with onboard electrical components on the right side of the streetside intermediate compartment.",
+   "source_label": "County of Union BA#8-2026 ambulance specifications",
+   "source_url": "https://ucnj.org/vendor-opportunities/wp-content/uploads/sites/9/2026/05/ambulances-specs-BA-8-2026.pdf",
+   "source_date": "May 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cherokee-ga-type-i-ambulance-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Cherokee County, GA (RFP)",
+   "model": "Type I on Ford F-550",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cherokee County, GA's 2024 RFP prefers a Ford F-550 XLT 2WD dual rear wheel chassis with a 193 in. wheelbase and 108 in. cab-to-axle, a maximum GVWR of 18,000 lb, and requires at least 5,400 lb of usable payload, a Weldon V-MUX multiplex system, a Stryker Power-PRO stretcher and a Stryker Power-LOAD. It puts the shoreline inlet on the driver side of the box with its rating label near the inlet.",
+   "source_label": "Cherokee County RFP 2024-011 Type I ambulance purchases",
+   "source_url": "https://www.cherokeecountyga.gov/Procurement/RFPs-RFBs/docs/2024-011%20Type%20I%20Ambulance%20Purchases_RFP.pdf",
+   "source_date": "February 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "south-brunswick-ambulance-label-locations",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Township of South Brunswick, NJ (bid spec)",
+   "model": "Type I on Ford F-450 4x4",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "South Brunswick's 2023 ambulance specification says the KKK-A-1822 weight/payload, electrical load and certification stickers go in the O2 compartment, and the payload weight statement is affixed to the inside of the streetside front number 1 compartment door.",
+   "source_label": "Township of South Brunswick contract 23-14 ambulance specifications",
+   "source_url": "https://southbrunswicknj.gov/wp-content/uploads/wpmc-trash/2023/08/23-14-Ambulance-Specs.pdf",
+   "source_date": "August 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "south-brunswick-ambulance-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Township of South Brunswick, NJ (bid spec)",
+   "model": "Type I on Ford F-450 4x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "South Brunswick's 2023 specification calls for a 2024 Ford F-450 4x4 with a 169 in. wheelbase and 16,500 lb GVW, a module at least 157 in. long, 96.25 in. wide and 91 in. high outside, with at least 68 in. interior height, and lists overall dimensions (chassis, module and step) of 291 in. length, 100 in. width and 112 in. height. It lists two 750 CCA batteries and dual Motorcraft alternators totaling 320 amps.",
+   "source_label": "Township of South Brunswick contract 23-14 ambulance specifications",
+   "source_url": "https://southbrunswicknj.gov/wp-content/uploads/wpmc-trash/2023/08/23-14-Ambulance-Specs.pdf",
+   "source_date": "August 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

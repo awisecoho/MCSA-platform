@@ -7120,6 +7120,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Fire district bid specification for a Type I ambulance on a 2024 or newer Ford F-450 4x4 chassis, with wheelbase, overall length, maximum height and width in inches, weight limits and the charging system."
+  },
+  {
+   "slug": "union-county-nj-ba8-2026-horton-553-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "County of Union, NJ (bid spec)",
+   "models": "Horton 553 Type III on Ford E-450 4x4",
+   "resource_kind": "spec_guide",
+   "title": "County of Union BA#8-2026 ambulance specifications (Horton 553 Type III)",
+   "source_url": "https://ucnj.org/vendor-opportunities/wp-content/uploads/sites/9/2026/05/ambulances-specs-BA-8-2026.pdf",
+   "source_date": "May 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid specification for Horton 553 Type III ambulances on a Ford E-450 4x4 cutaway, giving body length, headroom, electrical system requirements and component placement."
+  },
+  {
+   "slug": "cherokee-county-ga-2024-011-type-i-ambulance-rfp",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Cherokee County, GA (RFP)",
+   "models": "Type I ambulance on Ford F-550",
+   "resource_kind": "spec_guide",
+   "title": "Cherokee County RFP 2024-011: Type I ambulance purchases",
+   "source_url": "https://www.cherokeecountyga.gov/Procurement/RFPs-RFBs/docs/2024-011%20Type%20I%20Ambulance%20Purchases_RFP.pdf",
+   "source_date": "February 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County request for proposals for Type I ambulances on a Ford F-550 chassis, with wheelbase, maximum GVWR, door openings in inches, minimum payload, the Weldon V-MUX system and a Stryker Power-PRO cot with Power-LOAD."
+  },
+  {
+   "slug": "south-brunswick-nj-23-14-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Township of South Brunswick, NJ (bid spec)",
+   "models": "Type I ambulance on 2024 Ford F-450 4x4",
+   "resource_kind": "spec_guide",
+   "title": "Township of South Brunswick contract 23-14: one ambulance, specifications and proposal",
+   "source_url": "https://southbrunswicknj.gov/wp-content/uploads/wpmc-trash/2023/08/23-14-Ambulance-Specs.pdf",
+   "source_date": "August 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Township bid specification for a Type I ambulance on a 2024 Ford F-450 4x4, listing exterior, interior and overall module dimensions in inches, the electrical system and where the KKK-A-1822 stickers and payload statement go."
   }
  ]
 }
