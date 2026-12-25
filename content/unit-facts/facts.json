@@ -9143,6 +9143,173 @@
    "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/MSC24994E.pdf",
    "source_date": "Copyright 2021 (Rev E)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-579-bev-body-rules",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 579 BEV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Peterbilt's 579 BEV supplement says the orange high voltage wires may not be modified, only certified people may pull the propulsion battery fuses, wheelbase changes are not allowed, and the body should stay at least 4 in. from the battery parts behind the cab and 8 in. above the rear tires. The ePTO comes only on the 216 in. wheelbase.",
+   "source_label": "Peterbilt Model 579 BEV body builder supplement",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/model_579_bev_bbm_supplement.pdf",
+   "source_date": "Released 9/01/2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-520-label-frame",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 520",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt's 2021 Model 520 body builder manual puts the incomplete vehicle certification label on the driver's side door frame or edge, with the chassis serial number shown at the driver's door and frame in its Figure 2-2. Its single 10-3/4 in. rail lists a 17.8 cubic inch section modulus and 2,136,000 in-lb RBM per rail, and it calls for 8 in. between the tire tops and the empty body.",
+   "source_label": "Peterbilt 520 body builder manual (2021)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2021_520_vmux_body_builder_manual_v2.pdf",
+   "source_date": "Released 5/18/2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-220-chassis-number",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 220",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt's Model 220 manual says the chassis number is the last six characters of the VIN and is stamped on the bottom flange of the right frame rail and the top flange of the left rail, about 4 to 4.5 ft from the front. The incomplete vehicle certification label, which carries the VIN, is on the driver's door edge below the latch, and the tire, rim and weight rating label is above the latch.",
+   "source_label": "Peterbilt Model 220 body builder's manual",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/Model%20220%20Body%20Builder%20Manual%208.0.pdf",
+   "source_date": "Released 09/09/2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-engine-clearances",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Mack",
+   "model": "PI, AN, GR, TD, LR, TE",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Mack's body builder section 2 asks for at least 1.6 in. (40.64 mm) of clearance around the engine and about 6 in. (152.4 mm) between heat-sensitive body parts and the DPF. For MP7, MP8 and MP10 engines it allows 3 to 5 kPa after the SCR muffler and no more than 4 kPa added by exhaust piping.",
+   "source_label": "Mack body builder instructions, section 2",
+   "source_url": "https://macktrucks.com/media/files/body-builder/2024/mack-section-2-final.pdf",
+   "source_date": "2.2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-frame-drilling-mounting",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Mack",
+   "model": "PI, AN, GR, TD, LR, TE",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Mack's section 7 says not to drill frame flanges, to keep holes 1-3/4 in. from the flanges and 3 in. apart with no more than two on one vertical line, and never to torch-cut holes. It says to lengthen frames only behind the rear axles, mount bodies on a subframe rather than the flanges, use two stops per rail with U-bolts, and keep a semitrailer at least 4 in. from the back of the cab. Its rails are 120,000 psi heat-treated steel.",
+   "source_label": "Mack body builder instructions, section 7",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2023/section-7-chassis-body-installation-mack.pdf",
+   "source_date": "7.2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-lr-electric-hv-rules",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Mack",
+   "model": "LR Electric",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Mack's LR Electric instructions describe a 600 V system with four traction batteries totaling 265 or 375 kWh, CCS1 DC charging up to 150 kW, and a 70 kW electric PTO motor. Body builders may not repair, remove or connect to any 600 V part, must decommission the truck before welding, drilling or painting, may weld only on the frame overhang, and must not pressure-wash the batteries or paint the orange cables.",
+   "source_label": "Mack LR Electric body builder instructions",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2024/lr-electric-bbi-2-16-2023.pdf",
+   "source_date": "2.2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "oregon-school-bus-equipment-locations",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Oregon Department of Education",
+   "model": "Oregon school buses",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Oregon's 2026 school bus standards put the fire extinguisher in a bracket in the driver's compartment, and the first aid kit and body fluid cleanup kit in an accessible place in the driver's compartment. An enclosed emergency equipment compartment must be labeled in letters at least 1 in. high, and the body maker must post passenger capacity with the GVWR. The body is National School Bus Yellow with black trim, chassis and bumpers.",
+   "source_label": "Minimum Standards for Oregon School Buses, 2026",
+   "source_url": "https://www.oregon.gov/ode/schools-and-districts/ptf/Documents/MSOSB%202026.pdf",
+   "source_date": "Adopted October 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "oregon-electric-school-bus-rule",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Oregon Department of Education",
+   "model": "All-electric school buses",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Oregon's all-electric school bus rule requires FMVSS 305 compliance for electrolyte spillage and shock protection, keeps non-propulsion electrical systems isolated from the drive system, allows electric drive lettering in place of fuel type decals, and requires an interlock that stops the bus from moving while it is plugged in.",
+   "source_label": "Oregon OAR 581-053-0650",
+   "source_url": "https://www.oregon.gov/ode/rules-and-policies/StateRules/Documents/Minimum%20Standards%20for%20Electric%20School%20Buses.pdf",
+   "source_date": "Page marked created 11-26-19",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "greene-county-remount-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Greene County, TN",
+   "model": "AEV Type I remount",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Greene County, TN's 2025 remount bid moves a 2020 AEV Type I module from a Chevrolet Silverado 3500 to a 2025 or newer Ford F-450 diesel with a 169 in. wheelbase, 84 in. CA and liquid spring rear suspension. The work follows the KKK-A-1822 revision in force when the module was built, replaces the electrical system and harnesses with a new power center system, reuses the Stryker Power-LOAD, and re-tests the oxygen system.",
+   "source_label": "Greene County, TN bid 101-1274",
+   "source_url": "https://www.greenecountytngov.com/wp-content/uploads/2025/12/2025-Ambulance-Remount-Bid-Specs.pdf",
+   "source_date": "Issued 12/17/2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "edgewood-ambulance-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "City of Edgewood, KY",
+   "model": "Type I 4x4 on Ford F-450",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Edgewood, KY's 2020 bid asks for a 4x4 Type I modular ambulance on a 2020 Ford F-450 XLT with the ambulance prep package, built to KKK-A-1822F. The module is 157 in. long, 96.25 in. wide and 92 in. high, with a 72 in. interior headroom, 48 in. aisle, overall height no more than 114 in., and a six year or 72,000 mile electrical warranty.",
+   "source_label": "City of Edgewood, KY ambulance bid specifications",
+   "source_url": "https://edgewoodky.gov/wp-content/uploads/2020/02/Final-Ambulance-Bid-Specifications-2-4-20.pdf",
+   "source_date": "Bids due March 5, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-flatbed-spec",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "53 ft aluminum flatbed",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD's spec 510-000F asks for a 53 ft by 8 ft 6 in. aluminum flat deck semi-trailer with two 22,500 lb axles on a three-position slider, air ride suspension, Type 30 brake chambers with automatic slack adjusters, 2S/1M ABS, a 48 in. upper coupler height and a 1-1/2 in. extruded aluminum floor with two hardwood nailer strips. It names a Dorsey 53 x 102 aluminum flatbed as the representative model.",
+   "source_label": "Louisiana DOTD spec 510-000F",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8653200-02.pdf",
+   "source_date": "Rev. 3/17/2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }

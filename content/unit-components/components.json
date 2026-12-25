@@ -8497,6 +8497,184 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "BOSS owner's manual for its rear-mounted expanding-wing plow, with serial decal locations, controller modes and maintenance."
+  },
+  {
+   "slug": "peterbilt-579-bev-bbm-supplement",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Model 579 BEV",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt Model 579 BEV body builder manual supplement",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/model_579_bev_bbm_supplement.pdf",
+   "source_date": "Released 9/01/2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt's battery electric supplement to its heavy duty body builder manual, covering high voltage parts, the Meritor ePTO, frame rules and label locations."
+  },
+  {
+   "slug": "peterbilt-520-body-builder-manual-2021",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Model 520 (VMUX)",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt 520 body builder manual (2021, VMUX)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2021_520_vmux_body_builder_manual_v2.pdf",
+   "source_date": "Released 5/18/2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt body builder manual for its low cab forward refuse chassis, with label locations, frame rail tables, body clearance and PTO notes."
+  },
+  {
+   "slug": "peterbilt-model-220-body-builder-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Model 220 medium duty",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt Model 220 body builder's manual 8.0",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/Model%20220%20Body%20Builder%20Manual%208.0.pdf",
+   "source_date": "Released 09/09/2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt body builder manual for its Model 220 cab-over medium duty truck, with VIN and label locations, frame specs, wheelbases and PTO wiring."
+  },
+  {
+   "slug": "mack-bbi-section-2-engine",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Engine",
+   "maker": "Mack",
+   "models": "PI/CHU, AN/CXU, GR/GU, TD, LR, TE/MRU with MP7, MP8, MP10, L9N",
+   "resource_kind": "body_builder",
+   "title": "Mack body builder instructions, section 2: engine (MP7, MP8, MP10, L9N)",
+   "source_url": "https://macktrucks.com/media/files/body-builder/2024/mack-section-2-final.pdf",
+   "source_date": "2.2024 (USA174544248)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mack body builder section on engine and aftertreatment clearances and exhaust back pressure limits for its truck lineup."
+  },
+  {
+   "slug": "mack-bbi-section-7-body-installation",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "PI/CHU, AN/CXU, GR/GU, TD, LR, TE/MRU",
+   "resource_kind": "body_builder",
+   "title": "Mack body builder instructions, section 7: chassis, body installation",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2023/section-7-chassis-body-installation-mack.pdf",
+   "source_date": "7.2023 (USA173779791)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mack body builder section on frame drilling and welding, subframes, body mounting, fifth wheel placement and frame rail dimensions."
+  },
+  {
+   "slug": "mack-lr-electric-body-builder",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "LR Electric (LRBE 64R)",
+   "resource_kind": "body_builder",
+   "title": "Mack LR Electric body builder instructions: general guidelines and certification",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2024/lr-electric-bbi-2-16-2023.pdf",
+   "source_date": "2.2023 (USA170514427)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mack body builder instructions for the LR Electric refuse chassis, covering the 600 V system, batteries, ePTO and what body builders may not touch."
+  },
+  {
+   "slug": "oregon-minimum-standards-school-buses-2026",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Oregon Department of Education",
+   "models": "Type A, C and D school buses bought after October 17, 2025",
+   "resource_kind": "spec_guide",
+   "title": "Minimum Standards for Oregon School Buses, 2026",
+   "source_url": "https://www.oregon.gov/ode/schools-and-districts/ptf/Documents/MSOSB%202026.pdf",
+   "source_date": "Adopted October 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State school bus standard covering color, lettering, numbering and the placement of emergency equipment."
+  },
+  {
+   "slug": "oregon-electric-school-bus-standards",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Oregon Department of Education",
+   "models": "All-electric school buses",
+   "resource_kind": "spec_guide",
+   "title": "Oregon OAR 581-053-0650: Minimum Standards for All-Electric School Buses",
+   "source_url": "https://www.oregon.gov/ode/rules-and-policies/StateRules/Documents/Minimum%20Standards%20for%20Electric%20School%20Buses.pdf",
+   "source_date": "Page marked created 11-26-19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Oregon rule for all-electric school buses, covering FMVSS 305, electrical isolation, markings and a charging interlock."
+  },
+  {
+   "slug": "greene-county-tn-ambulance-remount-2025",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Greene County, TN (bid spec)",
+   "models": "Remount of 2020 AEV Type I module onto Ford F-450",
+   "resource_kind": "spec_guide",
+   "title": "Greene County, TN bid 101-1274: ambulance remount",
+   "source_url": "https://www.greenecountytngov.com/wp-content/uploads/2025/12/2025-Ambulance-Remount-Bid-Specs.pdf",
+   "source_date": "Issued 12/17/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid specification for moving an AEV Type I module from a Chevrolet Silverado 3500 to a new Ford F-450 chassis."
+  },
+  {
+   "slug": "edgewood-ky-ambulance-bid-2020",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "City of Edgewood, KY (bid spec)",
+   "models": "Type I modular ambulance on 2020 Ford F-450 4x4",
+   "resource_kind": "spec_guide",
+   "title": "City of Edgewood, KY ambulance bid specifications",
+   "source_url": "https://edgewoodky.gov/wp-content/uploads/2020/02/Final-Ambulance-Bid-Specifications-2-4-20.pdf",
+   "source_date": "Bids due March 5, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City fire/EMS bid specification for a 4x4 Type I modular ambulance, with module dimensions, standards and named components."
+  },
+  {
+   "slug": "louisiana-dotd-flatbed-trailer-510-000f",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "53 ft aluminum flat deck semi-trailer, sliding axle",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 510-000F: 40-ton aluminum flatbed semi-trailer",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8653200-02.pdf",
+   "source_date": "Rev. 3/17/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT trailer specification with dimensions, axles, air ride suspension, brakes, ABS and decking."
   }
  ]
 }
