@@ -898,6 +898,112 @@
    "source_url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10174890-9999.pdf",
    "source_date": "2020-04-06",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-safety-compliance-label",
+   "unit_types": [
+    "passenger-car",
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Ford's Safety Compliance Certification Label is on the driver's side door jamb (door latch post pillar). Ford says it lists the date of manufacture, VIN, tire and rim size, recommended tire pressure, paint code, wheelbase, transmission type, GVWR for each axle, interior trim, spring and axle codes. Replacement labels come only through a Ford dealer and only for up to five model years; for older vehicles Ford points owners to a Technical Data Sheet.",
+   "source_label": "Ford support, What is the Safety Compliance Certification Label on my Ford? (ford.com)",
+   "source_url": "https://www.ford.com/support/how-tos/owner-resources/vehicle-documents/requesting-a-door-jamb-safety-compliance-certification-label",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honda-emission-label",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Honda",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Honda's vehicle emission control information label is under the hood, and Honda says its exact location varies by year and model. A lost or damaged label is ordered through a Honda dealer by VIN, with no part number needed, and the new label goes over the old one. Honda's 2018 bulletin covering this lists years of Accord, Civic, Civic Hybrid, Insight, Pilot and Del Sol.",
+   "source_label": "Honda Service Bulletin 18-070, Emission label recall (filed with NHTSA)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10144032-9999.pdf",
+   "source_date": "2018-08-09",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bobcat-loader-serial-plate",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Bobcat",
+   "model": "M-Series and R-Series loaders",
+   "model_years": "2010 to 2026",
+   "kind": "tag_location",
+   "fact": "On Bobcat M-Series skid-steer and compact track loaders (2010 to 2026) the serial number is printed on an identification plate attached to the machine frame. On R-Series loaders (2020 to 2026) it is on an identification plate near the rear of the machine.",
+   "source_label": "Bobcat, Equipment serial numbers and locations (bobcat.com)",
+   "source_url": "https://www.bobcat.com/na/en/parts-service/service/serial-number-locations",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bobcat-excavator-serial",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Bobcat",
+   "model": "M-Series and R-Series compact excavators",
+   "model_years": "2010 and later",
+   "kind": "tag_location",
+   "fact": "On Bobcat R-Series compact excavators (2017 and later) the serial number is on the front of the cab, to the side of the boom. On M-Series excavators (2010 to 2017) it is on the front of the cab to the side of the boom, near the cab door.",
+   "source_label": "Bobcat, Equipment serial numbers and locations (bobcat.com)",
+   "source_url": "https://www.bobcat.com/na/en/parts-service/service/serial-number-locations",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "komatsu-pc138us-pin-plate",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Komatsu",
+   "model": "PC138US-8, PC138USLC-8",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On the Komatsu PC138US-8 and PC138USLC-8 excavators (serial 26659 and up) the machine serial number plate with the Product Identification Number (PIN) is on the bottom right of the operator's cab, and the engine serial number plate is on the engine oil filler port fixing bracket. Komatsu notes the nameplate design differs by territory.",
+   "source_label": "Komatsu PC138US-8 Operation and Maintenance Manual TEN00548-03 (rental company copy, hirepool.co.nz)",
+   "source_url": "https://www.hirepool.co.nz/media/uitl4hik/10-20181031095031_pts_184.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "komatsu-pc138us-service-meter",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Komatsu",
+   "model": "PC138US-8, PC138USLC-8",
+   "model_years": null,
+   "kind": "component",
+   "fact": "On the Komatsu PC138US-8 and PC138USLC-8 excavators the service meter (hour meter) is on top of the machine monitor in the cab.",
+   "source_label": "Komatsu PC138US-8 Operation and Maintenance Manual TEN00548-03 (rental company copy, hirepool.co.nz)",
+   "source_url": "https://www.hirepool.co.nz/media/uitl4hik/10-20181031095031_pts_184.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-pin-17-character",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "416D to 442D backhoe loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Caterpillar says the PIN plates and frame marking on these backhoe loaders show the 17 character Product Identification Number, while components such as engines, transmissions, axles and work tools keep an 8 character serial number.",
+   "source_label": "Cat 416D to 442D Backhoe Loaders Operation and Maintenance Manual SEBU7821-08 (dealer copy, gawest.com)",
+   "source_url": "https://www.gawest.com/assets/uploads/CAT-420D.pdf",
+   "source_date": "January 2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }
