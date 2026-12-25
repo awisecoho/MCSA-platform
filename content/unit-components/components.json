@@ -15467,6 +15467,167 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Gillig Part 573 report for recall 21V-291 on 2020 to 2021 CNG/LPG Low Floor and BRT buses whose street side CNG roof door is not held closed securely."
+  },
+  {
+   "slug": "wheeled-coach-15v120-m2-instrument-cluster",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Wheeled Coach Industries",
+   "models": "Wheeled Coach Ambulance on Freightliner M2 chassis, 2010 (instrument panel cluster)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-120 acknowledgment: Wheeled Coach 2010 M2 chassis ambulance instrument cluster and cab lighting loss",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCAK-15V120-1349.pdf",
+   "source_date": "March 10, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Wheeled Coach recall 15V-120 on 2010 ambulances on the M2 chassis that may lose instrument cluster functions and cab or instrument lighting."
+  },
+  {
+   "slug": "wheeled-coach-14v642-suspension-tank-bracket",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Wheeled Coach Industries",
+   "models": "Wheeled Coach Type I and Type III Ambulance, 2013 to 2015 (suspension fluid tank bracket)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-642 acknowledgment: Wheeled Coach Type I and III ambulance suspension fluid tank bracket may fail",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCAK-14V642-8603.pdf",
+   "source_date": "December 2, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Wheeled Coach recall 14V-642 on 2013 to 2015 Type I and Type III ambulances whose suspension fluid tank mounting bracket may fail."
+  },
+  {
+   "slug": "osage-19v221-whelen-brake-lights",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Osage Industries",
+   "models": "Osage Brave, Super Warrior and Warrior Type I and Type III ambulances, 2015 to 2019 (accessory brake lights)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-221 acknowledgment: Osage Type I and III ambulance brake lights may light without the pedal pressed",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V221-6556.pdf",
+   "source_date": "May 3, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Osage Industries recall 19V-221 on 2015 to 2019 Brave, Super Warrior and Warrior Type I and Type III ambulances whose brake lights may come on without the brake pedal pressed."
+  },
+  {
+   "slug": "life-line-19v073-whelen-brake-lights",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Life Line Emergency Vehicles",
+   "models": "Life Line Type I and III ambulances, 2017 to 2019, on Ford, Freightliner, Chevrolet, Dodge, Navistar and Kenworth chassis (Whelen brake lights)",
+   "resource_kind": "service_bulletin",
+   "title": "Life Line Emergency Vehicles owner letter for recall 19V-073: Whelen accessory brake lights may falsely light",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V073-9923.pdf",
+   "source_date": "January 28, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Life Line Emergency Vehicles owner letter for recall 19V-073 (Whelen recall 18E-063) on 2017 to 2019 Type I and Type III ambulances with Whelen accessory brake lights that may light without the brake pedal pressed."
+  },
+  {
+   "slug": "rev-orlando-19v854-oxygen-tank-bracket",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "REV Ambulance Group Orlando (Wheeled Coach)",
+   "models": "Wheeled Coach Type I, 2018 to 2019 (Ziamatic oxygen tank bracket)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-854 acknowledgment: Wheeled Coach Type I oxygen tank bracket may loosen",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V854-2749.pdf",
+   "source_date": "December 16, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for REV Ambulance Group Orlando recall 19V-854 on 2018 to 2019 Wheeled Coach Type I units whose oxygen tank bracket may loosen."
+  },
+  {
+   "slug": "foundation-ambulance-19v128-whelen-brake-light",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Foundation Ambulance",
+   "models": "Foundation Ambulance on Ford and Chevrolet E350, F350 and 3500HD chassis, 2017 to 2018 (Whelen brake light)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-128 Part 573 report: Foundation Ambulance Whelen brake light may activate on transient voltage",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V128-3272.PDF",
+   "source_date": "February 26, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Foundation Ambulance Part 573 report for recall 19V-128 on 2017 to 2018 units on Ford and Chevrolet E350, F350 and 3500HD chassis whose Whelen brake light may activate on transient voltage."
+  },
+  {
+   "slug": "rev-orlando-19v250-ultramedic-backup-camera",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "REV Ambulance Group Orlando (Road Rescue)",
+   "models": "Road Rescue Ultramedic, 2018 to 2019 (ASA Electronics backup camera display)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-250 acknowledgment: Road Rescue Ultramedic backup camera display may reverse the image",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V250-6952.pdf",
+   "source_date": "May 9, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for REV Ambulance Group Orlando recall 19V-250 on 2018 to 2019 Road Rescue Ultramedic units whose ASA Electronics backup camera displays may revert to factory settings and reverse the image."
+  },
+  {
+   "slug": "pl-custom-19v400-titan-backup-monitor",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "PL Custom Emergency Vehicles",
+   "models": "PL Custom Titan Type I and Type III ambulances, 2017 to 2019 (ASA Electronics backup camera monitor)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-400 acknowledgment: PL Custom Titan ambulance backup camera monitor may reverse the image",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V400-9262.pdf",
+   "source_date": "June 25, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for PL Custom recall 19V-400 on 2017 to 2019 Titan Type I and Type III ambulances whose backup camera monitors may switch to factory defaults and reverse the image."
+  },
+  {
+   "slug": "custom-truck-body-works-18v920-brake-lights-ambulance",
+   "unit_types": [
+    "ambulance",
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Custom Truck and Body Works",
+   "models": "Custom Truck and Body Works Rescue Truck and Type 1, 2 and 3 Ambulances, 2017 to 2019 (Whelen accessory brake lights)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 18V-920 acknowledgment: Custom Truck and Body Works ambulance and rescue truck Whelen brake lights may falsely light",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCAK-18V920-8668.pdf",
+   "source_date": "February 21, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Custom Truck and Body Works recall 18V-920 on 2017 to 2019 rescue trucks and Type 1, 2 and 3 ambulances with Whelen accessory brake lights that may light without the pedal pressed."
+  },
+  {
+   "slug": "medix-11v568-type-ii-rear-seat-belts",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Medix Specialty Vehicles",
+   "models": "Medix Type II ambulance, 2007 to 2011 (rear facing patient compartment seat belts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 11V-568 acknowledgment: Medix Type II ambulance rear facing seats with lap belt only",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCAK-11V568-1005.pdf",
+   "source_date": "December 12, 2011",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Medix recall 11V-568 on 2007 to 2011 Type II ambulances with rear facing patient compartment seats that have lap belts only and do not meet FMVSS 208."
   }
  ]
 }
