@@ -9988,6 +9988,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid form for a 4WD tractor loader backhoe with engine, transmission, loader, backhoe, cab and electrical minimums."
+  },
+  {
+   "slug": "svi-melbourne-fl-heavy-rescue-1279",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue #1279 on Sutphen 4-door cab",
+   "resource_kind": "body_builder",
+   "title": "SVI production specification #1279: City of Melbourne FL heavy rescue",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/07/Melbourne_FL_hr22_1279_Production-Specification.pdf",
+   "source_date": "10/26/23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder production spec for a heavy rescue body on a Sutphen custom cab with air fill station, rope anchors, winch receivers and cab labels."
+  },
+  {
+   "slug": "tfs-bme-m34-summit-type3-2025",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "BME International",
+   "models": "M34 Summit Type 3 (1000 GPM) on International HV509",
+   "resource_kind": "spec_guide",
+   "title": "Texas A&M Forest Service: BME Type 3 M34 Summit proposal (Siddons-Martin)",
+   "source_url": "https://tfsfinance.tamu.edu/modules/finance/admin/content/reports/biddocuments/P600194.pdf",
+   "source_date": "Proposal dated November 21, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer proposal posted by a state forest service for a Type 3 wildland engine with chassis, pump, auxiliary pump, dump valve, tank, foam and label locations."
+  },
+  {
+   "slug": "baker-county-or-slip-on-units-2024",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Water tank",
+   "maker": "Baker County OR (bid spec)",
+   "models": "200 and 300 gallon slip-on fire units for pickups",
+   "resource_kind": "spec_guide",
+   "title": "Baker County OR RFP: DOI slip-on tanker units",
+   "source_url": "https://bakercountyor.gov/pages/pdfs/2024_DOI_Slip_on_Tanker_RFP_FINAL_OFFICIAL.pdf",
+   "source_date": "Issued November 6, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County RFP for pickup slip-on units with tank, pump engine, plumbing, hose reel, controls and placard minimums."
+  },
+  {
+   "slug": "freightliner-m2-112-tanker-chassis-bid",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "M2 112 Plus, 2026 model year, tanker chassis",
+   "resource_kind": "spec_guide",
+   "title": "Tanker chassis bid specs, Freightliner M2 112 Plus (hosted on mtaa-topeka.org)",
+   "source_url": "https://www.mtaa-topeka.org/files/PF_Tanker_Bid_Specs.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chassis bid spec for a fire service tanker with a 1,501 to 3,000 gallon body, engine rating and split-shaft PTO pump drive. Issuer not named in the document."
+  },
+  {
+   "slug": "louisiana-bid-50-00145263-combination-sewer",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vac-Con",
+   "models": "V PD4290H/1000 on Freightliner 114SD (bid line item)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana bid 50-00145263: combination sewer cleaner specifications",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8441500.pdf",
+   "source_date": "Invitation dated 5/08/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State bid spec for a PD blower combination sewer cleaner with chassis, auxiliary engine, debris body, water tank, jet pump, hose reel and boom minimums."
+  },
+  {
+   "slug": "el-mirage-az-hme-1871w-rescue-pumper-2025",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "HME (US Fire Apparatus)",
+   "models": "Custom rescue pumper on HME 1871W chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of El Mirage council packet: US Fire Apparatus custom pumper quote and RFP results",
+   "source_url": "https://public.destinyhosted.com/elmirdocs/2025/CC/20251104_364/2579_RCA_docs_quote_and_rfp_results.pdf",
+   "source_date": "Sales agreement dated October 22, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Council packet with a dealer quote for a custom rescue pumper on an HME 1871W chassis listing cab, engine, pump, tank and cab plates."
   }
  ]
 }

@@ -10602,6 +10602,96 @@
    "source_url": "https://www.cityofoelwein.org/sites/default/files/fileattachments/public_works/page/3471/2025_backhoe_bid_specs.pdf",
    "source_date": "2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-melbourne-1279-label-locations",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue #1279 (Sutphen cab)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SVI's 2023 production spec for Melbourne FL heavy rescue #1279 puts the vehicle data plate and the lubrication and tire data plate as permanent labels in the driving compartment, the height, length and GVWR label where the seated driver can see it, the personnel capacity label in view of the driver, and the final stage manufacturer certification label in the driver cab door jamb area. The air cylinder test date label goes on or near the operator's panel.",
+   "source_label": "SVI production specification #1279 (Melbourne FL)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/07/Melbourne_FL_hr22_1279_Production-Specification.pdf",
+   "source_date": "10/26/23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tfs-bme-m34-summit-specs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "BME International",
+   "model": "M34 Summit Type 3",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "A November 2025 proposal to Texas A&M Forest Service for BME M34 Summit Type 3 engines lists an International HV509 4WD crew cab with a 193 in. wheelbase and a Cummins L9, a Darley PSP1500 pump rated 1,000 GPM, a Darley 1.5 AGE auxiliary pump on a Kubota D-902, an Elkhart 40/40 dump valve preset at 125 PSI, a 500 gallon polypropylene tank, a 20 gallon Class A foam tank with FoamPro 1600, and a chassis data plaque in the driver's compartment or on the driver's door.",
+   "source_label": "Siddons-Martin proposal to Texas A&M Forest Service",
+   "source_url": "https://tfsfinance.tamu.edu/modules/finance/admin/content/reports/biddocuments/P600194.pdf",
+   "source_date": "Proposal dated November 21, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "baker-county-slip-on-specs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Baker County OR",
+   "model": "Slip-on units, 200 and 300 gallon",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Baker County's November 2024 slip-on RFP asks for a platform at least 78 x 48 in. with forklift pockets, a black polypropylene tank at least 1/2 in. thick, a rear-mounted air-cooled gas pump engine of at least 18 hp with electric and recoil start, a pump certified for 50 GPM at 100 psi and 30 GPM at 150 psi with 200 psi shutoff, a 12V rewind reel with 100 ft of 1 in. hose, valves labeled by USFS numbering with a key placard at the rear, and a loaded weight within the host pickup's GVWR.",
+   "source_label": "Baker County OR slip-on RFP",
+   "source_url": "https://bakercountyor.gov/pages/pdfs/2024_DOI_Slip_on_Tanker_RFP_FINAL_OFFICIAL.pdf",
+   "source_date": "Issued November 6, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-m2-112-tanker-chassis-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Freightliner",
+   "model": "M2 112 Plus tanker chassis (2026)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A tanker bid spec hosted on mtaa-topeka.org lists a 2026 Freightliner M2 112 Plus set-back axle chassis for the fire service with a Cummins L9 rated 450 hp at 2,100 RPM and 1,250 lb-ft at 1,200 RPM, a tank body of 1,501 to 3,000 gallons, and a split-shaft PTO pump drive. The document does not name its issuer or give a date.",
+   "source_label": "Tanker bid specs (mtaa-topeka.org)",
+   "source_url": "https://www.mtaa-topeka.org/files/PF_Tanker_Bid_Specs.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-50-00145263-sewer-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vac-Con",
+   "model": "V PD4290H/1000 on Freightliner 114SD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana bid 50-00145263 (May 2024) lists a Vac-Con V PD4290H/1000 on a Freightliner 114SD 4x2 with a 252 in. wheelbase, 43,000 lb GVWR, a Cummins ISL 370 hp and Allison 3000 RDS, a 140 hp John Deere auxiliary engine, a round Corten debris body of at least 9 cubic yards, a 1,000 gallon polyethylene water tank, an 80 GPM at 2,000 PSI jet pump, a 6,000 CFM positive displacement blower at 18 in. Hg, an 800 ft by 1 in. front hose reel, and a lubrication chart on the module's passenger side.",
+   "source_label": "Louisiana bid 50-00145263",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8441500.pdf",
+   "source_date": "Invitation dated 5/08/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "el-mirage-hme-1871w-pumper-specs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "HME (US Fire Apparatus)",
+   "model": "Custom rescue pumper, 1871W chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "El Mirage's October 2025 packet quotes a US Fire Apparatus custom rescue pumper on an HME 1871W custom chassis with a 3/16 in. aluminum MFDxl cab with a 12 in. raised roof and full-length doors, a Cummins L9 rated 450 hp, a Hale QMax 1,500 GPM side-mount pump, a 1,000 gallon water tank with an optional 30 gallon foam cell, and a fluid capacity plate and an overall height, length and weight plate.",
+   "source_label": "City of El Mirage council packet (US Fire Apparatus quote)",
+   "source_url": "https://public.destinyhosted.com/elmirdocs/2025/CC/20251104_364/2579_RCA_docs_quote_and_rfp_results.pdf",
+   "source_date": "Sales agreement dated October 22, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
