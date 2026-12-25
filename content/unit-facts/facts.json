@@ -9926,6 +9926,156 @@
    "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8805600-02.pdf",
    "source_date": "Rev. 3/13/2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-roam-labels-and-ratings",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "2024 Roam",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's 2024 Roam manual says the Vehicle Certification Label (with the VIN) is affixed to the lower driver side armrest panel, driver door or driver side door jamb, depending on model, and the occupant and cargo capacity labels are on the driver's door jamb. The 10th VIN digit gives the chassis model year. It lists GVWR of 8,900 or 9,350 lb by feature, 4,629 lb front and 5,291 lb rear GAWR, 12,000 lb GCWR, a 24 gal fuel tank, 12 gal fresh, 13 gal gray and a 4.5 gal cassette toilet.",
+   "source_label": "Winnebago 2024 Roam operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/24Roam.pdf",
+   "source_date": "Copyright 2024 (Rev. 2402240808)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-view-24-labels-and-ratings",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "View 24D, 24R, 24T",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's 2025 View manual puts the Vehicle Certification Label on the lower driver side armrest panel, driver door or driver side door jamb, with the Occupant and Cargo Carrying Capacity label next to or near it. It lists the Sprinter chassis at 11,030 lb GVWR, 4,410 lb front and 7,720 lb rear GAWR and 15,250 lb GCWR, a 24.5 gal fuel tank, 30 gal fresh water, and black and gray tanks of 41 gal (24D) or 47 and 46 gal (24R, 24T).",
+   "source_label": "Winnebago View operator's manual (2025 edition)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202025/24View.pdf",
+   "source_date": "Copyright 2025 (Rev. 2415250814)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "morgan-county-tractor-spec",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Morgan County, CO",
+   "model": "Conventional truck tractor (RFP 2024-0711-003)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan County's 2024 RFP asks for a day cab tractor with a DD15 14.8 L engine at 455 hp and 1,850 lb-ft or equal, an Allison automatic, a 14,000 lb front axle, a 40,000 lb tandem on 40,000 lb air ride with 52 in. spacing and 4.11 ratio, a 205 in. wheelbase, a Fontaine No-Slack II 7000 series 24 in. air slide fifth wheel at 8.75 in. height, 11R24.5 tires, two 100 gal tanks, and a two-line wet kit for lowboy and end dump trailers.",
+   "source_label": "Morgan County RFP 2024-0711-003",
+   "source_url": "https://morgancounty.colorado.gov/sites/morgancounty/files/documents/RFP%202024-0711-003%20Conventional%20Truck%20Tractor.pdf",
+   "source_date": "Proposals due July 10, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jefferson-county-wi-tractor-spec",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Jefferson County, WI",
+   "model": "Semi tractor (2025 spec)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jefferson County's 2025 tractor spec lists a 6x4 day cab at 84,000 lb GVWR with a Cummins X15 605V (605 hp, 2,050 lb-ft), an Eaton Endurant XD PRO 18-speed automated manual, a Meritor 20,000 lb front axle, Meritor RT-46-164P 46,000 lb tandems at 3.73, Hendrickson PRIMAAX EX air suspension with 56 in. spacing, Bendix ADB22X air disc brakes, a Holland 60 in. sliding fifth wheel, 425/65R22.5 front and 11R22.5 rear tires, and a 242 in. wheelbase.",
+   "source_label": "Jefferson County Highway Department semi tractor specification",
+   "source_url": "https://apps.jeffersoncountywi.gov/jc/rfp/pdf/UserFiles/RFP/2025/Semi%20Tractor%20and%20Trailer/Specifications%20-%20Semi%20Tractor%20-%20Copy%201.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-tractor-158-500d-spec",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Tandem truck tractor (158-500D)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 158-500D (rev. 9/20/2024) asks for a 14.8 L 500 hp, 1,850 lb-ft diesel, an Allison 4500 RDS or Eaton Endurant, a 12,000 lb front and 40,000 lb tandem rear, a 203 in. wheelbase, a fifth wheel rated 40,000 lb vertical and 150,000 lb drawbar pull set 4 in. ahead of the rear axle center at 48 in. height, a 17 GPM wet kit with a 40 gal reservoir, air disc brakes, and 200 gal of fuel. The title says 52,000 lb GVWR while item 1.1 says 53,000 lb.",
+   "source_label": "Louisiana DOTD spec 158-500D",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/9046300-02.pdf",
+   "source_date": "Rev. 9/20/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "south-carolina-cc-8t-tractor-spec",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "State of South Carolina",
+   "model": "CC-8T tractor (Western Star 47X as bid)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "South Carolina's 2021 CC-8T sheet asks for a severe duty tandem tractor of at least 56,000 lb GVWR (80,000 lb GCWR as bid), with a Cummins X12, Volvo D13 or Mack MP8 of at least 450 hp and 1,650 lb-ft, an Allison 4500 RDS only, a 16,000 lb set-back front axle, Meritor MT-40-14X rears at 4.30, a Hendrickson HaulMaxx HMX 400 walking beam, and a 36 in. fifth wheel with 24 in. air slide set about 6 in. ahead of tandem center. The offered model was a Western Star 47X.",
+   "source_label": "South Carolina contract sheet CC-8T",
+   "source_url": "https://procurement.sc.gov/files/attach/CC-8T%20Contract%20Sheet.pdf",
+   "source_date": "7/20/2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mtaa-tanker-pump-and-plumbing",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Rosenbauer (as bid)",
+   "model": "3,000 gallon tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "This 3,000 gallon tanker body spec names a Waterous CXK rated 1500 GPM (it also names a Waterous CXVK single stage midship PTO pump), with certified deliveries of 1500 GPM at 150 PSI, 1050 GPM at 200 PSI and 750 GPM at 250 PSI, a 3 in. tank-to-pump valve on 4 in. piping, a 2 in. pump-to-tank fill line, a TFT A18 2 1/2 in. intake relief and dump valve preset at 125 psi, a 20 gal Class A foam cell inside the water tank, a front bumper crosslay with 150 ft of 1 3/4 in. hose, and two side crosslays of 200 ft each.",
+   "source_label": "Bid specs: 3,000 gallon tanker body (mtaa-topeka.org)",
+   "source_url": "https://www.mtaa-topeka.org/files/PF_Tanker_Body_Specs.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "iowa-fstb-pumper-tanker-plates",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Iowa Fire Service Training Bureau",
+   "model": "Custom cab pumper tanker",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Iowa FSTB's pumper tanker spec requires a third-party certification placard in the driver's side area showing the audit agency, date, standard and certificate number, a permanent fluid plate in the driver's compartment listing fluid types and quantities, and a shoreline inlet label giving voltage, current, phase and frequency. It also asks for a custom cab 4x2 chassis no longer than 372 in., a Cummins diesel with an Allison automatic, a 1,500 gal minimum tank and a UL certified 1,250 gpm midship pump.",
+   "source_label": "Iowa FSTB RFB1522595007 Attachment 5",
+   "source_url": "https://bidopportunities.iowa.gov/Home/GetBidOpportunityDocument/1e8045c6-f487-422e-b151-550c67e4f54f",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "shreveport-rear-loader-spec",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "City of Shreveport, LA",
+   "model": "25 yd rear loader (IFB 26-007)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Shreveport's 2026 IFB for 25 yd rear loaders (Dura Pack 5000 or equal) asks for a 3.94 cubic yard hopper, a packing cycle no greater than 25 to 27 seconds, loading up to 1,000 lb per cubic yard, packing panel cylinder force of at least 73,600 lb and packing blade force of at least 111,670 lb, 3/16 in. AR400 tailgate sides and hopper floor, a maximum body and tailgate length of 270 in. and an 84 1/2 in. maximum width at the hopper opening.",
+   "source_label": "City of Shreveport IFB 26-007",
+   "source_url": "https://www.shreveportla.gov/DocumentCenter/View/30136/IFB-26-007-25-YD-Rear-Loader-Packers",
+   "source_date": "Posted March 3, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexandria-rear-loader-spec",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "City of Alexandria, LA",
+   "model": "25 cubic yard rear loader (Bid 2496)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Alexandria's 2024 bid asks for a 25 cubic yard rear loader on a chassis of at least 62,000 lb GVWR (16,000 lb front, 46,000 lb rear) with a Cummins L9 350 hp or equal and an Allison 3000 RDS, a hopper of at least 3.55 cubic yards with an opening at least 56 in. high and 80 in. wide, a hopper cycle averaging no more than 20 to 21 seconds, compaction up to 1,100 lb per cubic yard, and optional twin tippers for 96 gallon carts.",
+   "source_label": "City of Alexandria Bid 2496",
+   "source_url": "https://cityofalexandriala.com/sites/default/files/docs/rfp/Bid%23%202496%20Rear%20Loading%20Refuse%20Truck%2C%2025%20cubic%20yard.pdf",
+   "source_date": "Prepared July 16, 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }

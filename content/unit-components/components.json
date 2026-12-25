@@ -9283,6 +9283,166 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State DOT spec for a Class 8 tandem dump truck with chassis, engine, transmission, dump body dimensions, tailgate and hoist."
+  },
+  {
+   "slug": "winnebago-roam-2024-operators-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Winnebago",
+   "models": "2024 Roam 59RB, 59RZ (RAM ProMaster 3.6L van chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago 2024 Roam operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/24Roam.pdf",
+   "source_date": "Copyright 2024 (Rev. 2402240808)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual for the ProMaster-based Roam van, with label locations, VIN year digit, weight ratings and tank capacities."
+  },
+  {
+   "slug": "winnebago-view-24-operators-manual-2025",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Winnebago",
+   "models": "View 24D, 24R, 24T (Mercedes-Benz Sprinter cab chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago View operator's manual (2025 edition)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202025/24View.pdf",
+   "source_date": "Copyright 2025 (Rev. 2415250814)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual for the Sprinter-based View Class C, with label locations, weight ratings, tanks, generator, slideouts and leveling."
+  },
+  {
+   "slug": "morgan-county-co-conventional-tractor-rfp-2024",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Morgan County, CO (bid spec)",
+   "models": "Conventional day cab truck tractor, DD15 455 hp or equal",
+   "resource_kind": "spec_guide",
+   "title": "Morgan County RFP 2024-0711-003: conventional truck tractor",
+   "source_url": "https://morgancounty.colorado.gov/sites/morgancounty/files/documents/RFP%202024-0711-003%20Conventional%20Truck%20Tractor.pdf",
+   "source_date": "Proposals due July 10, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid for a tandem axle day cab tractor with engine, transmission, axles, air ride, fifth wheel, brakes, tires and wet kit."
+  },
+  {
+   "slug": "jefferson-county-wi-semi-tractor-spec-2025",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Jefferson County, WI Highway Dept (bid spec)",
+   "models": "6x4 conventional day cab semi tractor, Cummins X15 605V",
+   "resource_kind": "spec_guide",
+   "title": "Jefferson County Highway Department specification for 2025: semi tractor",
+   "source_url": "https://apps.jeffersoncountywi.gov/jc/rfp/pdf/UserFiles/RFP/2025/Semi%20Tractor%20and%20Trailer/Specifications%20-%20Semi%20Tractor%20-%20Copy%201.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County highway spec for a 6x4 day cab tractor with engine, automated transmission, axles, air suspension, air disc brakes, fifth wheel and tires."
+  },
+  {
+   "slug": "louisiana-dotd-truck-tractor-158-500d",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Class 8 tandem axle truck tractor (52,000 to 53,000 lb GVWR)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 158-500D: tandem axle truck tractor",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/9046300-02.pdf",
+   "source_date": "Rev. 9/20/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a Class 8 tandem tractor with engine, transmission, axles, wheelbase, fifth wheel, wet kit hydraulics, brakes and lighting."
+  },
+  {
+   "slug": "south-carolina-cc-8t-tractor-contract-sheet",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "State of South Carolina (contract spec)",
+   "models": "56,000 lb GVWR severe duty tandem tractor (Western Star 47X as bid)",
+   "resource_kind": "spec_guide",
+   "title": "South Carolina contract sheet CC-8T: cab and chassis, 56,000 GVWR, diesel, tractor-truck",
+   "source_url": "https://procurement.sc.gov/files/attach/CC-8T%20Contract%20Sheet.pdf",
+   "source_date": "7/20/2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State contract spec for an on and off road tandem tractor with engine choices, Allison transmission, axles, walking beam suspension and fifth wheel."
+  },
+  {
+   "slug": "mtaa-3000-gallon-tanker-body-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Rosenbauer (as bid)",
+   "models": "3,000 gallon tanker with Waterous CXK 1500 GPM midship pump",
+   "resource_kind": "spec_guide",
+   "title": "Bid specs: 3,000 gallon tanker body (hosted on mtaa-topeka.org)",
+   "source_url": "https://www.mtaa-topeka.org/files/PF_Tanker_Body_Specs.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tanker body bid spec with the pump, tank-to-pump and fill lines, foam cell, crosslays, pump enclosure and chassis limits."
+  },
+  {
+   "slug": "iowa-fstb-pumper-tanker-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "Iowa Fire Service Training Bureau (bid spec)",
+   "models": "Custom cab pumper tanker, 1,500 gal minimum, 1,250 gpm",
+   "resource_kind": "spec_guide",
+   "title": "Iowa FSTB RFB1522595007 Attachment 5: fire truck specifications (pumper tanker)",
+   "source_url": "https://bidopportunities.iowa.gov/Home/GetBidOpportunityDocument/1e8045c6-f487-422e-b151-550c67e4f54f",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State fire academy spec for a custom cab pumper tanker with chassis, pump, tank, compartments, standards and required plates and labels."
+  },
+  {
+   "slug": "shreveport-ifb-26-007-rear-loader-packers",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "City of Shreveport, LA (bid spec)",
+   "models": "25 yd rear loader packer (Dura Pack 5000 or equal)",
+   "resource_kind": "spec_guide",
+   "title": "City of Shreveport IFB 26-007: 25 yd rear loader packers",
+   "source_url": "https://www.shreveportla.gov/DocumentCenter/View/30136/IFB-26-007-25-YD-Rear-Loader-Packers",
+   "source_date": "Posted March 3, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid for 25 yd rear loader bodies with hopper capacity, cycle times, packing forces, tailgate construction and dimensions."
+  },
+  {
+   "slug": "alexandria-la-bid-2496-rear-loader",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "City of Alexandria, LA (bid spec)",
+   "models": "25 cubic yard rear loading refuse truck on 62,000 lb GVWR chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Alexandria Bid 2496: rear loading refuse truck, 25 cubic yard",
+   "source_url": "https://cityofalexandriala.com/sites/default/files/docs/rfp/Bid%23%202496%20Rear%20Loading%20Refuse%20Truck%2C%2025%20cubic%20yard.pdf",
+   "source_date": "Prepared July 16, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid for a 25 yd rear loader with chassis, engine, transmission, hopper, compaction, tailgate and optional cart tippers."
   }
  ]
 }
