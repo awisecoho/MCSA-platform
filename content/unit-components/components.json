@@ -15147,6 +15147,326 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "SVI Trucks Part 573 report for recall 20V-805 on 2020 SVI Fire Rescue Trucks whose Weldon V-MUX Vista IV interface may not restart on its own after a voltage dip."
+  },
+  {
+   "slug": "hyundai-translead-23v543-dexter-steer-arm",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead V/T 53SW trailer, 2022, with Dexter Smart-Steer 2.0 self-steering axle (steer arm)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-543 Part 573 report: Hyundai Translead trailer with Dexter Smart-Steer 2.0 bolt-on steer arm too weak for lateral loads",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V543-4940.PDF",
+   "source_date": "December 15, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 23V-543 on a 2022 V/T 53SW trailer whose Dexter Smart-Steer 2.0 self-steering axle bolt-on steer arm was not strong enough for high lateral loads."
+  },
+  {
+   "slug": "hyundai-translead-19v739-air-hose-beam-clip",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead dry van trailers, 2018 to 2019 (air hose spring beam clip)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-739 Part 573 report: Hyundai Translead dry van trailer air hose spring beam clip may fall off",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V739-6047.PDF",
+   "source_date": "October 16, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 19V-739 on 2018 to 2019 dry van trailers whose gray beam clip holding the air hose spring assembly may fall off the beam."
+  },
+  {
+   "slug": "hyundai-translead-16v580-bendix-sr5-valve",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead Dry Van, Reefer Van, Chassis and Container trailers, 2004 to 2016 (Bendix SR-5 spring brake valve)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-580 Part 573 report: Hyundai Translead trailer Bendix SR-5 spring brake valve body slow to park",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V580-4292.PDF",
+   "source_date": "August 1, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 16V-580 on 2004 to 2016 trailers whose Bendix SR-5 spring brake valve bodies were machined without a check valve seat radius, so spring brakes may apply slowly."
+  },
+  {
+   "slug": "hyundai-translead-16v812-28ft-i-beam-crack",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead 28 ft V/H, V/X, V/C and V/T trailers, 2012 to 2013 (I-beam above bogie)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-812 Part 573 report: Hyundai Translead 28 ft trailer I-beam cracking above the bogie",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V812-2738.PDF",
+   "source_date": "November 3, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 16V-812 on selected 2012 to 2013 28 ft trailers whose I-beam above the bogie may crack because the rear under guard was not welded to it."
+  },
+  {
+   "slug": "hyundai-translead-17v842-meritor-caliper-bolts",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead trailers, 2017, with Meritor axles and MPA/MTA suspensions (caliper bolts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-842 Part 573 report: Hyundai Translead trailer Meritor axle caliper bolts under torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V842-7719.PDF",
+   "source_date": "December 21, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 17V-842 on 2017 trailers whose Meritor axles and MPA/MTA suspensions have caliper bolts that did not meet torque specifications."
+  },
+  {
+   "slug": "hyundai-translead-23v685-chassis-cross-brace",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead 20/40 12 pin extendable chassis CGN3-20/40 and CGNS20/40, 2022 to 2024 (cross brace welds)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-685 Part 573 report: Hyundai Translead extendable container chassis cross brace welds above air tanks",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V685-4839.PDF",
+   "source_date": "February 6, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 23V-685 on 2022 to 2024 20/40 extendable chassis whose three cross braces above the air tanks may have incomplete welds."
+  },
+  {
+   "slug": "hyundai-translead-25v331-waltco-liftgate-pin",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead BOM 30023338, 2026, with Waltco ZS-33 or ZS-44 slide liftgate (cylinder pivot pin)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V331 Part 573 report: Hyundai Translead with Waltco ZS-33 and ZS-44 liftgate cylinder pivot pin may seize",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V331-8529.pdf",
+   "source_date": "June 10, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 25V331 on 2026 units with Waltco ZS-33 or ZS-44 slide liftgates whose cylinder pivot pin may lack lubricant and seize."
+  },
+  {
+   "slug": "hyundai-translead-15v154-haldex-ng3-chamber",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Hyundai Translead",
+   "models": "Hyundai Translead Original, Composite, Composite XT, Dolly and HyCube trailers, 2014 to 2015 (Haldex Life Seal NG3 brake chambers)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-154 Part 573 report: Hyundai Translead trailer Haldex Life Seal NG3 brake chamber internal air leak",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V154-2587.PDF",
+   "source_date": "December 7, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hyundai Translead Part 573 report for recall 15V-154 on 2014 to 2015 trailers whose Haldex Life Seal NG3 brake chambers may leak air from the spring brake side to the service brake side and drag."
+  },
+  {
+   "slug": "stoughton-23v426-container-chassis-lug-nuts",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "Stoughton",
+   "models": "Stoughton Trailer Intermodal Container Chassis, 2023 to 2024 (wheel lug nut torque)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-426 Part 573 report: Stoughton intermodal container chassis inadequate wheel lug nut torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V426-7558.PDF",
+   "source_date": "June 14, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stoughton Trailers Part 573 report for recall 23V-426 on 2023 to 2024 intermodal container chassis built with inadequate wheel lug nut torque."
+  },
+  {
+   "slug": "stoughton-20v596-dvw-hanger-subframe",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Stoughton",
+   "models": "Stoughton Trailers DVW, 2016 to 2019 (rear suspension hanger sub-frame cracking)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-596 Part 573 report: Stoughton DVW trailer suspension sub-frame cracking at rear hangers",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V596-6548.PDF",
+   "source_date": "September 29, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stoughton Trailers Part 573 report for recall 20V-596 on 2016 to 2019 DVW trailers whose suspension C-channel sub-frame may crack around the welded rear hangers."
+  },
+  {
+   "slug": "stoughton-16v338-bendix-sr5-valve",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Stoughton",
+   "models": "Stoughton AVW and ZGPVW 2015 to 2017, AVXW 2017, DVW 2016 vans (Bendix SR5 spring brake valve)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-338 Part 573 report: Stoughton van trailer Bendix SR5 spring brake valve may bleed parking brake air",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V338-8222.PDF",
+   "source_date": "May 16, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stoughton Trailers Part 573 report for recall 16V-338 on 2015 to 2017 AVW, AVXW, ZGPVW and DVW van trailers whose Bendix SR5 spring brake valve may have an improperly machined body."
+  },
+  {
+   "slug": "stoughton-23v460-ccgn-brake-hose",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Stoughton",
+   "models": "Stoughton Trailers CCGN-40T, 2024 (brake hose length and air tank fasteners)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-460 Part 573 report: Stoughton CCGN-40T incorrect brake hose length and air tank fasteners",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V460-4668.PDF",
+   "source_date": "September 19, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stoughton Trailers Part 573 report for recall 23V-460 on 2024 CCGN-40T units with brake hoses of the wrong length and inadequate or missing air tank fasteners."
+  },
+  {
+   "slug": "gillig-25v913-torque-rod-fasteners",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Gillig",
+   "models": "Gillig Low Floor, 2025, diesel (rear axle upper torque rod fasteners)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V913 Part 573 report: Gillig Low Floor rear axle upper torque rod fasteners under torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V913-7781.pdf",
+   "source_date": "July 9, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 25V913 on 2025 Low Floor transit buses whose rear axle upper torque rod fasteners may not be torqued to specification."
+  },
+  {
+   "slug": "gillig-26v190-bev-rear-gawr-label",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Gillig",
+   "models": "Gillig Low Floor Electric, 2023 to 2024 (rear GAWR on certification label vs Michelin X InCity tires)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V190 Part 573 report: Gillig Low Floor Electric certification label rear GAWR above rear tire load rating",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V190-9493.pdf",
+   "source_date": "March 26, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 26V190 on 2023 to 2024 Low Floor Electric transit buses whose certification label lists a rear GAWR above the load rating of the Michelin rear tires."
+  },
+  {
+   "slug": "gillig-26v755-bev-resolver-cable",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Gillig",
+   "models": "Gillig Low Floor battery electric, 2023 to 2026 (traction motor resolver cable bracket)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V755 Part 573 report: Gillig Low Floor battery electric resolver cable routing can drop the bus into neutral",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V755-0141.pdf",
+   "source_date": "November 18, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 26V755 on 2023 to 2026 Low Floor battery electric transit buses whose inverter to traction motor resolver cable may lose continuity and shift the bus to neutral."
+  },
+  {
+   "slug": "gillig-25v870-qstraint-retractor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Gillig",
+   "models": "Gillig Low Floor, 2025, with Q'Straint QRT-MAX or QRT-DLX wheelchair securement retractors",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V870 Part 573 report: Gillig Low Floor Q'Straint wheelchair securement retractors may not lock",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V870-4539.pdf",
+   "source_date": "December 16, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 25V870 on 2025 Low Floor transit buses whose Q'Straint QRT-MAX or QRT-DLX wheelchair securement retractors may be unable to lock."
+  },
+  {
+   "slug": "gillig-23v635-driveshaft-fasteners",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Gillig",
+   "models": "Gillig Low Floor, 2022 to 2023 (driveshaft strap fasteners)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-635 Part 573 report: Gillig Low Floor driveshaft fasteners improperly torqued",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V635-8162.PDF",
+   "source_date": "September 15, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 23V-635 on 2022 to 2023 Low Floor buses whose driveshaft fasteners were improperly torqued."
+  },
+  {
+   "slug": "gillig-26v142-compressor-intake-pipe",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Gillig",
+   "models": "Gillig Low Floor, 2021 to 2026, diesel (air compressor intake pipe vs fuel line)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V142 Part 573 report: Gillig Low Floor air compressor intake pipe may rub the engine fuel line",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V142-8515.pdf",
+   "source_date": "March 12, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 26V142 on 2021 to 2026 Low Floor transit buses whose air compressor intake pipe may be installed without clearance and rub the engine fuel line."
+  },
+  {
+   "slug": "gillig-25v868-arow-egress-window",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Gillig",
+   "models": "Gillig Low Floor, 2013 (Arow Global emergency egress window latch)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V868 Part 573 report: Gillig Low Floor Arow Global emergency egress window may not meet FMVSS 217",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V868-7574.pdf",
+   "source_date": "December 18, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 25V868 on 2013 Low Floor transit buses whose Arow Global emergency egress windows and latching hardware may not conform to FMVSS 217."
+  },
+  {
+   "slug": "gillig-21v291-cng-roof-door",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Gillig",
+   "models": "Gillig 29, 35 and 40 ft Low Floor and BRT, 2020 to 2021, CNG/LPG (street side CNG roof door)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-291 Part 573 report: Gillig Low Floor and BRT CNG street side roof door may open",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V291-8991.PDF",
+   "source_date": "April 23, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 report for recall 21V-291 on 2020 to 2021 CNG/LPG Low Floor and BRT buses whose street side CNG roof door is not held closed securely."
   }
  ]
 }
