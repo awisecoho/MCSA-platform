@@ -11413,6 +11413,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Builder owner's manual for the 2022 Anthem, with where the weight and federal certification labels are posted, the 17 digit chassis VIN and 9 digit serial number, and sections on hydraulic and Trueline leveling and electric slide rooms."
+  },
+  {
+   "slug": "newmar-2025-dutch-star-owners-guide",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Newmar",
+   "models": "2025 Dutch Star",
+   "resource_kind": "manual",
+   "title": "Newmar 2025 Dutch Star owner's guide",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/2025DSDPOGE.pdf",
+   "source_date": "2025 model year (no print date)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder owner's guide for the 2025 Dutch Star, with Freightliner and Spartan chassis sections and sections on generators, leveling, electric and hydraulic slideouts and batteries, plus where the appliance data sheet and propane detector are."
+  },
+  {
+   "slug": "newmar-2025-bay-star-owners-guide",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Newmar",
+   "models": "2025 Bay Star (Ford chassis)",
+   "resource_kind": "manual",
+   "title": "Newmar 2025 Bay Star owner's guide",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/2025BSCAOGE.pdf",
+   "source_date": "2025 model year, (c) 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder owner's guide for the 2025 Bay Star on a Ford chassis, with Ford QVM notes, the appliance data sheet with the VIN and Newmar serial number, and sections on generators, leveling, slideouts and batteries."
   }
  ]
 }

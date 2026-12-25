@@ -12193,6 +12193,36 @@
    "source_url": "https://data.entegracoach.com/media/k5jp4htg/2022-entegra-anthem-om-color-reva.pdf",
    "source_date": "2022 model year, Rev. A",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "newmar-2025-dutch-star-data-sheet-labels",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Newmar",
+   "model": "2025 Dutch Star",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Newmar's 2025 Dutch Star guide says an appliance data sheet posted in the coach lists the Newmar serial number and the VIN, a label in the coach gives the maker, model and serial number of the factory installed appliances and is not to be removed or relocated, and the propane detector is in the main living area close to the floor.",
+   "source_label": "Newmar 2025 Dutch Star owner's guide",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/2025DSDPOGE.pdf",
+   "source_date": "2025 model year (no print date)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "newmar-2025-bay-star-data-sheet-labels",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Newmar",
+   "model": "2025 Bay Star (Ford chassis)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Newmar's 2025 Bay Star guide, written for a Ford chassis, says the VIN and Newmar serial number are on the appliance data sheet posted in the coach, and the propane detector is in the main living area close to the floor.",
+   "source_label": "Newmar 2025 Bay Star owner's guide",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/2025BSCAOGE.pdf",
+   "source_date": "2025 model year, (c) 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }
