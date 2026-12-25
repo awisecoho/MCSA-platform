@@ -15365,6 +15365,126 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2012/RCONL-12V513-0123.pdf",
    "source_date": "Not dated (owner notice)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "big-tex-23v784-tires",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Big Tex Trailers",
+   "model": "Big Tex 2024 trailers incl. 10ET, 10LX, 14ET, 14GN, 14LP, 14PI, 20GN, 22GN, 25GN, 70ST (Goodride ST 200 tires)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-784 (Big Tex Trailer Manufacturing report November 21, 2023, Addison, TX) covers certain 2024 Big Tex trailers across 34 model codes, including 10ET, 10LX, 10SR, 12SR, 14ET, 14GN, 14LP, 14OA, 14PI, 14TL, 20GN, 22GN, 22PH, 25GN, 25PH, 70ST and TT14, fitted with Goodride ST 200 tires. The tire sidewalls may bubble and separate, causing a loss of tire pressure that increases the risk of a crash. No remedy had been set when the letter was issued.",
+   "source_label": "NHTSA recall 23V-784 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCAK-23V784-2186.pdf",
+   "source_date": "November 21, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fontaine-18v660-underride",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fontaine Trailer",
+   "model": "Fontaine wheels back trailers built March 22 to June 18, 2018 (rear underride guard)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-660 (Fontaine Trailer owner notice dated September 14, 2018, Haleyville, AL) covers wheels back trailers built between March 22 and June 18, 2018. The trailers carried the standard C channel rear underride guard for a wheels back trailer, but the suspension was moved forward 3 inches, and with the tire size used the tires ended up farther from the rear of the trailer than the underride guard rule allows. The notice says there is no inherent risk to vehicle safety. Fontaine replaces the C channel horizontal member with a 4 inch tube member carrying DOT compliance tags, doing the work or covering its cost at no charge.",
+   "source_label": "NHTSA recall 18V-660 owner notice",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCONL-18V660-3018.pdf",
+   "source_date": "September 14, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fontaine-15v352-washers",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fontaine Trailer",
+   "model": "Fontaine Revolution flat deck and step deck platform trailers, 2016 (hardened washers)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 15V-352 (Fontaine Trailer Part 573 report May 29, 2015, Haleyville, AL) covers 2016 Fontaine Revolution flat deck and step deck platform trailers built April 20 to May 13, 2015. Vendor supplied 5/8 inch ID hardened washers cracked after installation, and testing found the material brittle; fractured washers can let bolted joints loosen and, over time, lead to loss of attachment of key structural parts, since these joints secure the upper coupler, landing gear and suspensions to the trailer subframe. All bolts, nuts and washers of the affected style are replaced, at the factory or in the field by dealers or fleet shops, with costs reimbursed by Fontaine.",
+   "source_label": "NHTSA recall 15V-352 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V352-7810.PDF",
+   "source_date": "May 29, 2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fontaine-19v302-tail-pin",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fontaine Trailer",
+   "model": "Fontaine Traverse HT hydraulic tail trailers, 2017 to 2019 (tail cylinder retaining pin)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-302 (Fontaine Trailer report April 15, 2019, Haleyville, AL) covers 2017 to 2019 Fontaine Traverse HT hydraulic tail trailers. The hydraulic cylinder retaining pin for the main tail may disconnect from the trailer unexpectedly; a loose pin can become a road hazard, and the hydraulic cylinder may drop free, strike the road and cause a loss of vehicle control. Dealers replace the retaining pin snap rings with cotter pins, free of charge.",
+   "source_label": "NHTSA recall 19V-302 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V302-6738.pdf",
+   "source_date": "April 15, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fontaine-heavy-haul-14v398-bogie",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Fontaine Heavy-Haul",
+   "model": "Fontaine Magnitude 100 lowbed heavy haul trailers, 2015 (bogie axle welds)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-398 (Fontaine Commercial Trailer, doing business as Fontaine Heavy-Haul, defect report July 1, 2014, Springville, AL) covers 2015 Fontaine Magnitude 100 lowbed heavy haul Class 8 semi-trailers built January through June 2014. Welds at the front of the trailer bogie axle weldment, the rear of the bogie axle structure and the rear bogie attachment lugs may be one pass where engineering practice calls for three, so the bogie lugs could detach from the main structure and the trailing axles could separate from the vehicle. Owners are notified to schedule repairs at the factory, with freight both ways reimbursed; repaired units show three pass welding in the radial bogie transition and around the bottom lugs and rear transition.",
+   "source_label": "NHTSA recall 14V-398 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V398-5298P.pdf",
+   "source_date": "July 1, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sutphen-21v412-wireless-remote",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Sutphen",
+   "model": "Sutphen fire trucks, 2019 to 2020 (Akron Brass Style 3600 wireless monitor remote)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-412 (Sutphen Part 573 report October 6, 2021, Dublin, OH) covers 2019 to 2020 Sutphen fire trucks with Akron Brass Style 3600 Wireless Remote Controllers, part numbers 36000013 and 36000015 at revision 01 (2.4GHz), built October 4, 2019 to April 15, 2020. The battery saving sleep mode was not enabled, so the batteries can run down during use; the monitor then holds its last position and the firefighter cannot change the spray pattern or direction from the wireless controller, which could slow firefighting and raise the risk of injury. Controllers go back to Akron Brass for a software update that adds sleep mode, at no charge, and repaired units get an added permanent label.",
+   "source_label": "NHTSA recall 21V-412 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V412-9987.PDF",
+   "source_date": "October 6, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-19v598-shock-mount",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "E-ONE",
+   "model": "E-ONE Cyclone II 2014 to 2019, Quest 2015 to 2017, Typhoon 2013 to 2014 and 2016 to 2019 (front shock mount)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-598 (E-One report August 14, 2019, Ocala, FL) covers E-ONE fire trucks: Cyclone II 2014 to 2019, Quest 2015 to 2017, and Typhoon 2013 to 2014 and 2016 to 2019. The front shocks may separate from their upper mount on the front suspension, and the letter says a loss of hydraulic steering assist can increase the risk of a crash. Dealers install a new shock mount bolt and nut, hardened washer and shims at no cost.",
+   "source_label": "NHTSA recall 19V-598 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V598-6675.pdf",
+   "source_date": "August 14, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferrara-21v910-pinion",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Ferrara Fire Apparatus",
+   "model": "Ferrara Inferno and Cinder, 2021 to 2022 (Meritor 180 series drive pinion)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-910 (Ferrara Fire Apparatus Part 573 report November 19, 2021, Holden, LA) covers 2021 to 2022 Ferrara Inferno and Cinder units built February 15 to August 11, 2021 with a Meritor 180 series rear axle. The drive pinion may fracture in the spline, and the broken pinion may strike the brake drop hose and apply the parking brake without warning or brake lights, creating a crash risk. Meritor inspects the axles on site by ultrasonic test and replaces defective units at no cost.",
+   "source_label": "NHTSA recall 21V-910 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V910-5156.PDF",
+   "source_date": "November 19, 2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }

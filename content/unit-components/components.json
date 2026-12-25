@@ -14426,6 +14426,134 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "ElDorado National owner notice for recall 12V-513 on Axess and EZ Rider II Max buses built in October 2010 whose Ricon emergency egress window release handle may break."
+  },
+  {
+   "slug": "big-tex-23v784-goodride-tire-sidewall",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Big Tex Trailers",
+   "models": "Big Tex 2024 trailers incl. 10ET, 10LX, 14ET, 14GN, 14LP, 14PI, 20GN, 22GN, 25GN, 70ST (Goodride ST 200 tires)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-784 acknowledgment: 2024 Big Tex trailers with Goodride ST 200 tire sidewall separation",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCAK-23V784-2186.pdf",
+   "source_date": "November 21, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment for Big Tex Trailer Manufacturing recall 23V-784 on many 2024 Big Tex trailer models fitted with Goodride ST 200 tires whose sidewalls may bubble and separate."
+  },
+  {
+   "slug": "fontaine-18v660-wheels-back-underride-guard",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Fontaine Trailer",
+   "models": "Fontaine wheels back trailers built March 22 to June 18, 2018 (rear underride guard)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 18V-660 owner notice: Fontaine wheels back trailer rear underride guard noncompliance",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCONL-18V660-3018.pdf",
+   "source_date": "September 14, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fontaine Trailer owner notice for recall 18V-660 on wheels back trailers built in spring 2018 whose suspension was moved forward, leaving the rear underride guard out of compliance; fix replaces the C channel member with a 4 inch tube."
+  },
+  {
+   "slug": "fontaine-15v352-revolution-washers",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Fontaine Trailer",
+   "models": "Fontaine Revolution flat deck and step deck platform trailers, 2016 (hardened washers)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-352 Part 573 report: 2016 Fontaine Revolution trailer brittle hardened washers",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V352-7810.PDF",
+   "source_date": "May 29, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fontaine Trailer Part 573 report for recall 15V-352 on 2016 Revolution flat deck and step deck trailers whose 5/8 inch hardened washers can crack and loosen bolted joints at the upper coupler, landing gear and suspension."
+  },
+  {
+   "slug": "fontaine-19v302-traverse-ht-cylinder-pin",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Fontaine Trailer",
+   "models": "Fontaine Traverse HT hydraulic tail trailers, 2017 to 2019 (tail cylinder retaining pin)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-302 acknowledgment: Fontaine Traverse HT hydraulic tail cylinder retaining pin",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V302-6738.pdf",
+   "source_date": "April 15, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment for Fontaine Trailer recall 19V-302 on 2017 to 2019 Traverse HT hydraulic tail trailers whose main tail cylinder retaining pin may come loose; snap rings are swapped for cotter pins."
+  },
+  {
+   "slug": "fontaine-heavy-haul-14v398-magnitude-bogie-welds",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "Fontaine Heavy-Haul",
+   "models": "Fontaine Magnitude 100 lowbed heavy haul trailers, 2015 (bogie axle welds)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-398 defect report: 2015 Fontaine Magnitude 100 lowbed bogie axle weld passes",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V398-5298P.pdf",
+   "source_date": "July 1, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fontaine Heavy-Haul defect report for recall 14V-398 on 2015 Magnitude 100 lowbed trailers whose bogie axle weldment and rear bogie lugs may have single pass welds where three passes are required."
+  },
+  {
+   "slug": "sutphen-21v412-akron-3600-wireless-remote",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Sutphen",
+   "models": "Sutphen fire trucks, 2019 to 2020 (Akron Brass Style 3600 wireless monitor remote)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-412 Part 573 report: Sutphen fire trucks with Akron Brass Style 3600 wireless remote controller battery life",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V412-9987.PDF",
+   "source_date": "October 6, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sutphen Part 573 report for recall 21V-412 on 2019 to 2020 Sutphen fire trucks with Akron Brass Style 3600 wireless remote controllers whose sleep mode was not enabled, so batteries can run down during use."
+  },
+  {
+   "slug": "e-one-19v598-front-shock-mount",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "E-ONE",
+   "models": "E-ONE Cyclone II 2014 to 2019, Quest 2015 to 2017, Typhoon 2013 to 2014 and 2016 to 2019 (front shock mount)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-598 acknowledgment: E-ONE Cyclone II, Quest and Typhoon front shock separating from upper mount",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V598-6675.pdf",
+   "source_date": "August 14, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment for E-One recall 19V-598 on E-ONE Cyclone II, Quest and Typhoon fire trucks whose front shocks may separate from the upper mount."
+  },
+  {
+   "slug": "ferrara-21v910-meritor-pinion",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Ferrara Fire Apparatus",
+   "models": "Ferrara Inferno and Cinder, 2021 to 2022 (Meritor 180 series drive pinion)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-910 Part 573 report: Ferrara Inferno and Cinder Meritor 180 series drive pinion fracture",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V910-5156.PDF",
+   "source_date": "November 19, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ferrara Fire Apparatus Part 573 report for recall 21V-910 on 2021 to 2022 Inferno and Cinder chassis whose Meritor 180 series rear axle drive pinion may fracture at the spline."
   }
  ]
 }
