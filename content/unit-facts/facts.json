@@ -10692,6 +10692,81 @@
    "source_url": "https://public.destinyhosted.com/elmirdocs/2025/CC/20251104_364/2579_RCA_docs_quote_and_rfp_results.pdf",
    "source_date": "Sales agreement dated October 22, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-lowboy-510-000b-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "55 ton RGN lowboy (510-000B)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 510-000B (rev. 12/10/2024) asks for a 55 ton removable gooseneck lowboy rated 110,000 lb distributed, with two fixed axles and one lift axle at 25,000 lb each, air ride with height control, full air brakes with 4S/2M ABS, an 8 ft 6 in. by 24 ft minimum main deck no higher than 22 in. loaded, and an overall length of 49 to 54 ft. It names the Etnyre RTN55ETD3-PS and Landoll 855-53 as the models used to write it.",
+   "source_label": "Louisiana DOTD spec 510-000B",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8606600-02.pdf",
+   "source_date": "Rev. 12/10/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-tilt-520-000f-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Diamond C Trailers",
+   "model": "HDT tilt trailer (520-000F)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 520-000F (rev. 2/26/2025) names the Diamond C HDT and asks for a 20,000 lb GVWR, 20 ft by 82 in. low-profile tilt trailer with a 75 in. wide hydraulically dampened tilt platform, two 10,000 lb torsion axles with electric brakes on both, an 8 in. I-beam frame with 3 in. cross members on 16 in. centers, a 2 in. rubber-infused treated wood deck and dual 20,000 lb hydraulic jacks.",
+   "source_label": "Louisiana DOTD spec 520-000F",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8646300-02.pdf",
+   "source_date": "Rev. 2/26/2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-gooseneck-520-000d-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Maxx-D Trailers",
+   "model": "TDX10230 gooseneck tilt (520-000D)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 520-000D (rev. 12/17/2024) names the Maxx-D TDX10230 and asks for a 30,000 lb GVWR gooseneck deck-over hydraulic tilt trailer 30 ft long and 96 to 102 in. wide, with two 15,000 lb oil bath axles on leaf springs, electric-over-hydraulic disc brakes, a 12 in. I-beam frame, a 2 5/16 in. ball coupler rated 30,000 lb, two 10,000 lb hydraulic jacks, a 17,500 lb winch and ST235/75R17.5 tires.",
+   "source_label": "Louisiana DOTD spec 520-000D",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8617800-02.pdf",
+   "source_date": "Rev. 12/17/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-container-chassis-505-000b-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Conexwest",
+   "model": "CXW-20TRNBP container chassis (505-000B)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 505-000B (rev. 11/25/2024) names the Conexwest CXW-20TRNBP and asks for a bumper pull 20 ft container chassis 24 ft long with tongue and 8 ft wide, a 14,000 lb GVWR, four container locks, four 12,500 lb leveling jacks, tandem 7,000 lb spring axles with electric brakes, an adjustable pintle hitch, ST235/80/16(E) tires, and a loaded height no more than 13 ft 6 in.",
+   "source_label": "Louisiana DOTD spec 505-000B",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8630000-02.pdf",
+   "source_date": "Rev. 11/25/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jvwcd-vactor-hxx-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "HXX hydro excavator (2027)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jordan Valley Water Conservancy District's September 2026 bid asks for a 2027 Vactor HXX or equal on a tandem axle chassis with an Allison automatic and a diesel of at least 450 hp, a 12 cubic yard abrasion-resistant debris body dumping at 50 degrees, a 1,200 gallon water tank, a triplex pump of at least 20 GPM at 3,000 PSI, a positive displacement blower of at least 5,200 CFM at 27 in. Hg, and a telescoping boom with 22 ft reach, 320 degree rotation and an 8 in. tube.",
+   "source_label": "Jordan Valley Water Conservancy District bid documents",
+   "source_url": "https://jvwcd.gov/file/d9dab84f-bef9-4b1c-959f-eccbcfcd3ae7/Bid-Documents.pdf",
+   "source_date": "Bids opened September 24, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

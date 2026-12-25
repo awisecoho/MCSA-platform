@@ -10084,6 +10084,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Council packet with a dealer quote for a custom rescue pumper on an HME 1871W chassis listing cab, engine, pump, tank and cab plates."
+  },
+  {
+   "slug": "louisiana-dotd-lowboy-rgn-510-000b",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "55 ton RGN lowboy (Etnyre RTN55ETD3-PS and Landoll 855-53 representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 510-000B: 55 ton removable gooseneck lowboy semi-trailer",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8606600-02.pdf",
+   "source_date": "Rev. 12/10/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a 55 ton removable gooseneck lowboy with axles, air ride, brakes, ABS and deck dimensions."
+  },
+  {
+   "slug": "louisiana-dotd-tilt-trailer-520-000f",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Diamond C Trailers",
+   "models": "HDT 20 ft hydraulic tilt deck (representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 520-000F: 20 ft tandem axle hydraulic tilt trailer",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8646300-02.pdf",
+   "source_date": "Rev. 2/26/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a 20,000 lb GVWR low-profile hydraulic tilt equipment trailer with axles, brakes, frame, deck and jacks."
+  },
+  {
+   "slug": "louisiana-dotd-gooseneck-tilt-520-000d",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Maxx-D Trailers",
+   "models": "TDX10230 30 ft gooseneck deck-over tilt (representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 520-000D: 30 ft gooseneck deck-over hydraulic tilt trailer",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8617800-02.pdf",
+   "source_date": "Rev. 12/17/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a 30,000 lb GVWR gooseneck deck-over tilt trailer with axles, brakes, frame, coupler, jacks and winch."
+  },
+  {
+   "slug": "louisiana-dotd-container-chassis-505-000b",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Conexwest",
+   "models": "CXW-20TRNBP bumper pull 20 ft container chassis (representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 505-000B: bumper pull 20 ft container chassis trailer",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8630000-02.pdf",
+   "source_date": "Rev. 11/25/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a 14,000 lb GVWR bumper pull container chassis with container locks, leveling jacks, axles, brakes and lighting."
+  },
+  {
+   "slug": "jvwcd-2027-hydro-vacuum-excavator",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor",
+   "models": "HXX hydro excavator, 2027 model year (or equal)",
+   "resource_kind": "spec_guide",
+   "title": "Jordan Valley Water Conservancy District bid documents: 2027 hydro vacuum excavator",
+   "source_url": "https://jvwcd.gov/file/d9dab84f-bef9-4b1c-959f-eccbcfcd3ae7/Bid-Documents.pdf",
+   "source_date": "Bids opened September 24, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Water district bid spec for a tandem axle hydro vacuum excavator with engine, debris body, water tank, pump, blower and boom minimums."
   }
  ]
 }
