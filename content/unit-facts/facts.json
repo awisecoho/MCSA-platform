@@ -11923,6 +11923,66 @@
    "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8482700.pdf",
    "source_date": "July 3, 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1228-fresno-heavy-rescue-labels",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue #1228 (Spartan chassis)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SVI's spec for Fresno heavy rescue #1228 puts the final stage manufacturer certification label on the driver door jamb, a DIESEL FUEL ONLY label next to the fuel fill, a Not a Step label on the bumper compartment lid, a plate in the driver's view with height, length and GVWR, a permanent label in the driving compartment with fluid types and quantities and cold tire pressures, a vehicle data plate with delivered front and rear axle weights, FAMA24 do not ride signs at the rear step and cross walkways, and labels identifying each chassis air tank drain valve.",
+   "source_label": "SVI production specification #1228, Fresno CA heavy rescue",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/09/Fresno_CA_hr_1228_Production-SpecificationUpdated.pdf",
+   "source_date": "Aug 2, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1228-fresno-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue #1228 (Spartan chassis)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's spec for Fresno heavy rescue #1228 calls for a Spartan cab and chassis with 190.5 in. CA to the center of the rear tandems, an unloaded height of about 11 ft 8 in., a body of 3003H-14 aluminum smooth plate (at least 3/16 in. floors and exterior, 1/8 in. dividers) on a 6061-T6 aluminum subframe, and five SCBA cylinder compartments.",
+   "source_label": "SVI production specification #1228, Fresno CA heavy rescue",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/09/Fresno_CA_hr_1228_Production-SpecificationUpdated.pdf",
+   "source_date": "Aug 2, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "burlington-vt-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "City of Burlington VT spec",
+   "model": "Stainless heavy rescue on Kenworth",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Burlington's heavy rescue spec calls for a 12 gauge 304L stainless rescue body on a Kenworth commercial chassis, limited to 31 ft overall and 10 ft 9 in. unloaded height, with a 15 kW direct drive generator, a four bottle 6,000 PSI breathing air cascade, a two bottle SpaceSaver fill station and an 18 cylinder SCBA rack in L4, and L1, L2, R1, R2, L4 and R4 compartments of 52 in. wide, 80 in. high and 27 in. deep.",
+   "source_label": "City of Burlington VT Fire Department heavy rescue RFP specifications",
+   "source_url": "https://www.burlingtonvt.gov/sites/default/files/Heavy%20Rescue%20RFP%20Specifications.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "burlington-vt-heavy-rescue-labels",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "City of Burlington VT spec",
+   "model": "Stainless heavy rescue on Kenworth",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Burlington's heavy rescue spec puts a black metallic \"Diesel Fuel Only\" label above each fuel filler with letters at least 1/2 in. high, a seating capacity tag visible to the driver for two personnel, and permanent nameplates on all major components giving make, model and serial number plus capacities, pressures and electrical ratings where they apply.",
+   "source_label": "City of Burlington VT Fire Department heavy rescue RFP specifications",
+   "source_url": "https://www.burlingtonvt.gov/sites/default/files/Heavy%20Rescue%20RFP%20Specifications.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -11221,6 +11221,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Parish bid spec naming the Pipehunter Vachunter 3635 PH6C as the standard, with debris tank, blower, water pump, water tank, hose reel and boom sizes. Posted on the Louisiana LaPAC site."
+  },
+  {
+   "slug": "svi-1228-fresno-heavy-rescue-production-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue #1228 on Spartan cab and chassis, 190.5 in. CA",
+   "resource_kind": "spec_guide",
+   "title": "SVI Trucks production specification #1228: Fresno CA heavy rescue",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2023/09/Fresno_CA_hr_1228_Production-SpecificationUpdated.pdf",
+   "source_date": "Aug 2, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder production spec for a heavy rescue on a Spartan chassis, covering aluminum body construction, height limit and the full list of cab and body labels and their locations."
+  },
+  {
+   "slug": "burlington-vt-heavy-rescue-rfp-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "City of Burlington VT bid spec (builder not named)",
+   "models": "Stainless heavy rescue on Kenworth commercial chassis, 31 ft max",
+   "resource_kind": "spec_guide",
+   "title": "City of Burlington VT heavy rescue RFP specifications",
+   "source_url": "https://www.burlingtonvt.gov/sites/default/files/Heavy%20Rescue%20RFP%20Specifications.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a stainless heavy rescue on a Kenworth chassis, with compartment sizes, generator, cascade and SCBA fill station, and fuel and seating labels."
   }
  ]
 }
