@@ -11173,6 +11173,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Winnebago service drawing showing where each factory and chassis-supplied label goes on the 10 R Series coach."
+  },
+  {
+   "slug": "maui-ifb-14-15-p-59-2800-gal-tanker-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "County of Maui HI bid spec (builder not named)",
+   "models": "2015 or newer Peterbilt 367 SBFA extended day cab, 2,800 gal elliptical stainless tank",
+   "resource_kind": "spec_guide",
+   "title": "County of Maui HI IFB 14-15/P-59: 6x6 2,800 gallon tanker specification",
+   "source_url": "https://www.mauicounty.gov/DocumentCenter/View/96201",
+   "source_date": "No date printed (IFB 14-15/P-59)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid spec for a 6x6 elliptical tanker on a Peterbilt 367, covering tank size and material and the required cab signs, plates and labels."
   }
  ]
 }

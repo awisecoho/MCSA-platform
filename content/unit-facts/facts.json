@@ -11848,6 +11848,36 @@
    "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/r_labels.pdf",
    "source_date": "March 11, 2010",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "maui-ifb-14-15-p-59-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "County of Maui HI spec",
+   "model": "6x6 2,800 gal tanker on Peterbilt 367",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Maui County's 6x6 tanker spec calls for a 2015 or newer Peterbilt 367 SBFA with an extended day cab and tandem rear axle, carrying a 2,800 gal elliptical T-304 stainless tank 54 in. high, 94 in. wide and 165 in. long, with 3/16 in. stainless on the bottom third and 10 gauge on the top two thirds, and a Waterous fire pump.",
+   "source_label": "County of Maui HI IFB 14-15/P-59, 6x6 2,800 gallon tanker",
+   "source_url": "https://www.mauicounty.gov/DocumentCenter/View/96201",
+   "source_date": "No date printed (IFB 14-15/P-59)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "maui-ifb-14-15-p-59-tanker-labels",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "County of Maui HI spec",
+   "model": "6x6 2,800 gal tanker on Peterbilt 367",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Maui County's 6x6 tanker spec puts the final stage label certifying FMVSS conformity on the driver's side door jamb, a vehicle height sign in the cab visible to the driver, a seated and belted warning where all occupants can see it, a permanent plate in the driver's compartment listing fluid types and quantities, a personnel capacity sign visible to the driver, and metal or plastic nameplates with make, model and serial numbers mounted in a conspicuous place with stainless screws.",
+   "source_label": "County of Maui HI IFB 14-15/P-59, 6x6 2,800 gallon tanker",
+   "source_url": "https://www.mauicounty.gov/DocumentCenter/View/96201",
+   "source_date": "No date printed (IFB 14-15/P-59)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
