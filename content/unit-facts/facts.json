@@ -12893,6 +12893,111 @@
    "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813489",
    "source_date": "July 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "express-3500-aev-type3-placards",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "Type III on 2011 Chevrolet Express 3500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 020, a 2011 Chevrolet Express 3500 cab/chassis (built November 2010, 6.6 L diesel V8, dual rear wheels) upfitted in February 2011 as a Type III ambulance by American Emergency Vehicles had a chassis placard listing curb weight 9,715 lb, GVWR 12,300 lb, front GAWR 4,600 lb, rear GAWR 8,600 lb, payload capacity 2,800 lb and optional equipment weight 765 lb. The tire placard called for LT225/75R16 at 65 psi front and rear.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 020 (2011 Chevrolet Express 3500 Type III ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813020",
+   "source_date": "October 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "express-3500-aev-type3-compartment",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "Type III on 2011 Chevrolet Express 3500",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 020, the AEV Type III walk-through patient compartment measured 366 cm long, 180 cm wide and 178 cm high (about 144 x 71 x 70 in). It had double rear doors, a single forward door on the right wall, floor-to-ceiling metal and glass cabinets on the left wall, a Stryker rail clamp with antler-style stabilizer for a Stryker floor-mount cot, a rear-facing attendant seat with a lap belt and an inward-facing two-person squad bench with 5-point harnesses.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 020 (2011 Chevrolet Express 3500 Type III ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813020",
+   "source_date": "October 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-medix-type2-chassis-compartment",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medix Specialty Vehicles",
+   "model": "Type II on 2014 Ford E-350",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 718, a 2014 Ford E-350 van-based chassis cab (built February 2014, 5.4 L V8, 138.2 in wheelbase) with a patient compartment completed by Medix Specialty Vehicles in June 2014 was listed at GVWR 9,500 lb. The compartment used an antler bracket and rail clamp to secure the cot, a rear-facing captain's chair and a right bench that seats three or holds a second patient. It had LT225/75R16 tires, though the recommended size was LT245/75R16.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 718 (2014 Ford E-350 Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813718",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-medix-type2-crush-intrusion",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medix Specialty Vehicles",
+   "model": "Type II on 2014 Ford E-350",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 718, a frontal-left tree impact on a Medix Type II E-350 left maximum residual crush of 109 cm (42.9 in), with the left A-pillar intruding 88 cm (34.6 in) and the left instrument panel and steering column 74 cm (29.1 in). The patient compartment showed no significant impact or rollover damage, though some shelving units were ajar.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 718 (2014 Ford E-350 Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813718",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f450-sjc-type1-placards",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "SJC Industries",
+   "model": "Type I on 2011 Ford F-450",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "In NHTSA crash investigation DOT HS 813 677, a 2011 Ford F-450 4x4 chassis cab (built August 2010, 6.7 L V8, 139.0 in wheelbase) with a Type I patient compartment built by SJC Industries in September 2010 had an information placard listing GVWR 16,500 lb, front GAWR 7,000 lb, rear GAWR 12,000 lb and usable payload 3,932 lb. A patient compartment placard certified it as a Star of Life vehicle conforming to Federal Specification KKK-A-1822 in effect at manufacture, and the tire placard called for 225/70R19.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 677 (2011 Ford F-450 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813677",
+   "source_date": "January 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f450-sjc-type1-compartment-cot",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "SJC Industries",
+   "model": "Type I on 2011 Ford F-450",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 677, the SJC Type I compartment had a right-side door, double rear doors, a rear-facing pedestal seat with a lap belt and a 4-point harness behind a removable cushion, a left single bench and a right bench with lap belts for three. A Stryker Power-Load 6390 (211.5 lb, rated to 870 lb) held a Stryker 6506 Power Pro XT cot and stayed mounted through a side impact and quarter-turn rollover. The cab had frontal, seat-mounted side and curtain airbags; the patient compartment had none.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 677 (2011 Ford F-450 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813677",
+   "source_date": "January 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f150-police-2020-lighting-rear-damage",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "F-150 crew cab, police configuration",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA investigation DOT HS 813 692, a 2020 Ford F-150 crew cab in police configuration (3.5 L V6, 4WD) had a roof light bar, grille lights, rear cab lights and 4-way flashers, with blue and amber strobes at the rear and red and blue at the front, and no retroreflective tape on the body. When struck from behind by a tractor-trailer, the tailgate detached, the cab was crushed forward and the left rear tire was displaced forward, shortening the wheelbase.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 692 (2020 Ford F-150 police pickup)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/88264/dot_88264_DS1.pdf",
+   "source_date": "December 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }

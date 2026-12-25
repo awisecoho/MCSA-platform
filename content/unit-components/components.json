@@ -11917,6 +11917,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA Special Crash Investigation of an American Emergency Vehicles Type II ambulance on a Ford Transit 250 in an Alabama crash and rollover in March 2020. Covers the chassis, payload and cot placards, patient compartment layout and cabinets, airbags, the Stryker cot and Performance-LOAD fastener, and crush and intrusion."
+  },
+  {
+   "slug": "nhtsa-sci-813020-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "American Emergency Vehicles",
+   "models": "Type III on 2011 Chevrolet Express 3500",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2011 Chevrolet Express 3500 Type III ambulance (DOT HS 813 020)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813020",
+   "source_date": "October 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of an American Emergency Vehicles Type III ambulance on a Chevrolet Express 3500 cab/chassis, struck in the side and rolled a quarter turn in California in May 2018. Covers the chassis and tire placards, patient compartment size and layout, cot fastener, seating and restraints, and the damage."
+  },
+  {
+   "slug": "nhtsa-sci-813718-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Medix Specialty Vehicles",
+   "models": "Type II on 2014 Ford E-350",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2014 Ford E-350 Type II ambulance (DOT HS 813 718)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813718",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Medix Specialty Vehicles Type II ambulance on a Ford E-350 that left the road, struck two trees and rolled a quarter turn in Arkansas in January 2023. Covers the chassis, tires, patient compartment seating and cot mount, cab restraints, crush profile and cab intrusion."
+  },
+  {
+   "slug": "nhtsa-sci-813677-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "SJC Industries",
+   "models": "Type I on 2011 Ford F-450",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2011 Ford F-450 Type I ambulance (DOT HS 813 677)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813677",
+   "source_date": "January 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of an SJC Industries Type I ambulance on a 4x4 Ford F-450 chassis cab, struck in the side at an intersection and rolled onto its side in Kentucky in October 2022. Covers the information, Star of Life and tire placards, patient compartment seating, the Stryker cot and Power-Load system, airbags and the damage."
+  },
+  {
+   "slug": "nhtsa-sci-813692-police-f150",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "F-150 crew cab, police configuration",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2020 Ford F-150 police pickup (DOT HS 813 692)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/88264/dot_88264_DS1.pdf",
+   "source_date": "December 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA remote investigation of a Utah move-over-law crash in April 2022, in which a tractor-trailer struck a 2020 Ford F-150 police pickup stopped with lights on across two interstate lanes. Covers the truck's safety features, warning lights and markings, restraints and the rear damage."
   }
  ]
 }
