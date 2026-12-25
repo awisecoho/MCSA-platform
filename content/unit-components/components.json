@@ -10164,6 +10164,103 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Water district bid spec for a tandem axle hydro vacuum excavator with engine, debris body, water tank, pump, blower and boom minimums."
+  },
+  {
+   "slug": "svi-waldens-ridge-light-rescue-1258",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Light rescue #1258 on Ford F-550 4x4 crew cab",
+   "resource_kind": "body_builder",
+   "title": "SVI production specification #1258: Walden's Ridge Emergency Services light rescue",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2024/08/WaldensRidge_TN_lr12_1258_ProductionSpecification_RevA.pdf",
+   "source_date": "09/18/23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder production spec for a light rescue body on a Ford F-550 crew cab with compartment layout, SCBA brackets and cab label locations."
+  },
+  {
+   "slug": "svi-proliner-ny-light-rescue-1329",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Light rescue #1329 on commercial cab and chassis",
+   "resource_kind": "body_builder",
+   "title": "SVI production specification #1329: Proliner Rescue (Medford NY) light rescue",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/02/Proliner_NY_lr12_1329_ProductionSpecification.pdf",
+   "source_date": "08/15/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder production spec for a light rescue body with seven roll-up door compartments and cab and hitch label locations."
+  },
+  {
+   "slug": "moore-ok-bid-2024-010-rescue",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "City of Moore OK (bid spec)",
+   "models": "Aluminum rescue body on 2024 Ford F550 crew cab 4WD",
+   "resource_kind": "spec_guide",
+   "title": "City of Moore bid 2024-010: fire rescue apparatus",
+   "source_url": "https://www.cityofmoore.com/sites/default/files/flipbooks//bid-2024-010-moore-fire-rescue.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for an aluminum rescue body on a Ford F550 crew cab with compartment sizes, inverter, lighting and siren."
+  },
+  {
+   "slug": "kennebunkport-2026-single-axle-plow-dump",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Town of Kennebunkport ME (bid spec)",
+   "models": "Western Star 47X with Viking Proline 10 ft body, Viking Cives wing, Cirus spreader",
+   "resource_kind": "spec_guide",
+   "title": "Town of Kennebunkport single axle dump truck bid specifications",
+   "source_url": "https://cms2.revize.com/revize/kennebunkport/Documents/Departments/Finance/Single%20Axle%20Truck%20-2026.11.20.pdf?t=202611230846170",
+   "source_date": "November 20, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town bid spec for a single axle plow and dump truck with chassis, engine, axles, body, hoist, plow, wing, spreader, hydraulics and identification plates."
+  },
+  {
+   "slug": "jefferson-county-mo-ifb-26-0008-108sd",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "108SD Plus single axle dump chassis, 2026",
+   "resource_kind": "spec_guide",
+   "title": "Jefferson County MO IFB 26-0008: 2026 single axle dump truck chassis",
+   "source_url": "https://www.jeffcomo.gov/DocumentCenter/View/21026",
+   "source_date": "Issued 01/28/2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid with a Freightliner 108SD Plus chassis build for a front plow and end dump body, with engine, axles, wheelbase and label locations."
+  },
+  {
+   "slug": "dayton-oh-ifb-26025z-tandem-dump",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "City of Dayton OH (bid spec)",
+   "models": "14 ft western-style tandem dump body on 58,000 lb GVW chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Dayton IFB 26025Z: 14 ft tandem dump body and 58K GVWR chassis",
+   "source_url": "https://www.daytonohio.gov/DocumentCenter/View/17285",
+   "source_date": "Issued February 26, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a tandem dump truck with chassis, frame, axles, brakes, engine, transmission, AR400 body, Class 90 hoist and tarp minimums."
   }
  ]
 }

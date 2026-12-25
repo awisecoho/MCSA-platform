@@ -10767,6 +10767,97 @@
    "source_url": "https://jvwcd.gov/file/d9dab84f-bef9-4b1c-959f-eccbcfcd3ae7/Bid-Documents.pdf",
    "source_date": "Bids opened September 24, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-waldens-ridge-1258-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Light rescue #1258 (Ford F-550)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SVI's 2023 spec for Walden's Ridge light rescue #1258 uses a Ford F-550 4x4 crew cab with a 203 in. wheelbase, 84 in. CA, the 6.7 L Power Stroke, a 10-speed TorqShift and a 19,500 lb GVWR, with a 96 in. wide body of seven ROM roll-up door compartments. It puts the vehicle data plate and the lubrication and tire data plate in the driving compartment, the height, length and GVWR label where the seated driver can see it, and the final stage manufacturer certification in the driver cab door jamb area.",
+   "source_label": "SVI production specification #1258 (Walden's Ridge TN)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2024/08/WaldensRidge_TN_lr12_1258_ProductionSpecification_RevA.pdf",
+   "source_date": "09/18/23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-proliner-1329-label-locations",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Light rescue #1329",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SVI's August 2024 spec for Proliner Rescue light rescue #1329 (84 in. CA, 96 in. wide body with seven ROM Series IV roll-up door compartments) puts the vehicle data plate and the lubrication and tire data plate in the driving compartment, the overall height and length plate where the seated driver can see it, the personnel capacity label in view of the driver, the final stage manufacturer certification label in the driver cab door jamb area, and a trailer hitch label where the operator making the connection can see it.",
+   "source_label": "SVI production specification #1329 (Proliner Rescue NY)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/02/Proliner_NY_lr12_1329_ProductionSpecification.pdf",
+   "source_date": "08/15/24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "moore-ok-rescue-2024-010-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "City of Moore OK",
+   "model": "Rescue on Ford F550 (bid 2024-010)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Moore's bid 2024-010 asks for an aluminum rescue body 144 in. long, 96 in. wide and 72 in. tall (84 in. to the top of the coffin box) on a 2024 Ford F550 crew cab 4WD with the 6.7 V8 diesel, with full-height L1 and R1 compartments about 59 in. wide, overwheel compartments about 48 in. wide, four SCBA holders, a 6,000 W inverter and charger, Whelen lighting and a Federal Signal PA-640 siren, each named or equivalent.",
+   "source_label": "City of Moore bid 2024-010",
+   "source_url": "https://www.cityofmoore.com/sites/default/files/flipbooks//bid-2024-010-moore-fire-rescue.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kennebunkport-47x-plow-dump-specs",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "builder": "Western Star",
+   "model": "47X single axle plow and dump (2026)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Kennebunkport's November 2026 bid pre-approves a Western Star 47X of at least 36,220 lb GVWR with a Detroit DD13 rated 450 hp and 1,650 lb-ft, a six-speed Allison, a 20,000 lb front axle and a Meritor RT-46-164P 30,000 lb rear, a Viking Proline 10 ft Hardox body with 42 in. sides, an 11 ft power reverse plow, a 10 ft Viking Cives high-lift wing, a Cirus EZ Spread control, and Rexroth load-sense hydraulics at 36 GPM. It requires identification plates with model and serial number on the truck, body and dump body.",
+   "source_label": "Town of Kennebunkport single axle truck bid",
+   "source_url": "https://cms2.revize.com/revize/kennebunkport/Documents/Departments/Finance/Single%20Axle%20Truck%20-2026.11.20.pdf?t=202611230846170",
+   "source_date": "November 20, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jefferson-county-mo-108sd-specs",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "108SD Plus single axle dump chassis (2026)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Jefferson County MO bid 26-0008 (January 2026) lists a 2026 Freightliner 108SD Plus set-back axle chassis with a Cummins L9 rated 370 hp and 1,250 lb-ft, an Allison 3000 RDS with PTO provision, a Meritor 14,700 lb front axle and a 21,000 lb MS-21-14X rear at 5.29, a 153 in. wheelbase and an expected 35,300 lb GVW, built for a Henderson front plow and end dump body. It puts the CARB clean idle labels on the lower part of the cab forward of the driver door.",
+   "source_label": "Jefferson County MO IFB 26-0008",
+   "source_url": "https://www.jeffcomo.gov/DocumentCenter/View/21026",
+   "source_date": "Issued 01/28/2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dayton-oh-tandem-dump-specs",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "City of Dayton OH",
+   "model": "14 ft tandem dump (IFB 26025Z)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Dayton's February 2026 IFB 26025Z asks for a set-back tandem of at least 58,000 lb GVW with about 129 in. CT, an 18,000 lb front axle, 46,000 lb rear air suspension with 20,000 lb tandem axles, Bendix ADB22X air disc brakes, a diesel of at least 330 hp and 1,000 lb-ft, an Allison MD 3500 RDS, and a 14 ft by 7 ft western-style body of at least 10 cubic yards in AR400 steel with an NTEA Class 90 double-acting underbody hoist and a six-panel double-acting tailgate.",
+   "source_label": "City of Dayton IFB 26025Z",
+   "source_url": "https://www.daytonohio.gov/DocumentCenter/View/17285",
+   "source_date": "Issued February 26, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }
