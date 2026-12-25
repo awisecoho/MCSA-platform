@@ -14247,6 +14247,176 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V290-9441.PDF",
    "source_date": "April 23, 2021",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-24v127-lamps",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Velocity, Enforcer and Saber, 2020 to 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-127 (Pierce Manufacturing Part 573 report February 21, 2024, Appleton, WI) covers 2020 to 2023 Pierce Velocity, Enforcer and Saber apparatus built May 11, 2023 to November 1, 2023 with a specific rear bumper option. The rearward facing lamps are positioned so their light is not visible 45 degrees inboard as FMVSS 108 requires, so following drivers may not see what the truck intends to do. Pierce repositions the lamps to compliant locations at no charge and changed its ordering process so that bumper can only be ordered with compliant lamp options.",
+   "source_label": "NHTSA recall 24V-127 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V127-8200.PDF",
+   "source_date": "February 21, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-16v923-bracket",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Dash with Cummins ISL engine, 2015 to 2016",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 16V-923 (Pierce Manufacturing Part 573 report January 10, 2017) covers 2015 to 2016 Pierce Dash fire apparatus with Cummins ISL engines built October 17, 2014 to September 30, 2016. An incorrect cab lift pump bracket can interfere with the starter motor and wear a hole in its housing, letting in contamination that can make the starter fail and the truck not start, or causing an electrical short that could overheat or start a fire. Pierce inspects the trucks, replaces incorrect brackets and replaces any damaged starter motors.",
+   "source_label": "NHTSA recall 16V-923 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V923-8664.PDF",
+   "source_date": "January 10, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-22v590-steering",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Velocity, Impel, Enforcer, Arrow XT, Quantum and Dash CF, 2021 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-590 (Pierce Manufacturing Part 573 report August 5, 2022) covers 2021 to 2022 Pierce Velocity, Impel, Enforcer, Arrow XT, Quantum and Dash CF apparatus built August 10, 2021 to July 19, 2022 with RH Sheppard steering gears. Some gears were assembled with fewer than the required recirculating balls, so they may bind under load and the worm shaft can fracture, causing loss of steering; the driver may feel steering strain first, with no audible or visual warning. RH Sheppard provides instructions to check each gear serial number as good, suspect or not found, and suspect gears are replaced with labor covered.",
+   "source_label": "NHTSA recall 22V-590 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V590-7502.PDF",
+   "source_date": "August 5, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-17v527-tie-rod",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator Pumper and Predator Rescue, 2016 (Dana steer axle)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-527 (KME Part 573 report August 28, 2017, Nesquehoning, PA) covers 2016 KME Predator Pumper, Predator Rescue and Airport Refueler units with Dana steer axles. The tie rod castellated nut and cotter pin may not have been torqued properly, so the tie rod can loosen and in rare cases disconnect from the knuckle, usually at the right front, and the driver may lose control of that wheel; noise and loose steering normally come first. Dana and KME inspect the units and tighten the nuts at no cost, and replace the tie rod stud and knuckle where the nut cannot be torqued enough.",
+   "source_label": "NHTSA recall 17V-527 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V527-9437.PDF",
+   "source_date": "August 28, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-20v006-swing-drive",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "55 FT FIRESTIX, 2012 to 2017",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-006 (KME Part 573 report January 8, 2020) covers 2012 to 2017 KME 55 FT FIRESTIX aerials built June 17, 2011 to November 30, 2017. Some were shipped without lubricating oil in the swing drive, so the internal gears can be damaged and seize, and uncontrolled aerial ladder movement could strike objects and endanger firefighters; grinding noise inside the swing drive is a warning sign. KME or its dealers inspect each swing drive for oil, drives without oil go back to the maker to be rebuilt, and owners who already paid for a fix can ask KME for reimbursement.",
+   "source_label": "NHTSA recall 20V-006 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V006-7209.PDF",
+   "source_date": "January 8, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-17v223-ifs",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator SS Aerial and Pumper, Predator TDA, Predator Aerial and Pumper, 2013 to 2016",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-223 (KME Part 573 report August 22, 2017) covers KME Predator SS Aerial (2013 to 2014), Predator SS Pumper (2013 to 2016), Predator TDA (2014), Predator Aerial (2014) and Predator Pumper (2014) apparatus with Reyco Granning independent front suspension modules made April 27, 2011 to February 17, 2017. The modules may have loose ball joints that can separate from their mating part, causing partial loss of steering control. Reyco Granning supports the inspection and repair, and its corrected production process applies Loctite 242.",
+   "source_label": "NHTSA recall 17V-223 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V223-7922.PDF",
+   "source_date": "August 22, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-16v569-split-shaft",
+   "unit_types": [
+    "fire-engine",
+    "water-tender"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator, Predator SS and Panther pumpers and aerials, commercial pumpers and tankers, 2015 to 2017 (Waterous C20 and C21)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 16V-569 (KME Part 573 report July 29, 2016) covers 2015 to 2017 KME apparatus including Predator SS, Predator and Predator Panther pumpers, Predator aerials, M2, 7600 and 4400 pumpers, and M114, 7600 and 7400 tankers with Waterous C20, C21, TC20 or TC21 split shaft transmissions made April 9, 2015 to April 20, 2016. The retaining ring on top of the clevis pin may dislodge and the pin fall out, so the apparatus cannot be shifted from road to pump mode to power the fire pump. Dealers or service groups inspect and repair the units as Waterous directs, replacing the clevis pin and retaining ring with a shouldered bolt and lock nut.",
+   "source_label": "NHTSA recall 16V-569 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V569-5570.PDF",
+   "source_date": "July 29, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-18v237-cab-lift-hose",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator SS Pumper and Predator Pumper 2012 to 2016, Predator Aerial 2015 to 2016 (Cummins ISX12)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-237 (KME Part 573 report April 13, 2018) covers KME Predator SS Pumper and Predator Pumper (2012 to 2016) and Predator Aerial (2015 to 2016) apparatus with Cummins ISX12 engines and wire braided cab lift hydraulic hoses. The cab lift hose may not be routed or secured properly and can contact the starter power stud or ring terminals, wearing until it leaks fluid or arcs, which raises the risk of fire; the report notes one vehicle fire. A KME certified dealer or technician checks the hose routing and clearance near the starter, replaces damaged hoses and adds chafe guards at no cost.",
+   "source_label": "NHTSA recall 18V-237 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V237-1482.PDF",
+   "source_date": "April 13, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-17v765-relief-valve",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "water-tender"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator, Predator SS and Panther pumpers, aerials and tanker, plus Freightliner and Navistar commercial pumpers, 2015 to 2018",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-765 (KME Part 573 report November 22, 2017) covers 2015 to 2018 KME Predator Panther, Predator SS and Predator pumpers and aerials, a 2015 Predator SS Tanker, and Freightliner and Navistar commercial pumpers. The Hale relief valve retaining ring (Hale part 077-0750-21-0) may be made from nonconforming material with lower corrosion resistance, so water exposure can make it fail, and a failed relief valve can keep the fire pump from building adequate pressure. KME works with Hale to inspect and repair the units at no cost, using repair kits with rings of the correct material.",
+   "source_label": "NHTSA recall 17V-765 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V765-4197.PDF",
+   "source_date": "November 22, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-21v960-fuel-tubes",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Predator 2020 to 2021 and Severe Service 2020 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-960 (KME Part 573 report December 10, 2021) covers KME Predator apparatus (2020 to 2021) built December 23, 2019 to February 25, 2021 and KME Severe Service apparatus (2020 to 2022) built April 29, 2019 to October 29, 2021. The Cummins fuel tubes from the fuel rail to the injectors for cylinders 4, 5 and 6 may crack from vibration and assembly strain, and a high-pressure fuel leak near an ignition source may start a fire; a fuel smell or mist may be noticed during maintenance. The tubes are replaced and vibration isolators added.",
+   "source_label": "NHTSA recall 21V-960 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V960-4097.PDF",
+   "source_date": "December 10, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-18v746-skid-lamps",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": "Commercial Skid, 2015 to 2017 (Hale harness 200779)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-746 (KME Part 573 report October 22, 2018) covers 2015 to 2017 KME Commercial Skid units built July 31, 2015 to October 31, 2017 with a Hale wire harness labeled 200779 at revisions A to C (revision D is corrected). The LED warning lamps for temperature and oil pressure may be wired incorrectly and may not warn before the engine stops, which may raise the risk of injury during firefighting. Hale provides instructions to reverse the wires to the indicator or a plug-in replacement harness, free with labor reimbursed.",
+   "source_label": "NHTSA recall 18V-746 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V746-6275.pdf",
+   "source_date": "October 22, 2018",
+   "checked_on": "2026-12-25"
   }
  ]
 }
