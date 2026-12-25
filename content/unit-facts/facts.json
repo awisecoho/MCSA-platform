@@ -9775,6 +9775,157 @@
    "source_url": "https://www.cityoftulsa.org/media/30167/ifb-26-534-vacuum-truck.pdf",
    "source_date": "Issued 03/10/2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-adventure-wagon-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "2023 Adventure Wagon",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's 2023 Adventure Wagon manual says the Vehicle Certification Label (VIN, Winnebago serial number, GVWR, GAWR and tire and rim data) is affixed to the lower driver side armrest panel, the driver door, or the driver side door jamb, depending on model. The Occupant and Cargo Carrying Capacity label is in the driver's area next to or near it. The 10th VIN digit gives the chassis model year.",
+   "source_label": "Winnebago 2023 Adventure Wagon operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/23AdventureWagon.pdf",
+   "source_date": "Copyright 2023 (revision 2304230608)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-adventure-wagon-capacities",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "2023 Adventure Wagon",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2023 Adventure Wagon manual lists a 92 liter (24.5 gal) fuel tank and a 3.2 gal cassette toilet on the Mercedes-Benz Sprinter chassis.",
+   "source_label": "Winnebago 2023 Adventure Wagon operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/23AdventureWagon.pdf",
+   "source_date": "Copyright 2023 (revision 2304230608)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-sunstar-2019-labels-and-ratings",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "2019 Sunstar",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's 2019 Sunstar manual places the Vehicle Certification Label on the lower driver side armrest panel, driver door or driver side door jamb, with the Occupant and Cargo Carrying Capacity label nearby. It lists the Ford F53 chassis at 18,000 lb GVWR, 7,000 lb front GAWR, 12,000 lb rear GAWR and 23,000 lb GCWR, on 19.5 in. tires.",
+   "source_label": "Winnebago 2019 Sunstar operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator2019/19Sunstar.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "utility-3000r-standard-features",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility Trailer",
+   "model": "3000R reefer",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Utility's 3000R features sheet lists bonded foam sandwich sidewalls with .065 in. lining, foam-in-place insulation, a 1 1/2 in. extruded aluminum duct floor rated 20,000 lb on 12 in. crossmembers, a stainless rear door frame, a 7 in. DOT rated rear bumper, a Hendrickson ULTRAA-K 40K air ride slider, ConMet PreSet Plus wheel ends, Bendix TABS-8 ABS with roll stability, and all LED lighting.",
+   "source_label": "Utility Trailer 3000R features sheet",
+   "source_url": "https://www.utilitytrailer.com/wp-content/uploads/Utility-3000R-Features.pdf",
+   "source_date": "2023 (footer 0325)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wa-ospi-byd-type-c-electric-specs",
+   "unit_types": [
+    "school-bus",
+    "electric-vehicle"
+   ],
+   "builder": "BYD / RIDE",
+   "model": "2024 S12N02 Type C electric",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington OSPI's 2024-2025 data sheet for the BYD/RIDE S12N02 Type C electric bus lists a 280 in. wheelbase, 468 in. overall length, three propulsion batteries totaling 288 kWh, a BYD TZ240XSB motor rated 348 hp (260 kW), a Dana front axle rated 11,167 lb and a BYD rear axle rated 24,250 lb, electric heaters totaling 119,500 BTU, and a Braun NCL917FIB lift. Seating is 72 without the lift, or 69 plus one wheelchair with it.",
+   "source_label": "Washington OSPI form SPI 1394-5 data sheet",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2024-09/model_1_1394_5_type_c_electric_77_pass-model-1.pdf",
+   "source_date": "2024-2025 (Rev. 7/24)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "delaware-2026-bus-spec-points",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Delaware DOE",
+   "model": "2026 school buses (DOE26001)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Delaware's 2025 school bus ITB asks for at least 190 hp and 420 ft-lb on buses of 36 passengers or more (160 hp under 36), 11R22.5 tires on 36 to 72 passenger conventional buses, a marine-grade subfloor, LED exterior lamps other than headlights, a white roof ending at least 6 in. above the dip rail, and district names in 6 in. black letters at the beltline on both sides.",
+   "source_label": "Delaware DOE ITB DOE26001",
+   "source_url": "https://bidcondocs.delaware.gov/DOE/DOE26001-BUSES-itb.pdf",
+   "source_date": "Public notice August 4, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "palfinger-etc-40-ih-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Palfinger",
+   "model": "ETC 40 IH",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Palfinger's listing for the ETC 40 IH on a Ford F-600 gives 45 ft working height, 40 ft to the bottom of the bucket, 29 ft side reach, a 400 lb rated bucket capacity with a 24 x 30 in. bucket, continuous rotation, and an insulation rating of Category C, 46 kV and below. The truck carries a utility tool box body on a 19,500 lb GVWR chassis.",
+   "source_label": "Palfinger paldrive listing: ETC 40 IH on Ford F-600",
+   "source_url": "https://www.palfinger.com/paldrive/en-us/products/aerial-lift-trucks/etc-40-ih-insulated-articulated-telescopic-ford-2025-f-600~1729565.pdf",
+   "source_date": "Printed Jan 8, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dixon-aerial-spec",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "State of Louisiana",
+   "model": "41 ft aerial bucket truck",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana's Dixon Correctional Institute spec asks for an insulated articulating telescopic aerial (Terex Hi-Ranger LTM 40 or equal) with 40 ft to the bottom of the platform, a 500 lb platform capacity, a Category C 46 kV and below dielectric rating, hydraulic A-frame and rear H-frame outriggers with a 115 in. maximum spread, and a 16 ft flatbed on a 19,500 lb GVWR chassis.",
+   "source_label": "Louisiana Dixon Correctional Institute aerial truck spec",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8527600-02.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-bucket-177-400j-spec",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Class 5 bucket truck (177-400J)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 177-400J (rev. 12/27/2024) asks for a 19,500 lb GVWR 2WD Class 5 chassis with a 6.6 L 350 hp diesel, 84 in. cab to axle, and an Altec AT41S or equal aerial with 40.5 ft to the bottom of the platform, 45.5 ft working height, 30 ft side reach and a 500 lb platform capacity, plus a steel utility body about 132 in. long and 94 in. wide.",
+   "source_label": "Louisiana DOTD spec 177-400J",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8808801-02.pdf",
+   "source_date": "Rev. 12/27/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-tandem-dump-156-200b-spec",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Tandem dump truck (156-200B)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 156-200B (rev. 3/13/2025) asks for a 56,000 lb GVWR tandem chassis (16,000 lb front, 40,000 lb rear) with a 12.8 L 370 hp diesel and a 6-speed automatic, and a 14 ft AR steel dump body 87 in. wide inside with 46 in. sides, 54 in. front and tailgate, a high-lift tailgate, and a front-mount 3-stage telescopic hoist rated 39.2 tons, NTEA Class 100. It names a Freightliner M2-112 with a Warren WXL body as representative.",
+   "source_label": "Louisiana DOTD spec 156-200B",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8805600-02.pdf",
+   "source_date": "Rev. 3/13/2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }

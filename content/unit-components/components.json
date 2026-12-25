@@ -9139,6 +9139,150 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid for a sewer jet rodder with chassis, 2,500 gallon water tank, 80 GPM water pump and 1,000 ft hose reel."
+  },
+  {
+   "slug": "winnebago-adventure-wagon-2023-operators-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Winnebago",
+   "models": "2023 Adventure Wagon (Mercedes-Benz Sprinter chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago 2023 Adventure Wagon operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/23AdventureWagon.pdf",
+   "source_date": "Copyright 2023 (revision 2304230608)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual for the Sprinter-based Adventure Wagon van, with label locations, VIN year digit, capacities, and coach systems."
+  },
+  {
+   "slug": "winnebago-sunstar-2019-operators-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Winnebago",
+   "models": "2019 Sunstar 27PE, 29VE, 31BE, 32YE (Ford F53 chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago 2019 Sunstar operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator2019/19Sunstar.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual for the Ford F53-based Sunstar Class A, with label locations, chassis weight ratings and coach systems."
+  },
+  {
+   "slug": "utility-3000r-reefer-features-sheet",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Utility Trailer",
+   "models": "3000R refrigerated van",
+   "resource_kind": "spec_guide",
+   "title": "Utility Trailer 3000R features sheet",
+   "source_url": "https://www.utilitytrailer.com/wp-content/uploads/Utility-3000R-Features.pdf",
+   "source_date": "2023 (footer 0325)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Utility Trailer's standard feature list for the 3000R reefer van, covering walls, floor, insulation, doors, suspension, wheel ends, brakes and lighting."
+  },
+  {
+   "slug": "wa-ospi-byd-ride-type-c-electric-bus-2024",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "BYD / RIDE",
+   "models": "2024 S12N02 Type C electric school bus (77 passenger rating)",
+   "resource_kind": "spec_guide",
+   "title": "Washington OSPI form SPI 1394-5 vehicle data sheet: Type C electric bus, Model 1 Commercial Vehicles quote",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2024-09/model_1_1394_5_type_c_electric_77_pass-model-1.pdf",
+   "source_date": "2024-2025 (Rev. 7/24)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State school bus contract data sheet for a BYD/RIDE Type C electric bus with wheelbase, axles, motor, battery, heaters, lift and capacities."
+  },
+  {
+   "slug": "delaware-doe26001-school-bus-itb-2025",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Delaware DOE (bid spec)",
+   "models": "2026 model year Type A, C and D school buses, with and without lifts",
+   "resource_kind": "spec_guide",
+   "title": "Delaware Department of Education ITB DOE26001: school buses",
+   "source_url": "https://bidcondocs.delaware.gov/DOE/DOE26001-BUSES-itb.pdf",
+   "source_date": "Public notice August 4, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State bid for 2026 school buses covering engine minimums, tires, subfloor, lighting, heaters, lift bus equipment, air conditioning and lettering."
+  },
+  {
+   "slug": "palfinger-etc-40-ih-ford-f600-aerial",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Palfinger",
+   "models": "ETC 40 IH insulated articulated telescopic on Ford F-600",
+   "resource_kind": "product_page",
+   "title": "Palfinger paldrive listing: ETC 40 IH insulated articulated telescopic on Ford F-600",
+   "source_url": "https://www.palfinger.com/paldrive/en-us/products/aerial-lift-trucks/etc-40-ih-insulated-articulated-telescopic-ford-2025-f-600~1729565.pdf",
+   "source_date": "Printed Jan 8, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Palfinger listing for an ETC 40 IH aerial on a Ford F-600 with working height, side reach, bucket capacity, insulation rating and body."
+  },
+  {
+   "slug": "louisiana-dixon-41ft-aerial-bucket-truck-spec",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "State of Louisiana (bid spec)",
+   "models": "19,500 lb GVWR cab and chassis with 41 ft insulated aerial (Ford F550 with Versalift VST40MH representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana Dixon Correctional Institute spec: truck with 41' aerial device (RFx 3000023583)",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8527600-02.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State bid for a 41 ft insulated articulating telescopic aerial on a 19,500 lb chassis with outriggers and a 16 ft flatbed."
+  },
+  {
+   "slug": "louisiana-dotd-bucket-truck-177-400j",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Class 5 bucket truck (Ford F550 or RAM 5500 with Altec AT41S representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 177-400J: diesel bucket truck with utility body",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8808801-02.pdf",
+   "source_date": "Rev. 12/27/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a Class 5 diesel bucket truck with an articulating telescopic aerial, utility body, chassis and lighting requirements."
+  },
+  {
+   "slug": "louisiana-dotd-tandem-dump-truck-156-200b",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Class 8 tandem dump, 12 yd (Freightliner M2-112 with Warren WXL representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 156-200B: tandem axle truck with 12 yd dump body",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8805600-02.pdf",
+   "source_date": "Rev. 3/13/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a Class 8 tandem dump truck with chassis, engine, transmission, dump body dimensions, tailgate and hoist."
   }
  ]
 }
