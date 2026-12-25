@@ -14010,6 +14010,166 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Braun Ambulances Part 573 report for recall 23V-331 on 2019 to 2023 Chief XL, Express Plus and Liberty ambulances whose right rear brake line may be contacted and fatigue, fixed by replacing and rerouting the rear brake lines."
+  },
+  {
+   "slug": "reitnouer-21v655-steering-arm",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "Reitnouer",
+   "models": "Reitnouer steer axle trailers, 2017 to 2019 (Dexter Ingersoll Smart-Steer axles)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-655 acknowledgment: Reitnouer steer axle trailer steering arm detachment",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCAK-21V655-7823.pdf",
+   "source_date": "August 23, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment for Reitnouer recall 21V-655 on 2017 to 2019 steer axle trailers with Dexter Ingersoll Smart-Steer self-steer axles whose steering arm may detach from the steering knuckle."
+  },
+  {
+   "slug": "reiser-22v356-coupler-weld",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Reiser Manufacturing",
+   "models": "Reiser WCH, LSA, LTA, L, SBS and LATV trailers, 2022 (couplers CA-5400-O and CA-5400-B)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-356 Part 573 report: Reiser trailers with incompletely welded Pacific Trailer Products couplers",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V356-9818.PDF",
+   "source_date": "May 19, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Reiser Part 573 report for recall 22V-356 on 2022 trailers built with Pacific Trailer Products couplers CA-5400-O and CA-5400-B whose bottom weld may not be complete."
+  },
+  {
+   "slug": "felling-24v650-axle-bracket",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Felling Trailers",
+   "models": "Felling D40548 (FT-7-2 D40548), 2011 to 2022 (axle bracket A/P-166-00)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-650 Part 573 report: Felling D40548 narrow off-center suspension brackets",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V650-6163.PDF",
+   "source_date": "September 9, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Felling Part 573 report for recall 24V-650 on 2011 to 2022 D40548 trailers whose axle brackets (part A/P-166-00) were too narrow and welded off center and can crack."
+  },
+  {
+   "slug": "felling-15v489-ft6t-fender",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Felling Trailers",
+   "models": "Felling FT-6T 6K tilting trailer for trencher machines, 2016 (fender placement)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-489 Part 573 report: Felling FT-6T tilting trailer fender to tire clearance",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V489-1339.PDF",
+   "source_date": "July 30, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Felling Part 573 report for recall 15V-489 on 2016 FT-6T 6K tilting trailers for trencher machines whose fender placement can let the loaded tire rub the fender."
+  },
+  {
+   "slug": "felling-23e028-warn-winch-remote",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Felling Trailers",
+   "models": "Felling FT-IT-I and FT-IT-I Tilt trailers built 2021 to 2022 (WARN VR EVO winch 103250)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA equipment recall 23E-028 Part 573 report: Felling trailers with WARN VR EVO winch remote",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E028-9039.PDF",
+   "source_date": "April 7, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Felling Part 573 report for equipment recall 23E-028 on FT-IT-I trailers with a WARN VR EVO winch (part 103250) whose wireless remote can take on water and activate the winch on its own."
+  },
+  {
+   "slug": "pelsue-26v542-torsion-axle-bracket",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "T.A. Pelsue",
+   "models": "Pelsue FOST XL, MPCCT, FiberLite Pod Tradesman and FiberLite XL Tradesman trailers, 2024 to 2025",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V-542 Part 573 report: Pelsue trailer torsion axle bracket misalignment and fatigue cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V542-4344.pdf",
+   "source_date": "August 13, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "T.A. Pelsue Part 573 report for recall 26V-542 on 2024 to 2025 FOST XL, MPCCT and FiberLite trailers whose torsion axle mounting bracket is misaligned with the frame and can crack, with inspection criteria and replacement axle kits."
+  },
+  {
+   "slug": "east-26v007-rear-impact-guard-weld",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "East Trailers",
+   "models": "East-Trailer BST and BSTII flatbed trailers, 2024 to 2026 (bumper horizontal 120-10134-00)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V-007 Part 573 report: East BST and BSTII flatbed rear impact guard weld penetration",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V007-2000.pdf",
+   "source_date": "January 15, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "East Trailers Part 573 report for recall 26V-007 on 2024 to 2026 BST and BSTII flatbeds whose rear impact guard horizontal (part 120-10134-00) has poor weld penetration to the verticals."
+  },
+  {
+   "slug": "leader-14v676-ricon-lift-pivot-plate",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Halcore Group (Leader)",
+   "models": "Leader Ambulance Type II, 2006 (optional Ricon S-series wheelchair lift)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-676 Part 573 report: Leader Type II ambulance Ricon S-series lift pivot plate cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V676-0649.PDF",
+   "source_date": "October 24, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Halcore Group Part 573 report for recall 14V-676 on 2006 Leader Ambulance Type II units with an optional Ricon S-series wheelchair lift whose platform pivot plate can crack while stowed."
+  },
+  {
+   "slug": "north-central-19v285-whelen-brake-light",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "North Central Emergency Vehicles",
+   "models": "Ambulances remounted by North Central, 2016 to 2018 (Whelen brake light)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 19V-285 Part 573 report: North Central remounted ambulances with Whelen brake light activation",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V285-4155.PDF",
+   "source_date": "April 9, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "North Central Emergency Vehicles Part 573 report for recall 19V-285 on remounted ambulances whose Whelen brake light may turn on from transient voltage on the brake input line, tied to Whelen report 18E-063."
+  },
+  {
+   "slug": "wheeled-coach-13v213-power-disconnect-solenoid",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Wheeled Coach Industries",
+   "models": "Road Rescue ambulances on Dodge Sprinter 2500, 2008 (power disconnect solenoid)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 13V-213 owner notice: Dodge Sprinter 2500 Road Rescue ambulance power disconnect solenoid",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2013/RCONL-13V213-0123.pdf",
+   "source_date": "May 31, 2013",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Wheeled Coach Industries owner notice for recall 13V-213 on 2008 Dodge Sprinter 2500 Road Rescue ambulances whose power disconnect solenoid may fail and shut off the siren, warning lights and patient compartment lights."
   }
  ]
 }

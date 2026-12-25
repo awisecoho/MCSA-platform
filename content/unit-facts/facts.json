@@ -14975,6 +14975,156 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V331-5780.PDF",
    "source_date": "May 9, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "reitnouer-21v655-steering-arm",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Reitnouer",
+   "model": "Reitnouer steer axle trailers, 2017 to 2019 (Dexter Ingersoll Smart-Steer axles)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-655 (Reitnouer report August 23, 2021, Reading, PA) covers certain 2017 to 2019 Reitnouer steer axle trailers fitted with Dexter Ingersoll Smart-Steer self-steer axles. The steering arm may detach from the steering knuckle during certain low-speed, high-side loading maneuvers, which may cause a loss of steering control, and the attachment hardware may fall into the road. Dealers inspect the steering arm and apply welds, free of charge.",
+   "source_label": "NHTSA recall 21V-655 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCAK-21V655-7823.pdf",
+   "source_date": "August 23, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "reiser-22v356-coupler",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Reiser Manufacturing",
+   "model": "Reiser WCH, LSA, LTA, L, SBS and LATV trailers, 2022 (couplers CA-5400-O and CA-5400-B)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-356 (Reiser Manufacturing Part 573 report May 19, 2022, New Waterford, OH) covers 2022 Reiser trailers (models WCH, LSA, LTA, L, SBS and LATV) built December 17, 2021 to March 15, 2022 with couplers CA-5400-O and CA-5400-B from Pacific Trailer Products of Vancouver, WA. The bottom of the coupler may not have been completely welded because tack-welded, unfinished couplers were mixed into finished stock, and the coupler welds could fail and separate the trailer from the tow vehicle. Owners were asked in writing to inspect their couplers using a Pacific Trailer Products document, costs are reimbursed, and the remedy coupler is fully welded on the bottom side.",
+   "source_label": "NHTSA recall 22V-356 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V356-9818.PDF",
+   "source_date": "May 19, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "felling-24v650-axle-bracket",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Felling Trailers",
+   "model": "Felling D40548 (FT-7-2 D40548), 2011 to 2022 (axle bracket A/P-166-00)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-650 (Felling Trailers Part 573 report September 9, 2024, Sauk Centre, MN) covers 2011 to 2022 Felling D40548 trailers (also listed as FT-7-2 D40548) built February 1, 2011 to April 19, 2022, axle bracket part A/P-166-00. The suspension brackets were too narrow and welded off center to the trailer frame, can crack early, and may let the suspension separate from the frame. The customer Avtron notifies owners, who contact Felling warranty for a visual inspection; affected brackets are repaired at no cost by a Felling-approved shop with added brackets to spread the stress, and Felling now uses wider axle brackets in production.",
+   "source_label": "NHTSA recall 24V-650 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V650-6163.PDF",
+   "source_date": "September 9, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "felling-15v489-fender",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Felling Trailers",
+   "model": "Felling FT-6T 6K tilting trailer for trencher machines, 2016 (fender placement)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 15V-489 (Felling Trailers Part 573 report July 30, 2015) covers 2016 Felling FT-6T 6K tilting trailers for trencher machines built February 15 to June 30, 2015. Because the fender was placed improperly there may be a fender to tire clearance problem, and when the trailer is loaded the tire may rub the inside of the fender toward the front and be damaged. The report does not state the remedy.",
+   "source_label": "NHTSA recall 15V-489 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V489-1339.PDF",
+   "source_date": "July 30, 2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "felling-23e028-winch",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Felling Trailers",
+   "model": "Felling FT-IT-I and FT-IT-I Tilt trailers built 2021 to 2022 (WARN VR EVO winch 103250)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA equipment recall 23E-028 (Felling Trailers Part 573 report April 7, 2023) covers Felling Model FT trailers, parts FT-IT-I built December 20, 2021 to November 30, 2022 and FT-IT-I (Tilt) built December 19, 2021 to September 20, 2022, fitted with a WARN Industries VR EVO winch, part 103250. Getting the remote control wet could let water in and corrode it, which could make the winch run unexpectedly and injure someone; the report says no injuries were reported. The fix is to remove the battery pack from the remote, which disables the wireless function while corded use still works, Felling is working with WARN to reimburse owners, and a corded-only remote is planned for reworked inventory.",
+   "source_label": "NHTSA recall 23E-028 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E028-9039.PDF",
+   "source_date": "April 7, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pelsue-26v542-axle-bracket",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "T.A. Pelsue",
+   "model": "Pelsue FOST XL, MPCCT, FiberLite Pod Tradesman and FiberLite XL Tradesman trailers, 2024 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-542 (T.A. Pelsue Part 573 report August 13, 2026, Aurora, CO) covers steel frame trailers built January 1, 2024 to December 31, 2025: FOST XL and FiberLite XL Tradesman (frame part 128212-001), FiberLite Pod Tradesman (128215-001) and the 2025 MPCCT (128752-FW2). The vertical leg of the torsion axle mounting bracket is not aligned with the frame, causing fatigue cracking usually after about a year and a half of service and risking axle separation in transit. Every owner must inspect the brackets: cracking between the two mounting slots or loose or non-flush hardware means removal from service, while cracking from a slot to the bracket end may stay in service if the bolts and nuts are flush and tight; replacement axle kits are free, and the final corrective action was still under development.",
+   "source_label": "NHTSA recall 26V-542 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V542-4344.pdf",
+   "source_date": "August 13, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "east-26v007-rear-guard",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "East Trailers",
+   "model": "East-Trailer BST and BSTII flatbed trailers, 2024 to 2026 (bumper horizontal 120-10134-00)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-007 (East Trailers Part 573 report January 15, 2026, Randolph, OH) covers 2024 to 2026 East-Trailer BST and BSTII flatbed trailers built December 13, 2024 to December 26, 2025, heavy bumper horizontal part 120-10134-00. The rear impact guard load path did not stay intact in the uniform distributed load test because of improper weld penetration where the bumper horizontal meets the bumper verticals, so the horizontal may come loose in an impact, and cracking can develop at the lower horizontal welds. The joint between the vertical and horizontal guard members is re-welded, and trailers already repaired before notification are reimbursed.",
+   "source_label": "NHTSA recall 26V-007 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V007-2000.pdf",
+   "source_date": "January 15, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "leader-14v676-lift",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Leader)",
+   "model": "Leader Ambulance Type II, 2006 (optional Ricon S-series wheelchair lift)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-676 (Halcore Group Part 573 report October 24, 2014, Grove City, OH) covers 2006 Leader Ambulance Type II units built June 1 to August 31, 2006 with an optional Ricon S-series wheelchair lift from Ricon Corporation. The lift can show cracking of the platform pivot plate in the stowed position, and if not addressed the crack can grow until the rear of the pivot plate separates, making the lift inoperable and possibly unsafe for the operator. Ricon supplies a field modification instruction and all materials at no charge, and the lift owner carries out the fix.",
+   "source_label": "NHTSA recall 14V-676 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V676-0649.PDF",
+   "source_date": "October 24, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "north-central-19v285-brake-light",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "North Central Emergency Vehicles",
+   "model": "Ambulances remounted by North Central, 2016 to 2018 (Whelen brake light)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-285 (North Central Emergency Vehicles Part 573 report April 9, 2019, Lester Prairie, MN) covers various makes and models, 2016 to 2018, built November 1, 2017 to December 31, 2018, including five ambulances remounted by North Central, fitted with a Whelen Engineering brake light tied to Whelen report 18E-063. The brake light may turn on without brake input if there is a transient voltage on the brake input line, depending on the vehicle wiring and other equipment, and returns to normal when the brake is applied and released. The defective lights are replaced, including lights bought for inventory by three customers.",
+   "source_label": "NHTSA recall 19V-285 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V285-4155.PDF",
+   "source_date": "April 9, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wheeled-coach-13v213-solenoid",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Wheeled Coach Industries",
+   "model": "Road Rescue ambulances on Dodge Sprinter 2500, 2008 (power disconnect solenoid)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 13V-213 (Wheeled Coach Industries owner notice May 31, 2013) covers certain 2008 Dodge Sprinter 2500 Road Rescue ambulances. The ambulance power disconnect solenoid may fail, and then the siren, warning lights and patient compartment lights may not work, though the vehicle still drives with headlights, tail lights and brake lights working. Road Rescue Emergency Vehicles replaces the solenoid free of charge, which takes about one hour.",
+   "source_label": "NHTSA recall 13V-213 owner notice",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2013/RCONL-13V213-0123.pdf",
+   "source_date": "May 31, 2013",
+   "checked_on": "2026-12-25"
   }
  ]
 }
