@@ -13917,6 +13917,111 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V577-3248.PDF",
    "source_date": "July 25, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-18v054-crosswind-debris",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "JS Crosswind, 2017",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-054 (Part 573 report January 15, 2018) covers 2017 Elgin JS Crosswind street sweepers built during 2017. The unit can collect debris under the cab area, and if the recommended daily cleaning is not followed the debris can contact the hot exhaust system and other components, risking combustion of flammable material. The report did not list a remedy.",
+   "source_label": "NHTSA recall 18V-054 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V054-6120.PDF",
+   "source_date": "January 15, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-15v380-boom-pin",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Megawind MX, 2009 to 2015",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 15V-380 (Part 573 report June 9, 2015) covers Elgin Megawind MX street sweepers built January 1, 2009 to February 4, 2015. Loss of the retainer pins may let the boom mounting pin move out of position, which may allow the boom to detach from the truck. Dealers inspect and replace the mounting pins and retainers with a new version pin, at Elgin's cost.",
+   "source_label": "NHTSA recall 15V-380 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V380-5473.PDF",
+   "source_date": "June 9, 2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-14v813-wiring",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "4MF Eagle and 4MW Road Wizard, 2014",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-813 (Part 573 report December 18, 2014, Elgin bulletin SB-0160) covers 2014 Elgin 4MF Eagle and 4MW Road Wizard street sweepers built October 3 to November 26, 2014. The battery and alternator wire routing could carry more current than the wire was designed for, leading to wire failure and loss of the charging system. The remedy reroutes the harness per SB-0160.",
+   "source_label": "NHTSA recall 14V-813 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V813-9771.PDF",
+   "source_date": "December 18, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-17v278-broom-flap",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Eagle-F, Broom Bear-H and Road Wizard, 2016 to 2017",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-278 (Part 573 report May 1, 2017) covers Elgin Eagle-F, Broom Bear-H and Road Wizard street sweepers built February 4, 2016 to April 20, 2017. The main broom flap support end cap or support may detach from the sweeper under an unexpected load that exceeds the design. Dealers contact end users to remove the affected part, and Elgin reimburses the cost of the redesigned replacement parts.",
+   "source_label": "NHTSA recall 17V-278 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V278-6688.PDF",
+   "source_date": "May 1, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-13v192-aux-pump",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Crosswind J, 2006 to 2012",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 13V-192 (acknowledged May 17, 2013) covers 2006 to 2012 Elgin Crosswind J street sweepers. Extended use of the auxiliary hydraulic pump may cause it to overheat and fail, which could melt wiring and possibly cause a fire. Dealers test the system's electrical draw and replace the pump solenoid, or the complete pump and solenoid, depending on the result.",
+   "source_label": "NHTSA recall 13V-192 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2013/RCAK-13V192-3270.PDF",
+   "source_date": "May 17, 2013",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-11v268-aux-fan",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Megawind-MX, 2010 to 2011 (John Deere Tier 3 auxiliary engine)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 11V-268 (Elgin defect report April 29, 2011) covers 2010 and 2011 Elgin Megawind-MX street sweepers. The radiator fan is mounted on the crankshaft of the John Deere Tier 3 auxiliary engine, and torsional vibration can strain the blade bases so blades separate from the hub during heavy use at high engine speed. Dealers install repair kit 1104590 free of charge to move the fan to a belt-driven pulley, and updated units have visibly different cooling system parts.",
+   "source_label": "NHTSA recall 11V-268 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCDNN-11V268-8822.pdf",
+   "source_date": "April 29, 2011",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-10v350-suspension-welds",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Broom Bear on International 4300 chassis, 2007 to 2010",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 10V-350 (Elgin defect report July 27, 2010) covers 2007 to 2010 Elgin Broom Bear street sweepers on International 4300 chassis built May 2007 to March 2010; Broom Bears on other chassis are not affected. The rear suspension control arms and tower were not welded to the axle to specification by Fontaine Truck Modification, and the welds can crack so the control arm or tower separates from the axle. A certified welder inspects the welds and re-welds any that miss the specification under bulletin SB-078, and remedied welds look visually different.",
+   "source_label": "NHTSA recall 10V-350 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2010/RCDNN-10V350-4935.pdf",
+   "source_date": "July 27, 2010",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -12882,6 +12882,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Altec Part 573 report for recall 22V-577 (CSN 3015 and CSN 3097) on 2017 to 2021 Altec units whose boom stow sensor wire can chafe and blow the ignition fuse, with the relay remedy."
+  },
+  {
+   "slug": "elgin-18v054-crosswind-debris-exhaust",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Chassis",
+   "maker": "Elgin Sweeper Company",
+   "models": "JS Crosswind, 2017",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 18V-054 Part 573 report: Elgin Crosswind debris buildup under the cab near the exhaust",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V054-6120.PDF",
+   "source_date": "January 15, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin Sweeper Part 573 report for recall 18V-054 on 2017 JS Crosswind sweepers that can collect debris under the cab where it can contact the hot exhaust if daily cleaning is skipped."
+  },
+  {
+   "slug": "elgin-15v380-megawind-boom-pin",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin Sweeper Company",
+   "models": "Megawind MX, 2009 to 2015",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-380 Part 573 report: Elgin Megawind MX boom mounting pin retainers",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V380-5473.PDF",
+   "source_date": "June 9, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin Sweeper Part 573 report for recall 15V-380 on 2009 to 2015 Megawind MX sweepers whose boom mounting pin retainers can be lost, with the dealer pin replacement remedy."
+  },
+  {
+   "slug": "elgin-14v813-battery-alternator-wiring",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Chassis",
+   "maker": "Elgin Sweeper Company",
+   "models": "4MF Eagle and 4MW Road Wizard, 2014",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-813 Part 573 report: Elgin Eagle and Road Wizard battery and alternator wire routing (SB-0160)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V813-9771.PDF",
+   "source_date": "December 18, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin Sweeper Part 573 report for recall 14V-813 (bulletin SB-0160) on 2014 Eagle and Road Wizard sweepers with battery and alternator wire routing that could overload the wire."
+  },
+  {
+   "slug": "elgin-17v278-main-broom-flap-support",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Brooms",
+   "maker": "Elgin Sweeper Company",
+   "models": "Eagle-F, Broom Bear-H and Road Wizard, 2016 to 2017",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-278 Part 573 report: Elgin main broom flap support end cap detaching",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V278-6688.PDF",
+   "source_date": "May 1, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin Sweeper Part 573 report for recall 17V-278 on 2016 to 2017 Eagle-F, Broom Bear-H and Road Wizard sweepers whose main broom flap support end cap or support may detach."
+  },
+  {
+   "slug": "elgin-13v192-crosswind-aux-hydraulic-pump",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin Sweeper Company",
+   "models": "Crosswind J, 2006 to 2012",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 13V-192 acknowledgment: Elgin Crosswind J auxiliary hydraulic pump overheating",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2013/RCAK-13V192-3270.PDF",
+   "source_date": "May 17, 2013",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Elgin Sweeper recall 13V-192 on 2006 to 2012 Crosswind J sweepers whose auxiliary hydraulic pump can overheat, with the dealer test and solenoid or pump replacement remedy."
+  },
+  {
+   "slug": "elgin-11v268-megawind-aux-engine-fan",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Auxiliary engine",
+   "maker": "Elgin Sweeper Company",
+   "models": "Megawind-MX, 2010 to 2011 (John Deere Tier 3 auxiliary engine)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 11V-268 defect report: Elgin Megawind-MX auxiliary engine radiator fan blades",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCDNN-11V268-8822.pdf",
+   "source_date": "April 29, 2011",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin Sweeper defect report for recall 11V-268 on 2010 to 2011 Megawind-MX sweepers whose crankshaft-mounted radiator fan on the John Deere Tier 3 auxiliary engine can lose blades, with repair kit 1104590."
+  },
+  {
+   "slug": "elgin-10v350-broom-bear-suspension-welds",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Chassis",
+   "maker": "Elgin Sweeper Company",
+   "models": "Broom Bear on International 4300 chassis, 2007 to 2010",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 10V-350 defect report: Elgin Broom Bear on International 4300 rear suspension control arm welds",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2010/RCDNN-10V350-4935.pdf",
+   "source_date": "July 27, 2010",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin Sweeper defect report for recall 10V-350 on 2007 to 2010 Broom Bear sweepers on International 4300 chassis whose rear suspension control arm and tower welds can crack, with bulletin SB-078."
   }
  ]
 }
