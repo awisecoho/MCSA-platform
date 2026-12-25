@@ -3533,6 +3533,314 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Debris body, water tank and blower sizes across the Vactor combination and jetter lines."
+  },
+  {
+   "slug": "tesla-model-y-2025-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Tesla",
+   "models": "Model Y, 2025 and later",
+   "resource_kind": "manual",
+   "title": "Tesla Model Y 2025+ emergency response guide (TESLA-2025MY-001)",
+   "source_url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "How to identify a Model Y, where the first responder loops are, and fire and storage guidance."
+  },
+  {
+   "slug": "tesla-cybertruck-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Tesla",
+   "models": "Cybertruck, 2023 and later",
+   "resource_kind": "manual",
+   "title": "Tesla Cybertruck rescue sheet (TESLA-2023CA-001, version 02)",
+   "source_url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Cybertruck-Rescue-Sheet.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Battery voltages, the first responder loop and the stainless steel body notes for Cybertruck."
+  },
+  {
+   "slug": "deere-310l-backhoe-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "310L backhoe loader",
+   "resource_kind": "product_page",
+   "title": "John Deere 310L backhoe loader brochure",
+   "source_url": "https://www.deere.com/assets/pdfs/region-1/campaigns/310l-backhoe-loader-2021.pdf",
+   "source_date": "June 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine, operating weight, dig depth, bucket size and breakout forces for the 310L."
+  },
+  {
+   "slug": "deere-310g-parts-guide",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "310G backhoe loader",
+   "resource_kind": "parts_catalog",
+   "title": "John Deere 310G backhoe loader replacement parts guide",
+   "source_url": "https://www.deere.com/assets/pdfs/common/qrg/310-grpg.pdf",
+   "source_date": "March 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Filter part numbers and the service interval chart for the 310G."
+  },
+  {
+   "slug": "cat-420-backhoe-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "420 backhoe loader",
+   "resource_kind": "product_page",
+   "title": "Cat 420 backhoe loader product page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/backhoe-loaders/center-pivot-backhoe-loaders/101260.html",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine, net power, operating weight, dig depth and loader bucket for the Cat 420."
+  },
+  {
+   "slug": "bobcat-s650-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Bobcat",
+   "models": "S650 skid-steer loader",
+   "resource_kind": "product_page",
+   "title": "Bobcat S650 skid-steer loader product page",
+   "source_url": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rated operating capacity, tipping load, weight, hydraulic flow and travel speed for the S650."
+  },
+  {
+   "slug": "komatsu-pc210lc-11-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Komatsu",
+   "models": "PC210LC-11 and PC210LCi-11",
+   "resource_kind": "product_page",
+   "title": "Komatsu PC210LC-11 and PC210LCi-11 excavator brochure",
+   "source_url": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/excavators/pc210lci-11/EN-PC210LCi-11-BR01-1226-V3.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine, net power, operating weight, bucket range, dig depth and track sizes for the PC210LC-11."
+  },
+  {
+   "slug": "e-one-vin-record-nhtsa",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "E-ONE",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "E-ONE on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/1050",
+   "source_date": "May 5, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for E-ONE: its world manufacturer identifier and the emergency truck weight classes it builds."
+  },
+  {
+   "slug": "ferrara-vin-record-nhtsa",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Ferrara",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Ferrara Fire Apparatus on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/18409",
+   "source_date": "June 8, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Ferrara: its manufacturer identifier and the emergency vehicle classes it builds."
+  },
+  {
+   "slug": "braun-industries-record-nhtsa",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Braun Industries on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/5702",
+   "source_date": "May 4, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Braun Industries of Van Wert, Ohio: ambulances built as trucks and multipurpose vehicles since 1972."
+  },
+  {
+   "slug": "braun-northwest-vin-record-nhtsa",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Northwest",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Braun Northwest on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/5705",
+   "source_date": "September 29, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Braun Northwest of Chehalis, Washington: its manufacturer identifier and vehicle classes."
+  },
+  {
+   "slug": "mci-vin-record-nhtsa",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "MCI",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Motor Coach Industries on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/14430",
+   "source_date": "March 29, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Motor Coach Industries: its manufacturer identifiers, coach models and fuel types."
+  },
+  {
+   "slug": "shyft-group-vin-record-nhtsa",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Shyft Group",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "The Shyft Group on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/4368",
+   "source_date": "November 16, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for The Shyft Group: its manufacturer identifiers for walk-in vans, work trucks, buses and motorhome chassis."
+  },
+  {
+   "slug": "rosenbauer-vin-decoding-letter",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Rosenbauer",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Rosenbauer Motors VIN decoding letter to NHTSA",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/9554fdb9-0036-4c9c-a1fa-14bc64af171a",
+   "source_date": "May 28, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on a Rosenbauer custom fire chassis: engine, cab size, model year, plant and serial."
+  },
+  {
+   "slug": "mci-vin-methodology",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "MCI",
+   "models": "J3500, J4500, D4000 and D4500",
+   "resource_kind": "spec_guide",
+   "title": "Motor Coach Industries VIN methodology (NHTSA filing)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/12e813be-53b2-4c25-9d6e-92a0fa8a4ae6",
+   "source_date": "March 30, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on an MCI coach: maker, fuel type, series, length, model year, plant and build number."
+  },
+  {
+   "slug": "blue-bird-vin-letter-2022",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Blue Bird",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Blue Bird VIN character chart filed with NHTSA",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/851f3b4d-7e41-4286-88f9-cb292e47a96f",
+   "source_date": "April 26, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Blue Bird's VIN chart as filed with NHTSA, including the vehicle type in position 3 and the chassis number as the serial."
+  },
+  {
+   "slug": "nova-bus-vin-instructions",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Nova Bus",
+   "models": "LFS, LFS Artic",
+   "resource_kind": "spec_guide",
+   "title": "Nova Bus VIN code instructions (NHTSA filing, CMD4356 Rev W)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/64a9e03e-5fbc-4362-83e6-1fe7028c29ec",
+   "source_date": "February 9, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on a Nova Bus: maker, line, length, engine, model year, plant and sequence number."
+  },
+  {
+   "slug": "new-flyer-xcelsior-vin-methodology",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "New Flyer",
+   "models": "Xcelsior",
+   "resource_kind": "spec_guide",
+   "title": "New Flyer bus VIN methodology (NHTSA filing)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/34fd10ba-adaf-4f37-ba4a-39b498bd3ed4",
+   "source_date": "August 9, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on a New Flyer bus: destination, fuel type, series, length, engine, model year, plant and build number."
+  },
+  {
+   "slug": "ferrara-vin-submission-2019",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Ferrara",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Ferrara Fire Apparatus VIN submission for 1998 and later (NHTSA filing)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/0bcfbf28-1350-4c7a-a835-07e0b08c8798",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on a Ferrara custom fire chassis: engine horsepower, weight class, axles, model year and plant."
   }
  ]
 }

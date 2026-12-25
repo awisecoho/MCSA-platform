@@ -2639,6 +2639,344 @@
    "source_url": "https://www.federalsignal.com/hubfs/2023%20Product%20Guidebook%20-%20Web.pdf",
    "source_date": "September 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "model-y-2025-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Model Y, 2025+",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Tesla says the Model Y has a floor-mounted 400V battery. The main first responder loop is under the hood on the passenger side and a second is behind the rear right seat; double cut the loop and remove the cut piece. The VIN plate shows through the driver side of the windshield.",
+   "source_label": "Tesla Model Y 2025+ emergency response guide",
+   "source_url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "model-y-2025-fire-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Model Y, 2025+",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Tesla says to fight a Model Y battery fire with water, which can take about 3,000 to 8,000 gallons, and not to use foam. After a fire, submersion or a crash that damaged the battery, store it in the open at least 50 feet from anything, since a battery fire can take up to 24 hours to cool.",
+   "source_label": "Tesla Model Y 2025+ emergency response guide",
+   "source_url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cybertruck-voltages",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Cybertruck",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Tesla lists an 800V high voltage battery and a 48V low voltage battery on Cybertruck, with stainless steel outer body panels. Responders open the hood and double cut the first responder loop, and cut the 48V negative cable only if needed.",
+   "source_label": "Tesla Cybertruck rescue sheet",
+   "source_url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Cybertruck-Rescue-Sheet.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-310l-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "310L",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere lists the 310L at 15,207 lb operating weight with a 4.5L PowerTech engine of about 83 to 91 hp, a 14 foot dig depth, a 1.25 cubic yard loader bucket and a four-speed PowerShift transmission.",
+   "source_label": "John Deere 310L backhoe loader brochure",
+   "source_url": "https://www.deere.com/assets/pdfs/region-1/campaigns/310l-backhoe-loader-2021.pdf",
+   "source_date": "June 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-310g-filters",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "310G",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Deere lists the 310G engine oil filter as MIU800650 and the hydraulic oil filter as AT495722. Engine oil and filter are changed every 250 hours, the hydraulic filter every 1,000 hours and coolant every 6,000 hours.",
+   "source_label": "John Deere 310G replacement parts guide",
+   "source_url": "https://www.deere.com/assets/pdfs/common/qrg/310-grpg.pdf",
+   "source_date": "March 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cat-420-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "420",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cat lists the 420 backhoe with a C3.6 engine of 91 net hp (101 hp optional), a 14 foot standard dig depth, a 1.25 cubic yard general purpose loader bucket and a maximum operating weight of 24,251 lb.",
+   "source_label": "Cat 420 backhoe loader product page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/backhoe-loaders/center-pivot-backhoe-loaders/101260.html",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bobcat-s650-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Bobcat",
+   "model": "S650",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Bobcat lists the S650 at 2,690 lb rated operating capacity, 5,380 lb tipping load, 7,901 lb operating weight and 74 hp, with 23 gpm standard or 30.5 gpm high flow auxiliary hydraulics.",
+   "source_label": "Bobcat S650 product page",
+   "source_url": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "komatsu-pc210lc-11-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Komatsu",
+   "model": "PC210LC-11",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Komatsu lists the PC210LC-11 with an SAA6D107E-3 engine of 165 net hp, an operating weight of 51,397 to 53,882 lb, buckets of 0.66 to 1.57 cubic yards, a 21 ft 9 in dig depth and 28 inch standard track shoes.",
+   "source_label": "Komatsu PC210LC-11 brochure",
+   "source_url": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/excavators/pc210lci-11/EN-PC210LCi-11-BR01-1226-V3.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-pumper-foam-warranty",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "E-ONE",
+   "model": "Pumping apparatus",
+   "model_years": null,
+   "kind": "component",
+   "fact": "E-ONE lists optional foam systems as a bypass eductor, around-the-pump proportioner, injection, compressed air foam and balanced pressure. It says tires are warranted for two years or 24,000 miles, and engine emissions parts for five years or 100,000 miles.",
+   "source_label": "E-ONE pumping apparatus manual",
+   "source_url": "https://e-one.com/wp-content/uploads/2025/12/E-ONE-PMP-2508.pdf",
+   "source_date": "August 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-service-vin",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "E-ONE asks for the last eight digits of the VIN, as shown on the vehicle label, for service and warranty claims, and points owners to NFPA 1910 for what to inspect and test and how often.",
+   "source_label": "E-ONE aerial platform manual",
+   "source_url": "https://e-one.com/wp-content/uploads/2026/02/E-ONE-PLT-AL-95-100-2601.pdf",
+   "source_date": "January 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-wmi",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "E-ONE",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists E-ONE of Ocala, Florida with world manufacturer identifier 4EN, the first three characters of its VINs, for emergency trucks in Class 7 and Class 8.",
+   "source_label": "NHTSA manufacturer database, E-ONE",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/1050",
+   "source_date": "May 5, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferrara-wmi",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Ferrara",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Ferrara Fire Apparatus of Holden, Louisiana with manufacturer identifier 1F9140, for emergency trucks from Class 5 to Class 8 and incomplete Class 8 vehicles.",
+   "source_label": "NHTSA manufacturer database, Ferrara",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/18409",
+   "source_date": "June 8, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-industries-nhtsa",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Braun Industries of Van Wert, Ohio as building ambulances since 1972, some certified as trucks and some as multipurpose passenger vehicles. The record shows no manufacturer identifier.",
+   "source_label": "NHTSA manufacturer database, Braun Industries",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/5702",
+   "source_date": "May 4, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-northwest-wmi",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Northwest",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Braun Northwest of Chehalis, Washington with manufacturer identifier 1B9982, for multipurpose vehicles from Class 2H to Class 8 and for trailers.",
+   "source_label": "NHTSA manufacturer database, Braun Northwest",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/5705",
+   "source_date": "September 29, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mci-wmi",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "MCI",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Motor Coach Industries with identifiers 2M9058 and 2MG, covering coach models such as the D4000 and D4500 series, J3500 and J4500, in diesel, hybrid, CNG and battery electric versions.",
+   "source_label": "NHTSA VIN decoder, Motor Coach Industries",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/14430",
+   "source_date": "March 29, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "shyft-group-wmi",
+   "unit_types": [
+    "straight-truck",
+    "rv"
+   ],
+   "builder": "Shyft Group",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists The Shyft Group of Novi, Michigan with identifiers 54D, 4VZ, 4S7 and 4S9419, for walk-in vans and work trucks, buses, and incomplete motorhome chassis.",
+   "source_label": "NHTSA manufacturer database, The Shyft Group",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/4368",
+   "source_date": "November 16, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-vin-positions",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "Rosenbauer",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rosenbauer Motors told NHTSA in 2019 that its fire chassis VINs use 54F as the manufacturer code, positions 4 and 5 for the engine, W in position 11 for its Wyoming, Minnesota plant, position 12 for M municipal, G glider or E export, and serial numbers starting at 10001.",
+   "source_label": "Rosenbauer Motors VIN decoding letter to NHTSA",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/9554fdb9-0036-4c9c-a1fa-14bc64af171a",
+   "source_date": "May 28, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mci-vin-positions",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "MCI",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "MCI VINs start with 1M8 for coaches built for US buyers by MCI-US or 2MG for MCI Canada. Position 4 is the fuel (B battery electric, C CNG, D diesel, H hybrid), position 5 the series (1 for J3500 and J4500, 2 for D4000 and D4500), position 6 the length (K 35 ft, F 40 ft, W 45 ft) and position 11 the plant (C Crookston, P Pembina, W Winnipeg).",
+   "source_label": "MCI VIN methodology",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/12e813be-53b2-4c25-9d6e-92a0fa8a4ae6",
+   "source_date": "March 30, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-vin-type-serial",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Blue Bird's 2022 VIN chart says position 3 is the vehicle type (A bus, B multipurpose vehicle, C truck, D incomplete vehicle) and that, since July 5, 1998, the last six characters are the chassis number.",
+   "source_label": "Blue Bird VIN chart filed with NHTSA",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/851f3b4d-7e41-4286-88f9-cb292e47a96f",
+   "source_date": "April 26, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-vin-positions",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Nova Bus VINs start with 2NV for Nova Bus Inc. or 4RK for Nova Bus (US). Position 5 is the line (L LFS, S LFS Artic), position 6 the length (8 for 40 ft, 9 for 60 ft), and position 11 the plant (3 Saint-Eustache, Quebec, 9 Plattsburgh, New York).",
+   "source_label": "Nova Bus VIN code instructions",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/64a9e03e-5fbc-4362-83e6-1fe7028c29ec",
+   "source_date": "February 9, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "new-flyer-vin-positions",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "New Flyer",
+   "model": "Xcelsior",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "New Flyer VINs use position 4 for the fuel (B battery electric, D diesel), position 5 for the series (8 is Xcelsior), position 6 for the length (K 35 ft, F 40 ft) and position 11 for the plant (B St. Cloud, Minnesota, F Anniston, Alabama).",
+   "source_label": "New Flyer bus VIN methodology",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/34fd10ba-adaf-4f37-ba4a-39b498bd3ed4",
+   "source_date": "August 9, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferrara-vin-positions",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "Ferrara",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ferrara fire chassis VINs start with 1F9 and repeat 140 in positions 12 to 14. Positions 4 and 5 code the engine horsepower, 6 and 7 the weight class, 8 the number of axles, and position 11 the plant (H Holden, Louisiana, Z Zeeland, Michigan).",
+   "source_label": "Ferrara Fire Apparatus 2019 VIN submission",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/0bcfbf28-1350-4c7a-a835-07e0b08c8798",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
   }
  ]
 }
