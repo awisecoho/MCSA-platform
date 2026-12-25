@@ -8858,6 +8858,111 @@
    "source_url": "https://barrecity.org/client_media/files/CityMgr/RFP/02-09-16%20Detailed%20Specifications%20Vactor%20S%20Micheli%20revised.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "durango-pursuit-vsim-location",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Stellantis (Dodge)",
+   "model": "Durango Pursuit",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The 2021-2022 Durango Pursuit upfitter guide puts the Vehicle Systems Interface Module (VSIM) on the forward face of the rear cargo bin behind the right second-row seat, with its upfitter connectors in the right front underfloor bin, and the battery under the passenger seat. Its 12-way connector gives three 20 A battery feeds and three 20 A ignition feeds.",
+   "source_label": "2021-2022 Dodge Durango Pursuit upfitter guide",
+   "source_url": "https://pictures.dealer.com/carsondodgechryslercllc/01f21a180a0e09a70d26a0de6736f6c5.pdf",
+   "source_date": "Revision 9/3/2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "durango-pursuit-no-drill",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Stellantis (Dodge)",
+   "model": "Durango Pursuit",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Durango Pursuit upfitter guide says not to drill or fasten in the side curtain airbag area, to point roof fasteners outward, not to move the restraint controller under the center console, and not to connect radar or other police equipment to the diagnostic connector or operating CAN bus. After work, the airbag lamp should light for 6 to 8 seconds at ignition on, then go out.",
+   "source_label": "2021-2022 Dodge Durango Pursuit upfitter guide",
+   "source_url": "https://pictures.dealer.com/carsondodgechryslercllc/01f21a180a0e09a70d26a0de6736f6c5.pdf",
+   "source_date": "Revision 9/3/2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-2016-police-electrical",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility (2016)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Ford's 2016 police brochure lists a heavy-duty 78 amp-hour, 750 CCA battery on the Police Interceptors, and says the Utility's power distribution junction block sits at the back of the second-row passenger-side floorboard. It points to the separate Police Interceptor Modifiers Guide for upfit details.",
+   "source_label": "Ford police and special service vehicles brochure",
+   "source_url": "https://pictures.dealer.com/olathefordfd/d4c6931a0a0e0ca35e9b291601c88212.pdf",
+   "source_date": "Copyright 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-opip-22g07-fix",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility 2020-2022",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Ford program 22G07 covers 2020-2022 Police Interceptor Utility units built at Chicago Assembly and the SHO center from November 2019 to November 2021 that run 39 to 48 MHz low-band radios with a noise suppression kit. Dealers secure the rear and hood ground straps, replace both headlamps with EMC-design units and add eight ferrites (2.5 hours labor). The program ended June 15, 2024.",
+   "source_label": "Ford program 22G07 supplement 1",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252404-0001.pdf",
+   "source_date": "July 14, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "komatsu-wa270-8-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Komatsu",
+   "model": "WA270-8",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Komatsu's WA270-8 brochure lists a Komatsu SAA6D107E-3 engine rated 149 net hp (EPA Tier 4 Final), an operating weight of 28,208 to 29,079 lb, 2.5 to 3.5 cubic yard buckets, a hydrostatic transmission with one pump and two motors, and breakout force of 25,067 to 34,621 lb depending on bucket.",
+   "source_label": "Komatsu WA270-8 brochure",
+   "source_url": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/wheel-loaders/wa270/EN-WA270_8_AESS902_1226_V4.pdf",
+   "source_date": "Copyright 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "byd-k9md-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "BYD",
+   "model": "40 ft Transit K9MD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "BYD's K9MD cut sheet lists a 40.9 ft bus with a 446 kWh lithium iron phosphate battery, 203 mile stated range, J1772 DC charging at 150 kW in 3 to 3.5 hours, two 180 kW motors, up to 42+1 seats with 2 wheelchair positions, a 35,140 lb curb weight and a 44,754 lb GVWR.",
+   "source_label": "BYD K9MD cut sheet",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2022/02/BYD_Bus_Transit_K9MD_Cutsheet_14Oct2021_Digital.pdf",
+   "source_date": "October 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "enc-axess-evo-be-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ENC (El Dorado National-California)",
+   "model": "AXESS EVO-BE",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "ENC's AXESS EVO-BE page lists 33, 35 and 40 ft lengths with 492, 615 or 738 kWh from 123 kWh packs, a BAE Systems Gen3 electric drive, plug-in charging up to 150 kW (J1772/CCS1) and pantograph charging up to 350 kW (J3105-1), 27 to 43 seats, 102 in. width, and a 304 stainless steel monocoque frame.",
+   "source_label": "ENC AXESS EVO-BE page",
+   "source_url": "https://eldorado-ca.com/axess-evo-be/",
+   "source_date": "Page updated December 15, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }
