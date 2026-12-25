@@ -3492,6 +3492,513 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V200-5266.PDF",
    "source_date": "May 12, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-24v598-piu-engine",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Explorer Police Interceptor Utility 3.3L hybrid or gas, 2020 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-598 (Ford 24S52) covers 85,238 2020 to 2022 Ford Explorer Police Interceptor Utility vehicles with the 3.3L hybrid or gas engine, built November 10, 2018 to August 1, 2022. The engine may fail early and release oil or fuel vapor under the hood, where it can catch fire on hot surfaces. At the time of the report the remedy was not final; Ford planned a PCM software update that watches for connecting rod bearing failure, an engine noise check, and a long-block replacement where a failure is found.",
+   "source_label": "NHTSA recall report 24V-598",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V598-3756.PDF",
+   "source_date": "August 9, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-16v868-tahoe-ppv-fan",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "Tahoe PPV, 2010 to 2014",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 16V-868 (GM 16145) covers 49,927 2010 to 2014 Chevrolet Tahoe PPV vehicles with police or government equipment options, built August 24, 2009 to December 1, 2013. Under heavy police use the passenger side under-hood cooling fan can take on fluid, corrode its motor wiring and short, raising the risk of an engine compartment fire. Dealers replace the fan motor and shroud (fan part numbers 20923003 and 20923004), extend the wiring and turn the motor to a new position.",
+   "source_label": "NHTSA recall report 16V-868",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V868-3899.PDF",
+   "source_date": "November 28, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-18v133-dump-cylinder",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "HXX and 2100 Plus, 2011 to 2017",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-133 covers 1,130 Vactor HXX and 2100 Plus units built April 1, 2011 to May 1, 2017. The Prince hydraulic dump body cylinder can corrode at the threaded joint and fail during the dump cycle, so the dump body could drop out of control. The cylinder is inspected and repaired or replaced free with parts made to resist corrosion. Vactor VINs in this recall are chassis VINs and are not sequential.",
+   "source_label": "NHTSA recall report 18V-133",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V133-4495.PDF",
+   "source_date": "May 14, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-17v367-jetter-throttle",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "Jetter, 2015 to 2017",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-367 covers 37 Vactor Jetter units built January 1, 2015 to May 29, 2017. Voltage feedback can raise the throttle enough to overcome the parking brake, so a parked unit can move with no warning. Vactor installs an inline diode in the wire harness; units built from May 30, 2017 have the fix.",
+   "source_label": "NHTSA recall report 17V-367",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V367-1731.PDF",
+   "source_date": "June 5, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-20v050-2100i-interlock",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i with RECIRC or flusher, 2017 to 2020",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-050 (Vactor SB-0304) covers 777 Vactor 2100i units built March 1, 2017 to January 16, 2020 with RECIRC or flusher equipment. Switching from RECIRC or flusher mode to jetting mode may not block jetting while the truck is in drive, because some chassis CAN bus signals the interlocks rely on are not always sent, so the unit could move. The fix is software program V1R2, which adds an interlock that stops work while in drive.",
+   "source_label": "NHTSA recall report 20V-050",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V050-9426.PDF",
+   "source_date": "January 29, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-23v894-vmux-node",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Rosenbauer",
+   "model": "Avenger, Commander, Warrior and commercial chassis, 2017 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-894 covers 543 Rosenbauer units, including the Avenger, Commander and Warrior and units on Ford F-350, F-550 and Freightliner 108SD and 114SD chassis, built from March 10, 2020 to late December 2023. The Weldon 8 x 16 V-MUX Next Gen node (6030-2000-00) may not shut off an output in a short circuit, raising the risk of heat damage or fire. The fix is a free firmware update; the firmware version is on a decal on each node.",
+   "source_label": "NHTSA recall report 23V-894",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V894-5401.PDF",
+   "source_date": "February 26, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-24v604-ifs-bolts",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Rosenbauer",
+   "model": "Commander, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-604 covers 5 Rosenbauer Commander units built March 4 to August 13, 2024 with Reyco Granning independent front suspension (IFS24-M42OC and IFS24-M48ZC). Four replated bolts may be brittle and their heads can snap off after alignment or retorque, with no warning. Rosenbauer replaces bolts marked HK with bolts marked L9 at no labor cost.",
+   "source_label": "NHTSA recall report 24V-604",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V604-7267.PDF",
+   "source_date": "September 3, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-22v620-cummins-ecm",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Rosenbauer",
+   "model": "Commander and Freightliner M2-106, 2022 to 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-620 (C2614) covers 11 Rosenbauer units, the 2022 Commander and 2023 M2-106 commercial chassis, built June 3 to August 11, 2022 with Cummins X12 or L9 engines. The engine control module can short inside, so the engine may stall and not restart. Cummins replaced the ECM before shipment; all trucks were fixed by September 13, 2022.",
+   "source_label": "NHTSA recall report 22V-620",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V620-3084.PDF",
+   "source_date": "October 31, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-26v740-bussbar",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Rosenbauer",
+   "model": "Avenger, Warrior and Commander, 2021 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-740 covers 937 Rosenbauer units (840 Commander, 93 Warrior, 4 Avenger) built October 22, 2021 to October 23, 2026. The Eaton Bussmann bussbar fuse box (15303-5-1-4 and 15305-5-2-4) can start melting at the stud at about 60 amps though rated for 80, with a risk of fire; a burning plastic smell in the cab is a warning sign. The fix moves high draw loads to a separate fuse bank, free; owners are told not to drive and to park outside until then.",
+   "source_label": "NHTSA recall report 26V-740",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V740-7315.pdf",
+   "source_date": "November 9, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-25v076-ceiling-monitor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "Low Floor, 2019 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-076 covers 91 Gillig Low Floor transit buses built September 20, 2019 to August 28, 2024. The rivet nut fasteners holding the TFT monitor to the ceiling may fail and let the monitor fall on the driver or passengers. Gillig installs new rivet nut part 54-22701-018 free.",
+   "source_label": "NHTSA recall report 25V-076",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V076-6554.PDF",
+   "source_date": "February 11, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-24v921-hybrid-odometer",
+   "unit_types": [
+    "transit-bus",
+    "electric-vehicle"
+   ],
+   "builder": "Gillig",
+   "model": "Low Floor diesel-hybrid, 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-921 covers 9 2023 Gillig Low Floor diesel hybrid buses built May 5 to September 13, 2023. The dash odometer (gauge 51-80884-001) may not count miles in full electric Depot mode with the engine off, which fails FMVSS 101 and can understate mileage and delay maintenance. Gillig replaces the gauge free. Keep this in mind when reading odometer miles on these buses.",
+   "source_label": "NHTSA recall report 24V-921",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V921-9506.PDF",
+   "source_date": "December 11, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-23v124-lower-control-arm",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "Low Floor 29 foot, 2011 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-124 covers 435 Gillig Low Floor 29 foot buses built February 28, 2011 to January 20, 2022. The rear suspension lower control arm can build up strain damage and fail with mileage, letting the rear axle move and raising the risk of a crash. The permanent fix is a redesigned SAF Holland lower control arm set (kits 11-68004-000 and 11-73137-000 were the affected parts), free.",
+   "source_label": "NHTSA recall report 23V-124",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V124-4785.PDF",
+   "source_date": "April 12, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-24v390-fuel-hose",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "Low Floor diesel, 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-390 covers 54 2023 Gillig Low Floor diesel buses built February 14 to July 18, 2023. The Cummins remote fuel filter hoses (6316757 and 6316899) can pull off their fittings, leak fuel and stall the engine. Cummins replaces both hoses with ones dated 230310 or later.",
+   "source_label": "NHTSA recall report 24V-390",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V390-8306.PDF",
+   "source_date": "May 31, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "new-flyer-25v542-egress-windows",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "New Flyer",
+   "model": "Xcelsior, 2012 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-542 covers 2,354 New Flyer Xcelsior buses built September 3, 2012 to August 15, 2025. Errors in working out how many egress windows were needed mean some buses do not meet FMVSS 217 for emergency exits. Owners get instructions and parts to add or move egress windows, paid under New Flyer warranty. A missing or moved egress window on an Xcelsior may come from this recall work.",
+   "source_label": "NHTSA recall report 25V-542",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V542-8411.pdf",
+   "source_date": "September 8, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "new-flyer-25v631-xalt-battery",
+   "unit_types": [
+    "transit-bus",
+    "electric-vehicle"
+   ],
+   "builder": "New Flyer",
+   "model": "Xcelsior CHARGE XE35, XE40 and XE60, 2019 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-631 covers 655 New Flyer battery electric buses (XE35, XE40 and XE60) built April 1, 2019 to August 1, 2025 with Freudenberg Xalt Gen 3 high energy batteries. A cell can short when charged full or nearly full, with a fire risk; temperature warnings show on the driver display, and smoke may come from a parked bus. Interim steps cap charge at 75 percent and add post-charge monitoring; the final fix replaces the batteries with another maker's at no cost.",
+   "source_label": "NHTSA recall report 25V-631",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V631-9291.pdf",
+   "source_date": "September 10, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "seagrave-22v622-steering-gear",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "Seagrave",
+   "model": "Marauder, 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-622 covers 5 2022 Seagrave Marauder units built January 1 to August 12, 2022. A Sheppard steering gear (P3438837, serial 21K15024) was built with too few recirculating balls and can bind and break inside, causing loss of steering. Units with that serial get a new gear free.",
+   "source_label": "NHTSA recall report 22V-622",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V622-3734.PDF",
+   "source_date": "August 12, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "seagrave-22v719-tie-rod-clamp",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "Seagrave",
+   "model": "Marauder and Capitol, 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-719 covers 6 2022 Seagrave Marauder and Capitol units built January 20 to September 26, 2022. Meritor tie rod end clamps were heat treated wrong and can crack; if both fail the tie rod end can separate and steering is partly lost, most likely at low speed or in tight turns. Dealers replace the clamps under Seagrave warranty.",
+   "source_label": "NHTSA recall report 22V-719",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V719-5292.PDF",
+   "source_date": "September 26, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "seagrave-22v047-rear-pinion",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "Seagrave",
+   "model": "Capitol and Marauder, 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-047 covers 7 2021 Seagrave Capitol and Marauder units built January 1 to April 20, 2021. The Meritor 180 Series rear axle drive pinion can break at the spline and strike the brake hose, which may set the parking brake with no warning or brake lights. Meritor does an ultrasonic check or carrier replacement free.",
+   "source_label": "NHTSA recall report 22V-047",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V047-8658.PDF",
+   "source_date": "February 1, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sutphen-22v129-rear-pinion",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "Fire apparatus, 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-129 covers 53 2021 Sutphen fire trucks built January 25 to July 31, 2021 with Meritor 180 Series rear axles. The drive pinion can break at the spline and strike the brake hose, which may set the parking brake without brake lights. Meritor does an ultrasonic check or carrier replacement free.",
+   "source_label": "NHTSA recall report 22V-129",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V129-9748.PDF",
+   "source_date": "March 5, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sutphen-21v962-fuel-tubes",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "Fire apparatus with diesel engines, 2016 to 2020",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-962 covers 184 Sutphen fire trucks built April 26, 2016 to November 1, 2021. Injector fuel supply tubes for cylinders 4, 5 and 6 (5536516, 5486389 and 3695190) can crack from metal fatigue and leak high pressure fuel, with a fire risk. Engines get vibration isolators, and all but those under 75 miles also get new tubes, under warranty.",
+   "source_label": "NHTSA recall report 21V-962",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V962-7220.PDF",
+   "source_date": "December 21, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "international-26v459-battery-cable",
+   "unit_types": [
+    "straight-truck",
+    "dump-truck"
+   ],
+   "builder": "International",
+   "model": "HV and MV, 2021 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-459 (International 26510) covers 15,628 International HV and MV trucks built September 21, 2020 to June 16, 2026. The positive battery interconnect cable (6720349C91) can rub on the auxiliary stud and hold down bracket and short, with a fire risk. Dealers add plastic saddles and, where needed, windlace and J-bolts, and check for 3 mm terminal clearance; owners are told not to drive and to park outside until then. It replaces recall 25V-534.",
+   "source_label": "NHTSA recall report 26V-459",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V459-8454.pdf",
+   "source_date": "July 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "navistar-24v026-seat-tether",
+   "unit_types": [
+    "straight-truck",
+    "dump-truck"
+   ],
+   "builder": "International",
+   "model": "HV and MV, 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-026 (Navistar 24501) covers 297 2024 International HV and MV trucks built September 19 to October 16, 2023. The driver seat belt tether bolt (assembly 3711389C1) may not be fully seated and can loosen over time, so the belt may not restrain the driver in a crash. Dealers inspect the anchor and replace damaged belts.",
+   "source_label": "NHTSA recall report 24V-026",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V026-5397.PDF",
+   "source_date": "January 18, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dtna-25v603-reworked-axle-tie-rod",
+   "unit_types": [
+    "straight-truck",
+    "tractor-trailer"
+   ],
+   "builder": "Freightliner and Western Star",
+   "model": "Business Class M2, 108SD, 114SD, Cascadia, eCascadia, 47X, 49X and custom chassis, 2024 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-603 (DTNA D25R2) covers 343 Daimler trucks built August 28, 2023 to September 5, 2025 on reworked front axles, including the Freightliner Business Class M2, Cascadia, 108SD and 114SD and Western Star 47X and 49X. The tie rod castle nut may not be torqued or the cotter pin may be missing, which could cause loss of steering. Extra steering free play is a sign. Dealers inspect and replace the tie rod if needed; owners are told not to drive until then.",
+   "source_label": "NHTSA recall report 25V-603",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V603-7539.pdf",
+   "source_date": "October 16, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-26v475-headlamp-firmware",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "Business Class M2, EM2, S2C and S2RV, 2026 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-475 (DTNA F1036) covers Freightliner Business Class M2, EM2 and custom chassis S2C and S2RV built October 8, 2025 to July 16, 2026 with Grote headlamps (A66-41940-000 to -003). After high beam use in hot weather, the low beam may stay dim for several minutes. The report gives 23,276 vehicles, though its model counts do not add up to that. A free fix was still being developed at the time of the report.",
+   "source_label": "NHTSA recall report 26V-475",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V475-6497.pdf",
+   "source_date": "July 22, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-24v122-air-volume",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Mack",
+   "model": "Granite, 2022 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-122 (Mack SC0458) covers 10 2022 to 2024 Mack Granite trucks built August 18, 2021 to September 18, 2023. After customer requested changes, the air system volume was 3 percent below the FMVSS 121 minimum of 12 times the combined service brake chamber volume. Mack adds air tanks.",
+   "source_label": "NHTSA recall report 24V-122",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V122-2686.PDF",
+   "source_date": "February 19, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-25v756-led-headlamps",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Mack",
+   "model": "Granite, 2024 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-756 (Mack SC0486) covers 6,541 2024 to 2025 Mack Granite trucks built July 1, 2023 to September 7, 2024. Grote LED headlamps can fail early because of the mount design and harness routing, and the headlamps may go dark. Dealers fit new headlamps with an updated bracket and harness clips; the improved lamps went into production September 3, 2025.",
+   "source_label": "NHTSA recall report 25V-756",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V756-3511.pdf",
+   "source_date": "November 10, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "utility-21v676-top-foil",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility Trailer",
+   "model": "VS2RA van, 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-676 (Utility SB-19-009) covers up to 260 2022 Utility VS2RA van trailers built June 1 to July 31, 2021 at the Piedras Negras plant. The top aero foil was fixed with the wrong gray tape, and its sealer plate can come off the roof skin. Dealers replace the foil under warranty if gray tape or separation is found.",
+   "source_label": "NHTSA recall report 21V-676",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V676-9823.PDF",
+   "source_date": "October 6, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-translead-22v905-haldex-brake",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Hyundai Translead",
+   "model": "Dry van and reefer, 2020 to 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-905 (22E-081) covers 39 Hyundai Translead dry vans (VC2530152-JSW and VC2530152-AJS) and reefers (VR2506132-ARSW) built July 23, 2020 to September 2, 2021 with Haldex ModulT Gen II air disc brakes. A badly seated spring bracket can let the pad retainer come off, loosen the pad, cut a tire valve or fall onto the road. Haldex checks and fixes it free in about 5 minutes a brake.",
+   "source_label": "NHTSA recall report 22V-905",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V905-5447.PDF",
+   "source_date": "December 21, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-26v461-body-joint",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "CE commercial bus (CECB), 2025 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-461 (International 26512) covers 50 IC Bus CE commercial buses built April 16, 2024 to January 22, 2026. The driver window panel and entrance door vertical joints may have too little epoxy and fail FMVSS 221 school bus body joint strength, so a joint could split in a crash. Technicians add reinforcement rivets along both seams; owners are told not to drive and to park outside until then.",
+   "source_label": "NHTSA recall report 26V-461",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V461-0960.pdf",
+   "source_date": "July 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "spartan-25v584-cab-door-latch",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Spartan Fire",
+   "model": "MetroStar, FC-94, Gladiator; KME Panther and Predator, 2023 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-584 (Spartan 25010) covers 1,261 Spartan cabs (587 MetroStar, 430 FC-94, 188 Gladiator, 53 KME Panther, 3 KME Predator) built November 8, 2023 to August 19, 2025. A short actuator lever in the TriMark door latch can bind against the thicker door frame and lock occupants in or out. The latch logic assembly (0557-EE3-001 left, 0534-EE3-001 right) is replaced under warranty; owners are told not to drive until then.",
+   "source_label": "NHTSA recall report 25V-584",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V584-8059.pdf",
+   "source_date": "September 23, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-26v076-vnl-parking-brake",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo",
+   "model": "VNL 6x4 with electronic suspension, 2024 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-076 (Volvo RVXX2601) covers 800 2024 to 2027 Volvo VNL 6x4 trucks with electronic suspension and no auxiliary parking brakes, built October 2, 2023 to February 4, 2026. In weight bias mode the parking brake axle may lose enough load that the truck can roll away. Volvo replaces the brake chambers with ones that add auxiliary parking brakes; owners are told not to drive until then.",
+   "source_label": "NHTSA recall report 26V-076",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V076-8691.pdf",
+   "source_date": "March 23, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-26v535-cng-ladder-bolt",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Front end loader, CNG with ladder option, 2016 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-535 (Heil SN-26-001) covers 654 Heil CNG front end loaders with the ladder option built January 1, 2017 to August 4, 2026. A bolt in the ladder support that is longer than specified (FSP410922) can rub a CNG cylinder, with a risk of gas leak, fire or explosion. Heil replaces the ladder bracket and inspects, repairs or replaces the tank; owners are told not to drive and to park outside until then.",
+   "source_label": "NHTSA recall report 26V-535",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V535-7741.pdf",
+   "source_date": "August 17, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hiniker-24e036-plow-motherboard",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Hiniker",
+   "model": "Snowplow series 700, 2000, 6000, 7000, 8000, 9000 and 9500",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA equipment recall 24E-036 covers 1,016 Hiniker snowplow control boxes (HTBX 38828015, motherboard 38828017) built July 21, 2023 to February 6, 2024 for the 700, 2000, 6000, 7000, 8000, 9000 and 9500 series. The motherboard may overheat, so plow lights, truck lights and plow controls can fail with no warning. At the time of the report Hiniker was still testing a redesigned motherboard to send to the field.",
+   "source_label": "NHTSA recall report 24E-036",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24E036-1119.PDF",
+   "source_date": "May 6, 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }
