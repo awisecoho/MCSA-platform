@@ -12058,6 +12058,36 @@
    "source_url": "https://agendadocs.downers.us/public/docs/agendas/2022/12-13-22/RES_2022-9714.pdf",
    "source_date": "Dec 13, 2022 (consent agenda)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cleveland-rfb-527-multihog-cv350-build",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Multihog (per city bid)",
+   "model": "CV350 compact sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cleveland's 2025 sweeper rental bid names the Multihog CV350 or approved equal: a permanent four wheel drive articulated base unit with a 4 cylinder 1,952 cc diesel of at least 55.4 kW meeting Stage V, a 1.5 cubic meter hopper, a 200 liter fresh water tank plus at least 100 liters of recirculation water in the hopper, two brushes of at least 900 mm, sweeping width of 1,200 to 2,350 mm, and a 635 to 650 mm suction hood with a 180 mm hose.",
+   "source_label": "City of Cleveland OH RFB 7016 202500000000527, sweeper rental",
+   "source_url": "https://www.clevelandohio.gov/sites/clevelandohio/files/fin/dps/bid/527RFB2025.pdf",
+   "source_date": "Bids close Oct 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "la-dotd-866-000b-backhoe-build",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Louisiana DOTD spec",
+   "model": "4WD tractor loader backhoe (Cat 420 and Deere 310 class)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 866-000B says a Caterpillar 420 and a John Deere 310 were used to set its equivalency criteria, and calls for at least 87 hp turbocharged diesel, a 1 cu yd loader bucket with 5,780 lb full height lift and about 8 ft dump height, backhoe reach of 17 ft 9 in. from the swing pivot, 2,000 lb backhoe lift, a 24 in. digging bucket, a battery disconnect switch and an SMV triangle.",
+   "source_label": "Louisiana DOTD Equipment Specification 866-000B (RFx 3000021981, Attachment E)",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8339000-05.pdf",
+   "source_date": "Rev. Sept 26, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

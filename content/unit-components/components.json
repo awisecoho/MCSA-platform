@@ -11301,6 +11301,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Village board packet with the E-ONE quote and change orders for a rear mount 100 ft platform quint, covering cab, axles, engine, pump, tanks, platform monitor and the seating and pump panel tags."
+  },
+  {
+   "slug": "cleveland-rfb-527-multihog-cv350-sweeper",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Multihog (named as standard in city bid)",
+   "models": "CV350 compact articulated suction sweeper or approved equal",
+   "resource_kind": "spec_guide",
+   "title": "City of Cleveland OH RFB 527 (2025): compact sweeper rental, Multihog CV350 or equal",
+   "source_url": "https://www.clevelandohio.gov/sites/clevelandohio/files/fin/dps/bid/527RFB2025.pdf",
+   "source_date": "Bids close Oct 31, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City rental bid naming the Multihog CV350 as the standard, with base unit, engine, hopper, water and brush sizes for a compact four wheel drive articulated suction sweeper."
+  },
+  {
+   "slug": "la-dotd-866-000b-backhoe-loader-spec",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Louisiana DOTD spec (benchmarked to Cat 420 and John Deere 310)",
+   "models": "4WD tractor loader backhoe, Series 866-000",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD Equipment Specification 866-000B: 4WD tractor/loader/backhoe",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8339000-05.pdf",
+   "source_date": "Rev. Sept 26, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a four wheel drive backhoe loader, written using the Caterpillar 420 and John Deere 310 as the equivalency benchmarks, with engine, loader and backhoe minimums."
   }
  ]
 }
