@@ -14554,6 +14554,167 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Ferrara Fire Apparatus Part 573 report for recall 21V-910 on 2021 to 2022 Inferno and Cinder chassis whose Meritor 180 series rear axle drive pinion may fracture at the spline."
+  },
+  {
+   "slug": "braun-northwest-24v001-weldon-node",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Braun Northwest",
+   "models": "Northstar Ambulance, 2020 to 2021 (Weldon 8x16 I/O node firmware)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-001 Part 573 report: Braun Northwest Northstar Ambulance Weldon 8x16 I/O node short circuit protection",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V001-5876.PDF",
+   "source_date": "January 4, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun Northwest Part 573 report for recall 24V-001 on 2020 to 2021 Northstar Ambulances whose Weldon 8x16 I/O node may not shut off an output during a short circuit; fixed with Weldon firmware 1.03."
+  },
+  {
+   "slug": "rev-orlando-20v284-liquid-springs-brake-line",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "REV Ambulance Group Type I with Liquid Springs suspension, 2018 to 2020 (rear brake caliper line)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-284 Part 573 report: REV Type I ambulances with Liquid Springs suspension rear brake caliper flexible line wear",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V284-7671.PDF",
+   "source_date": "May 20, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "REV Ambulance Group Orlando Part 573 report for recall 20V-284 on 2018 to 2020 Type I ambulances with Liquid Springs suspension whose rear brake caliper flexible line can wear against suspension parts."
+  },
+  {
+   "slug": "aev-20v300-liquidspring-brake-line",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "American Emergency Vehicles (AEV)",
+   "models": "AEV ambulances on Dodge RAM 4500 and 5500, 2019 to 2020, with LiquidSpring suspension (rear brake line)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-300 owner notice: AEV ambulances with LiquidSpring suspension rear brake caliper flexible line",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCONL-20V300-7890.pdf",
+   "source_date": "June 23, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "American Emergency Vehicles owner notice for recall 20V-300 on AEV ambulances on 2019 to 2020 Dodge RAM 4500 and 5500 chassis whose rear brake caliper flexible line can wear against the LiquidSpring suspension."
+  },
+  {
+   "slug": "rev-orlando-24v468-outrigger-bolts",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "REV Ambulance Group Orlando Type I and Type IX, 2019 to 2024 (module outrigger bolts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-468 Part 573 report: REV Ambulance Group Orlando Type I and Type IX module outrigger bolt torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V468-7871.PDF",
+   "source_date": "July 2, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "REV Ambulance Group Orlando Part 573 report for recall 24V-468 on Type I and Type IX units built February to May 2024 whose module box outrigger bolts may not have been torqued to specification."
+  },
+  {
+   "slug": "sjc-12v416-mccoy-miller-marque-box-bolts",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "SJC Industries (McCoy-Miller, Marque)",
+   "models": "McCoy-Miller and Marque Type I ambulances built November 2011 to August 2012 (box mounting bolts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 12V-416 dealer notice: McCoy-Miller and Marque Type I ambulance box mounting bolt torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2012/RCMN-12V416-9345.pdf",
+   "source_date": "Not dated (dealer notice)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SJC Industries dealer notice for recall 12V-416 on McCoy-Miller and Marque Type I ambulances built November 2011 to August 2012 whose ambulance box mounting bolts may not have been torqued to specification."
+  },
+  {
+   "slug": "vactor-10v146-2103-debris-body-pin",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "Vactor",
+   "models": "Vactor 2103 sewer cleaner (debris body lift cylinder retaining pin)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 10V-146 owner notice: Vactor 2103 sewer cleaner debris body lift cylinder retaining pin",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2010/RCORRD-10V146-9944.pdf",
+   "source_date": "Not dated (recall notice)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor Manufacturing recall notice for 10V-146 on the Vactor 2103 sewer cleaner; the remedy replaces the debris body lift cylinder retaining pin per the enclosed service bulletin."
+  },
+  {
+   "slug": "super-products-23v256-camel-tank-tie-rod",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Super Products",
+   "models": "Super Products Camel sewer cleaning and Mud Dog vacuum excavator vehicles, 2014 to 2019 (water tank tie rod)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-256 owner reminder notice: Super Products Camel and Mud Dog water tank strap tie rod",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCONL-23V256-3852.pdf",
+   "source_date": "March 21, 2025 (reminder; first notice June 2023)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Super Products owner reminder for recall 23V-256 on 2014 to 2019 Camel sewer cleaning and Mud Dog vacuum excavator vehicles whose water tank strap tie rod protrusion or weld may be too small."
+  },
+  {
+   "slug": "ford-26v451-explorer-aviator-seat-switch",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Ford",
+   "models": "Ford Explorer 2020 to 2026 and Lincoln Aviator 2020 to 2027 (second row easy entry seat switch)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V-451 acknowledgment: Ford Explorer and Lincoln Aviator second row easy entry seat switch",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V451-3929.pdf",
+   "source_date": "July 14, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment for Ford recall 26V-451 on 2020 to 2026 Explorer and 2020 to 2027 Aviator whose second row easy entry seat switch may stick and let the seat unlatch or move."
+  },
+  {
+   "slug": "fca-24v436-radio-rear-camera",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "FCA US (Chrysler, Dodge, Jeep, Ram)",
+   "models": "2021 to 2023 Jeep Compass, Grand Cherokee, Wagoneer, Dodge Durango, Chrysler Pacifica, Voyager, Ram 1500/2500, ProMaster (rear camera)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-436 Part 573 report: FCA radio software blocking rearview camera image",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V436-2012.PDF",
+   "source_date": "January 30, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "FCA US Part 573 report for recall 24V-436 on 2021 to 2023 Jeep, Dodge, Chrysler and Ram models whose Harman radio software may keep the rearview camera image from showing when backing."
+  },
+  {
+   "slug": "fca-23v010-pacifica-phev-shutdown",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Chrysler (FCA US)",
+   "models": "Chrysler Pacifica Plug-In Hybrid, 2017 to 2023 (unexpected engine shutdown)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-010 Part 573 report: Chrysler Pacifica Plug-In Hybrid unexpected engine shutdown",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V010-7298.PDF",
+   "source_date": "May 16, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "FCA US Part 573 report for recall 23V-010 on 2017 to 2023 Chrysler Pacifica Plug-In Hybrid vans that may shut down unexpectedly from a transmission wiring connector short or rotor bearing defect."
   }
  ]
 }
