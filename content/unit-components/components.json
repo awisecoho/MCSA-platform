@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-24",
+ "checked_on": "2026-12-25",
  "components": [
   {
    "slug": "viking-cives-j-plow-manual",
@@ -1553,6 +1553,407 @@
    "checked_on": "2026-12-24",
    "source_status": "read",
    "note": "220 gal poly water tank, spray nozzles at each broom and a pump that can run dry. John Deere 4045 4.5L diesel, 3.5 cu yd hopper that dumps up to 9 ft 6 in, main broom 35 by 66 in."
+  },
+  {
+   "slug": "monroe-liquid-anti-icing-spec",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Liquid system",
+   "maker": "Monroe (Aebi Schmidt)",
+   "models": "Anti-Ice Units, ASSU",
+   "resource_kind": "spec_guide",
+   "title": "Liquid Anti-Icing product sheet",
+   "source_url": "https://www.aebi-schmidt.com/_PDFs/released/web/PFS/3446788/3446788_PFS_liquid-anti-icing_monroe_liquid-systems-deicers_us-letter_i_en_US_web.pdf",
+   "source_date": "2026-11-27",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Product sheet 3446788. Anti-Ice Units hold 735 to 6,500 gal and ASSU units 225 to 525 gal, in polyethylene tanks with stainless steel booms. Pumps of 72, 110 or 210 GPM, hydraulic drive at 2,200 PSI and 14 GPM. No part numbers."
+  },
+  {
+   "slug": "douglas-dynamics-50-gal-prewet-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Liquid system",
+   "maker": "Douglas Dynamics",
+   "models": "50 Gallon Pre-Wet and DLA System, kit 93265-1",
+   "resource_kind": "manual",
+   "title": "50 Gallon Pre-Wet and DLA System owner's manual, installation and parts list",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1704302651/Literature/79198.pdf",
+   "source_date": "Lit. No. 79198 Rev 03, Oct 15 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "For stainless steel and poly hopper spreaders. Owner's manual, installation steps and a parts list, with part number tables and numbered drawings."
+  },
+  {
+   "slug": "force-america-municipal-brochure",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "FORCE America",
+   "models": "Valve Tank VT35, VT25, VT15; Power Float valve",
+   "resource_kind": "spec_guide",
+   "title": "Municipal products brochure",
+   "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Corporate%20Brochures/FA940%20Municipal%20Brochure_.pdf",
+   "source_date": "FA940, form 0919-08 (2019)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Valve tank enclosures with 35, 25 or 15 gal reservoirs and 5 micron filters, variable piston pumps to 55 GPM, and a power float valve for plows. Also lists pre-wet tailgate tanks up to 150 gal and slide-in anti-icing units of 735 to 3,400 gal. No part numbers."
+  },
+  {
+   "slug": "elgin-pelican-spec-2024",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Chassis",
+   "maker": "Elgin Sweeper (Federal Signal)",
+   "models": "Pelican 3-wheel mechanical sweeper",
+   "resource_kind": "spec_guide",
+   "title": "Pelican 3-wheel mechanical sweeper specifications",
+   "source_url": "https://www.federalsignal.com/hubfs/Pelican%20Brochure%202024%20web.pdf",
+   "source_date": "Effective 03/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Purpose-built 3-wheel chassis with wheel-motor drive and a single John Deere 4045 Tier 4 Final engine, 74 hp, so there is no separate auxiliary engine. Hopper 3.5 cu yd."
+  },
+  {
+   "slug": "tymco-600-operators-manual-vacuum",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "TYMCO",
+   "models": "Model 600 regenerative air sweeper",
+   "resource_kind": "manual",
+   "title": "Model 600 operator's manual",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5bf65b30770ea11d4d1/1604052420178/600+Operator_s.pdf",
+   "source_date": "2008 Edition",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Regenerative air system: the blower feeds an 87 in pickup head and debris comes up a 14 in suction nozzle into the hopper, with a centrifugal dust separator and no filters. No parts list. Hosted on a file server that may not be TYMCO's own site."
+  },
+  {
+   "slug": "tymco-600-operators-manual-aux-engine",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Auxiliary engine",
+   "maker": "TYMCO",
+   "models": "Model 600 regenerative air sweeper",
+   "resource_kind": "manual",
+   "title": "Model 600 operator's manual",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be5bf65b30770ea11d4d1/1604052420178/600+Operator_s.pdf",
+   "source_date": "2008 Edition",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "The auxiliary engine turns the blower through a 1.45 to 1 sheave ratio, with speed limits of 2,400 RPM standard and 2,000 RPM turbo. No parts list. Hosted on a file server that may not be TYMCO's own site."
+  },
+  {
+   "slug": "heil-asl-continuous-pack-om-lift-arm",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Heil Environmental",
+   "models": "Continuous-Pack Automated Side Loader",
+   "resource_kind": "manual",
+   "title": "Continuous-Pack Automated Side Loader operation manual",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2020/05/TP1L-OM-0520.pdf",
+   "source_date": "TP1L-OM-0520, May 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Lift arm and joystick operation, with decal part numbers. The serial plate is on the street side of the body and on the lift arm and gives model, serial number, body size and build date. Parts are in a separate parts and service manual."
+  },
+  {
+   "slug": "heil-asl-continuous-pack-om-tailgate",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Tailgate",
+   "maker": "Heil Environmental",
+   "models": "Continuous-Pack Automated Side Loader",
+   "resource_kind": "manual",
+   "title": "Continuous-Pack Automated Side Loader operation manual",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2020/05/TP1L-OM-0520.pdf",
+   "source_date": "TP1L-OM-0520, May 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tailgate lock and unlock, raising and lowering, and the tailgate props. Parts are in a separate parts and service manual."
+  },
+  {
+   "slug": "posi-plus-800-operators-manual",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Posi-Plus",
+   "models": "Line Runner 800 telescopic aerial",
+   "resource_kind": "manual",
+   "title": "Line Runner 800 telescopic aerial device operator's manual",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/800-OPEA-006.pdf",
+   "source_date": "800-OPEA-006 (2018)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Reservoir checks by sight gauge or dipstick, oil pre-filtered to ISO 14/12, and a 12 volt emergency lowering pump. The ID placard is on the pedestal side and the serial placard on the turntable, though the manual is not consistent. No parts list. Copy hosted by a dealer."
+  },
+  {
+   "slug": "pierce-saber-enforcer-chassis-manual",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Pierce Manufacturing",
+   "models": "Saber, Enforcer",
+   "resource_kind": "manual",
+   "title": "Saber and Enforcer cab and chassis operator's manual",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Pierce%20Enforcer%20Cab%20Chassis%20Operator%27s%20Manual.pdf",
+   "source_date": "PM-C-OM014-SEN-0718 (2018)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Cab tilt, TAK-4 suspension, Command Zone electrical and chassis upkeep. The VIN is in the upper right corner of the yellow FMVSS decal inside the cab on the driver side, which also lists axle capacities. No parts list. Copy posted by a county fire department."
+  },
+  {
+   "slug": "spartan-gladiator-fc94-metrostar-manual",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Spartan Fire",
+   "models": "Gladiator, FC-94, Metrostar",
+   "resource_kind": "manual",
+   "title": "Spartan chassis operations and service manual",
+   "source_url": "https://spartaner.com/wp-content/uploads/2026/04/SPN-CHA-GAL-FC94-MET-2603-.pdf",
+   "source_date": "SPN-GLA-FC94-MET-2603, rev 03/31/2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operation and service of Spartan custom fire chassis: tilt cab, optional Telma retarder, exhaust filter regeneration, and fluid type and capacity charts."
+  },
+  {
+   "slug": "spartan-custom-chassis-manual-rescue",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Spartan Fire",
+   "models": "Gladiator, FC-94, Metrostar",
+   "resource_kind": "manual",
+   "title": "Spartan chassis operations and service manual",
+   "source_url": "https://spartaner.com/wp-content/uploads/2026/04/SPN-CHA-GAL-FC94-MET-2603-.pdf",
+   "source_date": "SPN-GLA-FC94-MET-2603, rev 03/31/2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operation and service of Spartan custom chassis, a chassis SVI names for its heavy and walk-in rescue bodies. Covers the tilt cab, exhaust filter regeneration and fluid charts."
+  },
+  {
+   "slug": "tft-working-fire-nozzle-manual",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Task Force Tips",
+   "models": "Working Fire handheld nozzle WF1*-173, WF1*-226",
+   "resource_kind": "manual",
+   "title": "Working Fire handheld nozzle instructions",
+   "source_url": "https://webdataapi.tft.com/documents/lin-070_01.pdf",
+   "source_date": "LIN-070 Rev01, Sep 29 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Installation, operation and maintenance of the nozzle. Part numbers are on tft.com, not in the manual."
+  },
+  {
+   "slug": "pierce-steel-aerial-platform-manual-outriggers",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Pierce Manufacturing",
+   "models": "Rear mount steel aerial platform, 85 ft and 100 ft",
+   "resource_kind": "manual",
+   "title": "Rear mount steel aerial platform operator's manual",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/2016_Pierce_AWS_Aerial%20Operator%20Manual.pdf",
+   "source_date": "PM-A-OM033-0116 (2016)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stabilizer setup and interlocks: the aerial will not work until stabilizers are fully down, and it will not rotate over a short-jacked side. Ground pads every setup, cribbing rated at least 100 psi. Copy posted by a county fire department."
+  },
+  {
+   "slug": "svi-catalog-2020-rescue-body",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue, walk-in rescue",
+   "resource_kind": "spec_guide",
+   "title": "SVI Trucks catalog",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2021/10/SVI_2020Catalog-FINAL-4-30-20-WEB.pdf",
+   "source_date": "2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heavy rescue and walk-in bodies 16 to 26 ft long, in 3/16 in aluminum or 12 gauge stainless steel, formed double panel. Built on Spartan or Sutphen custom chassis."
+  },
+  {
+   "slug": "bauer-fire-service-catalog",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Air system",
+   "maker": "BAUER Compressors",
+   "models": "Mobile Package, TCOM, VERTICUS PLUS",
+   "resource_kind": "spec_guide",
+   "title": "Fire Service and Public Safety catalog",
+   "source_url": "https://www.bauercomp.com/sites/default/files/Fire%20Service%20and%20Public%20Safety%20Catalog%202026.pdf",
+   "source_date": "1139.04.26",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Breathing air compressors and fill stations. The truck-mounted Mobile Package is built to order up to 7,000 psi at 13 to 35 SCFM, electric or diesel. The VERTICUS PLUS fill station has two-bank cascade controls. Does not name truck models."
+  },
+  {
+   "slug": "ford-2019-e-series-cutaway-order-guide",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Ford",
+   "models": "E-350 and E-450 cutaway, Ambulance Prep Package 47A",
+   "resource_kind": "spec_guide",
+   "title": "2019 E-Series cutaway and stripped chassis order guide",
+   "source_url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2018/eseries-cutaway-chassis/2019-E-Series-Cutaway-Order-Guide.pdf",
+   "source_date": "2019 model year",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "The Ambulance Prep Package 47A (cutaway only, later 47H) on the E-350 and E-450 adds dual 78 amp batteries, an auxiliary heater and AC connector, an auxiliary fuel port and a 225 or 240 amp alternator. E-450 GVWR is 14,000 to 14,500 lb."
+  },
+  {
+   "slug": "winnebago-journey-operators-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago",
+   "models": "Journey 34N, 36K, 40P on Freightliner XCM",
+   "resource_kind": "manual",
+   "title": "Journey operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202025/22Journey.pdf",
+   "source_date": "Part 161500-22-008 (2024)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "The certification label with the VIN, Winnebago serial number, GVWR and GAWR is on the lower driver armrest panel, driver door or door jamb, by model. The cargo capacity label sits next to it. Does not describe how the body is built."
+  },
+  {
+   "slug": "dometic-refrigerator-installation-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Appliances",
+   "maker": "Dometic",
+   "models": "RM, DM and DMA refrigerators",
+   "resource_kind": "manual",
+   "title": "DM, RM and DMA refrigerators installation manual",
+   "source_url": "https://media.dometic.com/externalassets/dometic-americana-rm-2351_9105306315_81826.pdf",
+   "source_date": "Form 3313238.036 Rev I, 4/21",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Covers models such as RM2351, DM2652 and DMA4061. Gives LP gas supply limits (no more than 11 in water column), leak testing, and 120 volt and 12 volt hookup. Does not say where the model plate is."
+  },
+  {
+   "slug": "gillig-low-floor-cng-operators-manual",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Gillig",
+   "models": "Low Floor CNG with Cummins L9N",
+   "resource_kind": "manual",
+   "title": "Low Floor bus driver's handbook",
+   "source_url": "https://www.miamidade.gov/resources/transportation_publicworks/documents/cng-gillig-operator-manual.pdf",
+   "source_date": "Aug 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Driver's handbook for a CNG Low Floor bus with a Cummins L9N engine and Voith transmission. The VIN tag, with weight ratings, is on the overhead console door above the driver's seat. Copy posted by a county transit agency."
+  },
+  {
+   "slug": "wabtec-ossp-bus-door",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Doors",
+   "maker": "Wabtec (Vapor)",
+   "models": "OSSP electric outside sliding plug door",
+   "resource_kind": "product_page",
+   "title": "OSSP bus door system",
+   "source_url": "https://wabteccorp.com/transit-bus/doors-access/actuators/ossp-bus-door-system",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Electric outside sliding plug door with the vDec controller. Openings of 39.3 in single and 47.25 to 55.9 in dual, 12 to 24 volt, rated for 1,000,000 cycles."
+  },
+  {
+   "slug": "braunability-ra300-ramp",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Wheelchair ramp",
+   "maker": "BraunAbility",
+   "models": "RA300",
+   "resource_kind": "product_page",
+   "title": "RA300 wheelchair ramp for transit and cutaway buses",
+   "source_url": "https://www.braunability.com/commercial/wheelchair-ramp/ra300.html",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hydraulic bi-fold ramp, 12 volt, 32 or 34 in wide and 52 to 62 in long, with a 1 in 4 slope at most at the ground. The page gives 1,000 lb in one place and 660 lb in another."
+  },
+  {
+   "slug": "thermo-king-t-series-bus-hvac",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "HVAC",
+   "maker": "Thermo King",
+   "models": "T 14, T 15",
+   "resource_kind": "spec_guide",
+   "title": "T-Series bus HVAC brochure",
+   "source_url": "https://www.thermoking.com/content/dam/thermoking/documents/products/30274_T_Series.pdf",
+   "source_date": "TK 30274-3-PL",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "T 14 and T 15 units rated 101,000 Btu/hr cooling on R-407C or 86,000 on R-134a, and 98,000 Btu/hr heating. The T 14 weighs 370 lb and the T 15 380 lb."
+  },
+  {
+   "slug": "cummins-2024-school-bus-engines",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Cummins",
+   "models": "B6.7, L9",
+   "resource_kind": "spec_guide",
+   "title": "2024 B6.7 and L9 school bus engines",
+   "source_url": "https://mart.cummins.com/imagelibrary/Asset/6562131_0624.pdf.ashx",
+   "source_date": "Bulletin 6562131, 6/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "B6.7 ratings of 200 to 300 hp and 600 to 660 lb-ft; L9 ratings of 260 to 360 hp and up to 1,150 lb-ft, with single module aftertreatment. Covers the engine only, not the transmission."
+  },
+  {
+   "slug": "cat-attachments-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Attachments",
+   "maker": "Caterpillar",
+   "models": "Backhoe, mini excavator, skid steer, track and wheel loader tools",
+   "resource_kind": "product_page",
+   "title": "Cat attachments",
+   "source_url": "https://cat.com/en_US/by-industry/construction-industry-resources/attachments.html",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Overview of Cat work tools by machine: hammers, tilt rotate system, grapples, mulchers, cutters and more. No downloadable catalog."
   }
  ]
 }
