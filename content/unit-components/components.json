@@ -12994,6 +12994,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Elgin Sweeper defect report for recall 10V-350 on 2007 to 2010 Broom Bear sweepers on International 4300 chassis whose rear suspension control arm and tower welds can crack, with bulletin SB-078."
+  },
+  {
+   "slug": "vactor-07v364-2103-debris-body-mount",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "Vactor Manufacturing",
+   "models": "2103, 1992 to 2007",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 07V-364 acknowledgment: Vactor 2103 debris body cylinder mount and sub-frame cross tube",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2007/RCAK-07V364-4282.pdf",
+   "source_date": "August 20, 2007",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Vactor recall 07V-364 on 1992 to 2007 Model 2103 sewer cleaners with a possible defect where the debris body cylinder mount attaches to the sub-frame cross tube."
+  },
+  {
+   "slug": "vactor-09v387-hose-fittings",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Hose reel and boom",
+   "maker": "Vactor Manufacturing",
+   "models": "2100 (2004, 2007 and 2009) and Jetter (2009)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 09V-387 acknowledgment: Vactor 2100 and Jetter defective hose fittings",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2009/RCAK-09V387-3672.pdf",
+   "source_date": "October 6, 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Vactor recall 09V-387 on 2100 sewer cleaners and Jetter units supplied with or refitted with defective hose fittings."
+  },
+  {
+   "slug": "vactor-11v477-jetter-work-mode-interlock",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor Manufacturing",
+   "models": "Jetter-F and Jetter-V, 2010 to 2011",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 11V-477 defect report: Vactor Jetter-F and Jetter-V work mode safety interlock wiring",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCDNN-11V477-7562.pdf",
+   "source_date": "September 13, 2011",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor defect report for recall 11V-477 on 2010 to 2011 Jetter-F and Jetter-V sewer cleaners whose park brake and neutral safety interlocks were wired incorrectly, with the original and remedy wiring schematic numbers."
+  },
+  {
+   "slug": "vactor-13v119-alkota-heater-oil-control",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor Manufacturing",
+   "models": "Vactor HXX and Guzzler CL, 2012 to 2013",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 13V-119 defect report: Vactor HXX and Guzzler CL water heater missing primary oil control (SB-263)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2013/RCDNN-13V119-1775.pdf",
+   "source_date": "April 1, 2013",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor defect report for recall 13V-119 on 2012 to 2013 HXX and Guzzler CL vacuum trucks whose Alkota 400,000 BTU water heater lacked a primary oil control, with the burner kit part number and bulletin SB-263."
+  },
+  {
+   "slug": "vactor-14v159-water-heater-mount",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor Manufacturing",
+   "models": "Vactor HXX 2010 to 2014 and Guzzler Guzzcavator 2012 to 2014",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-159 acknowledgment: Vactor HXX and Guzzcavator water heater mounting fasteners",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCAK-14V159-8743.pdf",
+   "source_date": "April 21, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Vactor recall 14V-159 on HXX and Guzzler Guzzcavator units whose subframe-mounted water heater or cabinet may loosen from incorrect fasteners."
+  },
+  {
+   "slug": "vactor-15v379-boiler-mount-hardware",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor Manufacturing",
+   "models": "Vactor and Guzzler HXX, 2100Plus and Guzcav with boilers, 2014 to 2015",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-379 Part 573 report: Vactor and Guzzler boilers mounted with incorrect hardware",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V379-4852.PDF",
+   "source_date": "June 9, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor Part 573 report for recall 15V-379 on 2014 to 2015 HXX, 2100Plus and Guzcav vacuum trucks with boilers mounted using incorrect hardware, with the inspect and repair remedy."
+  },
+  {
+   "slug": "vac-tron-20v059-trailer-lighting",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Vac-Tron Equipment",
+   "models": "LP, AIR and CV series vacuum excavator trailers, 2016 to 2020",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-059 Part 573 report: Vac-Tron vacuum excavator trailer lamps, reflectors and conspicuity tape",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V059-6941.PDF",
+   "source_date": "February 28, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vac-Tron Equipment Part 573 report for recall 20V-059 on 2016 to 2020 LP, AIR and CV series vacuum excavator trailers that do not meet FMVSS 108 lighting and conspicuity rules, listing each model and build window."
   }
  ]
 }

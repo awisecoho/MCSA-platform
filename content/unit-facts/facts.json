@@ -14022,6 +14022,111 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2010/RCDNN-10V350-4935.pdf",
    "source_date": "July 27, 2010",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-07v364-debris-body",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor Manufacturing",
+   "model": "2103, 1992 to 2007",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 07V-364 (acknowledged August 20, 2007) covers Vactor Model 2103 sewer cleaners, model years 1992 to 2007. There may be a defect in the debris body cylinder mount and the sub-frame cross tube where the mount attaches, and a failure could injure people near the sewer cleaner and damage property. Dealers add a reinforcing cross tube and install cylinder mount plates free of charge.",
+   "source_label": "NHTSA recall 07V-364 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2007/RCAK-07V364-4282.pdf",
+   "source_date": "August 20, 2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-09v387-fittings",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor Manufacturing",
+   "model": "2100 (2004, 2007 and 2009) and Jetter (2009)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 09V-387 (acknowledged October 6, 2009) covers Vactor 2100 units (listed as 2004, 2007 and 2009) and 2009 Vactor Jetter units that were supplied with or refitted with defective hose fittings. If the fittings fail, operators or people nearby could be injured or property damaged. Vactor notifies owners and repairs the units free of charge.",
+   "source_label": "NHTSA recall 09V-387 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2009/RCAK-09V387-3672.pdf",
+   "source_date": "October 6, 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-11v477-interlock",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor Manufacturing",
+   "model": "Jetter-F and Jetter-V, 2010 to 2011",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 11V-477 (Vactor defect report September 13, 2011) covers 2010 to 2011 Vactor Jetter-F and Jetter-V sewer cleaners built February 2010 to April 2011. The safety interlocks were wired incorrectly, so work mode (operating controls and remote throttle) could be enabled with the transmission in gear and the parking brake applied, and raised engine speed could overpower the parking brake and move the truck with the operator outside the cab. The remedy rewires the units (schematics 1000307N and 84345B change to 1000307NF and 84345BD) so the park brake and transmission neutral interlocks must be met before work mode is enabled.",
+   "source_label": "NHTSA recall 11V-477 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCDNN-11V477-7562.pdf",
+   "source_date": "September 13, 2011",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-13v119-heater",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor Manufacturing",
+   "model": "Vactor HXX and Guzzler CL, 2012 to 2013",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 13V-119 (Vactor defect report April 1, 2013) covers 2012 to 2013 Vactor HXX vacuum trucks built July 2012 to February 2013 and Guzzler CL units built October 2012 to February 2013 with an Alkota 400,000 BTU water heater. The heaters were not equipped with a primary oil control, so fuel can accumulate in the combustion chamber and ignite late with an abnormally large flame. Under Service Bulletin SB-263 a new burner kit with a primary oil control valve (burner part 49830AL-30) is installed without charge, and the report warns operators not to keep using a burner that does not light when switched on.",
+   "source_label": "NHTSA recall 13V-119 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2013/RCDNN-13V119-1775.pdf",
+   "source_date": "April 1, 2013",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-14v159-heater-mount",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor Manufacturing",
+   "model": "Vactor HXX 2010 to 2014 and Guzzler Guzzcavator 2012 to 2014",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-159 (acknowledged April 21, 2014) covers 2010 to 2014 Vactor HXX and 2012 to 2014 Guzzler Guzzcavator units. Incorrect fasteners were used to mount the water heater, so the heater or its cabinet on the subframe may loosen and, if it detaches while driving, become a road hazard. Dealers fix the mounting hardware free of charge.",
+   "source_label": "NHTSA recall 14V-159 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCAK-14V159-8743.pdf",
+   "source_date": "April 21, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-15v379-boiler",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor Manufacturing",
+   "model": "Vactor and Guzzler HXX, 2100Plus and Guzcav with boilers, 2014 to 2015",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 15V-379 (Part 573 report June 9, 2015) covers 2014 to 2015 Vactor and Guzzler HXX, 2100Plus and Guzcav vacuum trucks with boilers built January 10, 2014 to June 2, 2015. The boilers were mounted with incorrect hardware because the assembly drawing's hardware and torque procedure was not followed, so the cabinet and boiler could detach from the truck. Customers or dealers inspect the units and repair them if needed at Vactor's cost.",
+   "source_label": "NHTSA recall 15V-379 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V379-4852.PDF",
+   "source_date": "June 9, 2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vac-tron-20v059-lighting",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Vac-Tron Equipment",
+   "model": "LP, AIR and CV series vacuum excavator trailers, 2016 to 2020",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-059 (Part 573 report February 28, 2020) covers Vac-Tron Equipment LP, AIR and CV series vacuum excavator trailers, model years 2016 to 2020, which do not comply with FMVSS 108. Issues include no front side marker lamps, no front clearance lamps, side conspicuity tape too short, missing rear side reflex reflectors and missing rear upper body marking, so other drivers may not see the trailer at night or in low light. Vac-Tron sends parts and instructions to add tape and reflectors and move marker lights to compliant positions, reimbursing dealers for parts and labor.",
+   "source_label": "NHTSA recall 20V-059 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V059-6941.PDF",
+   "source_date": "February 28, 2020",
+   "checked_on": "2026-12-25"
   }
  ]
 }
