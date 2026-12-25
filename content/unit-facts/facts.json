@@ -1873,6 +1873,345 @@
    "source_url": "https://www.mass.gov/doc/chevrolet-silverado-ev-2024-erg/download",
    "source_date": null,
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "utility-trailer-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Utility Trailer Manufacturing's world manufacturer identifiers as 1UY and 3UT, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA VIN decoder, Utility Trailer",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/10289",
+   "source_date": "August 7, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "stoughton-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Stoughton",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Stoughton Trailers' world manufacturer identifier as 1DW, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA manufacturer database, Stoughton Trailers",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/13506",
+   "source_date": "July 21, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vanguard-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Vanguard",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Vanguard National Trailer's world manufacturer identifier as 5V8, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA manufacturer database, Vanguard National Trailer",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/16522",
+   "source_date": "March 8, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "demers-mx164-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MX 164 Type III",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Demers MX 164 Type III is built on a Chevrolet Express 3500/4500 or Ford E350/E450. Demers lists overall length as 271 to 278 inches, overall width as 95 inches without fenders, interior headroom as 72 inches and height as 106 inches, which varies by chassis.",
+   "source_label": "Demers MX 164 brochure",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MX164-T3-Brochure-8.5x11-web.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-traumahawk-module-size",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "AEV",
+   "model": "Traumahawk Type I",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "One town's AEV Traumahawk Type I order lists a 172 by 96 inch module with 72 inches of interior headroom, sides and back in .100 aluminum diamond plate, on a Ford F-450 4x4 chassis, built to the KKK Star of Life standard.",
+   "source_label": "Town of Woodstock CT ambulance specification",
+   "source_url": "https://www.woodstockct.gov/sites/g/files/vyhlif5481/f/news/ambulance_specs_0.pdf",
+   "source_date": "January 27, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wisconsin-final-stage-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Wisconsin's ambulance rules say the final stage manufacturer's certification label must be affixed to the ambulance body and clearly visible for inspection. The state inspects each ambulance at least every two years.",
+   "source_label": "Wisconsin DOT Trans 309 ambulance rules",
+   "source_url": "https://www.wisconsindot.gov/Documents/safety/veh-inspect/ambulance/ambinsp-manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "draeger-cylinder-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Dräger",
+   "model": "PSS 7000",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Dräger says carbon composite cylinders over 15 years old must be retired, and cylinder retesting follows the national rules of the country where it is used.",
+   "source_label": "Dräger PSS 7000 instructions for use",
+   "source_url": "https://www.draeger.com/Content/Documents/Products/pss-ifu-3703447-en-us.pdf",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honeywell-turnout-inspection",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Morning Pride turnout gear",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Honeywell says to inspect turnout gear before first use and after every use, and to give it a more thorough inspection at least every 12 months. Gear older than 3 years from its manufacture date also needs a full liner inspection, and the drag rescue device is checked at least every three months.",
+   "source_label": "Honeywell NFPA 1971 garment user guide",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-garments-nfpa-1971-user-guide.pdf",
+   "source_date": "March 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "honeywell-turnout-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Morning Pride turnout gear",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Honeywell says a qualified person in the department decides whether gear stays in service. Gear involved in a burn or injury must be taken out of service, and unserviceable gear must be disposed of so it cannot be reused.",
+   "source_label": "Honeywell NFPA 1971 garment user guide",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-garments-nfpa-1971-user-guide.pdf",
+   "source_date": "March 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-r1t-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "R1T",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "An R1T has the Rivian Compass logo on the hood, stadium headlights, the Rivian name on the tailgate and front doors, and a Gear Tunnel. To disable high voltage, cut the red cut loop under the air intake cover in two places and remove a section. Wait one minute for the airbags to discharge.",
+   "source_label": "Rivian R1T emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/jCgAhQHoMJvC3qHS0LsiV/3810d358a627768848abab7ddaa52c6a/r1t-erg-en-ca-20240610.pdf",
+   "source_date": "June 10, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-r1t-fire-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "R1T",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Rivian says a battery fire needs 2,000 to 3,000 gallons of water. Afterward, store the truck outside at least 50 feet from vehicles, structures and anything combustible, and watch it for at least 24 hours, since the battery can reignite days later.",
+   "source_label": "Rivian R1T emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/jCgAhQHoMJvC3qHS0LsiV/3810d358a627768848abab7ddaa52c6a/r1t-erg-en-ca-20240610.pdf",
+   "source_date": "June 10, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rivian-van-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "Electric Delivery Van and Commercial Van",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Rivian vans have round daytime running lights and the Rivian name on the panel behind the door. The high-voltage battery is under the floor. There are two cut loops, behind the lower side panels marked with a firefighter hat stamp. Cut each in two places and wait one minute.",
+   "source_label": "Rivian commercial van emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/5IJ9NmL3Ct2AwgXHsM4Ds9/5a7cad8a22c4a6ab3961b9908c2f3135/emergency-response-guide-commercial-vans-en-us-20240909.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ioniq5-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "IONIQ 5",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "An IONIQ 5 has the IONIQ 5 logo on the tailgate, and an A, B, C or D in the 8th VIN position marks it as electric. The battery under the floor is rated 653 or 588 volts. To shut down, remove the key 2 meters away, disconnect the 12V negative, then disconnect the high voltage cut-off switch under the junction block cover. Wait 5 minutes.",
+   "source_label": "Hyundai IONIQ 5 emergency response guide",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ioniq5-vin-location",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "IONIQ 5",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Hyundai says the IONIQ 5 VIN is under the front passenger or driver seat, or on the certification label on the driver's or passenger's center pillar.",
+   "source_label": "Hyundai IONIQ 5 emergency response guide",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ioniq5-fire",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "IONIQ 5",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Hyundai says to fight an IONIQ 5 battery fire with at least 2,650 gallons of water and never seawater. Store a damaged battery in the open with no exposures within 50 feet.",
+   "source_label": "Hyundai IONIQ 5 emergency response guide",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "leaf-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Nissan",
+   "model": "LEAF, 2023",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "A Z in the 5th VIN position marks an electric LEAF. The steel-encased battery is under the car, up to 420 volts. Turn the power off and disconnect the 12-volt negative cable under the hood. The guide also gives a fuse and a rear-floor service plug as alternates. Wait at least 10 minutes.",
+   "source_label": "2023 Nissan LEAF emergency response guide",
+   "source_url": "https://www.mass.gov/doc/2023-nissan-leaf-erg/download",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "leaf-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Nissan",
+   "model": "LEAF, 2023",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Nissan says not to store a damaged LEAF inside a structure and to keep it away from other vehicles if the battery is badly damaged, since a delayed fire is possible.",
+   "source_label": "2023 Nissan LEAF emergency response guide",
+   "source_url": "https://www.mass.gov/doc/2023-nissan-leaf-erg/download",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ev6-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Kia",
+   "model": "EV6",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The EV6 has its name emblem on the left side of the tailgate, and a C in the 4th VIN position marks it as electric. The battery under the floor is rated 697 or 523 volts. Turn it off, disconnect the 12V negative and pull up the yellow interlock lever. Wait 5 minutes.",
+   "source_label": "Kia EV6 emergency response guide",
+   "source_url": "https://kiatechinfo.snapon.com/Forms/2022%20-%20(CV)%20EV6_ERG_ISO%20Format_final.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-transit-identify",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "E-Transit, 2022 to 2024",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "A K in the 8th VIN position marks a battery electric E-Transit. It also has blue striping on the grille, a charging port and E-Transit badging on the left rear door. Ford says to wait at least 5 minutes after disconnecting high voltage.",
+   "source_label": "Ford E-Transit rescue card",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2024/08/2022-2024-E-Transit-Rescue-Card.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "freightliner-m2-label-locations",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "Business Class M2 and Cascadia",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Freightliner's driver manual puts the FMVSS certification label, with tire and rim data, and the EPA noise label on the driver-side B-pillar, and the emission control label on the driver door. The component information label is on the right side of the dash, with a copy inside the rear cover of the warranty booklet.",
+   "source_label": "Freightliner driver's manual STI-455-6",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cascadia-cab-configurations",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Freightliner",
+   "model": "Cascadia",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Cascadia comes with a 116 or 126 inch bumper-to-back-of-cab length, as a day cab or with a 48, 60 or 72 inch mid roof or 60 or 72 inch raised roof sleeper. Freightliner lists Detroit DD13 and DD15 engines and 40,000 lb tandem drive axles.",
+   "source_label": "Freightliner Cascadia overview brochure",
+   "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/dam/enterprise/documents/15598-cascadia-overview-brochure.pdf",
+   "source_date": "April 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-body-warranty",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Pierce",
+   "model": "Quantum pumper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a 2018 Carson City purchase, Pierce's apparatus body carried a 10 year or 100,000 mile structural integrity warranty.",
+   "source_label": "Carson City NV fire truck purchase packet",
+   "source_url": "https://www.carsoncity.gov/home/showpublisheddocument/59234/636591255933130000",
+   "source_date": "April 2018",
+   "checked_on": "2026-12-25"
   }
  ]
 }

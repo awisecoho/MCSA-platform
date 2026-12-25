@@ -2815,6 +2815,285 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Points to the NFPA collection of maker emergency response guides and to national EV responder training."
+  },
+  {
+   "slug": "utility-trailer-vin-record-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Utility",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Utility Trailer Manufacturing on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/10289",
+   "source_date": "August 7, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Utility Trailer: its world manufacturer identifiers and that it builds Class 8 trailers."
+  },
+  {
+   "slug": "stoughton-vin-record-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Stoughton",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Stoughton Trailers on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/13506",
+   "source_date": "July 21, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Stoughton Trailers, with its world manufacturer identifier."
+  },
+  {
+   "slug": "vanguard-vin-record-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Vanguard",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Vanguard National Trailer on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/16522",
+   "source_date": "March 8, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Vanguard National Trailer, with its world manufacturer identifier."
+  },
+  {
+   "slug": "demers-mx164-type-iii-brochure",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "MX 164 Type III",
+   "resource_kind": "product_page",
+   "title": "Demers MX 164 Type III ambulance brochure (PennCare copy)",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MX164-T3-Brochure-8.5x11-web.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chassis choices and overall length, width, height and interior headroom for the MX 164."
+  },
+  {
+   "slug": "aev-traumahawk-type-i-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "AEV",
+   "models": "Traumahawk Type I on Ford F-450",
+   "resource_kind": "spec_guide",
+   "title": "AEV Traumahawk Type I ambulance order specification (Town of Woodstock CT)",
+   "source_url": "https://www.woodstockct.gov/sites/g/files/vyhlif5481/f/news/ambulance_specs_0.pdf",
+   "source_date": "January 27, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "A town order for one AEV Traumahawk: module size, body materials, chassis and the KKK certification it was built to."
+  },
+  {
+   "slug": "wisconsin-trans-309-ambulance-rules",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Wisconsin DOT ambulance vehicle and equipment rules and inspection (Trans 309)",
+   "source_url": "https://www.wisconsindot.gov/Documents/safety/veh-inspect/ambulance/ambinsp-manual.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State rules for ambulance construction and equipment, the final stage certification label, and how often ambulances are inspected."
+  },
+  {
+   "slug": "draeger-pss-7000-ifu",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "Dräger",
+   "models": "PSS 7000 with Sentinel 7000",
+   "resource_kind": "manual",
+   "title": "Dräger PSS 7000 SCBA instructions for use (3703447, edition 04)",
+   "source_url": "https://www.draeger.com/Content/Documents/Products/pss-ifu-3703447-en-us.pdf",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Use, maintenance schedule and cylinder retirement for the PSS 7000 breathing apparatus."
+  },
+  {
+   "slug": "honeywell-morning-pride-turnout-user-guide",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Honeywell",
+   "models": "Morning Pride TAILS, VIPER, RANGER, EDGE and VE Gear",
+   "resource_kind": "manual",
+   "title": "Honeywell NFPA 1971 structural and proximity garment user guide (99-BK-S01)",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-garments-nfpa-1971-user-guide.pdf",
+   "source_date": "March 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Label, routine and advanced inspection schedule, liner checks and when gear comes out of service."
+  },
+  {
+   "slug": "rivian-r1t-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Rivian",
+   "models": "R1T",
+   "resource_kind": "manual",
+   "title": "Rivian R1T emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/jCgAhQHoMJvC3qHS0LsiV/3810d358a627768848abab7ddaa52c6a/r1t-erg-en-ca-20240610.pdf",
+   "source_date": "June 10, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, cut loop location, wait time, firefighting water volume and storage after a battery fire."
+  },
+  {
+   "slug": "rivian-commercial-van-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Rivian",
+   "models": "Electric Delivery Van 500 and 700, Commercial Van 500",
+   "resource_kind": "manual",
+   "title": "Rivian commercial van emergency response guide",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/5IJ9NmL3Ct2AwgXHsM4Ds9/5a7cad8a22c4a6ab3961b9908c2f3135/emergency-response-guide-commercial-vans-en-us-20240909.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, the two side cut loops, wait time and battery fire storage for Rivian vans."
+  },
+  {
+   "slug": "hyundai-ioniq5-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Hyundai",
+   "models": "IONIQ 5, 2022 model year",
+   "resource_kind": "manual",
+   "title": "Hyundai IONIQ 5 emergency response guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-ioniq-5-electric-2022-my/download",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, VIN clues, battery voltage, high-voltage shutdown, wait time and battery fire guidance."
+  },
+  {
+   "slug": "nissan-leaf-2023-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Nissan",
+   "models": "LEAF, 2023",
+   "resource_kind": "manual",
+   "title": "2023 Nissan LEAF emergency response guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/2023-nissan-leaf-erg/download",
+   "source_date": "2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN clue for an electric LEAF, battery location and voltage, three ways to shut down high voltage, wait time and storage."
+  },
+  {
+   "slug": "kia-ev6-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Kia",
+   "models": "EV6, 2022",
+   "resource_kind": "manual",
+   "title": "Kia EV6 emergency response guide (2022, CV)",
+   "source_url": "https://kiatechinfo.snapon.com/Forms/2022%20-%20(CV)%20EV6_ERG_ISO%20Format_final.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, VIN clue, battery voltage, interlock lever and fuse shutdown, wait time and battery fire guidance."
+  },
+  {
+   "slug": "ford-e-transit-rescue-card",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "E-Transit, 2022 to 2024",
+   "resource_kind": "manual",
+   "title": "Ford E-Transit rescue card, 2022 to 2024 (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2024/08/2022-2024-E-Transit-Rescue-Card.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification by VIN and badging, high-voltage disconnect steps, wait time and fire guidance for the electric Transit van."
+  },
+  {
+   "slug": "freightliner-m2-cascadia-driver-manual",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "Business Class M2 and Cascadia",
+   "resource_kind": "manual",
+   "title": "Freightliner driver's manual STI-455-6 (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Engine_Info/Freightliner_M2_Driver_Manual.pdf",
+   "source_date": "November 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Driver manual with the locations of the certification, component information, noise and emission labels."
+  },
+  {
+   "slug": "freightliner-cascadia-overview-brochure",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "Cascadia",
+   "resource_kind": "product_page",
+   "title": "Freightliner Cascadia overview brochure",
+   "source_url": "https://dtnacontent-dtna.prd.freightliner.com/content/dam/enterprise/documents/15598-cascadia-overview-brochure.pdf",
+   "source_date": "April 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Cab configurations by bumper-to-back-of-cab length and roof height, Detroit engines and axle ratings."
+  },
+  {
+   "slug": "pierce-apparatus-warranty-carson-city",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "Pierce",
+   "models": "Quantum pumper",
+   "resource_kind": "spec_guide",
+   "title": "Pierce apparatus warranties in a Carson City NV fire truck purchase (2018)",
+   "source_url": "https://www.carsoncity.gov/home/showpublisheddocument/59234/636591255933130000",
+   "source_date": "April 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City purchase packet with the Pierce body and cab warranties, plus Allison and Waterous warranties."
   }
  ]
 }
