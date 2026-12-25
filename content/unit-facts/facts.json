@@ -1477,6 +1477,402 @@
    "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_F-150_Hybrid_Rescue_Card_v0725.pdf",
    "source_date": "November 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-vin-compliance-label",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck",
+    "refuse-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt says the VIN is on the compliance label attached to the door jamb or cab door aperture. The chassis number, which is the last 6 digits of the VIN, appears on the frame rail and on a plate at the rear of the cab or sleeper.",
+   "source_label": "Peterbilt VIN summary Rev. BB (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-glider-vin",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Glider kits",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On a Peterbilt glider, the VIN appears only on the MCO or the NIVS card. The chassis number on the frame rail and the door tag is the 6-digit number followed by the letters GL.",
+   "source_label": "Peterbilt VIN summary Rev. BB (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-vin-structure",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck",
+    "refuse-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Peterbilt VIN, 1XP, 2XP or 3WP starts a complete vehicle and 1NP, 2NP or 3BP an incomplete one. Position 4 is the model, 5 the chassis configuration, 6 the engine type, 7 the GVWR and 8 vehicle or glider. Position 10 is the model year, 11 the plant and 12 to 17 the chassis number.",
+   "source_label": "Peterbilt VIN summary Rev. BB (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-incomplete-vehicle-label",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "389, 367, 365, 567 and 579",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Incomplete Vehicle Certification label is affixed to the driver's side door frame or edge, and an Incomplete Vehicle Document ships with the truck. When the body is done, the body builder affixes its own certification label.",
+   "source_label": "Peterbilt heavy duty body builder manual",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/peterbilt_heavy_duty_2.1m_vecu_body_builder_manual_2019.pdf",
+   "source_date": "January 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-certification-label-door-jamb",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "T680, T880 and W990",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Kenworth's operator manual says axle weight ratings are listed on the certification label on the driver's door jamb, and points to the Weight Ratings label on the driver's door edge.",
+   "source_label": "Kenworth operator's manual Y53-1200-1L1",
+   "source_url": "https://kenworth.com/media/rwofr2dy/y53-1200-1l1.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-k-series-door-labels",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "K270 and K370",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The VIN is on the Incomplete Vehicle Certification label on the driver's side door edge below the latch. The Tire/Rim and Weight Rating Data label, with GVWR, axle ratings and tire sizes and pressures, is on the driver's side door edge above the latch.",
+   "source_label": "Kenworth K270 and K370 body builder manual",
+   "source_url": "https://fr.kenworth.com/media/uhvduxsf/kenworth-k270-k370-body-builder-manual-produced-after-march-2012.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-k-series-chassis-stamp",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "K270 and K370",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The chassis number is the last six characters of the VIN. It is stamped on the underside of the right frame rail bottom flange, about 4 to 4.5 feet from the front end.",
+   "source_label": "Kenworth K270 and K370 body builder manual",
+   "source_url": "https://fr.kenworth.com/media/uhvduxsf/kenworth-k270-k370-body-builder-manual-produced-after-march-2012.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "navistar-vin-structure",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "International",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Navistar VIN, positions 4 and 5 give the model, series and cab type, 6 and 7 the engine, and 8 the brake system and GVWR range. Position 10 is the model year, 11 the plant and 12 to 17 the sequence number.",
+   "source_label": "Navistar VIN coding charts (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/e43fe870-0de0-47c8-b65f-38d4567e66a3",
+   "source_date": "March 15, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fccc-vin-structure",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Freightliner Custom Chassis",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Freightliner Custom Chassis VINs start with 4UZ, marking an incomplete vehicle. Position 4 is the chassis configuration, 5 and 6 the model, cab and GVWR class, 7 and 8 the engine and brakes, 10 the model year and 11 the plant, with C for Gaffney, South Carolina.",
+   "source_label": "Freightliner Custom Chassis VIN summary (NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/032420a6-1a63-4664-930e-8d556d7da29f",
+   "source_date": "December 17, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-star-door-sill-labels",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Western Star",
+   "model": "4700, 4800, 4900 and 6900",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The incomplete vehicle label is on the left door sill, and the noise emission label on the left door sill below the striker. The tire and rim label is on the right door sill. The vehicle emission control label is inside the cab, and the component information label is in the warranty book and the dash storage compartment.",
+   "source_label": "Western Star bodybuilder book section 9",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/09-GeneralInformation_Aug2019.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-star-engine-emission-label",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Western Star",
+   "model": "4700, 4800, 4900 and 6900",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Western Star lists the engine emission certification label by engine maker: on a Cummins it is on the front gear housing, fuel pump side; on a Detroit Diesel it is on the valve cover.",
+   "source_label": "Western Star bodybuilder book section 9",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/09-GeneralInformation_Aug2019.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-certification-label-contents",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo",
+   "model": "VNL",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Volvo's certification label shows the truck's serial number, GVWR, front and rear axle ratings, and the original tire size and inflation pressures. Volvo says it must be part of the vehicle at all times.",
+   "source_label": "Volvo VNL body builder section 0",
+   "source_url": "https://www.volvotrucks.us/media/vtna/files/shared/body-builder/manuals/2025/section-0.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-altered-vehicle-label",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo",
+   "model": "VNL",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Volvo says that if the truck is changed from its original build specifications, the certification label must be updated to reflect the changes.",
+   "source_label": "Volvo VNL body builder section 0",
+   "source_url": "https://www.volvotrucks.us/media/vtna/files/shared/body-builder/manuals/2025/section-0.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-md-vin-frame-stamp",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Mack",
+   "model": "MD6 and MD7",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On the Mack MD, the VIN is stamped on the left frame rail near the front brake chamber. The incomplete vehicle document is supplied inside the cab and stays with the truck until it is certified as complete.",
+   "source_label": "Mack MD body builder section 0",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2025/md-section-0-final.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-md-paint-code-label",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Mack",
+   "model": "MD6 and MD7",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Mack paint code label is on the driver side, on the door hinge pillar, door latch post, door edge, inner door surface or outboard side of the instrument panel.",
+   "source_label": "Mack MD body builder section 0",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2025/md-section-0-final.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nicb-truck-vin-labels",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "NICB says a truck-tractor VIN label is usually inside the cab, on the driver's door, dash, seat base or the side of the cab behind the door, and that there is little consistency between makers. Most makers also stamp the VIN elsewhere, though the stamp may not show the full VIN.",
+   "source_label": "NICB Commercial Vehicle Identification Manual 2015",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nicb-cert-label-supporting",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "handling",
+   "fact": "NICB says the VIN on a certification label should serve as supporting identification evidence only and should not stand alone as positive vehicle identification.",
+   "source_label": "NICB Commercial Vehicle Identification Manual 2015",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nicb-pre-1981-trailers",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Commercial trailers made after September 1, 1980 must have a 17-character VIN. NICB says many trailers made before then will not have the VIN plate in the usual locations.",
+   "source_label": "NICB Commercial Vehicle Identification Manual 2015",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wabash-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wabash",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA's decoder lists Wabash National's world manufacturer identifier as 1JJ, the first three characters of its trailer VINs.",
+   "source_label": "NHTSA VIN decoder, Wabash National",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/14508",
+   "source_date": "May 24, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-serial-sticker",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Horton serial number is under \"vehicle type\" on the yellow Final Manufacturer sticker on the chassis driver's side door post. The first six digits of the serial number are the manufacture date.",
+   "source_label": "Horton warranty program overview",
+   "source_url": "https://legistar.granicus.com/hollywoodfl/attachments/afb87266-102f-4e1c-8c74-7d807bbda68f.pdf",
+   "source_date": "July 31, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-module-warranty",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Horton's module body is warranted for 30 years from the warranty start date. The conversion is covered for 2 years or 24,000 miles, and Horton's warranty does not include the chassis.",
+   "source_label": "Horton warranty program overview",
+   "source_url": "https://legistar.granicus.com/hollywoodfl/attachments/afb87266-102f-4e1c-8c74-7d807bbda68f.pdf",
+   "source_date": "July 31, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "msa-g1-cylinder-hydro",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "MSA",
+   "model": "G1 Industrial SCBA",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "MSA says to check the hydrostatic test date on the cylinder approval sticker on the cylinder neck. Cylinders must be tested every five years, and DOT requires composite cylinders to be removed from service after the 15th year.",
+   "source_label": "MSA G1 Industrial SCBA operating manual",
+   "source_url": "https://images.salsify.com/image/upload/q_100,fl_attachment/f40998084fb352da91b3bf4509893d905a4a36cd.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bolt-ev-identify-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Bolt EV, 2022 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Bolt EV has a BOLT EV emblem on the liftgate. To disable it, press POWER, remove the keys, open the hood and double cut the low voltage cable marked with yellow tape, never an orange cable. Wait at least 10 seconds for the airbags and 1 minute for high voltage to discharge.",
+   "source_label": "Chevrolet Bolt EV first responder guide",
+   "source_url": "https://www.mass.gov/doc/chevrolet-bolt-ev-rescue-sheet-2022/download",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "silverado-ev-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Silverado EV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Silverado EV has badging on the front side doors and tailgate. Remove the front compartment sight shield and double cut the yellow-taped low voltage cable above the battery on the right side. The high-voltage battery is under the truck as part of the floor pan.",
+   "source_label": "Chevrolet Silverado EV emergency response guide",
+   "source_url": "https://www.mass.gov/doc/chevrolet-silverado-ev-2024-erg/download",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "silverado-ev-fire-storage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Silverado EV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM says to cool a burning Silverado EV battery with large amounts of water and not to use an ABC dry chemical extinguisher, since it can reignite. After a battery fire, consider waiting up to an hour before towing and store it at least 50 feet from other vehicles.",
+   "source_label": "Chevrolet Silverado EV emergency response guide",
+   "source_url": "https://www.mass.gov/doc/chevrolet-silverado-ev-2024-erg/download",
+   "source_date": null,
+   "checked_on": "2026-12-25"
   }
  ]
 }

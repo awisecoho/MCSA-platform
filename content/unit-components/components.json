@@ -2478,6 +2478,343 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Badge, battery and 12-volt access locations are shown in drawings, not words."
+  },
+  {
+   "slug": "peterbilt-hd-body-builder-manual-2019",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "389, 367, 365, 567 and 579",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt heavy duty body builder manual (2.1M VECU)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/peterbilt_heavy_duty_2.1m_vecu_body_builder_manual_2019.pdf",
+   "source_date": "January 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Shows the certification labels on the driver door and frame, the Incomplete Vehicle Document and what the body builder must label when the truck is finished."
+  },
+  {
+   "slug": "peterbilt-vin-summary-nhtsa",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck",
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Highway models 210 to 589, model years 1980 on",
+   "resource_kind": "spec_guide",
+   "title": "Peterbilt vehicle identification number summary (Rev. BB, filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/80226c39-ab73-4030-8425-fc3bdb32d751",
+   "source_date": "Rev. BB",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt VIN position chart, where the VIN and chassis number are on the truck, and how glider VINs differ."
+  },
+  {
+   "slug": "kenworth-t680-t880-w990-operators-manual",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "T680, T880 and W990",
+   "resource_kind": "manual",
+   "title": "Kenworth T680, T880 and W990 operator's manual (Y53-1200-1L1)",
+   "source_url": "https://kenworth.com/media/rwofr2dy/y53-1200-1l1.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Safety, controls, driving and maintenance. Says the axle weight ratings are on the certification label on the driver door jamb."
+  },
+  {
+   "slug": "kenworth-t680e-operators-manual",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "T680E battery electric",
+   "resource_kind": "manual",
+   "title": "Kenworth T680E operator's manual (Y53-1334-1D1)",
+   "source_url": "https://www.kenworth.com/media/1wpfm4oz/y53-1334-1d1.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator manual for the battery electric T680E. Points to the weight ratings label on the driver door edge."
+  },
+  {
+   "slug": "kenworth-k270-k370-body-builder-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "K270 and K370, built after March 2012",
+   "resource_kind": "body_builder",
+   "title": "Kenworth K270 and K370 medium duty body builder manual",
+   "source_url": "https://fr.kenworth.com/media/uhvduxsf/kenworth-k270-k370-body-builder-manual-produced-after-march-2012.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the VIN, chassis number stamping and door edge label locations for the cab-over medium duty trucks."
+  },
+  {
+   "slug": "navistar-vin-decoder-2019",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International",
+   "models": "LT, LoneStar, HX, RH, HV, MV, WorkStar and others",
+   "resource_kind": "spec_guide",
+   "title": "Navistar VIN coding charts (filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/e43fe870-0de0-47c8-b65f-38d4567e66a3",
+   "source_date": "March 15, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What each VIN position means on International trucks and IC buses, with chart references for model, engine, brakes, year and plant."
+  },
+  {
+   "slug": "international-tem-body-builder-resources",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International",
+   "models": null,
+   "resource_kind": "body_builder",
+   "title": "International TEM body builder resources",
+   "source_url": "https://www.international.com/products/resources/tem-body-builder",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Public index of International body builder material: integration guides, circuit diagrams, engine and transmission documents and the PTO calculator."
+  },
+  {
+   "slug": "fccc-vin-decoder",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner Custom Chassis",
+   "models": "MT step van, MB, XC and other chassis built from May 2000",
+   "resource_kind": "spec_guide",
+   "title": "Freightliner Custom Chassis VIN decoding summary (filed with NHTSA)",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/032420a6-1a63-4664-930e-8d556d7da29f",
+   "source_date": "December 17, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN positions for FCCC incomplete chassis, WMI 4UZ, including model, GVWR class, engine, brakes, year and plant."
+  },
+  {
+   "slug": "western-star-bodybuilder-general-info",
+   "unit_types": [
+    "tractor-trailer",
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Western Star",
+   "models": "4700, 4800, 4900 and 6900",
+   "resource_kind": "body_builder",
+   "title": "Western Star bodybuilder book, section 9 general information (Rev. 3.2)",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/bodybuilderbook/09-GeneralInformation_Aug2019.pdf",
+   "source_date": "August 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Label locations on the door sills and in the cab, engine emission label locations by engine maker, and VIN coding."
+  },
+  {
+   "slug": "volvo-vnl-body-builder-section-0",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Volvo",
+   "models": "VNL",
+   "resource_kind": "body_builder",
+   "title": "Volvo VNL body builder instructions, section 0: general guidelines and certification",
+   "source_url": "https://www.volvotrucks.us/media/vtna/files/shared/body-builder/manuals/2025/section-0.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "What the certification label shows, the Incomplete Vehicle Document, and relabeling after the truck is altered."
+  },
+  {
+   "slug": "mack-md-body-builder-section-0",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "MD6 and MD7",
+   "resource_kind": "body_builder",
+   "title": "Mack MD body builder instructions, section 0: general information",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2025/md-section-0-final.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the VIN frame rail stamp, IVD and certification label rules, and the paint code label location."
+  },
+  {
+   "slug": "mack-digital-driver-guide",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "Anthem and Pioneer",
+   "resource_kind": "product_page",
+   "title": "Mack Digital Driver Guide announcement",
+   "source_url": "https://www.macktrucks.com/mack-news/2026/mack-trucks-introduces-mack-digital-driver-guide",
+   "source_date": "April 9, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chassis-specific online owner manual on macktrucks.com and the Mack app, built from the last six digits of the VIN."
+  },
+  {
+   "slug": "nicb-commercial-vehicle-id-manual-2015",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NICB Commercial Vehicle Identification Manual, 10th edition",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN charts for truck makers and general guidance on where truck-tractor VIN labels and stampings are found."
+  },
+  {
+   "slug": "nicb-commercial-vehicle-id-manual-trailers",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "NICB Commercial Vehicle Identification Manual, 10th edition (trailer section)",
+   "source_url": "https://nicb.org/media/2366/download",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "VIN charts for trailer makers such as Great Dane, and the rule for trailers built before September 1980."
+  },
+  {
+   "slug": "wabash-vin-decoder-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Wabash",
+   "models": "Dry Van DuraPlate, Sheet and Post, refrigerated, platforms and others",
+   "resource_kind": "spec_guide",
+   "title": "Wabash National on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/14508",
+   "source_date": "May 24, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Wabash: WMI 1JJ and the van, platform and dolly model names it decodes."
+  },
+  {
+   "slug": "horton-warranty-overview",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Horton",
+   "models": "Horton ambulances",
+   "resource_kind": "spec_guide",
+   "title": "Horton warranty program overview for end users (City of Hollywood FL copy)",
+   "source_url": "https://legistar.granicus.com/hollywoodfl/attachments/afb87266-102f-4e1c-8c74-7d807bbda68f.pdf",
+   "source_date": "July 31, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Where the Horton serial number is, how it shows the build date, and warranty terms for the module, conversion and parts."
+  },
+  {
+   "slug": "msa-g1-industrial-scba-manual",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "MSA",
+   "models": "G1 Industrial SCBA",
+   "resource_kind": "manual",
+   "title": "MSA G1 Industrial SCBA operating manual (10183894/03)",
+   "source_url": "https://images.salsify.com/image/upload/q_100,fl_attachment/f40998084fb352da91b3bf4509893d905a4a36cd.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Inspection schedule, cylinder approval sticker, hydrostatic test interval and cylinder service life. Industrial version of the G1."
+  },
+  {
+   "slug": "chevrolet-bolt-ev-2022-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Chevrolet",
+   "models": "Bolt EV, 2022 on",
+   "resource_kind": "manual",
+   "title": "Chevrolet Bolt EV first responder guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/chevrolet-bolt-ev-rescue-sheet-2022/download",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "How to identify a Bolt EV and the steps to disable the high-voltage system."
+  },
+  {
+   "slug": "chevrolet-silverado-ev-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Chevrolet",
+   "models": "Silverado EV",
+   "resource_kind": "manual",
+   "title": "Chevrolet Silverado EV emergency response guide (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/chevrolet-silverado-ev-2024-erg/download",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Identification, high-voltage shutdown, battery location, water and fire handling and storage distance after a battery fire."
+  },
+  {
+   "slug": "ems-gov-ev-guidance",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "EMS guidance for crashes and fires involving electric and hybrid vehicles (EMS.gov)",
+   "source_url": "https://www.ems.gov/assets/EMS-Electric-Vehicle-Resource-Page-R4.pdf",
+   "source_date": "February 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Points to the NFPA collection of maker emergency response guides and to national EV responder training."
   }
  ]
 }
