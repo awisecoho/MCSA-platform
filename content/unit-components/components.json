@@ -12142,6 +12142,121 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City council report awarding a Schwarze 8 cu yd regenerative air sweeper on a Freightliner M2 chassis, with the city's RFP and addendum. Lists the minimum hopper, water tank, broom, pickup head, axle, hydraulic and dump specifications and the warranty terms."
+  },
+  {
+   "slug": "arboc-altoona-som23g-2009",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ARBOC Mobility",
+   "models": "SOM23G on GM G3500",
+   "resource_kind": "spec_guide",
+   "title": "FTA bus test report PTI-BT-R0812: ARBOC SOM23G (manufacturer copy)",
+   "source_url": "https://arbocsv.com/site-content/uploads/2019/10/Altoona_Report_2009.pdf",
+   "source_date": "January 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal Transit Administration STURAA test of an ARBOC Mobility SOM23G bus on a GM G3500 chassis in the 7-year/200,000-mile category, hosted on ARBOC's own site. Covers the vehicle data sheet, weights, seating, ramp, doors, powertrain, and the unscheduled maintenance found during structural durability testing."
+  },
+  {
+   "slug": "ford-general-bblb-my2025",
+   "unit_types": [
+    "straight-truck",
+    "dump-truck",
+    "bucket-truck",
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Ford",
+   "models": "Commercial vehicle lines, MY2025 (general guidance)",
+   "resource_kind": "body_builder",
+   "title": "Ford General Body Builder Layout Book, MY2025 (copy in NHTSA investigation file PE24-023)",
+   "source_url": "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24023-21075.pdf",
+   "source_date": "July 31, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford's general Body Builder Layout Book for model year 2025 (initial release), as filed in an NHTSA investigation record. Gives upfitters and second-stage builders Ford's common guidance on storage, body design, fuel systems, electrical systems and frame modifications across its commercial lines, and points to the vehicle-specific books for each line."
+  },
+  {
+   "slug": "rev-recall-16v718-attendant-seat-tracks",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I and Type III (2016-2017)",
+   "resource_kind": "service_bulletin",
+   "title": "Recall 16V-718: attendant seat tracks",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCAK-16V718-6193.pdf",
+   "source_date": "October 18, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment of a REV Ambulance Group Orlando recall of 2016-2017 Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach ambulances for attendant seat tracks."
+  },
+  {
+   "slug": "rev-recall-17v131-liquidspring-banjo-bolts",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I on Ford F-350/F-450/F-550 with LiquidSpring CLASS (2017)",
+   "resource_kind": "service_bulletin",
+   "title": "Recall 17V-131: rear brake caliper banjo bolts on LiquidSpring-equipped Type I units",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCAK-17V131-9386.pdf",
+   "source_date": "March 8, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment of a REV Ambulance Group Orlando recall of 2017 Type I ambulances on Ford F-series chassis fitted with LiquidSpring suspension, for overtightened rear brake caliper banjo bolts."
+  },
+  {
+   "slug": "rev-recall-18v602-whelen-brake-lights",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I and Type III with Whelen accessory brake lights (2017-2018)",
+   "resource_kind": "service_bulletin",
+   "title": "Recall 18V-602: Whelen accessory brake lights",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCAK-18V602-7476.pdf",
+   "source_date": "September 26, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment of a REV Ambulance Group Orlando recall of 2017-2018 ambulances with Whelen accessory brake lights that can light without the brake pedal pressed."
+  },
+  {
+   "slug": "wheeled-coach-recall-14v193-ecx-timer",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Wheeled Coach Industries",
+   "models": "Ambulance modules on Ford, Chevrolet, GMC, Dodge, Freightliner, International and Sprinter chassis with ECX timer EL00230 (2010, 2013, 2014 listed)",
+   "resource_kind": "service_bulletin",
+   "title": "Recall 14V-193: ECX Electronics timer in the patient-area power system",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V193-4718P.pdf",
+   "source_date": "April 15, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Wheeled Coach Industries defect report to NHTSA on the ECX Electronics timer (part EL00230) that controls power to the patient area, with the software remedy part number."
+  },
+  {
+   "slug": "frazer-fort-bend-2019-micu-type-i",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Frazer",
+   "models": "Type I 12 ft module on 2019/2020 RAM 3500 diesel, 84 in cab-to-axle",
+   "resource_kind": "spec_guide",
+   "title": "Fort Bend County, TX agreement and Frazer quote for four Type I MICU ambulances (BuyBoard 570-18)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2020/CCTR/20200225_3330/39251%5FFrazer%2EEMS%2EMICUModules%2E20%2EEMS%2E100490%2Epdf",
+   "source_date": "Quote dated November 22, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fort Bend County, Texas addendum to its agreement with Frazer, Ltd. with the builder's quote for four new Type I 12 ft MICU modules on RAM 3500 diesel chassis, bought through BuyBoard contract 570-18. Lists the module construction, generator-powered electrical system, HVAC, lighting, oxygen, seating, cot mount and customer-provided equipment."
   }
  ]
 }

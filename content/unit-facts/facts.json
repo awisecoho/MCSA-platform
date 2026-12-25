@@ -13178,6 +13178,129 @@
    "source_url": "https://madera.gov/wp-content/uploads/2019/02/C-5-022019-Municipal-Mtnc-Equipment-Inc-Street-Sweeper.pdf",
    "source_date": "February 20, 2019",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "arboc-som23g-2009-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ARBOC Mobility",
+   "model": "SOM23G on GM G3500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In FTA bus test report PTI-BT-R0812 (January 2009), an ARBOC Mobility SOM23G on a GM G3500 chassis was 23 ft 6 in long on a 159.5 in wheelbase, with GVWR 14,200 lb and curb weight 8,870 lb (3,380 lb front, 5,490 lb rear). It had 20 seats including the driver, an ARBOC 32 x 48 manual fold-out ramp at the right front behind the front axle, an A&M Systems passenger door, a GM 6.0 L Vortec gasoline engine, a GM 4L80-E 4-speed automatic and a 57-gallon fuel tank.",
+   "source_label": "FTA bus test report PTI-BT-R0812 (Pennsylvania Transportation Institute), manufacturer copy on ARBOC's site",
+   "source_url": "https://arbocsv.com/site-content/uploads/2019/10/Altoona_Report_2009.pdf",
+   "source_date": "January 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "arboc-som23g-2009-durability",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ARBOC Mobility",
+   "model": "SOM23G on GM G3500",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In FTA bus test report PTI-BT-R0812, structural durability testing of an ARBOC Mobility SOM23G on a GM G3500 found a cracked frame rail and a worn trailing arm bushing at 630 test miles, a failed air compressor and air control board, worn lower trailing arm bushings (reinstalled with a new type of bushing), a failed leveling valve, broken right rear air bag pedestals, a cracked rear lateral bar mount and a broken front bumper bracket.",
+   "source_label": "FTA bus test report PTI-BT-R0812 (Pennsylvania Transportation Institute), manufacturer copy on ARBOC's site",
+   "source_url": "https://arbocsv.com/site-content/uploads/2019/10/Altoona_Report_2009.pdf",
+   "source_date": "January 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-bblb-2025-fuel-system-rules",
+   "unit_types": [
+    "straight-truck",
+    "dump-truck",
+    "bucket-truck",
+    "ambulance"
+   ],
+   "builder": "Ford",
+   "model": "Commercial vehicle lines, MY2025 (general guidance)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ford's MY2025 General Body Builder Layout Book says that on a wheelbase extension with a mid-ship fuel tank, the tank and fuel lines must stay in the same position relative to the OEM rear frame and axle, with a new forward cross member to support the tank. Fuel lines should stay inside the frame rails, the tank retention should attach between the frame rails, metal fuel parts must be shielded and non-metallic ones removed before welding nearby, and a minimum 38 mm (1.5 in) clearance should be kept from the engine.",
+   "source_label": "Ford General Body Builder Layout Book, MY2025 (copy in NHTSA investigation file PE24-023)",
+   "source_url": "https://static.nhtsa.gov/odi/inv/2024/INRD-PE24023-21075.pdf",
+   "source_date": "July 31, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rev-16v718-attendant-seat-fact",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I and Type III (2016-2017)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "REV Ambulance Group Orlando recall 16V-718 (October 2016) covers 2016-2017 Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I and Type III ambulances (Marque Type III only) built between January and September 2016. Because of a seat track problem, the attendant seats may move unexpectedly, and in a crash a seat could move forward. The remedy is replacement of the seat tracks.",
+   "source_label": "NHTSA recall acknowledgment / defect report, recall 16V-718",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCAK-16V718-6193.pdf",
+   "source_date": "October 18, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rev-17v131-banjo-bolt-fact",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I on Ford F-350/F-450/F-550 with LiquidSpring CLASS (2017)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "REV Ambulance Group Orlando recall 17V-131 (March 2017) covers 2017 Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I ambulances on Ford F-350, F-450 or F-550 chassis with LiquidSpring Compressible Liquid Adaptive Suspension Systems (C.L.A.S.S.). Due to an incorrect torque specification, the rear brake caliper banjo bolts may have been overtightened. LiquidSpring dealers replace the rear brake banjo bolts.",
+   "source_label": "NHTSA recall acknowledgment / defect report, recall 17V-131",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCAK-17V131-9386.pdf",
+   "source_date": "March 8, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rev-18v602-brake-light-fact",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I and Type III with Whelen accessory brake lights (2017-2018)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "REV Ambulance Group Orlando recall 18V-602 (September 2018) covers 2017-2018 Frontline, Marque, McCoy Miller, Road Rescue and Wheeled Coach Type I and Type III ambulances with Whelen accessory brake lights. Depending on the wiring, the brake lights may light when the brake pedal has not been pressed, so the vehicles do not meet FMVSS 108. Whelen replaces the brake lights.",
+   "source_label": "NHTSA recall acknowledgment / defect report, recall 18V-602",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCAK-18V602-7476.pdf",
+   "source_date": "September 26, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wheeled-coach-14v193-ecx-timer-fact",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Wheeled Coach Industries",
+   "model": "Ambulance modules on Ford, Chevrolet, GMC, Dodge, Freightliner, International and Sprinter chassis with ECX timer EL00230 (2010, 2013, 2014 listed)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Wheeled Coach Industries recall 14V-193 (April 2014) covers ambulance modules fitted with an ECX Electronics timer, part number EL00230, on several truck and van chassis. A momentary loss of the 12 VDC signal while the ignition is starting can make the timer begin a 5-minute time-down sequence and disconnect power to the electrical loads in the patient area. The remedy is a revised timer, part EL00230-1, that starts the time-down only when the ignition is turned off.",
+   "source_label": "NHTSA recall acknowledgment / defect report, recall 14V-193",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V193-4718P.pdf",
+   "source_date": "April 15, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "frazer-fort-bend-2019-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Frazer",
+   "model": "Type I 12 ft module on 2019/2020 RAM 3500 diesel, 84 in cab-to-axle",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Fort Bend County, TX agreement with Frazer, Ltd. (quote dated November 2019), each Type I 12 ft MICU module on a RAM 3500 diesel regular cab with 84 in cab-to-axle had all-aluminum module construction with no wood, shear-plate attachment to the chassis, LiquidSpring suspension and heat shielding for the diesel chassis. Its 120 V electrical system ran from a 6.3 kW RoadPower generator (MEPS) independent of the chassis electrical, with a single 30 amp shore power inlet, a Dometic self-contained A/C, a Stryker cot tower only and a customer-provided Stryker Power-LOAD.",
+   "source_label": "Fort Bend County, TX agreement and Frazer quote (BuyBoard contract 570-18)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2020/CCTR/20200225_3330/39251%5FFrazer%2EEMS%2EMICUModules%2E20%2EEMS%2E100490%2Epdf",
+   "source_date": "Quote dated November 22, 2019",
+   "checked_on": "2026-12-25"
   }
  ]
 }
