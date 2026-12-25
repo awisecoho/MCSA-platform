@@ -17012,6 +17012,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Tesla collision repair procedures index for the 2012 to 2020 Model S. Sections cover general repair guidelines, approved parts and tools, part repairability, and front inner, body side, center under body, rear quarter inner, rear end and roof panels."
+  },
+  {
+   "slug": "nhtsa-26v707-report",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Gillig",
+   "models": "Low Floor transit bus 2021 to 2026 (Cummins remote fuel filter hoses)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V707 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V707-4851.pdf",
+   "source_date": "October 27, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 safety recall report 26V707, tied to Cummins campaign 26E-066 and earlier campaign 24E038, for remote fuel filter fuel hoses supplied by Cummins."
+  },
+  {
+   "slug": "nhtsa-26v144-report",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Gillig",
+   "models": "Low Floor 35 ft and 40 ft transit bus 2023 to 2026 with Allison eGenFlex diesel-hybrid",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V144 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V144-7394.pdf",
+   "source_date": "July 17, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 safety recall report 26V144 for the high-voltage drive cable between the roof-mounted inverter and the drive unit on Allison eGenFlex diesel-hybrid buses."
+  },
+  {
+   "slug": "nhtsa-25v203-report",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Gillig",
+   "models": "Battery-electric Low Floor transit bus 2023 to 2024 (BorgWarner Akasol Gen3 battery)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V203 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V203-8013.pdf",
+   "source_date": "November 5, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig Part 573 safety recall report 25V203 for the BorgWarner (Akasol) Gen3 high-voltage battery pack on battery-electric Low Floor buses."
+  },
+  {
+   "slug": "heil-25v525-owner-letter",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Hydraulic pump and drive",
+   "maker": "Heil (Environmental Solutions Group)",
+   "models": "Half/Pack front loader garbage truck (HPS AFL), 2018 to 2020",
+   "resource_kind": "service_bulletin",
+   "title": "Heil recall 25V-525 owner notification letter, Half/Pack front loader (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCONL-25V525-2106.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil (Environmental Solutions Group) owner notification letter for NHTSA recall 25V-525 on certain 2018 to 2020 Half/Pack front loader garbage trucks, filed with NHTSA."
+  },
+  {
+   "slug": "duralift-dpm-36-52-brochure",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Dur-A-Lift",
+   "models": "DPM-36, DPM-40, DPM-47, DPM-52 telescopic articulating aerial lifts",
+   "resource_kind": "product_page",
+   "title": "Dur-A-Lift DPM-36/40 and DPM-47/52 specification sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/108",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dur-A-Lift (George, Iowa) specification sheet for DPM-36/40 and DPM-47/52 telescopic articulating personnel or material handling aerial lifts, posted by Titan Truck (dealer copy)."
+  },
+  {
+   "slug": "duralift-dpm2-series-brochure",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Dur-A-Lift",
+   "models": "Series 2 DPM2-36, DPM2-40, DPM2-47, DPM2-52",
+   "resource_kind": "product_page",
+   "title": "Dur-A-Lift Series 2 DPM2-36/40 and DPM2-47/52 specification sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/107",
+   "source_date": "1708",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dur-A-Lift Series 2 specification sheet for DPM2 telescopic articulating personnel or material handling aerial lifts, posted by Titan Truck (dealer copy). Print code 1708."
+  },
+  {
+   "slug": "duralift-dpm-32-brochure",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Dur-A-Lift",
+   "models": "DPM-32 and DPMS-32 telescopic aerial lifts",
+   "resource_kind": "product_page",
+   "title": "Dur-A-Lift DPM-32 and DPMS-32 specification sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/118",
+   "source_date": "1708",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dur-A-Lift specification sheet for the DPM-32 and DPMS-32 telescopic personnel or material handling aerial lifts, posted by Titan Truck (dealer copy). Print code 1708."
   }
  ]
 }

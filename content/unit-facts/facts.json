@@ -17713,6 +17713,111 @@
    "source_url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_S_Palladium/HTML/en-us/index.html",
    "source_date": "2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v707-recall",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "Low Floor transit bus 2021 to 2026 (Cummins remote fuel filter hoses)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Gillig recall 26V707 (October 27, 2026) covers 2021 to 2026 Low Floor transit buses whose Cummins remote fuel filter hoses can separate from the fuel fitting because of insufficient crimping, causing fuel leaks, engine stall or fire risk. Signs include a fuel smell or a low fuel pressure warning lamp. The hoses are replaced with versions that have improved crimps.",
+   "source_label": "NHTSA recall 26V707 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V707-4851.pdf",
+   "source_date": "October 27, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v144-recall",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "Low Floor 35 ft and 40 ft transit bus 2023 to 2026 with Allison eGenFlex diesel-hybrid",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Gillig recall 26V144 (July 17, 2026) covers 2023 to 2026 35 ft and 40 ft Low Floor transit buses with the Allison eGenFlex diesel-hybrid system. The high-voltage drive cable from the roof-mounted inverter to the drive unit has a splice that lowers its amp rating and can overheat; a Stop-hybrid warning light may come on. An interim software update derates hybrid power until a redesigned cable is installed.",
+   "source_label": "NHTSA recall 26V144 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V144-7394.pdf",
+   "source_date": "July 17, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-25v203-recall",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "Battery-electric Low Floor transit bus 2023 to 2024 (BorgWarner Akasol Gen3 battery)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Gillig recall 25V203 covers battery-electric 2023 to 2024 Low Floor transit buses with BorgWarner (Akasol) Gen3 battery packs. High-voltage connector fasteners can break loose inside the pack, risking an internal short and fire or a sudden loss of drive power. The fix is redesigned high-voltage connector fastener hardware.",
+   "source_label": "NHTSA recall 25V203 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V203-8013.pdf",
+   "source_date": "November 5, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-25v525-front-loader-tubes",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil (Environmental Solutions Group)",
+   "model": "Half/Pack front loader garbage truck (HPS AFL), 2018 to 2020",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Heil recall 25V-525 covers certain 2018 to 2020 Half/Pack front loader garbage trucks (make HPS, model AFL). Hydraulic tubes can fail from misalignment or low clamping force, and vibration damage raises fire risk. The free repair adds stabilizing clamps, new hydraulic tubes and a software update, about six hours, and is due by November 3, 2026.",
+   "source_label": "Heil recall 25V-525 owner letter (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCONL-25V525-2106.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "duralift-dpm-36-52-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Dur-A-Lift",
+   "model": "DPM-36, DPM-40, DPM-47, DPM-52 telescopic articulating aerial lifts",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Dur-A-Lift DPM sheet (dealer copy) gives working heights up to 45 ft for the DPM-36/40 and up to 57 ft for the DPM-47/52. Platform capacity is 400 lb for MH and SP models, 600 lb for the DP model and 550 lb for the DU model without the jib. Insulated models come in categories C, D and E, with an insulated category C extension boom standard.",
+   "source_label": "Dur-A-Lift DPM sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/108",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "duralift-dpm2-series-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Dur-A-Lift",
+   "model": "Series 2 DPM2-36, DPM2-40, DPM2-47, DPM2-52",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Dur-A-Lift Series 2 sheet (dealer copy) lists working heights of 43 ft (DPM2-36), 47 ft (DPM2-40), 54 ft (DPM2-47) and 59 ft (DPM2-52), with approximate weights of 4,300 lb and 4,400 lb for the DPM2-47 and DPM2-52. Platform capacity is 600 lb for DP models; insulated models come in category C, D and E, and minimum GVWR depends on the chassis and stabilizer option.",
+   "source_label": "Dur-A-Lift Series 2 sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/107",
+   "source_date": "1708",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "duralift-dpm-32-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Dur-A-Lift",
+   "model": "DPM-32 and DPMS-32 telescopic aerial lifts",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Dur-A-Lift DPM-32 sheet (dealer copy) lists a 37 ft working height, 25 ft 4 in side reach and 600 lb platform capacity for DP models. Insulated models come in category C, D and E, and minimum GVWR depends on the chassis and stabilizer option.",
+   "source_label": "Dur-A-Lift DPM-32 sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/118",
+   "source_date": "1708",
+   "checked_on": "2026-12-25"
   }
  ]
 }
