@@ -8738,6 +8738,126 @@
    "source_url": "https://californiahvip.org/wp-content/uploads/2022/02/XLE_CurbtenderQuantum_Flyer.pdf",
    "source_date": "Copyright 2021 (preliminary specifications)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "colchester-tanker-plates",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Colchester Fire Department, CT (vendor proposal)",
+   "model": "3,000 gallon tanker",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Colchester's January 2024 tanker proposal (NFPA 1901, 2016 edition) calls for a permanent plate in the driver's compartment listing the required fluids, a highly visible plate for the driver showing overall height, length and GVWR, and a tank maker's marking with name, date of manufacture and serial number.",
+   "source_label": "Colchester Fire and EMS tanker proposal",
+   "source_url": "https://www.colchesterct.gov/sites/g/files/vyhlif4286/f/agendas/fwd_colchester_fire_ems_-_tanker.pdf",
+   "source_date": "January 26, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "colchester-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Colchester Fire Department, CT (vendor proposal)",
+   "model": "Freightliner 114SD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Colchester tanker proposal lists a Freightliner 114SD with a Cummins ISL 400 hp engine, 54,600 lb GVWR and wheelbase no greater than 214 in., a 3,000 gallon polypropylene tank of 0.50 in. sheet, a Waterous CXPA 1,250 gpm PTO midship pump, and a 10 in. stainless Newton quick dump at the rear with a swivel chute.",
+   "source_label": "Colchester Fire and EMS tanker proposal",
+   "source_url": "https://www.colchesterct.gov/sites/g/files/vyhlif4286/f/agendas/fwd_colchester_fire_ems_-_tanker.pdf",
+   "source_date": "January 26, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "delton-dry-side-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Delton Fire Commission, WI (RFP 23-01)",
+   "model": "3,000 gallon dry side tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Delton's RFP 23-01 asks for a 3,000 gallon dry side tanker on a Freightliner M2 112, Western Star 47X or International HV with a 450 hp Cummins L9, a T-shaped poly tank, a 1,000 gpm PTO single stage pump, a 10 in. square quick dump at center rear, and a roll-out, tilt-down rack for a customer-supplied 3,500 gallon folding tank.",
+   "source_label": "Delton Fire Commission RFP 23-01",
+   "source_url": "https://lakedeltonwi.gov/DocumentCenter/View/698/RFP-2023",
+   "source_date": "Issued November 7, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1280-cab-labels",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue (SVI #1280)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SVI's production spec for Osceola County's heavy rescue (SVI #1280) puts a permanent fluid and tire data label and a vehicle data label (filter part numbers, engine and transmission serial numbers, axle weights, paint codes, sales order number) in the driving compartment, a height and length label visible to the seated driver, and the final stage manufacturer certification label in the driver cab door jamb area.",
+   "source_label": "SVI production specification #1280",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/08/OsceolaCo_FL_hr26__1280_Production-Specification.pdf",
+   "source_date": "01/30/24 (page header)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1280-body-air",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue (SVI #1280)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The SVI #1280 spec builds the body on a Sutphen supplied cab and chassis with 190.5 in. cab to center of rear tandems, a body 100.0 in. wide (102.0 in. at drip rails) and 111.2 in. tall, and four ASME 491 SCF air storage cylinders at 6,000 psi.",
+   "source_label": "SVI production specification #1280",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/08/OsceolaCo_FL_hr26__1280_Production-Specification.pdf",
+   "source_date": "01/30/24 (page header)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "durham-heavy-rescue-chassis",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Town of Durham Fire Department, NH (bid)",
+   "model": "Heavy rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Durham's 2023 heavy rescue bid calls for a 2023 or newer custom cab with a 12 in. raised roof, a Cummins X15 rated 565 hp, 23,000 lb front and 27,000 lb rear axle ratings, a 215.50 in. wheelbase, and limits of 34 ft overall length and 11 ft 5 in. height, with a 100 in. body (102 in. at drip rails).",
+   "source_label": "Town of Durham heavy rescue bid package",
+   "source_url": "https://ci.durham.nh.us/sites/default/files/fileattachments/fire/page/72319/20230717_bidpackage_2023_a_dfd_heavy_rescue_final.pdf",
+   "source_date": "Bids due August 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "joliet-sewer-cleaner-build",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Joliet, IL (contract 2843-0924)",
+   "model": "Combination sewer cleaner",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Joliet's 2024 bid, based on the Vac Con 3-yard combination sewer cleaner, calls for a Freightliner M2 106 Plus with a 186 in. wheelbase, a cylindrical debris body of at least 3.5 cubic yards, a 500 gallon aluminum water tank, a 30 gpm at 3,000 psi water pump, a positive displacement blower, and a reel of 500 ft of 3/4 in. sewer hose.",
+   "source_label": "City of Joliet contract 2843-0924",
+   "source_url": "https://joliet.gov/home/showpublisheddocument/35101/638599388890870000",
+   "source_date": "Advertised August 22, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "barre-sewer-cleaner-build",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Barre, VT (bid spec)",
+   "model": "Combination sewer cleaner",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Barre's combination sewer cleaner spec calls for a Freightliner 114SD with a 255 in. wheelbase, a 10 cubic yard cylindrical debris body, a 1,000 gallon water tank, a 100 gpm at 2,500 psi water pump, a positive displacement blower rated 4,500 CFM at 0 in. Hg (Roots 824RCS 16 or equal), and a telescoping boom with 324 in. reach. The spec gives conflicting figures for pump range and hose length.",
+   "source_label": "City of Barre combination sewer cleaner spec",
+   "source_url": "https://barrecity.org/client_media/files/CityMgr/RFP/02-09-16%20Detailed%20Specifications%20Vactor%20S%20Micheli%20revised.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

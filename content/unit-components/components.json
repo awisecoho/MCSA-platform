@@ -8113,6 +8113,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Maker flyer for a battery electric small rear loader on a Ford F-600 chassis cab, hosted on California's HVIP voucher program site."
+  },
+  {
+   "slug": "colchester-ct-3000-gallon-tanker-proposal-2024",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Colchester Fire Department, CT (vendor proposal)",
+   "models": "3,000 gallon tanker on Freightliner 114SD",
+   "resource_kind": "spec_guide",
+   "title": "Colchester Fire and EMS: 3,000 gallon tanker proposal",
+   "source_url": "https://www.colchesterct.gov/sites/g/files/vyhlif4286/f/agendas/fwd_colchester_fire_ems_-_tanker.pdf",
+   "source_date": "January 26, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tanker proposal posted with a town agenda, with chassis, poly tank, pump, rear quick dump and required cab plates."
+  },
+  {
+   "slug": "delton-fire-rfp-23-01-dry-side-tanker",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Portable tank rack",
+   "maker": "Delton Fire Commission, WI (RFP 23-01)",
+   "models": "3,000 gallon dry side tanker",
+   "resource_kind": "spec_guide",
+   "title": "Delton Fire Commission RFP 23-01: 3,000 gallon dry side tanker",
+   "source_url": "https://lakedeltonwi.gov/DocumentCenter/View/698/RFP-2023",
+   "source_date": "Issued November 7, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire district RFP for a dry side tanker with chassis choices, T-shaped poly tank, PTO pump, rear quick dump and roll-out porta-tank rack."
+  },
+  {
+   "slug": "svi-1280-osceola-county-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue on Sutphen custom chassis (SVI #1280, Osceola County, FL)",
+   "resource_kind": "spec_guide",
+   "title": "SVI production specification: Osceola County heavy rescue (SVI #1280)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/08/OsceolaCo_FL_hr26__1280_Production-Specification.pdf",
+   "source_date": "01/30/24 (page header)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder production specification on SVI's own site, with body dimensions, air storage and cab label locations."
+  },
+  {
+   "slug": "durham-nh-heavy-rescue-bid-2023",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Town of Durham Fire Department, NH (bid)",
+   "models": "Heavy rescue on custom raised-roof chassis",
+   "resource_kind": "spec_guide",
+   "title": "Town of Durham contract 2023-A-DFD: heavy rescue bid package",
+   "source_url": "https://ci.durham.nh.us/sites/default/files/fileattachments/fire/page/72319/20230717_bidpackage_2023_a_dfd_heavy_rescue_final.pdf",
+   "source_date": "Bids due August 2023 (the package gives both August 17 and August 31)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town bid package for a heavy rescue with engine, axle ratings, size limits and label requirements."
+  },
+  {
+   "slug": "joliet-combination-sewer-cleaner-bid-2024",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "City of Joliet, IL (contract 2843-0924)",
+   "models": "Combination sewer and catch basin cleaner (Vac Con 3-yard basis) on Freightliner M2 106 Plus",
+   "resource_kind": "spec_guide",
+   "title": "City of Joliet contract 2843-0924: combination sewer cleaner vacuum truck",
+   "source_url": "https://joliet.gov/home/showpublisheddocument/35101/638599388890870000",
+   "source_date": "Advertised August 22, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid specification for a front-operated combination sewer cleaner with debris body, water system, PD blower, hose reel and boom."
+  },
+  {
+   "slug": "barre-vt-combination-sewer-cleaner-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "City of Barre, VT (bid spec)",
+   "models": "Combination sewer cleaner on Freightliner 114SD",
+   "resource_kind": "spec_guide",
+   "title": "City of Barre: combination sewer cleaner detailed specifications",
+   "source_url": "https://barrecity.org/client_media/files/CityMgr/RFP/02-09-16%20Detailed%20Specifications%20Vactor%20S%20Micheli%20revised.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City specification for a 10 cubic yard combination sewer cleaner with PD blower, water pump, hose reel and telescoping boom."
   }
  ]
 }
