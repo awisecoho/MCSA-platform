@@ -11253,6 +11253,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid spec for a stainless heavy rescue on a Kenworth chassis, with compartment sizes, generator, cascade and SCBA fill station, and fuel and seating labels."
+  },
+  {
+   "slug": "louisville-co-2024-piu-hybrid-upfit-build",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Console and mounts",
+   "maker": "Louisville CO PD build sheet (multiple makers)",
+   "models": "2024 Ford Interceptor Utility hybrid marked patrol",
+   "resource_kind": "spec_guide",
+   "title": "Louisville CO Police Department 2024 Ford Interceptor Utility build",
+   "source_url": "https://louisvilleco.gov/home/showpublisheddocument/41348/638452518437430000",
+   "source_date": "March 5, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Agency build sheet listing every upfit item by maker and model on a 2024 hybrid PIU: Sound Off lighting and siren, Setina push bumper, partition and rear seat, Jotto Desk console, Gamber Johnson mount, LS3 vault and gun locks."
+  },
+  {
+   "slug": "newark-de-23-11-durango-pursuit-upfit",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "City of Newark DE bid (Sound Off, Troy Products)",
+   "models": "2023 Dodge Durango Pursuit AWD marked, unmarked, admin and K9",
+   "resource_kind": "spec_guide",
+   "title": "City of Newark DE Contract No. 23-11: police vehicle equipment and upfitting",
+   "source_url": "https://newarkde.gov/DocumentCenter/View/17405",
+   "source_date": "Bids due Aug 1, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City upfit bid for 2023 Dodge Durango Pursuit units, listing Sound Off lighting and siren items and Troy Products console, partition and computer mount for each build type, with where the mPower lights mount."
   }
  ]
 }

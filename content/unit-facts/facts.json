@@ -11983,6 +11983,51 @@
    "source_url": "https://www.burlingtonvt.gov/sites/default/files/Heavy%20Rescue%20RFP%20Specifications.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisville-co-2024-piu-lights-siren-bumper",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Louisville CO PD build",
+   "model": "2024 Ford Interceptor Utility hybrid",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Louisville CO's 2024 hybrid PIU build lists a Sound Off Signal mPower 48 in. lightbar, a Sound Off 500 Series remote control panel with two remote nodes and a 200W dual siren amplifier, two 100W siren speakers, a Sound Off AfterShock 200W low frequency siren, 4 in. mPower lights on the leading edge of the liftgate, LED inserts in the 86P headlight housings, and a Setina PB 450 lighted push bumper with mPower heads and Setina PB-9 fender protectors.",
+   "source_label": "Louisville CO Police Department 2024 Ford Interceptor Utility build RFP",
+   "source_url": "https://louisvilleco.gov/home/showpublisheddocument/41348/638452518437430000",
+   "source_date": "March 5, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisville-co-2024-piu-cargo-prisoner-console",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Louisville CO PD build",
+   "model": "2024 Ford Interceptor Utility hybrid",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Louisville CO's 2024 hybrid PIU build lists a Setina 6 Series single prisoner partition with lower extension panel, a Setina full rear transport seat, a Setina 12-VS rear barrier and poly window guards, a Jotto Desk Contour console with 16 in. of equipment space, a Gamber Johnson side mount tube and dock for Panasonic CF-54/55, an LS3 Industries dual drawer vault (LS3-STD-INT-UT-1DR-PL, 38 in. W by 24 in. D by 20 in. T) that keeps full size spare access, and Angel Armor Level IIIa door inserts in the front doors.",
+   "source_label": "Louisville CO Police Department 2024 Ford Interceptor Utility build RFP",
+   "source_url": "https://louisvilleco.gov/home/showpublisheddocument/41348/638452518437430000",
+   "source_date": "March 5, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "newark-de-23-11-durango-upfit-items",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "City of Newark DE bid",
+   "model": "2023 Dodge Durango Pursuit AWD",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Newark DE's 2023 Durango Pursuit upfit lists a Sound Off mPower lightbar, a Sound Off 500 remote push button siren with remote nodes and a link module, an AfterShock 100W speaker, and a Troy Products console, full prisoner partition and computer mount on the marked units, Sound Off nForce visor bars and a Gamber Johnson console on the K9 unit, and mPower stud mounts on the running boards, windshield, rear bumper and the license plate area.",
+   "source_label": "City of Newark DE Contract No. 23-11, police vehicle equipment and upfitting",
+   "source_url": "https://newarkde.gov/DocumentCenter/View/17405",
+   "source_date": "Bids due Aug 1, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }
