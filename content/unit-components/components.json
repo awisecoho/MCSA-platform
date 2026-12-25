@@ -11645,6 +11645,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA record for UD Trucks Corporation of Ageo, Saitama, Japan: its world manufacturer identifiers, the Class 5 to Class 7 truck range, and the UD model names it registered."
+  },
+  {
+   "slug": "nhtsa-sci-813874-e350-type-iii-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Medix Specialty Vehicles",
+   "models": "Type III on 2019 Ford E-350",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2019 Ford E-350 Type III ambulance (DOT HS 813 874)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/94745/dot_94745_DS1.pdf",
+   "source_date": "December 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Medix-built Type III ambulance that struck a guardrail in Pennsylvania in February 2024. Covers where the labels were found, the cot and power-load mount, occupant restraints, crush measurements and event data recorder results."
+  },
+  {
+   "slug": "nhtsa-sci-813734-e350-type-iii-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Wheeled Coach",
+   "models": "Type III on 2019 Ford E-350 (remounted module)",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2019 Ford E-350 Type III ambulance (DOT HS 813 734)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/89127/dot_89127_DS1.pdf",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a fatal Georgia crash in November 2022 involving a Type III ambulance whose patient compartment had been remounted on a new chassis. Covers the remount history, labels, crush and intrusion measurements, and how the cab and module separated in the rollover."
   }
  ]
 }

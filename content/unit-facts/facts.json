@@ -12428,6 +12428,96 @@
    "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/1031",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-type-iii-medix-label-in-module",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medix Specialty Vehicles",
+   "model": "Type III on 2019 Ford E-350",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "In NHTSA crash investigation DOT HS 813 874, the completion label for a 2019 Ford E-350 Type III ambulance was in the patient compartment and showed Medix Specialty Vehicles completed the ambulance in September 2019. The chassis maker's primary label was not visible because of crash damage, and the Ferno cot's label was missing at inspection.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 874 (2019 Ford E-350 Type III ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/94745/dot_94745_DS1.pdf",
+   "source_date": "December 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-type-iii-ferno-cot-power-load-crash",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Medix Specialty Vehicles",
+   "model": "Type III on 2019 Ford E-350",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 874, a Ferno POWERFlexx+ cot (700 lb capacity) stayed attached to its power-load anchoring system and was undamaged after a frontal guardrail impact with a recorded maximum longitudinal delta-V of about 21.6 mph. The patient compartment showed no crash damage, and maximum frontal crush was 30.7 in.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 874 (2019 Ford E-350 Type III ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/94745/dot_94745_DS1.pdf",
+   "source_date": "December 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-type-iii-wheeled-coach-remounted-module",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Wheeled Coach",
+   "model": "Type III on 2019 Ford E-350",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 734, the 2019 Ford E-350 chassis was fitted by Wheeled Coach Industries in May 2019 with a previously used patient compartment that had first been mounted on another vehicle in 2011. Emergency lights, sirens and radios were added to the cab and exterior during that refit.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 734 (2019 Ford E-350 Type III ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/89127/dot_89127_DS1.pdf",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-type-iii-labels-gvwr-by-vin",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Wheeled Coach",
+   "model": "Type III on 2019 Ford E-350",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "In NHTSA crash investigation DOT HS 813 734, the primary manufacturer's label and the GVWR label on a 2019 Ford E-350 Type III ambulance could not be documented because of crush damage, so investigators used a VIN search, which put the chassis GVWR at 10,001 to 14,000 lb.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 734 (2019 Ford E-350 Type III ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/89127/dot_89127_DS1.pdf",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-type-iii-cab-module-separation-rollover",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Wheeled Coach",
+   "model": "Type III on 2019 Ford E-350",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 734, the cab of a 2019 Ford E-350 Type III ambulance separated from the patient compartment during a rollover, leaving a 9.1 in gap, while the patient compartment had no structural damage. Maximum front crush was 31.9 in, the left front axle was pushed back 51.2 in, and the driver's toe pan intruded 9.8 in vertically and 7.9 in longitudinally.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 734 (2019 Ford E-350 Type III ambulance)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/89127/dot_89127_DS1.pdf",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-wmi",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "KME (Kovatch Mobile Equipment)",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Kovatch Mobile Equipment Corp. (KME Fire Apparatus) of Nesquehoning, PA with world manufacturer identifier 1K9058.",
+   "source_label": "NHTSA vPIC decoder, Kovatch Mobile Equipment Corp. manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/9617",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }
