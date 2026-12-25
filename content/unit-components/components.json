@@ -12257,6 +12257,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Fort Bend County, Texas addendum to its agreement with Frazer, Ltd. with the builder's quote for four new Type I 12 ft MICU modules on RAM 3500 diesel chassis, bought through BuyBoard contract 570-18. Lists the module construction, generator-powered electrical system, HVAC, lighting, oxygen, seating, cot mount and customer-provided equipment."
+  },
+  {
+   "slug": "fsa-ambulance-bid-specs-lifeline-demers",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Florida Sheriffs Association (cooperative bid spec)",
+   "models": "Type I, II and III ambulances (Lifeline and Demers line items)",
+   "resource_kind": "spec_guide",
+   "title": "Florida Sheriffs Association cooperative ambulance bid specifications #01-#06 (Lifeline and Demers award sheet)",
+   "source_url": "https://s3.amazonaws.com/fsa-purchasing-2018/fsa18-vef13.0-ambulance-awards/QEV.Award.pdf",
+   "source_date": "Undated (FSA 2018 ambulance awards folder)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Florida Sheriffs Association, Florida Fire Chiefs' Association and Florida Association of Counties ambulance specifications #01 to #06, with the Lifeline and Demers line items for Type I, Type II and Type III units. Lists the module lengths and chassis offered, and the minimum chassis, electrical, drivetrain and compliance requirements."
+  },
+  {
+   "slug": "frazer-fort-bend-2014-type-i-module",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Frazer",
+   "models": "Type I 12 ft generator-powered module on Dodge Ram 3500 6.7L diesel",
+   "resource_kind": "spec_guide",
+   "title": "Fort Bend County, TX Frazer quote for a Type I 12 ft generator-powered module (BuyBoard 400-12)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2014/CCTR/20140624_2599/14521%5FAmbulance%20module%2EEMS%2EBuyBoard%20400%2D12%2Epdf",
+   "source_date": "June 16, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Frazer, Ltd. quote in a Fort Bend County, Texas agenda item for a Type I 12 ft generator-powered ambulance module on a Dodge Ram 3500 diesel chassis, bought through BuyBoard. Lists the module structure, insulation, flooring, generator, lighting, siren, HVAC, cot mount and oxygen mounting."
+  },
+  {
+   "slug": "chickasaw-county-ia-2026-type-i-rfp",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Chickasaw County, IA EMS (RFP)",
+   "models": "Superliner Type I, 167 x 96 in crawl-thru body on RAM 4500/5500 (F-450/550 or RAM listed)",
+   "resource_kind": "spec_guide",
+   "title": "Chickasaw County, IA EMS request for proposals for a new Type I ambulance (bid 250-0002)",
+   "source_url": "https://www.mintchiplab.com/assets/chickasaw_county/files/ems/ccems_rfp_new_ambulance_42751.pdf",
+   "source_date": "January 29, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chickasaw County, Iowa EMS bid document for one new Type I ambulance described as a Superliner Type I with a 167 x 96 in crawl-thru body. It gives the body dimensions and construction, mounting, AMD 001 load testing, electrical system, inverter, shore power, HVAC controls, cot mount reinforcement and oxygen compartment requirements."
+  },
+  {
+   "slug": "henderson-nc-2018-aev-traumahawk-dr92",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "American Emergency Vehicles",
+   "models": "TraumaHawk DR-92 Type I on Chevrolet Silverado C/K3500 gasoline",
+   "resource_kind": "spec_guide",
+   "title": "Henderson County, NC board agenda with an AEV TraumaHawk DR-92 Type I ambulance quote (FY19)",
+   "source_url": "https://www.hendersoncountync.gov/sites/default/files/fileattachments/board_of_commissioners/meeting/116953/cag.pdf",
+   "source_date": "November 5, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Henderson County, North Carolina commissioners' agenda packet with a REV / American Emergency Vehicles quote (staff review copy) for Type I TraumaHawk ambulances with the DR-92 module on Silverado 3500 chassis. Lists the chassis, engine, fuel tanks, module size and headroom, inverter, HVAC, siren and cot mount."
+  },
+  {
+   "slug": "sedgwick-ks-2013-medtec-remount-rfp",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Sedgwick County, KS (remount RFP)",
+   "models": "Type III Medtec module remount on Ford E-450 cutaway, 158 in wheelbase",
+   "resource_kind": "spec_guide",
+   "title": "Sedgwick County, KS RFP 13-0090 for Type III ambulance remounts (Medtec modules)",
+   "source_url": "https://www.sedgwickcounty.org/media/35375/13-0090.pdf",
+   "source_date": "2013 (RFP 13-0090)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sedgwick County, Kansas request for proposals to move existing Type III Medtec ambulance modules onto new Ford E-450 cutaway chassis. Lists the chassis, drivetrain, electrical, module refurbishment and warranty requirements for a remount."
+  },
+  {
+   "slug": "colchester-ct-2021-life-line-superliner",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Life Line Emergency Vehicles",
+   "models": "171 in Superliner Type I-AD on 2021 Ford F-550 4x4",
+   "resource_kind": "spec_guide",
+   "title": "Colchester, CT dealer proposal for a Life Line 171 in Superliner Type I-AD on a 2021 Ford F-550 (dealer copy)",
+   "source_url": "https://www.colchesterct.gov/sites/g/files/vyhlif4286/f/agendas/colchester_ct_4996_ford_qw_proposal_03-06-2021.pdf",
+   "source_date": "March 6, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer proposal in a Colchester, Connecticut agenda for a Life Line Emergency Vehicles 171 in Superliner Type I-AD crawl-thru on a 2021 Ford F-550 4x4 diesel. Lists the chassis, GVWR upgrade, body construction, insulation, electrical and inverter, power load, headroom, seating and HVAC."
   }
  ]
 }

@@ -13301,6 +13301,96 @@
    "source_url": "https://agendalink.fortbendcountytx.gov/docs/2020/CCTR/20200225_3330/39251%5FFrazer%2EEMS%2EMICUModules%2E20%2EEMS%2E100490%2Epdf",
    "source_date": "Quote dated November 22, 2019",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fsa-lifeline-demers-module-chassis",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Florida Sheriffs Association (cooperative bid spec)",
+   "model": "Type I, II and III ambulances (Lifeline and Demers line items)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In the Florida Sheriffs Association cooperative ambulance specifications, Lifeline offered 147 in or 167 in Type I modules on Ford F-350, F-450 and F-550 or Dodge Ram 4500 and 5500 (4x2 and 4x4), and Demers offered its MXP150 (150 in module) and MXP170 (170 in module) on Ford, Dodge 4500 and, for the MXP150 only, Chevy/GM C3500 chassis. The specs require the chassis maker's ambulance prep package, a 200 A alternator (250 A for medium duty), two batteries of at least 750 CCA, and modules meeting KKK-A-1822F and CAAS GVS with Star of Life certification.",
+   "source_label": "Florida Sheriffs Association cooperative ambulance bid specifications (award sheet)",
+   "source_url": "https://s3.amazonaws.com/fsa-purchasing-2018/fsa18-vef13.0-ambulance-awards/QEV.Award.pdf",
+   "source_date": "Undated (FSA 2018 ambulance awards folder)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "frazer-fort-bend-2014-module-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Frazer",
+   "model": "Type I 12 ft generator-powered module on Dodge Ram 3500 6.7L diesel",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Frazer, Ltd. quote to Fort Bend County, TX (June 2014), a Type I 12 ft generator-powered module on a Dodge Ram 3500 with the 6.7 L diesel had Granning air suspension and diesel heat shielding, double 6061-T6 structural members welded at all vertical and horizontal wall intersections, aluminum powder-coated interior cabinets, vinyl flooring over non-wood sub-flooring, a 2011 EPA-certified on-board generator, 120 VAC filtered air conditioning and heat, Whelen M-series LED lighting, a Whelen 295SLSA1 siren, a 175-3 single-position cot mount and a horizontally mounted oxygen cylinder.",
+   "source_label": "Frazer, Ltd. quote in Fort Bend County, TX agenda (BuyBoard 400-12)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2014/CCTR/20140624_2599/14521%5FAmbulance%20module%2EEMS%2EBuyBoard%20400%2D12%2Epdf",
+   "source_date": "June 16, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "chickasaw-2026-type-i-body-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Chickasaw County, IA EMS (RFP)",
+   "model": "Superliner Type I, 167 x 96 in crawl-thru body on RAM 4500/5500 (F-450/550 or RAM listed)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a Chickasaw County, IA EMS bid (January 2026) for a Superliner Type I, the module is 167 3/4 in long, 96 in wide and 90 in high with 72 in finished headroom, a crawl-thru of at least 36 x 22 in and a rear door opening of at least 56 in. It is all aluminum (5052-H32 sheet, 6063-T6 extrusions) with a 2 in insulated aluminum floor, 2 in wall and roof framing bonded with 3M VHB tape and perimeter welding, a 0.090 in roof, and at least 10 rubber-puck outrigger mounts, and must pass AMD Standard 001 static load testing. Cot mount locations are reinforced with 0.375 in solid aluminum blocks.",
+   "source_label": "Chickasaw County, IA EMS ambulance RFP (bid 250-0002)",
+   "source_url": "https://www.mintchiplab.com/assets/chickasaw_county/files/ems/ccems_rfp_new_ambulance_42751.pdf",
+   "source_date": "January 29, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "henderson-aev-dr92-silverado-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "TraumaHawk DR-92 Type I on Chevrolet Silverado C/K3500 gasoline",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a REV / AEV TraumaHawk quote in a Henderson County, NC agenda (November 2018), the DR-92 Type I module measured 141 x 92 x 66 in headroom on a Chevrolet Silverado C/K3500 regular cab with a 162 in wheelbase, the L96 6.0 L gasoline engine, a 6-speed automatic, GVWR 13,200 lb, a 4.10 rear axle, LT235/80R17E tires and dual front and rear fuel tanks. It listed a Vanner 20-1050 inverter, a ducted ACC ceiling AC/heat unit, a Whelen 295SLSA1 siren and a Stryker Performance-LOAD cot mount with floor plate. The quote lists both a 2WD and a 4x4 chassis.",
+   "source_label": "Henderson County, NC board of commissioners agenda (EMS ambulance purchases FY19)",
+   "source_url": "https://www.hendersoncountync.gov/sites/default/files/fileattachments/board_of_commissioners/meeting/116953/cag.pdf",
+   "source_date": "November 5, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sedgwick-medtec-e450-remount-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Sedgwick County, KS (remount RFP)",
+   "model": "Type III Medtec module remount on Ford E-450 cutaway, 158 in wheelbase",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In Sedgwick County, KS RFP 13-0090 for remounting Type III Medtec modules, the new chassis is a current-year Ford E-450 dual-wheel cutaway on a 158 in wheelbase with the 47A ambulance prep package, the 6.8 L V10 Triton, a 5-speed automatic, GVWR at least 14,500 lb, a 225 A alternator, three batteries, four-wheel disc brakes with hydro-boost and a 4.56 limited-slip axle. The remount calls for a new neoprene-isolated module mount, a new accordion cab seal, new flooring and cabinetry, new copper power wiring and ground straps, and a new Kussmaul auto-eject.",
+   "source_label": "Sedgwick County, KS RFP 13-0090, Ambulance Remounts",
+   "source_url": "https://www.sedgwickcounty.org/media/35375/13-0090.pdf",
+   "source_date": "2013 (RFP 13-0090)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "life-line-superliner-f550-2021-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Life Line Emergency Vehicles",
+   "model": "171 in Superliner Type I-AD on 2021 Ford F-550 4x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In a dealer proposal in a Colchester, CT agenda (March 2021), a Life Line 171 in Superliner Type I-AD crawl-thru body, 96 in wide with 74 in finished headroom, sat on a 2021 Ford F-550 4x4 with a 193 in wheelbase, the 6.7 L Power Stroke and 10-speed automatic, with a Payload Plus upgrade to GVWR 19,500 lb. The aluminum body had one-piece side panels with lower impact rails and an aluminum sub-floor, with an Elite G3 touch-screen electrical system, a four-battery system, a 1500 W inverter with 60 A charger, a center-mounted Stryker Power-LOAD and seven seating positions.",
+   "source_label": "Specialty Vehicles, Inc. proposal for Life Line (dealer copy in Colchester, CT agenda)",
+   "source_url": "https://www.colchesterct.gov/sites/g/files/vyhlif4286/f/agendas/colchester_ct_4996_ford_qw_proposal_03-06-2021.pdf",
+   "source_date": "March 6, 2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }
