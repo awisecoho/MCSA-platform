@@ -17182,6 +17182,231 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V529-7615.pdf",
    "source_date": "August 20, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-enforcer-tframe-height",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Western",
+   "model": "ENFORCER snowplow 94040-3, 94045-3, 97540, 97545",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Western ENFORCER installation instructions (Lit. No. 74914) say the FloStat unit reservoir holds 1-3/4 quarts and the whole hydraulic system holds 2-1/8 quarts. With the blade on level ground, the top of the T-frame should measure 9-3/4 to 11-1/4 inches; an adjustment plate kit (PN 79445) is needed when receiver height is over 16.5 inches.",
+   "source_label": "Western Lit. No. 74914 installation instructions",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1689782828/Literature/74914.pdf",
+   "source_date": "Rev 02, May 15, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-mvp3-widths-hydraulics",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Western",
+   "model": "MVP 3 V-plow, 7 ft 6 in, 8 ft 6 in, 9 ft 6 in and 10 ft 6 in (74300 to 74699 series)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Western MVP 3 installation instructions (Lit. No. 43071, Rev. 11) cover 7 ft 6 in, 8 ft 6 in, 9 ft 6 in and 10 ft 6 in blades. The FloStat reservoir holds 1-3/4 quarts and the system 2-3/8 to 2-3/4 quarts. The pivot plate hole is picked by receiver height, measured from the ground to the top edge of the receiver bracket, from 13.0 to 19.0 inches.",
+   "source_label": "Western Lit. No. 43071 installation instructions",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1689779158/Literature/43071.pdf",
+   "source_date": "Rev 11, September 15, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-striker-capacity",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Western",
+   "model": "Striker hopper spreader, gas engine or dual hydraulic drive (99032 to 99048)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Western Striker owner's manual (Lit. No. 99585) lists struck capacities from 1.9 cubic yards (8 ft regular capacity) to 5.67 cubic yards (10 ft high capacity), with empty weights from 761 to 1,035 lb. Models come with a gasoline engine and electric clutch or a dual hydraulic motor drive. The spreader must be bolted to the vehicle frame with four 5/8 inch Grade 5 bolts.",
+   "source_label": "Western Lit. No. 99585 owner's manual",
+   "source_url": "https://library.westernplows.com/westernplows/pdffiles/99585.03_051518.pdf",
+   "source_date": "Rev 03, May 15, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fisher-blade-serial-weights",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Fisher",
+   "model": "Minute Mount 2 plows: straight blade, HT Series, SD, HD2, HDX, HC, MC, XtremeV, XV2, XLS",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "FISHER owner's manual (Lit. No. 77133) puts the blade serial number on the back of the blade, above the Warning/Caution label; the code reads YYMMDDLLXXXX followed by the 5 or 6 digit blade assembly part number. The Insta-Act hydraulic unit has its own serial number. Blade widths run from 6 ft 9 in (SD) to 10 ft; a 7 ft 6 in HT Series blade assembly weighs 412 lb and a 10 ft HC weighs 1,187 lb.",
+   "source_label": "Fisher Lit. No. 77133 owner's manual",
+   "source_url": "https://library.fisherplows.com/fisherplows/pdffiles/77133.06_061522.pdf",
+   "source_date": "Rev 06, June 15, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fisher-hdx-attack-angle",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Fisher",
+   "model": "Minute Mount 2 plows: straight blade, HC, HD2, HDX, HT Series, EZ-V, XtremeV, XV2, XLS, HS Compact",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "FISHER owner's manual (Lit. No. 72446) says the HDX blade adjusts to three attack angles: 55, 65 and 75 degrees. Carbon steel cutting edges are 3/8, 1/2 or 5/8 inch thick and 6 or 8 inches wide depending on blade series. SECURITY GUARD works with joystick PN 49700 and 49900 and hand-held PN 29800 and 49800.",
+   "source_label": "Fisher Lit. No. 72446 owner's manual",
+   "source_url": "https://library.fisherplows.com/fisherplows/pdffiles/72446.07_051522.pdf",
+   "source_date": "Rev 07, May 15, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fisher-skid-steer-plow-weights",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Fisher",
+   "model": "HD2, HDX and XRS skid steer snowplows (HD2 90750 to 90900, HDX 93800 and 93900)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "FISHER skid steer plow manual (Lit. No. 78554) lists blade assembly weights from 679 lb (7 ft 6 in HD2) to 873 lb (9 ft HDX); the 8 ft HDX weighs 832 lb. The plow can oscillate 6 degrees, and a hydraulic hose port guide label sits on the underside of the step plate.",
+   "source_label": "Fisher Lit. No. 78554 owner's manual",
+   "source_url": "https://library.fisherplows.com/fisherplows/pdffiles/78554.00_060117.pdf",
+   "source_date": "Rev 00, June 1, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "snowex-sp2200-id-tag",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "SnowEx",
+   "model": "SP-2200 electric hopper spreader",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SnowEx SP-2200 owner's manual (Lit. No. 96487) says the spreader ID tag is on the frame. The spreader is for vehicles with a GVW of 26,000 or higher, has a polyethylene hopper and a 12 volt electric drive, and uses speed control D 5716 with harnesses D 6837, D 6836 and D 5302.",
+   "source_label": "SnowEx Lit. No. 96487 owner's manual",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1689788619/Literature/96487.pdf",
+   "source_date": "Rev 01, July 15, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "snowex-helixx-poly-capacity",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "SnowEx",
+   "model": "HELIXX poly hopper spreader, 1.5, 2.25, 3.5 and 5.0 cubic yards",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SnowEx HELIXX poly hopper owner's manual (Lit. No. 74040) lists struck capacities of 1.5, 2.25, 3.5 and 5.0 cubic yards with empty weights of 412, 443, 694 and 718 lb. The spreader must be bolted to the frame, since tie-down straps alone are not enough. The serial code reads YYMMDDLLXXXX followed by the assembly part number.",
+   "source_label": "SnowEx Lit. No. 74040 owner's manual",
+   "source_url": "https://library.snowexproducts.com/snowexproducts/pdffiles/74040.03_030123.pdf",
+   "source_date": "Rev 03, March 1, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "snowex-helixx-ss-serial-label",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "SnowEx",
+   "model": "HELIXX stainless steel hopper spreader, 1.5, 2.0, 3.0, 4.5 and 6.0 cubic yards",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SnowEx HELIXX stainless steel owner's manual (Lit. No. 72935) puts the serial label under the cover, on top of the electrical enclosure. Struck capacities are 1.5, 2.0, 3.0, 4.5 and 5.7 cubic yards (the 6.0 model), with empty weights from 490 to 818 lb. The spreader must be bolted to the frame with at least one 1/2 inch fastener per hopper leg.",
+   "source_label": "SnowEx Lit. No. 72935 owner's manual",
+   "source_url": "https://library.snowexproducts.com/snowexproducts/pdffiles/72935.02_010120.pdf",
+   "source_date": "Rev 02, January 1, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "saltdogg-shpe1500-specs",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Buyers Products (SaltDogg)",
+   "model": "SHPE Series electric drive poly hopper spreaders SHPE0400, SHPE0750, SHPE1000, SHPE1500, SHPE2000",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Buyers Products SaltDogg SHPE manual (Lowe's retailer copy) gives the SHPE1500 a 1.5 cubic yard poly hopper and a 524 lb empty weight. It calls for a 3/4 or 1 ton pickup above 8,500 lb and a minimum 135 amp alternator, with 12 VDC spinner and auger gear motors and a dual independent speed controller (PN 3014199).",
+   "source_label": "Buyers Products SHPE manual (Lowe's retailer copy)",
+   "source_url": "https://pdf.lowes.com/productdocuments/13f85f90-79a0-48a1-8cd2-b25c2de3833d/72366749.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "saltdogg-municipal-ss-specs",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Buyers Products (SaltDogg)",
+   "model": "Municipal hydraulic stainless steel hopper spreaders 1471056SSH, 1471156SSH, 1471256SSH, 1471456SSH",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Buyers Products SaltDogg municipal spreader manual (3020102) lists capacities from 7.0 to 10.0 cubic yards and empty weights from 2,655 lb (1471056SSH) to 3,561 lb (1471456SSH), with 10, 11, 12 or 14 ft augers. It is meant for truck chassis or dump bodies with a GVWR of 26,000 lb and a cab to axle or tandem dimension of at least 84 inches.",
+   "source_label": "Buyers Products manual 3020102",
+   "source_url": "https://pimimages.buyersproducts.com/products/Documents/3020102_C.pdf",
+   "source_date": "Rev B",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "boss-plow-hydraulics-controls",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "BOSS",
+   "model": "HTX, Standard-duty, Super-duty, Trip-Edge, Heavy-duty and EXT straight blades; HTX, XT and DXT V-blades",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "BOSS truck plow owner's manual (MSC11510) says the reservoir holds about 2 US quarts of hydraulic fluid and pump relief is set to 2,500 psi. Plows use a joystick or SmartTouch2 controller; plows with D-Force need a SmartTouch2 with a red center button. The plow attaches through the SmartHitch2 coupler tower with spring pins to the vehicle pushbeam.",
+   "source_label": "BOSS MSC11510 owner's manual",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/MSC11510.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "boss-dxt-widths-weights",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "BOSS",
+   "model": "RT3 DXT V-blade, 98 in, 110 in and 120 in, stainless steel, poly or mild steel",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "BOSS DXT installation instructions (MSC11454 Rev A) list 98, 110 and 120 inch blades in stainless steel, poly or mild steel. The 98 inch stainless blade weighs 920 lb and the 120 inch mild steel blade 1,205 lb. Parts include flow-control valve HYD07048, V-blade relief valve HYD01639 (2,800 psi) and D-Force valve assembly HYD10170.",
+   "source_label": "BOSS MSC11454 installation instructions",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/MSC11454-A.pdf",
+   "source_date": "Rev A, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meyer-super-blade-power-units",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Meyer Products",
+   "model": "Drive Pro, Lot Pro, Road Pro, Super-V3 and Super Blade plows; Base Line and Blaster spreaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Meyer hands free plowing owner's manual lists E-73, V-73 and SB-73 hydraulic power units with pistol grip controllers, and the Super Blade extends from 8 ft to 10 ft 6 in. It calls for a battery of at least 70 amps (550 CCA). The registration page has separate fields for the moldboard, black iron and spreader serial numbers.",
+   "source_label": "Meyer owner's manual (4-568R)",
+   "source_url": "https://ww2.meyerproducts.com/upload/forms/4-568R_24.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meyer-stcc-hydraulics",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Meyer Products",
+   "model": "STCC cross conveyor: standard, with 4 ft extension, with reversing valve, with spinner",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Meyer STCC cross conveyor manual (04050-046-03) says the unit mounts on the rear of a dump body below the tailgate and is driven by a hydraulic motor (23.7 cubic inches per revolution). Conveyor oil flow is 0 to 15 GPM, spinner flow 0 to 7 GPM, and the relief valve is set at 1,500 psi.",
+   "source_label": "Meyer STCC manual 04050-046-03",
+   "source_url": "https://www.meyerproducts.com/MeyerProducts/media/MeyerMediaLibrary/manuals/STCC-October-2015-Rev_.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
   }
  ]
 }

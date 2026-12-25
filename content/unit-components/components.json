@@ -16364,6 +16364,294 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA acknowledgment letter for Altec recall 25V-529 (CSN-3244) on aerial devices and digger derricks whose front winch bumper may be held on with incorrect bolts."
+  },
+  {
+   "slug": "western-enforcer-install",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Western",
+   "models": "ENFORCER snowplow 94040-3, 94045-3, 97540, 97545",
+   "resource_kind": "manual",
+   "title": "ENFORCER snowplow installation instructions (Lit. No. 74914)",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1689782828/Literature/74914.pdf",
+   "source_date": "Rev 02, May 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western installation instructions Lit. No. 74914, Rev. 02. Covers the factory pre-assembled FloStat hydraulic system, receiver and mount bracket setup, control hookup and the T-frame height check."
+  },
+  {
+   "slug": "western-mvp3-install",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Western",
+   "models": "MVP 3 V-plow, 7 ft 6 in, 8 ft 6 in, 9 ft 6 in and 10 ft 6 in (74300 to 74699 series)",
+   "resource_kind": "manual",
+   "title": "MVP 3 snowplow installation instructions (Lit. No. 43071)",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1689779158/Literature/43071.pdf",
+   "source_date": "Rev 11, September 15, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western installation instructions Lit. No. 43071, Rev. 11, for MVP 3 V-plows. Covers FloStat hydraulics, pivot plate hole choice by receiver height, joystick or hand-held control hookup and vehicle lighting requirements."
+  },
+  {
+   "slug": "western-ultramount2-owners",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Western",
+   "models": "UltraMount 2 plows: PRODIGY, DEFENDER Compact, straight blade, MVP PLUS, MVP 3, ENFORCER, WIDE-OUT, WIDE-OUT XL",
+   "resource_kind": "manual",
+   "title": "UltraMount 2 snowplow owner's manual (Lit. No. 72444)",
+   "source_url": "https://library.westernplows.com/westernplows/pdffiles/72444.06_051522.pdf",
+   "source_date": "Rev 06, May 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western owner's manual Lit. No. 72444, Rev. 06, for UltraMount 2 truck plows. Covers labels, controls, mounting and removal, ballast and maintenance."
+  },
+  {
+   "slug": "western-striker-owners",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Western",
+   "models": "Striker hopper spreader, gas engine or dual hydraulic drive (99032 to 99048)",
+   "resource_kind": "manual",
+   "title": "Striker hopper spreader owner's manual (Lit. No. 99585)",
+   "source_url": "https://library.westernplows.com/westernplows/pdffiles/99585.03_051518.pdf",
+   "source_date": "Rev 03, May 15, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western owner's manual Lit. No. 99585, Rev. 03, for Striker hopper spreaders with gasoline engine or dual hydraulic drive. Covers capacities, operation, mounting and maintenance."
+  },
+  {
+   "slug": "western-striker-electric-parts",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Western",
+   "models": "Striker hopper spreader with electric motors (99030, 99031, 99035, 99039)",
+   "resource_kind": "parts_catalog",
+   "title": "Striker hopper spreader parts list, electric motors (Lit. No. 99588)",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1730217999/Literature/995884.pdf",
+   "source_date": "Rev 21, July 15, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western parts list Lit. No. 99588, Rev. 21, for electric-motor Striker hopper spreaders in 7 ft (1.5 cubic yard), 8 ft (2.0), and 9 ft (3.0 and 4.5) sizes. Gives part numbers for the conveyor drive kit, gear box, cab control, feed gate and truck mount kits."
+  },
+  {
+   "slug": "western-tornado-parts",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Western",
+   "models": "Tornado poly hopper spreader 78000, 78003, 78006",
+   "resource_kind": "parts_catalog",
+   "title": "Tornado hopper spreader parts list (Lit. No. 94190)",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1689788566/Literature/94190.pdf",
+   "source_date": "Rev 16, December 1, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western parts list Lit. No. 94190, Rev. 16, for Tornado 7 ft and 8 ft poly hopper spreaders. Part numbers for the hopper body, 12V drive motors, 20:1 gear case, dual motor control module and feed gate."
+  },
+  {
+   "slug": "fisher-mm2-owners-77133",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Fisher",
+   "models": "Minute Mount 2 plows: straight blade, HT Series, SD, HD2, HDX, HC, MC, XtremeV, XV2, XLS",
+   "resource_kind": "manual",
+   "title": "FISHER snowplow owner's manual, Minute Mount 2 (Lit. No. 77133)",
+   "source_url": "https://library.fisherplows.com/fisherplows/pdffiles/77133.06_061522.pdf",
+   "source_date": "Rev 06, June 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fisher owner's manual Lit. No. 77133, Rev. 06, for Minute Mount 2 truck plows. Includes serial label layout, blade specifications and weights, Insta-Act hydraulics, controls and mounting."
+  },
+  {
+   "slug": "fisher-mm2-owners-72446",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Fisher",
+   "models": "Minute Mount 2 plows: straight blade, HC, HD2, HDX, HT Series, EZ-V, XtremeV, XV2, XLS, HS Compact",
+   "resource_kind": "manual",
+   "title": "FISHER snowplow owner's manual, Minute Mount 2 (Lit. No. 72446)",
+   "source_url": "https://library.fisherplows.com/fisherplows/pdffiles/72446.07_051522.pdf",
+   "source_date": "Rev 07, May 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fisher owner's manual Lit. No. 72446, Rev. 07. Covers HDX attack angle adjustment, cutting edges, Fish-Stik and joystick controls, SECURITY GUARD and vehicle-specific Minute Mount 2 mounts."
+  },
+  {
+   "slug": "fisher-skid-steer-plow-owners",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Attachments",
+   "maker": "Fisher",
+   "models": "HD2, HDX and XRS skid steer snowplows (HD2 90750 to 90900, HDX 93800 and 93900)",
+   "resource_kind": "manual",
+   "title": "FISHER HD2, HDX and XRS skid steer snowplow owner's manual (Lit. No. 78554)",
+   "source_url": "https://library.fisherplows.com/fisherplows/pdffiles/78554.00_060117.pdf",
+   "source_date": "Rev 00, June 1, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fisher owner's manual Lit. No. 78554, Rev. 00, for skid steer snowplows. Covers the serial label code, blade weights, hydraulic hose port guide and cutting edge options."
+  },
+  {
+   "slug": "snowex-sp2200-owners",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "SnowEx",
+   "models": "SP-2200 electric hopper spreader",
+   "resource_kind": "manual",
+   "title": "SnowEx SP-2200 spreader owner's manual (Lit. No. 96487)",
+   "source_url": "https://res.cloudinary.com/douglas-dynamics/image/upload/v1689788619/Literature/96487.pdf",
+   "source_date": "Rev 01, July 15, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SnowEx owner's manual Lit. No. 96487, Rev. 01, for the SP-2200 poly hopper spreader. Covers the ID tag, electric drive, dual variable speed control and harness part numbers."
+  },
+  {
+   "slug": "snowex-helixx-poly-owners",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "SnowEx",
+   "models": "HELIXX poly hopper spreader, 1.5, 2.25, 3.5 and 5.0 cubic yards",
+   "resource_kind": "manual",
+   "title": "SnowEx HELIXX poly hopper spreader owner's manual (Lit. No. 74040)",
+   "source_url": "https://library.snowexproducts.com/snowexproducts/pdffiles/74040.03_030123.pdf",
+   "source_date": "Rev 03, March 1, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SnowEx owner's manual Lit. No. 74040, Rev. 03, for HELIXX poly hopper spreaders. Covers the serial code, capacities and weights, cab control status codes, mounting and maintenance."
+  },
+  {
+   "slug": "snowex-helixx-ss-owners",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "SnowEx",
+   "models": "HELIXX stainless steel hopper spreader, 1.5, 2.0, 3.0, 4.5 and 6.0 cubic yards",
+   "resource_kind": "manual",
+   "title": "SnowEx HELIXX stainless steel hopper spreader owner's manual (Lit. No. 72935)",
+   "source_url": "https://library.snowexproducts.com/snowexproducts/pdffiles/72935.02_010120.pdf",
+   "source_date": "Rev 02, January 1, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SnowEx owner's manual Lit. No. 72935, Rev. 02, for HELIXX stainless steel hopper spreaders. Covers the serial label, capacities and weights, controls and mounting."
+  },
+  {
+   "slug": "saltdogg-shpe-install",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Buyers Products (SaltDogg)",
+   "models": "SHPE Series electric drive poly hopper spreaders SHPE0400, SHPE0750, SHPE1000, SHPE1500, SHPE2000",
+   "resource_kind": "manual",
+   "title": "SaltDogg SHPE Series poly hopper spreader installation and owner's manual (Lowe's retailer copy)",
+   "source_url": "https://pdf.lowes.com/productdocuments/13f85f90-79a0-48a1-8cd2-b25c2de3833d/72366749.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Buyers Products installation instructions and owner's manual for SaltDogg SHPE Series 0.4 to 2.0 cubic yard electric poly hopper spreaders, posted by Lowe's (retailer copy). Includes parts lists with serial label part numbers by model."
+  },
+  {
+   "slug": "saltdogg-municipal-ss-hydraulic",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Buyers Products (SaltDogg)",
+   "models": "Municipal hydraulic stainless steel hopper spreaders 1471056SSH, 1471156SSH, 1471256SSH, 1471456SSH",
+   "resource_kind": "manual",
+   "title": "SaltDogg municipal-sized hydraulic stainless steel hopper spreader instruction manual (3020102)",
+   "source_url": "https://pimimages.buyersproducts.com/products/Documents/3020102_C.pdf",
+   "source_date": "Rev B",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Buyers Products instruction manual 3020102 for municipal-sized hydraulic stainless steel hopper spreaders, with parts bills of materials and warranty."
+  },
+  {
+   "slug": "boss-truck-plow-owners",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "BOSS",
+   "models": "HTX, Standard-duty, Super-duty, Trip-Edge, Heavy-duty and EXT straight blades; HTX, XT and DXT V-blades",
+   "resource_kind": "manual",
+   "title": "BOSS V-blade and straight-blade snowplow owner's manual (MSC11510)",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/MSC11510.pdf",
+   "source_date": "2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "BOSS owner's manual MSC11510 (copyright 2023) for truck V-blade and straight-blade plows. Shows the model and serial number location and the blade crate serial number location, plus specifications, controls and the SmartHitch2 coupler."
+  },
+  {
+   "slug": "boss-dxt-install",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "BOSS",
+   "models": "RT3 DXT V-blade, 98 in, 110 in and 120 in, stainless steel, poly or mild steel",
+   "resource_kind": "manual",
+   "title": "BOSS RT3 DXT V-blade plow installation instructions (MSC11454 Rev A)",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/MSC11454-A.pdf",
+   "source_date": "Rev A, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "BOSS installation instructions MSC11454 Rev A for DXT V-blade plows. Lists blade widths, weights by material, and hydraulic valve part numbers."
+  },
+  {
+   "slug": "meyer-hands-free-owners",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Meyer Products",
+   "models": "Drive Pro, Lot Pro, Road Pro, Super-V3 and Super Blade plows; Base Line and Blaster spreaders",
+   "resource_kind": "manual",
+   "title": "Meyer owner's manual, standard operating system with hands free plowing",
+   "source_url": "https://ww2.meyerproducts.com/upload/forms/4-568R_24.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Meyer original owner's manual for plows and tailgate spreaders run by the standard operating system with hands free plowing. Has registration fields for moldboard, black iron and spreader serial numbers, plus hydraulic unit and controller details."
+  },
+  {
+   "slug": "meyer-stcc-cross-conveyor",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Meyer Products",
+   "models": "STCC cross conveyor: standard, with 4 ft extension, with reversing valve, with spinner",
+   "resource_kind": "manual",
+   "title": "Meyer STCC cross conveyor installation, operation and maintenance manual (04050-046-03)",
+   "source_url": "https://www.meyerproducts.com/MeyerProducts/media/MeyerMediaLibrary/manuals/STCC-October-2015-Rev_.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Meyer installation, operation and maintenance manual 04050-046-03 for the STCC cross conveyor that mounts on the rear of a dump body below the tailgate."
   }
  ]
 }
