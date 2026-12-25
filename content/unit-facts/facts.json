@@ -6336,6 +6336,53 @@
    "source_url": "https://zips.com/document-finder/attachment/3081/landoll-440b-455b-semitrailer-operators-manual-112018.pdf",
    "source_date": "Undated (form F-1013-1118)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "proterra-early-bus-shutdown",
+   "unit_types": [
+    "transit-bus",
+    "electric-vehicle"
+   ],
+   "builder": "Proterra",
+   "model": "Electric transit bus (host files it as BE35, 2012 to 2015)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Proterra's first response guide for its earlier electric transit bus says to set the parking brake, turn the Master Power switch on the lower left dash to OFF, and turn the 12/24 V emergency disconnect switches behind the curbside rear fender to OFF. The diagram shows 400 V battery arrays, the HV junction box, charge port, inverters and drive motor, with HV lines in orange. Its fire advice differs from the later Catalyst guide: it says to avoid spraying water directly on battery packs, so check which guide matches the bus.",
+   "source_label": "Proterra Electric Transit Bus First Response Guide (copy hosted by Morongo Valley CSD)",
+   "source_url": "https://morongocsd.specialdistrict.org/files/ef12abfbf/Proterra+Bus+BE35+EV+2012-2015+QRG.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-cng-system-service",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "GILLIG",
+   "model": "CNG buses with Hexagon Agility Type 4 systems",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Hexagon Agility's ENP-728 Rev C manual for the roof-mounted Type 4 eight-cylinder CNG system on GILLIG buses (December 19, 2022) says to depressurize the system before tightening any fitting, to bleed fuel tubing through the Manifilter valve after closing the quarter-turn shutoff, to have a qualified CNG fuel system inspector check the system every year, and to defuel only through the defuel receptacle at an approved venting facility.",
+   "source_label": "Hexagon Agility ENP-728 Rev C CNG system manual (NHTSA TSB library)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10230399-9999.pdf",
+   "source_date": "Rev C, December 19, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "collins-electric-type-a-specs",
+   "unit_types": [
+    "school-bus",
+    "electric-vehicle"
+   ],
+   "builder": "Collins",
+   "model": "All-electric Type A (DE516 WRF, DH516)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Collins' all-electric Type A sales sheet lists a MOTIV EPIC E-450 chassis on the Ford E-450 platform with a 106 kWh battery, 85 mile range, J1772 charging (about 8 hours for a full charge) and a 14,500 lb maximum GVWR. The DE516 WRF seats 16 plus one wheelchair position and the DH516 seats 24.",
+   "source_label": "Collins All-Electric Type A School Bus sales sheet",
+   "source_url": "https://www.collinsbus.com/resources/themes/collins/assets/brocurePdfs/CollinsElectricSchoolBusSalesSheet_1.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
   }
  ]
 }

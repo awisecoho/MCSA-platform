@@ -5632,6 +5632,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Landoll operator manual for the 440B tandem and 455B triple axle tilt deck semitrailers. Distributor copy hosted on zips.com. Gives load ratings, tilt angles and the VIN plate location."
+  },
+  {
+   "slug": "proterra-electric-transit-bus-frg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Proterra",
+   "models": "Electric transit bus (filed by the host as BE35, 2012 to 2015)",
+   "resource_kind": "manual",
+   "title": "First Response Guide: Proterra Electric Transit Bus",
+   "source_url": "https://morongocsd.specialdistrict.org/files/ef12abfbf/Proterra+Bus+BE35+EV+2012-2015+QRG.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Proterra first responder guide for its earlier electric transit bus. Copy hosted by the Morongo Valley Community Services District, which files it as the BE35 for 2012 to 2015. Covers the master power and 12/24 V emergency disconnect shutdown, high-voltage component locations and fire guidance."
+  },
+  {
+   "slug": "gillig-hexagon-cng-fuel-system-manual",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Hexagon Agility (for GILLIG)",
+   "models": "GILLIG CNG buses with Hexagon Agility Type 4 eight-cylinder roof systems",
+   "resource_kind": "manual",
+   "title": "Hexagon Agility ENP-728 Rev C: Type 4 eight-cylinder CNG system operation and maintenance (GILLIG)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10230399-9999.pdf",
+   "source_date": "Rev C, December 19, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hexagon Agility operation and maintenance manual for the roof-mounted CNG fuel system on GILLIG buses, filed in NHTSA's technical service bulletin library. Covers leak testing, depressurizing, filter service, annual inspection and defueling."
+  },
+  {
+   "slug": "collins-electric-type-a-sales-sheet",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Collins Bus (REV Group)",
+   "models": "All-electric Type A (DE516 WRF, DH516) on MOTIV EPIC E-450",
+   "resource_kind": "spec_guide",
+   "title": "Collins All-Electric Type A School Bus sales sheet",
+   "source_url": "https://www.collinsbus.com/resources/themes/collins/assets/brocurePdfs/CollinsElectricSchoolBusSalesSheet_1.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Collins sales sheet for its all-electric Type A school bus on the MOTIV EPIC E-450 chassis. Lists battery size, range, charging, GVWR and seating by model."
   }
  ]
 }
