@@ -11285,6 +11285,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City upfit bid for 2023 Dodge Durango Pursuit units, listing Sound Off lighting and siren items and Troy Products console, partition and computer mount for each build type, with where the mPower lights mount."
+  },
+  {
+   "slug": "downers-grove-res-2022-9714-eone-cyclone-hp100",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE (quote in village packet)",
+   "models": "2024 Cyclone rear mount HP100 platform quint, quote AERM-CYCN-100P",
+   "resource_kind": "spec_guide",
+   "title": "Village of Downers Grove IL RES 2022-9714: 2024 E-ONE Cyclone rear mount 100 ft platform quint",
+   "source_url": "https://agendadocs.downers.us/public/docs/agendas/2022/12-13-22/RES_2022-9714.pdf",
+   "source_date": "Dec 13, 2022 (consent agenda)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Village board packet with the E-ONE quote and change orders for a rear mount 100 ft platform quint, covering cab, axles, engine, pump, tanks, platform monitor and the seating and pump panel tags."
   }
  ]
 }

@@ -12028,6 +12028,36 @@
    "source_url": "https://newarkde.gov/DocumentCenter/View/17405",
    "source_date": "Bids due Aug 1, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "downers-grove-eone-cyclone-hp100-build",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "2024 Cyclone HP100 rear mount platform quint",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Downers Grove's 2024 E-ONE Cyclone rear mount HP100 platform quint (quote AERM-CYCN-100P) lists a Cyclone long cab 100 in. wide, a 62,000 lb rear tandem and 24,000 lb front axle, a Cummins X12 500 hp with EVS4000 transmission, a SideStacker body, a Waterous CSU pump rated 2,000 GPM, a 300 gal water tank, an Akron StreamMaster II 1,250 GPM electric platform monitor and 600 ft of 5 in. LDH. The quote lists a 67.5 in. CA, and a later change order moves it to a 58 in. CA cab.",
+   "source_label": "Village of Downers Grove IL RES 2022-9714, E-ONE platform quint purchase",
+   "source_url": "https://agendadocs.downers.us/public/docs/agendas/2022/12-13-22/RES_2022-9714.pdf",
+   "source_date": "Dec 13, 2022 (consent agenda)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "downers-grove-eone-cyclone-hp100-tags",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "2024 Cyclone HP100 rear mount platform quint",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Downers Grove's E-ONE Cyclone HP100 quote calls for a seating capacity tag for four occupants, pump panel tags color coded per NFPA, exterior tags on the pump module, body, cab and bumper fastened with stainless steel screws, an air horn switch at the driver side pump panel labeled \"Evacuation Alert\", and 22 by 144 in. aerial sign plates.",
+   "source_label": "Village of Downers Grove IL RES 2022-9714, E-ONE platform quint purchase",
+   "source_url": "https://agendadocs.downers.us/public/docs/agendas/2022/12-13-22/RES_2022-9714.pdf",
+   "source_date": "Dec 13, 2022 (consent agenda)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
