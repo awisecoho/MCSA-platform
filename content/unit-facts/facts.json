@@ -6428,6 +6428,81 @@
    "source_url": "https://knowledge.tiffinmotorhomes.com/Owner_Hub/Cornerstone_Manuals/Cornerstone_Component_Manuals/2027_Cornerstone_Component_Manuals/HWH_Operator's_Manual",
    "source_date": "16MAR01 (Tiffin page modified 2026-06-15)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-rapid-rail-serial-plate",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Rapid Rail",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's Rapid Rail operation manual (TP1RR-OM-0924) shows the body serial plate on the streetside of the body, which is the left side facing forward, with a separate lift arm serial plate. Heil asks for the model and serial number from the body serial plate for parts and warranty questions.",
+   "source_label": "Heil Rapid Rail operation manual TP1RR-OM-0924",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2017/05/TP1RR-OM-0924.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-revamp-plates-and-high-voltage",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "RevAMP",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's RevAMP operation manual (TP1REV-OM-0725) shows the body serial plate on the streetside of the body (part number 212-3568) and a separate lift arm serial plate (212-3569). The body runs on a high-voltage battery: the motors use a 113 VDC source and the charging terminals carry 240 VAC, power cables are orange or in an orange sheath, and only staff trained on high-voltage systems should service it. Heil is the body maker, not the chassis maker.",
+   "source_label": "Heil RevAMP operation manual TP1REV-OM-0725",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2024/08/TP1REV-OM-0725.pdf",
+   "source_date": "July 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fol-da-tank-sizes",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Fol-Da-Tank",
+   "model": "FDTS and FDTA double-fold tanks",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Fol-Da-Tank's catalog lists double-fold portable tanks in steel (FDTS) and aluminum (FDTA) frames from 600 to 5,000 US gallons. The 1,000 gallon tank opens to 8 ft 3 in square by 29 in high, the 2,100 gallon to 11 ft 3 in square, the 3,000 gallon to 13 ft 3 in square, and the 5,000 gallon to 17 by 20 ft by 24 in. The steel frame is 7/8 in round 14-gauge tubing and the aluminum frame is 1 in square tube.",
+   "source_label": "Fol-Da-Tank catalog (NAFECO copy)",
+   "source_url": "https://nafeco.com/resources/catalogs/FOL-DA-TANK.pdf",
+   "source_date": "2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "husky-alf-tank-sizes",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Husky Portable Containment",
+   "model": "ALF folding frame tanks",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Husky's catalog lists ALF folding frame tanks from 500 to 5,000 gallons, all 29 in high and 7 1/2 in thick when folded. The ALF-1000 opens to 8 ft 3 in square and weighs 116 lb in steel or 96 lb in aluminum. The ALF-3000 opens to 13 ft 3 in square at 185 lb steel or 149 lb aluminum, and the ALF-5000 opens to 17 ft 3 in square at 269 lb steel or 215 lb aluminum.",
+   "source_label": "Husky Portable Containment catalog (NAFECO copy)",
+   "source_url": "https://nafeco.com/resources/catalogs/HUSKY%20PORTABLE%20CONTAINMENT.pdf",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vipr-tactical-tender-types",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Tactical water tenders",
+   "model": "Type 1 and Type 2",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The VIPR tactical water tender inspection checklist (updated 6/28/2023) defines a Type 1 tactical tender as 2,000 or more gallons and a Type 2 as 1,000 to 1,999 gallons. It checks for a pump discharge pressure gauge, at least 5 gallons of foam, working spray bar heads, a longitudinal baffle and at least one transverse baffle in the tank, and enough fuel for 12 hours on an auxiliary pump.",
+   "source_label": "VIPR Tactical Water Tender checklist (US Forest Service site)",
+   "source_url": "https://www.fs.usda.gov/business/incident/static/checklists/2023/Tactical%20WT%20Incident%20Checklist.pdf",
+   "source_date": "Updated 6/28/2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

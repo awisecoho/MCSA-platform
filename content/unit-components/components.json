@@ -5728,6 +5728,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "HWH operator manual for hydraulic room extensions and generator slides, posted on Tiffin's owner knowledge base. Covers extend and retract conditions, manual winch retraction and the approved hydraulic oil."
+  },
+  {
+   "slug": "heil-rapid-rail-operation-manual",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil Environmental",
+   "models": "Rapid Rail continuous-pack automated side loader",
+   "resource_kind": "manual",
+   "title": "Heil Rapid Rail continuous-pack automated side loader operation manual (TP1RR-OM-0924)",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2017/05/TP1RR-OM-0924.pdf",
+   "source_date": "September 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil operation manual for the Rapid Rail automated side loader. Covers serial plates for the body and lift arm, tailgate props, lockout and tagout, and packer safety."
+  },
+  {
+   "slug": "heil-revamp-electric-asl-operation-manual",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil Environmental",
+   "models": "RevAMP electric automated side loader (eject model)",
+   "resource_kind": "manual",
+   "title": "Heil RevAMP electric automated side loader operation manual (TP1REV-OM-0725)",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2024/08/TP1REV-OM-0725.pdf",
+   "source_date": "July 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil operation manual for the RevAMP electric automated side loader body, which runs on a high-voltage battery. Covers serial plates, tailgate props, lockout and high-voltage safety."
+  },
+  {
+   "slug": "fol-da-tank-portable-tank-catalog",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Portable tank rack",
+   "maker": "Fol-Da-Tank",
+   "models": "Double-fold steel and aluminum frame portable tanks, FDTS and FDTA series",
+   "resource_kind": "product_page",
+   "title": "Fol-Da-Tank portable tank catalog (hosted by distributor NAFECO)",
+   "source_url": "https://nafeco.com/resources/catalogs/FOL-DA-TANK.pdf",
+   "source_date": "2007",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fol-Da-Tank catalog of portable folding water tanks of the kind carried on tender racks, hosted by the distributor NAFECO. Lists part numbers, capacities, open dimensions and frame materials."
+  },
+  {
+   "slug": "husky-folding-frame-tank-catalog",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Portable tank rack",
+   "maker": "Husky Portable Containment",
+   "models": "ALF aluminum and STF steel folding frame tanks",
+   "resource_kind": "product_page",
+   "title": "Husky Portable Containment folding frame tanks catalog (hosted by distributor NAFECO)",
+   "source_url": "https://nafeco.com/resources/catalogs/HUSKY%20PORTABLE%20CONTAINMENT.pdf",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Husky catalog of folding frame portable water tanks, hosted by the distributor NAFECO. Lists models with capacities, open and folded dimensions and steel or aluminum frame weights."
+  },
+  {
+   "slug": "vipr-tactical-water-tender-checklist",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "US Forest Service (VIPR program)",
+   "models": "Tactical water tender, Type 1 and Type 2",
+   "resource_kind": "spec_guide",
+   "title": "VIPR Fire Equipment Incident Compliance Inspection Checklist: Tactical Water Tender",
+   "source_url": "https://www.fs.usda.gov/business/incident/static/checklists/2023/Tactical%20WT%20Incident%20Checklist.pdf",
+   "source_date": "Updated 6/28/2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Inspection checklist for contracted tactical water tenders under the VIPR agreement program, posted on the US Forest Service site. Lists tender types by capacity and required pump, foam, spray bar and baffle items."
   }
  ]
 }
