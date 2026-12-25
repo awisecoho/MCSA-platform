@@ -16492,6 +16492,96 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2011/RCAK-11V568-1005.pdf",
    "source_date": "December 12, 2011",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-15v513-backup-camera",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "AEV Trauma Hawk ambulance, 2014 to 2015 (ASA VCMS140I rear observation camera)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "American Emergency Vehicles owner letter dated August 7, 2015 (ASA Electronics recall 15E050; AEV, Jefferson, NC) covers 2014 to 2015 AEV Trauma Hawk ambulances built December 1, 2014 through June 30, 2015 with a VCMS140I rear observation camera. A sensor in the rear backup camera may fail and reverse the image, so the driver may turn the wrong direction to avoid an object behind the vehicle, increasing crash risk. The letter says not to rely on the image and to use the mirrors when backing up; the replacement camera is free of charge.",
+   "source_label": "AEV owner letter, recall 15V-513",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCMN-15V513-8369.pdf",
+   "source_date": "August 7, 2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-17v120-rear-brake-banjo-bolts",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Horton and AEV)",
+   "model": "AEV Traumahawk Type I ambulance, 2017 (LiquidSpring rear brake caliper banjo bolts)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-120 (acknowledgment letter March 6, 2017; Halcore Group report February 27, 2017, Grove City, OH) covers certain 2017 American Emergency Vehicle (AEV) Traumahawk Type I ambulances. Due to an incorrect torque specification, the rear brake caliper banjo bolts may have been overtightened, which may result in a partial or complete loss of rear brake power and increase crash risk. Halcore notifies owners, and LiquidSpring dealers replace the rear brake banjo bolts free of charge.",
+   "source_label": "NHTSA recall 17V-120 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCAK-17V120-5834.pdf",
+   "source_date": "March 6, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-ambulances-22v911-hvac-relay",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Ambulances",
+   "model": "Braun Chief XL, Express, Express Plus, Liberty, Patriot, Signature Series, Super Chief and TLC, 2014 to 2022 (HVAC condenser fan relay)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-911 (acknowledgment letter December 15, 2022; Braun Ambulances report December 9, 2022, Van Wert, OH; Braun recall 2022-02) covers 2014 to 2022 Braun Ambulances Chief XL, Express, Express Plus, Liberty, Patriot, Signature Series, Super Chief and TLC models. Excessive voltage may damage the condenser fan relay, which can lead to failure and overheating of the heating, ventilation and air conditioning (HVAC) system and increase the risk of a fire. Dealers replace the relay and install a diode free of charge.",
+   "source_label": "NHTSA recall 22V-911 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V911-5462.pdf",
+   "source_date": "December 15, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-ambulances-24v063-vmux-node",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Ambulances",
+   "model": "Braun Chief XL, Express, Express Plus, Super Chief, Liberty and Signature Series Type I and III, 2020 to 2024 (Weldon V-MUX node)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-063 (Braun Ambulances Part 573 report submitted February 1, 2024, Van Wert, OH) covers 2020 to 2023 Braun Chief XL I and III, Express Plus I, Super Chief I, Liberty I and Signature Series I and III units and 2020 to 2024 Express III units. Short circuit protection in certain Weldon V-MUX 8 x 16 I/O nodes may not work because the current sensing calibration was outside specified limits, so a short in the wiring or connected load could overheat and increase the risk of a vehicle fire. Weldon (a division of Akron Brass) updates the node firmware, versions 1.00 to 1.02.",
+   "source_label": "NHTSA recall 24V-063 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V063-5498.PDF",
+   "source_date": "February 1, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-15v529-body-power-switch",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "E-ONE Rescue, 2013 to 2016 (master body power disconnect switch)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 15V-529 (acknowledgment letter August 31, 2015; E-One report August 13, 2015, Ocala, FL) covers 2013 to 2016 E-ONE Rescue vehicles, Pumpers and Tankers. The manual master body power disconnect switch that controls the side and rear lights and sirens was not linked to the vehicle start circuit, so the vehicle could be driven without side, rear, siren or warning lights, increasing the risk of a crash. Dealers install a relay that interlocks with the engine start circuit so the vehicle cannot start until the switch is engaged, free of charge.",
+   "source_label": "NHTSA recall 15V-529 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCAK-15V529-7168.pdf",
+   "source_date": "August 31, 2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-14v250-seat-belt-buckle",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Elgin Pelican street sweeper, 2013 (seat belt buckle)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-250 (acknowledgment letter June 25, 2014; Elgin Sweeper Company report May 7, 2014, Elgin, IL) covers certain 2013 Elgin Pelican street sweepers. The seat belt latch plate can become partially engaged with the buckle and be difficult to unlatch after the release button is pressed, which could hinder getting out of the vehicle and increase the risk of injury in an emergency. Elgin notifies owners, and dealers inspect and replace the seat belt buckle as necessary, free of charge.",
+   "source_label": "NHTSA recall 14V-250 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCAK-14V250-4228.pdf",
+   "source_date": "June 25, 2014",
+   "checked_on": "2026-12-25"
   }
  ]
 }

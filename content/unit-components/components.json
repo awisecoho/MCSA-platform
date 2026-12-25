@@ -15628,6 +15628,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA acknowledgment letter for Medix recall 11V-568 on 2007 to 2011 Type II ambulances with rear facing patient compartment seats that have lap belts only and do not meet FMVSS 208."
+  },
+  {
+   "slug": "aev-15v513-trauma-hawk-backup-camera",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "American Emergency Vehicles",
+   "models": "AEV Trauma Hawk ambulance, 2014 to 2015 (ASA VCMS140I rear observation camera)",
+   "resource_kind": "service_bulletin",
+   "title": "AEV owner letter for recall 15V-513: Trauma Hawk ambulance rear backup camera may reverse the image",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCMN-15V513-8369.pdf",
+   "source_date": "August 7, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "American Emergency Vehicles owner letter (ASA Electronics recall 15E050) on 2014 to 2015 AEV Trauma Hawk ambulances with the VCMS140I rear observation camera, whose sensor may fail and reverse the image."
+  },
+  {
+   "slug": "aev-17v120-traumahawk-banjo-bolts",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Halcore Group (Horton and AEV)",
+   "models": "AEV Traumahawk Type I ambulance, 2017 (LiquidSpring rear brake caliper banjo bolts)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-120 acknowledgment: AEV Traumahawk Type I rear brake banjo bolts may be overtightened",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCAK-17V120-5834.pdf",
+   "source_date": "March 6, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Halcore Group recall 17V-120 on 2017 AEV Traumahawk Type I ambulances whose rear brake caliper banjo bolts may have been overtightened."
+  },
+  {
+   "slug": "braun-ambulances-22v911-condenser-fan-relay",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Braun Ambulances",
+   "models": "Braun Chief XL, Express, Express Plus, Liberty, Patriot, Signature Series, Super Chief and TLC, 2014 to 2022 (HVAC condenser fan relay)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-911 acknowledgment: Braun Ambulances HVAC condenser fan relay may be damaged by excessive voltage",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V911-5462.pdf",
+   "source_date": "December 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Braun Ambulances recall 22V-911 on 2014 to 2022 models whose HVAC condenser fan relay may be damaged by excessive voltage and overheat."
+  },
+  {
+   "slug": "braun-ambulances-24v063-weldon-vmux-node",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Braun Ambulances",
+   "models": "Braun Chief XL, Express, Express Plus, Super Chief, Liberty and Signature Series Type I and III, 2020 to 2024 (Weldon V-MUX node)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-063 Part 573 report: Braun Ambulances Weldon V-MUX node short circuit protection may not work",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V063-5498.PDF",
+   "source_date": "February 1, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun Ambulances Part 573 report for recall 24V-063 on 2020 to 2024 models whose Weldon V-MUX 8 x 16 I/O nodes may not shut off an output during a short circuit."
+  },
+  {
+   "slug": "e-one-15v529-rescue-body-power-switch",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "E-ONE",
+   "models": "E-ONE Rescue, 2013 to 2016 (master body power disconnect switch)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-529 acknowledgment: E-ONE rescue vehicle master body power switch not linked to start circuit",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCAK-15V529-7168.pdf",
+   "source_date": "August 31, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for E-One recall 15V-529 on 2013 to 2016 Rescue, Pumper and Tanker vehicles whose manual master body power disconnect switch was not linked to the start circuit."
+  },
+  {
+   "slug": "elgin-14v250-pelican-seat-belt-buckle",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Chassis",
+   "maker": "Elgin Sweeper Company",
+   "models": "Elgin Pelican street sweeper, 2013 (seat belt buckle)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-250 acknowledgment: Elgin Pelican street sweeper seat belt buckle may stay partly latched",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCAK-14V250-4228.pdf",
+   "source_date": "June 25, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgment letter for Elgin Sweeper recall 14V-250 on 2013 Pelican street sweepers whose seat belt latch plate can stay partly engaged in the buckle."
   }
  ]
 }
