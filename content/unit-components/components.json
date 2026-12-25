@@ -11125,6 +11125,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Statewide school bus order guide listing each Type C and Type D body and chassis model by capacity, the standard and optional wheelchair lift part numbers, wheelchair tie-down systems and seating option codes."
+  },
+  {
+   "slug": "winnebago-10-j-series-label-location-drawing",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago Industries",
+   "models": "10 J-Series motorhome",
+   "resource_kind": "manual",
+   "title": "Winnebago 10 J-Series label location installation drawing",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/j_labels.pdf",
+   "source_date": "October 7, 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago service drawing showing where each factory label goes on the 10 J-Series coach, from the VIN and weight labels to propane, appliance and generator warnings."
   }
  ]
 }

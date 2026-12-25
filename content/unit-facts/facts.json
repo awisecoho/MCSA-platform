@@ -11803,6 +11803,21 @@
    "source_url": "https://www.fldoe.org/core/fileparse.php/7585/urlt/POGFLTSI.pdf",
    "source_date": "Ordering window July 1, 2017 to December 31, 2018",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-10-j-series-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "10 J-Series motorhome",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's label location drawing for the 10 J-Series shows a VIN label installed to be viewed from inside, one weight spec sheet affixed to the inside of the wardrobe or a similar door, a plate label on the lower portion of the door, and the Ford-supplied tire pressure label and steel sidewall tire warning on the inside of the door. The gas refueling warning tag goes at the fuel fill door, the Norcold refrigerator combustion air label inside the refrigerator vent, the stove and heating warning inside the galley cabinet door or on the range-top cover, and the CO detector test label on the side of the detector. The drawing also lists an incomplete vehicle label and a service parts identification label supplied with the Workhorse chassis.",
+   "source_label": "Winnebago Industries label location drawing, 10 J-Series",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Service/wincd/2010/j_labels.pdf",
+   "source_date": "October 7, 2009",
+   "checked_on": "2026-12-25"
   }
  ]
 }
