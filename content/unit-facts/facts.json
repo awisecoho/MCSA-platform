@@ -17818,6 +17818,291 @@
    "source_url": "https://titantruck.com/pdf/118",
    "source_date": "1708",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-589-weight-label",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 589",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The 2024 Model 589 operator's manual points to the Weight Ratings label on the driver's door edge, and says axle weight ratings are listed on the certification label on the driver's door jamb.",
+   "source_label": "Peterbilt 589 operator's manual Y53-6191-1B1",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2024%20589%20Operator's%20Manual.pdf",
+   "source_date": "2024-05",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-589-recovery-hitch",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 589",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Peterbilt rates the two recovery hitches combined at 80,000 lbs pulling directly forward, 14,600 lbs directly vertical or to the side, and 20,000 lbs at 45 degrees in any direction.",
+   "source_label": "Peterbilt 589 operator's manual Y53-6191-1B1",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2024%20589%20Operator's%20Manual.pdf",
+   "source_date": "2024-05",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-389-build",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 389",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Peterbilt 389 comes as a day cab or sleeper, with 44, 58, 72 and 78 inch sleepers, an all-aluminum cab and aluminum hood, and the PACCAR MX-13 rated up to 510 hp and 1,850 lb-ft.",
+   "source_label": "Peterbilt Model 389 sales sheet PETE-9863",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/model_389_sales_sheet.pdf",
+   "source_date": "2022-01",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-579-567-weight-label",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Models 579 and 567",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The 579 and 567 operator's manual (03/18) says to see the Weight Ratings label on the driver's door edge, where axle weight ratings are also listed.",
+   "source_label": "Peterbilt 579/567 operator's manual Y53-6047-2HEN",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/model_579_567_operators_manual.pdf",
+   "source_date": "2018-03",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kenworth-y53-1203-door-labels",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Kenworth",
+   "model": "Kenworth trucks (general, 2017)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "This Kenworth operator's manual puts the Tire, Rim and Weight Ratings Data Label on the driver's door edge, and a door label with codes that identify the greenhouse gas components.",
+   "source_label": "Kenworth operator's manual Y53-1203-1E1",
+   "source_url": "https://kenworth.com/media/2nklfejp/y53-1203-1e1_en.pdf",
+   "source_date": "2017-03",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v619-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo Trucks North America",
+   "model": "VNL (2025-2027) and VNR (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Volvo VNL and VNR tractors may have reduced trailer braking with smoothbore or unbaffled tankers; the fix is a software update that turns off dynamic trailer braking calculations.",
+   "source_label": "NHTSA recall 26V619 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V619-8062.pdf",
+   "source_date": "2026-09-28",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v260-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo Trucks North America",
+   "model": "VNL (2025-2027) and VNR (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Rear brake modulators on Volvo VNL and VNR tractors may have unprotected connectors that can short, causing loss of ABS and stability control; dealers inspect, replace and add a connector cover.",
+   "source_label": "NHTSA recall 26V260 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V260-9628.pdf",
+   "source_date": "2026-04-23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v444-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo Trucks North America",
+   "model": "VNL, VNR, VN and VAH (2026)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Steering arm to steering knuckle fasteners on 2026 Volvo VNL, VNR, VN and VAH tractors may lack torque; dealers inspect and torque them and replace damaged parts.",
+   "source_label": "NHTSA recall 26V444 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V444-9666.pdf",
+   "source_date": "2026-07-09",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v442-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "PACCAR (Kenworth and Peterbilt)",
+   "model": "Kenworth T680 (2027) and Peterbilt 579 (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "A backward trailer air fast-break valve on some Kenworth T680 and Peterbilt 579 tractors can keep trailer brakes from full pressure; technicians inspect and correct the valve.",
+   "source_label": "NHTSA recall 26V442 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V442-5664.pdf",
+   "source_date": "2026-07-15",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v544-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "PACCAR (Kenworth and Peterbilt)",
+   "model": "Kenworth W990, T880, T680 and Peterbilt 567, 579, 589 (2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Gra-Mag GT703 seats in 2027 Kenworth and Peterbilt tractors may have an internal harness missing heat-shrink, which can short and raise fire risk; suspect harnesses are replaced.",
+   "source_label": "NHTSA recall 26V544 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V544-8734.pdf",
+   "source_date": "2026-09-02",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v744-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "PACCAR (Kenworth and Peterbilt)",
+   "model": "Kenworth W990, T680, T880 and Peterbilt 579, 589 (2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "The Bendix forward radar on 2027 Kenworth and Peterbilt tractors can treat objects in the left lane as relevant and trigger false automatic emergency braking; the fix is a software update.",
+   "source_label": "NHTSA recall 26V744 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V744-0157.pdf",
+   "source_date": "2026-11-11",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v620-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Mack Trucks",
+   "model": "Anthem AN and Pioneer PR (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Mack Anthem and Pioneer tractors may have reduced trailer braking with smoothbore or unbaffled tankers; a software update turns off dynamic trailer braking calculations.",
+   "source_label": "NHTSA recall 26V620 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V620-4935.pdf",
+   "source_date": "2026-09-28",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v261-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Mack Trucks",
+   "model": "Pioneer PR (2025-2027) and Anthem AN (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Rear brake modulators on Mack Pioneer and Anthem tractors may have unprotected connectors that can short and disable ABS and stability control; dealers inspect, replace and add a cover.",
+   "source_label": "NHTSA recall 26V261 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V261-8652.pdf",
+   "source_date": "2026-07-10",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v759-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Mack Trucks",
+   "model": "Anthem AN, Pinnacle PI/PN and Pioneer PR (2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Front axle steering knuckles on 2027 Mack Anthem, Pinnacle and Pioneer tractors may be mis-machined and crack; affected knuckles are inspected and replaced.",
+   "source_label": "NHTSA recall 26V759 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V759-8943.pdf",
+   "source_date": "2026-11-19",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v747-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Mack Trucks",
+   "model": "Anthem AN, Pinnacle PI/PN and Pioneer PR (2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Cummins drivelines on 2027 Mack tractors may be missing a slip yoke snap ring, risking driveline separation; drivelines are inspected and replaced if the ring is missing.",
+   "source_label": "NHTSA recall 26V747 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V747-0701.pdf",
+   "source_date": "2026-11-12",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-25v806-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "International Motors",
+   "model": "LT and RH (2023-2026)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "On International LT and RH tractors the transmission may not sense the parking brake and stay in gear; the fix replaces each rear axle quick release valve with a higher crack pressure valve.",
+   "source_label": "NHTSA recall 25V806 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V806-4533.pdf",
+   "source_date": "2025-11-20",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v567-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "PACCAR (Peterbilt)",
+   "model": "Peterbilt 548 (2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Some 2027 Peterbilt 548 trucks may miss FMVSS 121 brake timing because of wrong front brake valve and hose sizes; dealers replace the valve and hoses.",
+   "source_label": "NHTSA recall 26V567 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V567-3887.pdf",
+   "source_date": "2026-09-01",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v084-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "International Motors",
+   "model": "MV (2026-2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "In adaptive cruise Stop and Go, some International MV trucks do not apply the service brakes to slow down; the fix reprograms the Bendix EC80 brake ECU.",
+   "source_label": "NHTSA recall 26V084 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V084-9632.pdf",
+   "source_date": "2026-02-12",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v516-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "International Motors",
+   "model": "RH, MV, LT, HX and HV (2027)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "A loose wiper retaining nut on 2027 International trucks can disconnect both wipers; the repair torques the drive nut to 19 lb-ft and the motor bolts to 80 lb-in.",
+   "source_label": "NHTSA recall 26V516 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V516-4192.pdf",
+   "source_date": "2026-08-06",
+   "checked_on": "2026-12-25"
   }
  ]
 }

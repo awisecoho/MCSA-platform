@@ -17124,6 +17124,294 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Dur-A-Lift specification sheet for the DPM-32 and DPMS-32 telescopic personnel or material handling aerial lifts, posted by Titan Truck (dealer copy). Print code 1708."
+  },
+  {
+   "slug": "peterbilt-589-2024-operators-manual",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Model 589",
+   "resource_kind": "manual",
+   "title": "Peterbilt 2024 Model 589 Operator's Manual (Y53-6191-1B1)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2024%20589%20Operator's%20Manual.pdf",
+   "source_date": "2024-05",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt operator's manual dated 05/2024. Covers controls, weight ratings, recovery hitches and optional equipment such as TPMS and sleeper bunks."
+  },
+  {
+   "slug": "peterbilt-389-sales-sheet",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Model 389",
+   "resource_kind": "product_page",
+   "title": "Peterbilt Model 389 sales sheet (PETE-9863)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/model_389_sales_sheet.pdf",
+   "source_date": "2022-01",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt sales sheet, footer code PETE-9863 1/2022. Lists cab, sleeper, engine and hood material."
+  },
+  {
+   "slug": "peterbilt-579-567-operators-manual-2018",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Models 579 and 567",
+   "resource_kind": "manual",
+   "title": "Peterbilt Model 579 and 567 Operator's Manual (Y53-6047-2HEN)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/model_579_567_operators_manual.pdf",
+   "source_date": "2018-03",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt operator's manual dated 03/18 for the 579 and 567. Says to give the Chassis Serial Number when ordering maintenance manuals."
+  },
+  {
+   "slug": "kenworth-operators-manual-y53-1203",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "Kenworth trucks (general, 2017)",
+   "resource_kind": "manual",
+   "title": "Kenworth Operator's Manual (Y53-1203-1E1)",
+   "source_url": "https://kenworth.com/media/2nklfejp/y53-1203-1e1_en.pdf",
+   "source_date": "2017-03",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Kenworth operator's manual dated 03/17. Notes that a Final Chassis Bill of Material is available from the selling dealer and manuals are ordered by Chassis Serial Number."
+  },
+  {
+   "slug": "nhtsa-26v619-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Volvo Trucks North America",
+   "models": "VNL (2025-2027) and VNR (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V619 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V619-8062.pdf",
+   "source_date": "2026-09-28",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors. Bendix MSW software can reduce trailer braking with smoothbore or unbaffled tanker trailers."
+  },
+  {
+   "slug": "nhtsa-26v260-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Volvo Trucks North America",
+   "models": "VNL (2025-2027) and VNR (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V260 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V260-9628.pdf",
+   "source_date": "2026-04-23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors. Bendix rear brake modulator connectors may short-circuit."
+  },
+  {
+   "slug": "nhtsa-26v444-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Axles",
+   "maker": "Volvo Trucks North America",
+   "models": "VNL, VNR, VN and VAH (2026)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V444 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V444-9666.pdf",
+   "source_date": "2026-07-09",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors (the VHD on the same report is listed as a truck). Steering arm to knuckle fasteners may be under-torqued."
+  },
+  {
+   "slug": "nhtsa-26v442-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "PACCAR (Kenworth and Peterbilt)",
+   "models": "Kenworth T680 (2027) and Peterbilt 579 (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V442 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V442-5664.pdf",
+   "source_date": "2026-07-15",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "The trailer air fast-break valve was installed backward on chassis with certain high voltage battery top covers."
+  },
+  {
+   "slug": "nhtsa-26v544-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "PACCAR (Kenworth and Peterbilt)",
+   "models": "Kenworth W990, T880, T680 and Peterbilt 567, 579, 589 (2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V544 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V544-8734.pdf",
+   "source_date": "2026-09-02",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors. Gra-Mag GT703 seat internal harness built without heat-shrink on a splice."
+  },
+  {
+   "slug": "nhtsa-26v744-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "PACCAR (Kenworth and Peterbilt)",
+   "models": "Kenworth W990, T680, T880 and Peterbilt 579, 589 (2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V744 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V744-0157.pdf",
+   "source_date": "2026-11-11",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors (the Peterbilt 567 on the same report is listed as a truck). Bendix forward radar software."
+  },
+  {
+   "slug": "nhtsa-26v620-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Mack Trucks",
+   "models": "Anthem AN and Pioneer PR (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V620 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V620-4935.pdf",
+   "source_date": "2026-09-28",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors. Bendix MSW software and smoothbore tanker trailers."
+  },
+  {
+   "slug": "nhtsa-26v261-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Mack Trucks",
+   "models": "Pioneer PR (2025-2027) and Anthem AN (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V261 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V261-8652.pdf",
+   "source_date": "2026-07-10",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors. Bendix rear brake modulator connectors may short-circuit."
+  },
+  {
+   "slug": "nhtsa-26v759-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Axles",
+   "maker": "Mack Trucks",
+   "models": "Anthem AN, Pinnacle PI/PN and Pioneer PR (2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V759 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V759-8943.pdf",
+   "source_date": "2026-11-19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors. Front axle steering knuckles may have been machined incorrectly at the supplier."
+  },
+  {
+   "slug": "nhtsa-26v747-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Mack Trucks",
+   "models": "Anthem AN, Pinnacle PI/PN and Pioneer PR (2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V747 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V747-0701.pdf",
+   "source_date": "2026-11-12",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractor models listed here; the same report also lists the Granite, LR and TerraPro as trucks. Cummins driveshaft slip yoke."
+  },
+  {
+   "slug": "nhtsa-25v806-report",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "International Motors",
+   "models": "LT and RH (2023-2026)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V806 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V806-4533.pdf",
+   "source_date": "2025-11-20",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tractors. Rear axle quick release valve and transmission auto neutral."
+  },
+  {
+   "slug": "nhtsa-26v567-report",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "PACCAR (Peterbilt)",
+   "models": "Peterbilt 548 (2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V567 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V567-3887.pdf",
+   "source_date": "2026-09-01",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Medium-duty truck. Front brake relay valve and hose sizes listed wrong in the bill of materials."
+  },
+  {
+   "slug": "nhtsa-26v084-report",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International Motors",
+   "models": "MV (2026-2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V084 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V084-9632.pdf",
+   "source_date": "2026-02-12",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Truck. Bendix EC80 brake ECU software with adaptive cruise control."
+  },
+  {
+   "slug": "nhtsa-26v516-report",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International Motors",
+   "models": "RH, MV, LT, HX and HV (2027)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V516 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V516-4192.pdf",
+   "source_date": "2026-08-06",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Listed as trucks. Dorman wiper module retaining nut."
   }
  ]
 }
