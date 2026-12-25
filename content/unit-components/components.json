@@ -18164,6 +18164,119 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "CASE 621G spec sheet effective April 2021, posted in a Nebraska state procurement file. Engine, power, weight, bucket, breakout and warranty."
+  },
+  {
+   "slug": "ox-stampede-16-dump-body-sheet",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Ox Bodies",
+   "models": "Stampede elliptical dump body",
+   "resource_kind": "product_page",
+   "title": "Ox Stampede 16 ft dump body sheet (Custom Truck One Source dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2018/04/OX-STAMPEDE-16.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ox Bodies product sheet for the Stampede elliptical dump body, posted by Custom Truck One Source. Length, capacity and side height ranges."
+  },
+  {
+   "slug": "ox-stampede-ultralight-truckinginfo-2014",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Ox Bodies",
+   "models": "Stampede Ultralight elliptical dump body",
+   "resource_kind": "product_page",
+   "title": "Ox Bodies introduces new Stampede Ultralight (HDT Trucking Info, trade press)",
+   "source_url": "https://www.truckinginfo.com/products/ox-bodies-introduces-new-stampede-ultralight",
+   "source_date": "2014-03-14",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trade press product note on the lighter Stampede Ultralight dump body for low-wear loads like sand, small aggregate and asphalt."
+  },
+  {
+   "slug": "knapheide-kdb-gm-dump-body-literature",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Knapheide",
+   "models": "KDBF and KDBDS dump bodies for GM Class 3 to 5 chassis",
+   "resource_kind": "product_page",
+   "title": "Knapheide dump body literature for GM chassis",
+   "source_url": "https://www.knapheide.com/wp-content/uploads/2019/12/GM-Dump-Body-Literature_201912.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Knapheide literature for fixed side (KDBF) and drop side (KDBDS) dump bodies on GM Class 3 to 5 chassis, with sizes, capacities, cab protectors and the hoist."
+  },
+  {
+   "slug": "black-river-falls-wi-dump-plow-wing-spec",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Dump body",
+   "maker": "City of Black River Falls, WI (bid spec, Henderson Mark E-SA or equal)",
+   "models": "Henderson Mark E-SA 11 ft dump body with Universal plow and wing",
+   "resource_kind": "spec_guide",
+   "title": "Black River Falls, WI dump box, plow and wing specifications",
+   "source_url": "https://blackriverfallswi.gov/wp-content/uploads/2023/04/2022-Dumpbox-Plow-Wing-specs.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec naming a Henderson Mark E-SA 11 ft stainless dump body or equal, a Mailhot telescopic hoist, FORCE America hydraulics and Universal plow and wing. No builder or bidder named."
+  },
+  {
+   "slug": "vac-con-non-cdl-3-yard-combo-mswmag-2024",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vac-Con",
+   "models": "Non-CDL 3 yard combination sewer cleaner",
+   "resource_kind": "product_page",
+   "title": "Vac-Con non-CDL 3 yard combo sewer cleaner available for demo (MSW Management, trade press)",
+   "source_url": "https://www.mswmag.com/g/municipal-innovations/2024/10/vac-cons-non-cdl-3-yard-combo-sewer-cleaner-available-for-demo",
+   "source_date": "2024-10-28",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trade press note on the Vac-Con non-CDL 3 yard combination sewer cleaner built to stay under 26,000 lb GVWR."
+  },
+  {
+   "slug": "ez-pack-hercules-front-loader-manual",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "E-Z Pack",
+   "models": "Hercules front loader",
+   "resource_kind": "manual",
+   "title": "E-Z Pack Hercules front loader operator and maintenance manual (Custom Truck One Source dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/09/e-z-pack-hercules-front-loader-manual.pdf",
+   "source_date": "2003-11",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "E-Z Pack operation, lubrication, inspection and hoist manual for the Hercules front loading refuse body, posted by Custom Truck One Source. Its warning page is dated 11/03."
+  },
+  {
+   "slug": "wayne-super-series-tomcat-rpn-2008",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Wayne Engineering",
+   "models": "Super Series rear loader and TomCat side loader",
+   "resource_kind": "product_page",
+   "title": "Small rear loaders (Recycling Product News, trade press)",
+   "source_url": "https://www.recyclingproductnews.com/article/12340/small-rear-loaders",
+   "source_date": "2008-12-24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Trade press note on Wayne Engineering small refuse bodies: the Super Series rear loader and the TomCat side loader."
   }
  ]
 }
