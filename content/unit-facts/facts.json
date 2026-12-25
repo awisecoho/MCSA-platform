@@ -9430,6 +9430,201 @@
    "source_url": "https://www.leegov.com/procurement/Project%20Documents/B230226JJB%20-%20Purchase%20of%20a%20Sewage%20Pump%20Truck%20and%20a%20Liquid%20Vacuum%20Truck/Addendum%203%20-%20B230226JJB.pdf",
    "source_date": "Posted July 21, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "darley-f550-pumper-plates",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "W.S. Darley & Co.",
+   "model": "Max-Tactical pumper (Ford F550)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Darley's F550 Max-Tactical spec puts the identification data plate (fluids, build date, paint and VIN) and the occupant plate in the driver's area of the cab, a travel height and GVWR label where the seated driver can see it, the pump ID plate (serial number, model and performance) on the pump operator's panel, and a fuel type label near the left rear fuel fill.",
+   "source_label": "Darley base Max-Tactical pumper specification",
+   "source_url": "https://www.darley.com/wp-content/uploads/2025/08/Darley-Base-Ford-Max-Tactical-Pumper-Specifications-8-11-2025.pdf",
+   "source_date": "Aug 11, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "darley-f550-pumper-build",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "W.S. Darley & Co.",
+   "model": "Max-Tactical pumper (Ford F550)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Darley's base build is a 2026 Ford F550 crew cab 4x4 with the 6.7 L Power Stroke and 10-speed automatic, 19,500 lb GVW and a 203 in. wheelbase, carrying a Darley PSMC pump rated 1500 GPM, a 300 gallon copolymer tank with an integral 25 gallon foam cell, a FoamPro 2001 proportioner and compressed air foam, in a welded copolymer body. It cites NFPA 1900.",
+   "source_label": "Darley base Max-Tactical pumper specification",
+   "source_url": "https://www.darley.com/wp-content/uploads/2025/08/Darley-Base-Ford-Max-Tactical-Pumper-Specifications-8-11-2025.pdf",
+   "source_date": "Aug 11, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alsip-pumper-cab-plates",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Village of Alsip, IL",
+   "model": "Custom cab pumper",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Alsip's 2025 pumper spec puts the lubrication nameplate (fluids, tire data and paint codes) on the inside face of the driver's door near the hinge, below the window controls, a vehicle dimension sign with height, length and GVWR in the front cab area, and \"Ultra Low Sulfur Diesel Fuel Only\" inside the fuel fill door. The spec calls for a Cummins L9-450 and an Allison automatic.",
+   "source_label": "Village of Alsip fire pumper specifications",
+   "source_url": "https://villageofalsip.org/wp/wp-content/uploads/2025/09/Fire-Engine.pdf",
+   "source_date": "Notice dated September 17, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "woodstock-vt-engine-spec",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Town of Woodstock, VT",
+   "model": "Engine 2 custom pumper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Woodstock, VT's 2025 bid asks for a 1500 GPM pumper with a 1000 gallon tank, a Cummins X10 rated 450 hp and 1650 ft-lb with an Allison EVS 4000P, an all-welded aluminum tilt cab 94 in. wide and 130 in. long, an aluminum extrusion body, and an overall height no more than 10 ft. It cites NFPA 1900, 2024 edition.",
+   "source_label": "Town of Woodstock, VT Engine 2 bid specification",
+   "source_url": "https://www.townofwoodstock.org/fileadmin/files/Archive/2025/01/Woodstock-Bid-Spec-E2-1-14-25.pdf",
+   "source_date": "File dated 1-14-25",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "branford-rescue-pumper-plates",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Branford Fire Department, CT",
+   "model": "Custom rescue pumper",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Branford's 2022 rescue pumper spec puts a placard with the third-party certifying agency, date, standard and certificate number in the driver's side area, a height, length and GVWR plate visible to the seated driver, and the fluid plate in the driver's compartment. The fuel fill on the left side of the body shares a door with the DEF fill. Wheelbase is capped at 190 in. and height at 9 ft 8 in.",
+   "source_label": "Branford Fire Department custom rescue pumper specifications",
+   "source_url": "https://www.branford-ct.gov/sites/default/files/field/files-docs/rfp/branford_fire_department_custom_rescue_pumper.pdf",
+   "source_date": "September 8, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mentor-aerial-chassis-spec",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "City of Mentor, OH",
+   "model": "Mid-mount aerial ladder",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mentor's 2023 bid set asks for a mid-mount aerial on a custom eight-person full tilt cab built in the bidder's own factory, with a 245 to 265 in. wheelbase, a cab about 143 in. long and 96 to 98 in. wide, a Cummins X15 rated 605 hp and 1,850 ft-lb, an Allison six-speed automatic, and a 65 gallon fuel tank.",
+   "source_label": "City of Mentor aerial mid-mount ladder truck bid set",
+   "source_url": "https://cityofmentor.com/wp-content/uploads/FIRE-TRUCK-BID-SET-100623.pdf",
+   "source_date": "September 29, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "roanoke-tiller-ladder-spec",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "County of Roanoke, VA",
+   "model": "Tractor drawn tiller ladder",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Roanoke County's 2021 RFP asks for a custom tiller ladder of at least 100 ft with a pre-piped waterway and a UL Type 1 certificate, an optional 1500 GPM pump and 300 gallon tank, and no subcontracted chassis, cab, body or pump module. A placard naming the third-party certifying agency goes in the driver's side area, and an overall height, length and GVWR plate must be visible to the seated driver.",
+   "source_label": "County of Roanoke RFP 2021-097",
+   "source_url": "https://roanokecountyva.gov/DocumentCenter/View/21109",
+   "source_date": "Issued May 13, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bryan-county-tanker-plates",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Bryan County Emergency Services, GA",
+   "model": "3000 gallon tanker",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Bryan County's tanker spec puts the chassis data labels inside the driver's compartment of the cab, a height, length and GVWR plate visible to the seated driver, the pump ID plate (serial number, model and performance) on the pump operator panel, and \"No Ride\" labels at the rear step areas.",
+   "source_label": "Bryan County Emergency Services 3000 gallon tanker specifications",
+   "source_url": "https://bryancountyga.gov/home/showpublisheddocument/12187/638134338920100000",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bryan-county-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Bryan County Emergency Services, GA",
+   "model": "3000 gallon tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Bryan County's spec calls for a tandem axle commercial chassis with an 8.9 L or larger diesel of at least 350 hp and an Allison 3000 EVS, a 3000 gallon wet side T tank of thermoplastic, a Hale AP PTO pump rated 1000 GPM, one Newton 10 in. manual dump valve at rear center, a right side rack under the tank for a 3000 gallon portable tank, and an aluminum body under about 10 ft tall and 38 ft long.",
+   "source_label": "Bryan County Emergency Services 3000 gallon tanker specifications",
+   "source_url": "https://bryancountyga.gov/home/showpublisheddocument/12187/638134338920100000",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-inter-canyon-tender-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Inter-Canyon water tender #714/715",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's 2009 spec for Inter-Canyon Fire Rescue is a 4x4 water tender with a 22,000 lb front and 31,000 lb rear axle, a 2200 gallon tank, a Waterous CLVK two-stage pump on a transmission PTO, rear and both side quick dumps, a folding portable tank, a 30 gallon Class A foam cell, a 3/16 in. aluminum body, and an overall length of about 28 ft 11 in. and height of about 10 ft. The vehicle data plate goes inside the cab.",
+   "source_label": "SVI build specification, Inter-Canyon water tender",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2016/05/Inter-Canyon-714-Specs.pdf",
+   "source_date": "July 20, 2009",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-waco-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Waco heavy rescue #1310",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's production spec for Waco Fire Department is a heavy rescue on a 2025 Metro Star custom chassis with a Cummins X12 rated 525 hp and 1695 ft-lb, an Allison EVS 4000, a 223 in. wheelbase and a 110.1 in. cab, with no overall height or length limit. A high visibility height, length and GVWR label goes where the seated driver can see it.",
+   "source_label": "SVI production specification #1310",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/04/WacoTX_1310_26wt_Production-Specification.pdf",
+   "source_date": "04/30/24 (page headers)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-lakeside-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Lakeside heavy rescue #1270",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's production spec for Lakeside Fire Protection District is a heavy rescue on a 2024 Metro Star chassis with a 10 in. raised roof cab 131.1 in. long, a Cummins L9 rated 450 hp, an Allison EVS 3000, a 188 in. wheelbase with 43 in. rear overhang, 4152 cubic inches of chassis air capacity and a Wabco 18.7 CFM compressor. The air shoreline inlet is in the left lower front step.",
+   "source_label": "SVI production specification #1270",
+   "source_url": "https://svitrucks.com/wp-content/uploads/2024/08/Lakeside_CA_hr_1270_ProductionSpecification.pdf",
+   "source_date": "04/04/23 (page headers)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferdinand-light-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Town of Ferdinand, IN",
+   "model": "F550 light rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ferdinand's 2026 bid puts a 12 ft 3/16 in. aluminum rescue body with six roll-up side doors and a rear backboard and Stokes compartment on a 2026 Ford F-550 (19,500 lb GVWR, 6.7 L diesel, 192 in. wheelbase, 84 in. cab to axle), with a Command Light Knight 2 electric light tower, an overall length of 25.5 ft and height of 113 in. The height, length and GVWR plate and the fluid plate go in the driving compartment.",
+   "source_label": "Town of Ferdinand rescue truck bid",
+   "source_url": "https://ferdinandindiana.org/wp-content/uploads/2026/08/Fire-Dept-Bid-for-Rescue-Truck-1.pdf",
+   "source_date": "July 23, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

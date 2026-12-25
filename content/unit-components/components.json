@@ -8803,6 +8803,182 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "County addendum accepting a GapVax and a Vac-Con specification, with chassis, tanks, blowers, water pumps and hose reels."
+  },
+  {
+   "slug": "darley-max-tactical-pumper-ford-f550-2025",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "W.S. Darley & Co.",
+   "models": "Max-Tactical CAFS pumper on 2026 Ford F550 (PSMC 1500 GPM pump)",
+   "resource_kind": "spec_guide",
+   "title": "Darley base specification: 1500 GPM Max-Tactical CAFS pumper on Ford F550",
+   "source_url": "https://www.darley.com/wp-content/uploads/2025/08/Darley-Base-Ford-Max-Tactical-Pumper-Specifications-8-11-2025.pdf",
+   "source_date": "Aug 11, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Darley's base build spec for its Ford F550 tactical pumper, covering chassis, pump, tank, compressed air foam, body and required labels."
+  },
+  {
+   "slug": "alsip-il-fire-pumper-spec-2025",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Village of Alsip, IL (bid spec)",
+   "models": "Custom cab fire pumper, Cummins L9 (Seagrave referenced)",
+   "resource_kind": "spec_guide",
+   "title": "Village of Alsip Fire Department specifications for a fire pumper, fall 2025",
+   "source_url": "https://villageofalsip.org/wp/wp-content/uploads/2025/09/Fire-Engine.pdf",
+   "source_date": "Notice dated September 17, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Village bid specification for a custom cab pumper, with engine, transmission, cab construction and required cab labels and plates."
+  },
+  {
+   "slug": "woodstock-vt-engine-2-bid-spec-2025",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Town of Woodstock, VT (bid spec)",
+   "models": "1500 GPM custom pumper with 1000 gallon tank, Cummins X10",
+   "resource_kind": "spec_guide",
+   "title": "Town of Woodstock, VT bid specification for Engine 2",
+   "source_url": "https://www.townofwoodstock.org/fileadmin/files/Archive/2025/01/Woodstock-Bid-Spec-E2-1-14-25.pdf",
+   "source_date": "File dated 1-14-25; bids due February 27, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town bid specification for a custom pumper with aluminum cab and body, engine and transmission, pump and tank size, and height limit."
+  },
+  {
+   "slug": "branford-ct-custom-rescue-pumper-2022",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Branford Fire Department, CT (bid spec)",
+   "models": "Custom tilt cab rescue pumper, Cummins L9 450 hp",
+   "resource_kind": "spec_guide",
+   "title": "Branford Fire Department custom rescue pumper specifications",
+   "source_url": "https://www.branford-ct.gov/sites/default/files/field/files-docs/rfp/branford_fire_department_custom_rescue_pumper.pdf",
+   "source_date": "September 8, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town bid specification for a custom rescue pumper, with engine, transmission, cab, wheelbase and height limits and cab plates."
+  },
+  {
+   "slug": "mentor-oh-mid-mount-aerial-bid-2023",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "City of Mentor, OH (bid spec)",
+   "models": "Aerial mid-mount ladder truck, Cummins X15 605 hp",
+   "resource_kind": "spec_guide",
+   "title": "City of Mentor Fire Department bid set: aerial mid-mount ladder truck",
+   "source_url": "https://cityofmentor.com/wp-content/uploads/FIRE-TRUCK-BID-SET-100623.pdf",
+   "source_date": "September 29, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid set for a mid-mount aerial ladder truck, with custom cab, wheelbase range, engine and transmission."
+  },
+  {
+   "slug": "roanoke-county-va-tiller-ladder-rfp-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "County of Roanoke, VA (bid spec)",
+   "models": "Custom tractor drawn tiller ladder, 100 ft minimum",
+   "resource_kind": "spec_guide",
+   "title": "County of Roanoke RFP 2021-097: tractor drawn tiller ladder truck",
+   "source_url": "https://roanokecountyva.gov/DocumentCenter/View/21109",
+   "source_date": "Issued May 13, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County request for proposals for a 100 ft tiller aerial, with certification, performance, labeling and optional pump and tank."
+  },
+  {
+   "slug": "bryan-county-ga-3000-gallon-tanker-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Bryan County Emergency Services, GA (bid spec)",
+   "models": "3000 gallon commercial tandem tanker with Hale 1000 GPM PTO pump",
+   "resource_kind": "spec_guide",
+   "title": "Bryan County Emergency Services 3000 gallon tanker specifications",
+   "source_url": "https://bryancountyga.gov/home/showpublisheddocument/12187/638134338920100000",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County tanker specification with chassis, poly tank, PTO pump, rear dump valve, portable tank rack, body and plate locations."
+  },
+  {
+   "slug": "svi-inter-canyon-water-tender-714",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "SVI Trucks",
+   "models": "4x4 water tender, 2200 gallon, Waterous CLVK pump (SVI #714/715)",
+   "resource_kind": "spec_guide",
+   "title": "SVI build specification: Inter-Canyon Fire Rescue water tender #714/715",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2016/05/Inter-Canyon-714-Specs.pdf",
+   "source_date": "July 20, 2009",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder's production spec for a 4x4 water tender, with axle ratings, tank, pump, quick dumps, foam and nameplates."
+  },
+  {
+   "slug": "svi-waco-tx-heavy-rescue-1310",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue on Metro Star chassis, Cummins X12 (SVI #1310)",
+   "resource_kind": "spec_guide",
+   "title": "SVI production specification: Waco Fire Department heavy rescue #1310",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/04/WacoTX_1310_26wt_Production-Specification.pdf",
+   "source_date": "04/30/24 (page headers)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder's production spec for a heavy rescue, covering custom chassis, engine, transmission, wheelbase and labels."
+  },
+  {
+   "slug": "svi-lakeside-ca-heavy-rescue-1270",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue on Metro Star chassis, Cummins L9 (SVI #1270)",
+   "resource_kind": "spec_guide",
+   "title": "SVI production specification: Lakeside Fire Protection District heavy rescue #1270",
+   "source_url": "https://svitrucks.com/wp-content/uploads/2024/08/Lakeside_CA_hr_1270_ProductionSpecification.pdf",
+   "source_date": "04/04/23 (page headers)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder's production spec for a heavy rescue, covering chassis, engine, transmission, cab, frame and chassis air system."
+  },
+  {
+   "slug": "ferdinand-in-f550-light-rescue-bid-2026",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Town of Ferdinand, IN (bid spec)",
+   "models": "12 ft aluminum rescue body on customer-supplied 2026 Ford F-550",
+   "resource_kind": "spec_guide",
+   "title": "Town of Ferdinand Fire Department bid for an F550 rescue truck",
+   "source_url": "https://ferdinandindiana.org/wp-content/uploads/2026/08/Fire-Dept-Bid-for-Rescue-Truck-1.pdf",
+   "source_date": "July 23, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Town bid specification for a light rescue body, with chassis, compartments, lighting, light tower, dimensions and required plates."
   }
  ]
 }
