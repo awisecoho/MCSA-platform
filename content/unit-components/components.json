@@ -11333,6 +11333,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State DOT spec for a four wheel drive backhoe loader, written using the Caterpillar 420 and John Deere 310 as the equivalency benchmarks, with engine, loader and backhoe minimums."
+  },
+  {
+   "slug": "fargo-2024-front-load-refuse-truck-rfp",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "City of Fargo ND bid spec (body maker not named)",
+   "models": "28 cu yd front loader on Peterbilt 520 or equal, Denison 219-2303 pump",
+   "resource_kind": "spec_guide",
+   "title": "City of Fargo ND 2024 high compaction front load refuse truck specification",
+   "source_url": "https://download.fargond.gov/0/high_compaction_front_load_refuse_truck_rfp24016.pdf",
+   "source_date": "Dec 4, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a front load packer on a Peterbilt 520 cab-over, covering body and hopper size, lift arms and forks, the Denison vane pump and drive, tailgate locks and warnings, and labeled controls."
   }
  ]
 }

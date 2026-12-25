@@ -12088,6 +12088,36 @@
    "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8339000-05.pdf",
    "source_date": "Rev. Sept 26, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fargo-2024-front-loader-build",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "City of Fargo ND spec",
+   "model": "28 cu yd front loader on Peterbilt 520",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Fargo's 2024 front loader spec calls for a Peterbilt 520 cab-over or equal with a body of at least 28 cu yd plus a 12 cu yd hopper and at least 360 in. long, two 3 by 8 in. lift arms rated for an 8,000 lb container and payload, two 1-1/2 by 51 in. forks, a 9 ft maximum pocket height, a 13 ft 6 in. maximum height with arms raised on a 42 in. rail height, and a Denison single vane pump (219-2303 or equal) on a front crank drive limited to 52 GPM at 1,500 RPM and 2,500 PSI.",
+   "source_label": "City of Fargo ND 2024 high compaction front load refuse truck RFP",
+   "source_url": "https://download.fargond.gov/0/high_compaction_front_load_refuse_truck_rfp24016.pdf",
+   "source_date": "Dec 4, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fargo-2024-front-loader-tailgate-controls",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "City of Fargo ND spec",
+   "model": "28 cu yd front loader on Peterbilt 520",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Fargo's 2024 front loader spec has a one piece top hinged tailgate raised by two cylinders with an orifice fitting that limits descent if hydraulics fail, locked by two lock cylinders with a cab controlled latch and an in-cab light and alarm when it is not fully closed, plus air-over-hydraulic joystick arm and fork controls labeled with direction of travel and a cab controller that shows error codes in text.",
+   "source_label": "City of Fargo ND 2024 high compaction front load refuse truck RFP",
+   "source_url": "https://download.fargond.gov/0/high_compaction_front_load_refuse_truck_rfp24016.pdf",
+   "source_date": "Dec 4, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }
