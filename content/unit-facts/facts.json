@@ -11743,6 +11743,21 @@
    "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-119_purchase_1.5_ton_chassis_with_mounted_side_loading_compactor_body_or_equivalent.pdf",
    "source_date": "Notice July 22, 2021",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tulsa-tac-1177b-sewer-cleaner-build",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor (per City of Tulsa spec)",
+   "model": "Combination sewer cleaner, TAC 1177B",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tulsa's 2022 sewer cleaner spec accepts only a Vactor vacuum unit on a 66,000 lb GVW two-door conventional cab chassis, with a cylindrical debris body of at least 10 cu yd, at least 1,500 gal of certified metered water in cylindrical aluminum cells, a water pump rated 100 GPM at 2,500 PSI, two 38 in. aluminum centrifugal compressors, a 10 ft telescoping boom with 8 ft extensions, 180 degree rotation and 277 in. reach, and a telescoping and rotating reel for up to 1,000 ft of 1 in. hose.",
+   "source_label": "City of Tulsa OK TAC 1177B, high-pressure sewer cleaner and vacuum",
+   "source_url": "https://www.cityoftulsa.org/media/20689/tac-1177b-high-pressure-sewer-cleaner-vacuum.pdf",
+   "source_date": "IFB issued November 18, 2022",
+   "checked_on": "2026-12-25"
   }
  ]
 }

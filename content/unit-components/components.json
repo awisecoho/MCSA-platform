@@ -11077,6 +11077,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid spec for a small side loading compactor that lifts to dump into a rear loader, covering chassis, body size, hydraulics and control locations."
+  },
+  {
+   "slug": "tulsa-tac-1177b-sewer-cleaner-vacuum-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "City of Tulsa OK IFB spec (Vactor vacuum unit required)",
+   "models": "Vactor combination sewer cleaner on a 66,000 lb GVW conventional cab chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Tulsa OK TAC 1177B: high-pressure sewer cleaner and vacuum specification",
+   "source_url": "https://www.cityoftulsa.org/media/20689/tac-1177b-high-pressure-sewer-cleaner-vacuum.pdf",
+   "source_date": "IFB issued November 18, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City IFB spec naming Vactor as the only acceptable vacuum unit, covering chassis rating, debris body, water tank, pump, blower, boom and hose reel."
   }
  ]
 }
