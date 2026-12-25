@@ -17412,6 +17412,230 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Listed as trucks. Dorman wiper module retaining nut."
+  },
+  {
+   "slug": "rugby-truck-hoists-titan",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hoist",
+   "maker": "Rugby Manufacturing",
+   "models": "LR-3510A to LR-2866A low mount and HR-520, HR-540, HR-550 subframe scissor hoists",
+   "resource_kind": "spec_guide",
+   "title": "Rugby truck hoists spec sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1746",
+   "source_date": "2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Titan Truck dealer copy of the Rugby truck hoist catalog, copyright 2016 TBEI. Capacity tables by body length, CA, rear overhang and dump angle."
+  },
+  {
+   "slug": "rugby-twin-telescopic-hoists-titan",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hoist",
+   "maker": "Rugby Manufacturing",
+   "models": "Twin telescopic hoists 1900, 4400, 5500, 6600 and 7700",
+   "resource_kind": "spec_guide",
+   "title": "Rugby twin telescopic conversion hoists spec sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1752",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Titan Truck dealer copy, copyright 2015 TBEI. Hoist mounts low between the frame rails under the dump body."
+  },
+  {
+   "slug": "rugby-titan-series-dump-titan",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Rugby Manufacturing",
+   "models": "Titan Series 10 ft and 12 ft dump bodies",
+   "resource_kind": "spec_guide",
+   "title": "Rugby Titan Series dump body spec sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1763",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Titan Truck dealer copy, copyright 2015 TBEI. Body capacity, side and tailgate heights, weights and matched SF hoists."
+  },
+  {
+   "slug": "rugby-eliminator-lp-titan",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Rugby Manufacturing",
+   "models": "Eliminator LP, Eliminator MD, SR-4016 and HR550 hoists",
+   "resource_kind": "spec_guide",
+   "title": "Rugby Eliminator LP dump bodies and hoists sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1756",
+   "source_date": "2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Titan Truck dealer copy, copyright 2016 TBEI. Class 3-5 dump bodies in carbon steel, stainless and aluminum."
+  },
+  {
+   "slug": "rugby-trailer-hoists-titan",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Rugby Manufacturing",
+   "models": "Trailer hoists TB10DP and TB-8 to TB-20",
+   "resource_kind": "spec_guide",
+   "title": "Rugby trailer hoists spec sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1751",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Titan Truck dealer copy, copyright 2015 TBEI. Hoists designed for dump trailers, capacity at a 45 degree dump angle."
+  },
+  {
+   "slug": "sutphen-heavy-rescue-2018",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Sutphen",
+   "models": "Heavy Rescue",
+   "resource_kind": "product_page",
+   "title": "Sutphen Heavy Rescue brochure",
+   "source_url": "https://www.sutphen.com/wp-content/uploads/heavy-rescue.pdf",
+   "source_date": "2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sutphen heavy duty rescue truck brochure, 2018. Custom cab and chassis, body construction, compartment space, generator and air bottle storage."
+  },
+  {
+   "slug": "ferrara-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Ferrara Fire (REV Group)",
+   "models": "Heavy Rescue on Cinder, Igniter and Inferno chassis",
+   "resource_kind": "product_page",
+   "title": "Ferrara Heavy Rescue specifications sheet",
+   "source_url": "https://ferrarafire.com/wp-content/uploads/2021/01/rescue-Heavy-Rescue-1.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ferrara heavy rescue spec sheet. Chassis choices, extruded aluminum body, walk around or walk-in layouts, generators and options."
+  },
+  {
+   "slug": "e-one-custom-tanker",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "E-ONE",
+   "models": "Custom Tanker on Typhoon or Cyclone chassis",
+   "resource_kind": "product_page",
+   "title": "E-ONE Custom Tanker sheet",
+   "source_url": "https://e-one.com/wp-content/uploads/2025/07/Custom_Tanker_2021.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "E-ONE custom tanker product sheet. Tank capacity, pump, rear and side dumps and portable tank racks."
+  },
+  {
+   "slug": "kme-flatback-tanker-fsa-spec15",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "KME Fire Apparatus",
+   "models": "Flatback tanker on Mack GU433 6x4",
+   "resource_kind": "body_builder",
+   "title": "Florida Sheriffs Association Spec 15 flatback tanker (KME bid spec)",
+   "source_url": "https://www.flsheriffs.org/uploads/KME_FSA_SPEC_15_FBK-MACK-GS.pdf",
+   "source_date": "2015-01",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Florida Sheriffs Association cooperative bid spec 15, January 2015, proposed by KME. Mobile water supply apparatus with full chassis, tank, pump and dump detail."
+  },
+  {
+   "slug": "nhtsa-26v517-report",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "US Truck Body",
+   "models": "20 ft body with Waltco MDV liftgate on 2025 Isuzu NPR HD",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V517 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V517-1639.pdf",
+   "source_date": "2026-08-14",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Truck body builder recall. Waltco MDV liftgate platform deck pins."
+  },
+  {
+   "slug": "nhtsa-26v449-report",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Wabash National",
+   "models": "Wabash Dry Freight Truck Body (2025-2026) with Waltco MDV-30, MDV-40, MDVBG-45",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V449 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V449-4273.pdf",
+   "source_date": "2026-07-14",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Truck body recall. Waltco liftgate deck pins."
+  },
+  {
+   "slug": "nhtsa-26v435-report",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Wabash National",
+   "models": "Wabash Truck Body (2021-2026)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V435 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V435-3155.pdf",
+   "source_date": "2026-07-07",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Truck body recall. Side door stirrup step adhesive mount."
+  },
+  {
+   "slug": "nhtsa-26e081-report-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Fire Research Corp.",
+   "models": "OmniPlex S-Node 22x6 and 8x16 (Safelink) supplied to Spartan Fire, REV Ambulance and Kovatch vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26E081 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E081-5787.pdf",
+   "source_date": "2026-11-16",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Equipment recall on a multiplex node. Can make alarms, HVAC, pump mode and lights unresponsive."
+  },
+  {
+   "slug": "nhtsa-26e081-report-fire",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Fire Research Corp.",
+   "models": "OmniPlex S-Node 22x6 and 8x16 (Safelink) supplied to Spartan Fire and Kovatch vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26E081 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E081-5787.pdf",
+   "source_date": "2026-11-16",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Equipment recall on a multiplex node in Spartan Fire vehicles. Can make alarms, HVAC, pump mode and lights unresponsive."
   }
  ]
 }

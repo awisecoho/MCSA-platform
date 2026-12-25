@@ -18103,6 +18103,202 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V516-4192.pdf",
    "source_date": "2026-08-06",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rugby-scissor-hoist-ratings",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Rugby Manufacturing",
+   "model": "LR-3510A to LR-2866A low mount and HR-520, HR-540, HR-550 subframe scissor hoists",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rugby scissor dump hoists run from about 2.6 to 33.5 tons, rated at 3200 psi on the up cycle and 1000 psi down, with mounting heights from 5 to 10.5 inches and a 3 year warranty.",
+   "source_label": "Rugby truck hoists sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1746",
+   "source_date": "2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rugby-twin-telescopic-classes",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Rugby Manufacturing",
+   "model": "Twin telescopic hoists 1900, 4400, 5500, 6600 and 7700",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rugby twin telescopic hoists 1900, 4400, 5500, 6600 and 7700 are NTEA classes F, H, J, K and L, recommended for dump bodies of 10-18, 14-20, 16-24, 16-24 and 20-28 ft.",
+   "source_label": "Rugby twin telescopic hoist sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1752",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rugby-titan-series-specs",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Rugby Manufacturing",
+   "model": "Titan Series 10 ft and 12 ft dump bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rugby Titan Series dump bodies come in 10 ft (4-5, 5-7 or 6-8 yd) and 12 ft (6-8 yd) sizes with 10 gauge sides and an 8 gauge floor, on SF-26, SF-623, SF-28 or SF-2355 hoists.",
+   "source_label": "Rugby Titan Series sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1763",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rugby-eliminator-lp-specs",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Rugby Manufacturing",
+   "model": "Eliminator LP, Eliminator MD, SR-4016 and HR550 hoists",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Rugby Eliminator LP carbon steel rigid body comes in 2-3 yd (12 inch sides) and 3-4 yd (17 inch sides) sizes, 9'3\" to 12'3\" inside; the SR-4016 and HR550 hoists are NTEA Class 40.",
+   "source_label": "Rugby Eliminator LP sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1756",
+   "source_date": "2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rugby-trailer-hoist-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Rugby Manufacturing",
+   "model": "Trailer hoists TB10DP and TB-8 to TB-20",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rugby makes eight dump trailer hoists, the direct push TB10DP and scissor TB-8 to TB-20, rated about 3.2 to 16.7 tons at a 45 degree dump angle with 3200 psi max up pressure.",
+   "source_label": "Rugby trailer hoists sheet (Titan Truck dealer copy)",
+   "source_url": "https://titantruck.com/pdf/1751",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sutphen-heavy-rescue-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "Heavy Rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Sutphen heavy rescue trucks use a Sutphen custom chassis with a 435 hp Cummins standard, aluminum or stainless bodies with 843 to 906 cu ft of compartments, and PTO or hydraulic generators from 10 to 75 kW.",
+   "source_label": "Sutphen Heavy Rescue brochure (2018)",
+   "source_url": "https://www.sutphen.com/wp-content/uploads/heavy-rescue.pdf",
+   "source_date": "2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferrara-heavy-rescue-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Ferrara Fire (REV Group)",
+   "model": "Heavy Rescue on Cinder, Igniter and Inferno chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ferrara heavy rescues use 3/16 inch extruded aluminum bodies in walk around, walk-in or combined layouts, on chassis from the Cinder and Igniter up to 450 hp to the Inferno up to 600 hp.",
+   "source_label": "Ferrara Heavy Rescue spec sheet",
+   "source_url": "https://ferrarafire.com/wp-content/uploads/2021/01/rescue-Heavy-Rescue-1.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e-one-custom-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "E-ONE",
+   "model": "Custom Tanker on Typhoon or Cyclone chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "E-ONE custom tankers carry 1500 to 3500 gallon tanks with foam cells available, pumps up to 2000 GPM, manual or electric rear and side dumps, and manual or electric portable tank racks.",
+   "source_label": "E-ONE Custom Tanker sheet",
+   "source_url": "https://e-one.com/wp-content/uploads/2025/07/Custom_Tanker_2021.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-flatback-tanker-fsa-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "KME Fire Apparatus",
+   "model": "Flatback tanker on Mack GU433 6x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "This KME flatback tanker spec puts a 2,500 gallon polypropylene tank, a PTO driven Hale AP-50 500 GPM pump and a 10 inch Newton rear dump rated at least 1800 GPM on a Mack GU433 6x4.",
+   "source_label": "Florida Sheriffs Association Spec 15 (KME bid spec)",
+   "source_url": "https://www.flsheriffs.org/uploads/KME_FSA_SPEC_15_FBK-MACK-GS.pdf",
+   "source_date": "2015-01",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v517-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "US Truck Body",
+   "model": "20 ft body with Waltco MDV liftgate on 2025 Isuzu NPR HD",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "On US Truck Body 20 ft bodies on 2025 Isuzu NPR HD trucks, uneven Waltco MDV liftgate cylinders can crack the platform deck pins; Waltco or Hiab centers fit stronger steel pins.",
+   "source_label": "NHTSA recall 26V517 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V517-1639.pdf",
+   "source_date": "2026-08-14",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v449-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Wabash National",
+   "model": "Wabash Dry Freight Truck Body (2025-2026) with Waltco MDV-30, MDV-40, MDVBG-45",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Waltco MDV-30, MDV-40 and MDVBG-45 liftgates on Wabash dry freight truck bodies can move unevenly and crack the deck pins; Hiab facilities replace the pins and bushing kits.",
+   "source_label": "NHTSA recall 26V449 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V449-4273.pdf",
+   "source_date": "2026-07-14",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26v435-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Wabash National",
+   "model": "Wabash Truck Body (2021-2026)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Side door stirrup steps on Wabash truck bodies may come off because the adhesive did not bond to the floor; owners go to a Wabash repair partner for inspection and repair.",
+   "source_label": "NHTSA recall 26V435 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V435-3155.pdf",
+   "source_date": "2026-07-07",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nhtsa-26e081-recall",
+   "unit_types": [
+    "ambulance",
+    "fire-engine"
+   ],
+   "builder": "Fire Research Corp.",
+   "model": "OmniPlex S-Node 22x6 and 8x16 (Safelink) supplied to Spartan Fire, REV Ambulance and Kovatch vehicles",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Fire Research OmniPlex Safelink S-Nodes in Spartan Fire, REV Ambulance and Kovatch vehicles can go idle and leave alarms, HVAC, pump mode and lights unresponsive; nodes with a green dot are the fixed design.",
+   "source_label": "NHTSA recall 26E081 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E081-5787.pdf",
+   "source_date": "2026-11-16",
+   "checked_on": "2026-12-25"
   }
  ]
 }
