@@ -13722,6 +13722,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA acknowledgement for recall 21V-003, filed by Braun Ambulances, on 2019 to 2021 Crestline CCL150 Type I and Type III ambulances whose street side CPR seat belt retractor and D-ring inserts may be crimped wrong."
+  },
+  {
+   "slug": "halcore-24v120-liquidspring-brake-line",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Halcore Group (Horton and AEV)",
+   "models": "Horton and AEV ambulances on 2023 to 2024 Ford F450, F550 and F600 chassis (LiquidSpring rear suspension)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-120 Part 573 report: Horton and AEV LiquidSpring rear suspension brake line rub",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V120-5756.PDF",
+   "source_date": "March 14, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Halcore Group Part 573 report for recall 24V-120 on Horton and AEV ambulances on 2023 to 2024 Ford F450, F550 and F600 chassis with a LiquidSpring rear suspension kit, where the left rear steel brake line can rub the strut mount."
+  },
+  {
+   "slug": "horton-20v291-rear-caliper-flex-line",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Halcore Group (Horton and AEV)",
+   "models": "Horton Type I and Type III ambulances, 2018 to 2020 (LiquidSpring suspension)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-291 Part 573 report: Horton LiquidSpring rear brake caliper flexible line wear",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V291-9687.PDF",
+   "source_date": "May 27, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Halcore Group Part 573 report for recall 20V-291 on 2018 to 2020 Horton Type I and Type III ambulances with LiquidSpring suspension (parts DS135RS3A, DS135RS3AF and DS135RS3-DM) whose rear brake caliper flexible line can wear against suspension parts."
+  },
+  {
+   "slug": "aev-14v767-ricon-lift-pivot-plate",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Halcore Group (Horton and AEV)",
+   "models": "AEV ambulance wheelchair van, 2006 to 2013 (optional Ricon S-Series lift)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-767 Part 573 report: AEV ambulance wheelchair van Ricon S-Series lift pivot plate cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V767-7519.PDF",
+   "source_date": "December 2, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Halcore Group Part 573 report for recall 14V-767 on 2006 to 2013 AEV ambulance wheelchair vans with the optional Ricon S-Series wheelchair lift, whose platform pivot plate can crack while stowed."
+  },
+  {
+   "slug": "aev-16v703-evs-seat-tracks",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Halcore Group (Horton and AEV)",
+   "models": "AEV Traumahawk ambulance, 2016 to 2017 (EVS seats)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-703 Part 573 report: AEV Traumahawk EVS seat track release",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V703-1225.PDF",
+   "source_date": "September 29, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Halcore Group Part 573 report for recall 16V-703 on 2016 to 2017 AEV Traumahawk ambulances with EVS seats whose seat tracks may release in a sudden stop."
+  },
+  {
+   "slug": "aev-15v694-attendant-belt-cable",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Halcore Group (Horton and AEV)",
+   "models": "AEV Type II ambulances, 2008 to 2014 (rear facing attendant seat belt)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-694 Part 573 report: AEV Type II attendant seat belt steel cable fatigue",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V694-2184.PDF",
+   "source_date": "March 29, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Halcore Group Part 573 report for recall 15V-694 on 2008 to 2014 AEV Type II ambulances whose rear facing attendant seat belt steel cable (parts BELT-IPT3BOX and BELT-IPT3PED) can fatigue and separate."
+  },
+  {
+   "slug": "horton-16v625-cool-tech-fan-controller",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Halcore Group (Horton and AEV)",
+   "models": "Horton ambulance 623, 603, 553, 503, 457, 453 and Change Over, 2013 to 2016 (Cool-Tech A/C)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-625 Part 573 report: Horton Cool-Tech condenser fan controller water intrusion",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V625-2210.PDF",
+   "source_date": "August 24, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Halcore Group Part 573 report for recall 16V-625 on 2013 to 2016 Horton ambulances whose Cool-Tech air conditioning condenser fan controller harness was not sealed, letting water in, with the warning sign and the Revision D replacement."
+  },
+  {
+   "slug": "coach-equipment-25v772-qstraint-retractor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Coach and Equipment Mfg. Corp.",
+   "models": "Coach and Equipment Phoenix bus, 2025 (QSTRAINT wheelchair restraints)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V-772 Part 573 report: Coach and Equipment Phoenix QSTRAINT wheelchair restraint auto-lock",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V772-1110.pdf",
+   "source_date": "November 10, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Coach and Equipment Part 573 report for recall 25V-772 on 2025 Phoenix buses with QSTRAINT QRT-MAX (Q8-6209) and QRT-DELUXE (Q8-6200) wheelchair restraint retractors that may not auto-lock."
   }
  ]
 }

@@ -14705,6 +14705,111 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCAK-21V003-3087.pdf",
    "source_date": "January 8, 2021",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "halcore-24v120-brake-line",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Horton and AEV)",
+   "model": "Horton and AEV ambulances on 2023 to 2024 Ford F450, F550 and F600 chassis (LiquidSpring rear suspension)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-120 (Halcore Group Part 573 report March 14, 2024) covers Horton Emergency Vehicles and AEV ambulances on 2023 to 2024 Ford F450, F550 and F600 chassis built August 21, 2023 to January 24, 2024 and fitted with a LiquidSpring rear suspension kit. When the rear suspension is lowered, the left rear factory steel brake line can contact the strut mount and wear a hole, causing fluid loss and loss of brakes. The report notes LiquidSpring part numbers are the same for the 2022 and 2023 to 2024 kits and differ only by revision. An authorized REV or Horton dealer replaces the brake line and bracketry at no cost, and owners who already paid can seek reimbursement.",
+   "source_label": "NHTSA recall 24V-120 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V120-5756.PDF",
+   "source_date": "March 14, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-20v291-flex-line",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Horton and AEV)",
+   "model": "Horton Type I and Type III ambulances, 2018 to 2020 (LiquidSpring suspension)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-291 (Halcore Group Part 573 report May 27, 2020) covers 2018 to 2020 Horton Emergency Vehicles Type I and Type III ambulances built January 30, 2018 to April 2, 2020 with LiquidSpring LS suspension systems, parts DS135RS3A, DS135RS3AF and DS135RS3-DM. The rear brake caliper flexible line can wear from contact with suspension parts because of how it was routed when the suspension kit was installed, and continued use may cause partial or complete loss of the rear service brakes. The lines are inspected and modified free of charge.",
+   "source_label": "NHTSA recall 20V-291 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V291-9687.PDF",
+   "source_date": "May 27, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-14v767-ricon-lift",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Horton and AEV)",
+   "model": "AEV ambulance wheelchair van, 2006 to 2013 (optional Ricon S-Series lift)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-767 (Halcore Group Part 573 report December 2, 2014) covers 2006 to 2013 American Emergency Vehicles ambulance wheelchair vans built March 1, 2006 to March 31, 2013 on which AEV installed the optional Ricon S-Series wheelchair lift. The platform pivot plate can crack while the lift is stowed, and the crack can grow until the rear of the pivot plate separates, which may leave the lift inoperable and unsafe for the operator. Ricon provides a field modification instruction and the material at no charge, and lift owners are responsible for doing the fix.",
+   "source_label": "NHTSA recall 14V-767 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V767-7519.PDF",
+   "source_date": "December 2, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-16v703-seat-tracks",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Horton and AEV)",
+   "model": "AEV Traumahawk ambulance, 2016 to 2017 (EVS seats)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 16V-703 (Halcore Group Part 573 report September 29, 2016) covers 2016 to 2017 American Emergency Vehicles Traumahawk ambulances built August 1 to September 28, 2016 with seats from EVS Ltd whose seat tracks were made by Dometic between March 22 and August 29, 2016. Some seat tracks may let the seat release unexpectedly in rapid deceleration, so in a crash the seat could move forward and increase the severity of injury. EVS supplies replacement seat tracks.",
+   "source_label": "NHTSA recall 16V-703 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V703-1225.PDF",
+   "source_date": "September 29, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-15v694-belt-cable",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Horton and AEV)",
+   "model": "AEV Type II ambulances, 2008 to 2014 (rear facing attendant seat belt)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 15V-694 (Halcore Group Part 573 report March 29, 2016) covers 2008 to 2014 American Emergency Vehicles Type II ambulances built February 1, 2008 to August 1, 2014. The flexible steel cable that connects the safety belt outside the rear facing attendant seat, parts BELT-IPT3BOX and BELT-IPT3PED, can bend sharply as people slide across it getting in and out of the seat and can fatigue and separate, reducing seat belt effectiveness in a crash. Owners are asked to inspect the part right away and contact AEV for a replacement sleeve encased webbed belt, installation and reimbursement instructions.",
+   "source_label": "NHTSA recall 15V-694 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V694-2184.PDF",
+   "source_date": "March 29, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-16v625-fan-controller",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Halcore Group (Horton and AEV)",
+   "model": "Horton ambulance 623, 603, 553, 503, 457, 453 and Change Over, 2013 to 2016 (Cool-Tech A/C)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 16V-625 (Halcore Group Part 573 report August 24, 2016) covers 2013 to 2016 Horton ambulance models 623, 603, 553, 503, 457, 453 and Change Over built November 29, 2013 to March 1, 2016. The wiring harness for the Cool-Tech air conditioning condenser fan electronic controller (supplier C-Storm Electronics) was not sealed well, so water can get into the controller housing, with a possibility of fire; erratic operation or continual running of the condenser fans is the warning sign. Horton replaces the controller assemblies free of charge with Revision D, which has potted boards, weather tight connectors and reverse polarity protection.",
+   "source_label": "NHTSA recall 16V-625 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V625-2210.PDF",
+   "source_date": "August 24, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "coach-equipment-25v772-retractor",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Coach and Equipment Mfg. Corp.",
+   "model": "Coach and Equipment Phoenix bus, 2025 (QSTRAINT wheelchair restraints)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-772 (Coach and Equipment Part 573 report November 10, 2025, Penn Yan, NY) covers 2025 Coach and Equipment Phoenix buses built July 1 to October 31, 2025 with QSTRAINT QRT-MAX (part Q8-6209) and QRT-DELUXE (part Q8-6200) wheelchair restraints whose retractors were made May 7 to September 10, 2025. The retractors may intermittently fail to auto-lock when a wheelchair is installed, so a secured wheelchair may become unsecured and the occupant could be hurt in a crash. Affected retractors are replaced free through QSTRAINT; remedy parts carry different lot numbers, and owners who already paid may be reimbursed.",
+   "source_label": "NHTSA recall 25V-772 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V772-1110.pdf",
+   "source_date": "November 10, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
