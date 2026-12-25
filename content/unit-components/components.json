@@ -13106,6 +13106,134 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Vac-Tron Equipment Part 573 report for recall 20V-059 on 2016 to 2020 LP, AIR and CV series vacuum excavator trailers that do not meet FMVSS 108 lighting and conspicuity rules, listing each model and build window."
+  },
+  {
+   "slug": "e-one-17v739-hale-relief-valve-ring",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "E-ONE",
+   "models": "Cyclone 2, Quest and Typhoon 2013 to 2017, plus E-ONE units on Freightliner, International and Kenworth chassis",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-739 Part 573 report: E-ONE Hale manual pressure relief valve retaining ring",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V739-7568.PDF",
+   "source_date": "December 7, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "E-ONE Part 573 report for recall 17V-739 on fire apparatus with a Hale manual pressure relief valve whose retaining ring may be plated steel instead of stainless, with the valve and repair kit part numbers and each model build window."
+  },
+  {
+   "slug": "rosenbauer-20v108-hale-smart-foam",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Foam system",
+   "maker": "Rosenbauer America",
+   "models": "Commander, 2016 to 2019",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-108 Part 573 report: Rosenbauer Commander Hale Smart foam 6.5-12v system overheating",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V108-5246.PDF",
+   "source_date": "February 25, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer America Part 573 report for recall 20V-108 on 2016 to 2019 Commander apparatus whose Hale Smart foam 6.5-12v pump system can overheat, with the recalled assembly part number and the 24v replacement remedy."
+  },
+  {
+   "slug": "rosenbauer-20v779-vista-iv-display",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Rosenbauer America",
+   "models": "Commercial 2020 to 2021, Commander 2018 to 2021, Warrior 2020 and Avenger 2020",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-779 Part 573 report: Rosenbauer Weldon Vista IV display lock up",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V779-7440.PDF",
+   "source_date": "April 6, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer America Part 573 report for recall 20V-779 on Commercial, Commander, Warrior and Avenger apparatus whose Weldon Vista IV display can lock up, with the Rosenbauer and Weldon part numbers."
+  },
+  {
+   "slug": "rosenbauer-20v728-aerial-pto",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Rosenbauer America",
+   "models": "Aerial, 2018 to 2020 (Muncie MC1A PTO)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-728 Part 573 report: Rosenbauer Aerial Muncie MC1A power take-off disengaging",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V728-1529.PDF",
+   "source_date": "November 23, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer America Part 573 report for recall 20V-728 on 2018 to 2020 Rosenbauer Aerial units whose Muncie MC1A power take-off can disengage and stop aerial hydraulics, listing the four Rosenbauer and Muncie part numbers."
+  },
+  {
+   "slug": "rosenbauer-20v040-ifs-shock-mount",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Rosenbauer America",
+   "models": "Commander, 2014 to 2019",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-040 Part 573 report: Rosenbauer Commander independent front suspension upper shock mount",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V040-8166.PDF",
+   "source_date": "January 23, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer America Part 573 report for recall 20V-040 on 2014 to 2019 Commander apparatus with a loose upper shock mount on the independent front suspension module, with the bolt, washer and shim remedy."
+  },
+  {
+   "slug": "rosenbauer-22v025-meritor-pinion",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Rosenbauer America",
+   "models": "Warrior 2020 to 2021, Commander 2013 and 2020 to 2022, Avenger 2020",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-025 Part 573 report: Rosenbauer Meritor 180 series rear axle carrier pinion",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V025-3025.PDF",
+   "source_date": "April 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer America Part 573 report for recall 22V-025 on Warrior, Commander and Avenger apparatus with a Meritor 180 series rear axle carrier whose drive pinion may fracture, with the mileage-based remedy steps."
+  },
+  {
+   "slug": "rosenbauer-22v001-cummins-x12-fuel-tubes",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Rosenbauer America",
+   "models": "Commander 2018 to 2021, Warrior 2018 to 2020 and Commercial 114SD 2020 to 2022 (Cummins X12)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-001 Part 573 report: Rosenbauer Cummins X12 fuel rail to injector tubes",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V001-2894.PDF",
+   "source_date": "January 1, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer America Part 573 report for recall 22V-001 on Commander, Warrior and Commercial 114SD apparatus with Cummins X12 engines whose fuel tubes for cylinders 4 to 6 may crack, with the engine part numbers and the mileage-based Cummins remedy."
+  },
+  {
+   "slug": "rosenbauer-21v290-code3-tail-lamp",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "Rosenbauer America",
+   "models": "Commander, Warrior and Commercial units 2015 to 2021 (Code 3 79STTRBZ lamp)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-290 Part 573 report: Rosenbauer Code 3 7x9 stop-tail-turn-reverse LED lamp too bright",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V290-9441.PDF",
+   "source_date": "April 23, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer America Part 573 report for recall 21V-290 on Commander, Warrior and Commercial units with the Code 3 79STTRBZ all-in-one rear lamp that exceeds FMVSS 108 candela limits, listing each model and build window and the filter kit part number."
   }
  ]
 }
