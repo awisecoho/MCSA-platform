@@ -7130,6 +7130,81 @@
    "source_url": "https://www.barrington.nh.gov/sites/g/files/vyhlif2766/f/bids/20220119_sixwheel_allegiance.pdf",
    "source_date": "09/2017",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "truvac-trxx-flxx-serial-plate",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor (TRUVAC)",
+   "model": "TRXX, FLXX",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "TRUVAC's TRXX and FLXX operation manuals say the serial plate is on the passenger side near the controls or the water heater (if equipped), options may hide it from view, and the unit serial number also appears on the chassis door tag.",
+   "source_label": "TRUVAC TRXX and FLXX Operation & Maintenance Manuals",
+   "source_url": "https://www.vactor.com/hubfs/6860826/514294_TRXX_%20manual_r6.pdf",
+   "source_date": "Release 6, 9-16-2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "truvac-flxx-excavation-pressure",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor (TRUVAC)",
+   "model": "FLXX-S, FLXX-C",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "TRUVAC's FLXX manual rates the standard water system at 10 gpm at 3,000 psi and says that when excavating 18 inches down, the water pressure limit is 1,500 psi.",
+   "source_label": "TRUVAC FLXX Operation & Maintenance Manual 513867",
+   "source_url": "https://www.vactor.com/hubfs/6860826/513867_TV_FLXX_manual_r8.pdf",
+   "source_date": "Release 8, 2-4-2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-revel-cert-label",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "Revel, Revel Sport",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's Revel and Revel Sport operator's manuals say the Vehicle Certification Label, which shows the chassis VIN and the Winnebago serial number, is on the lower driver side armrest panel, driver door, or driver side door jamb depending on model, and the Occupant and Cargo Carrying Capacity Label is in the driver's area next to or near it.",
+   "source_label": "Winnebago Revel operator's manual (Part No. 161500-24-015)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/2024%20Revel.pdf",
+   "source_date": "Rev. 2408240910",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jayco-redhawk-2021-weight-labels",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Jayco",
+   "model": "Redhawk Class C, 2021",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Jayco's 2021 Redhawk owner's manual says the weight and capacity labels, including the federal certification label and the yellow OCCC label, are on the inward-facing surface of the main entry door or on the lower sidewall left of the driver's seat. It refers to a 9-digit Jayco serial number.",
+   "source_label": "2021 Jayco Redhawk Owner's Manual, Rev. A",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/2021%20Jayco%20Redhawk%20OM%20Color%20RevA.pdf",
+   "source_date": "2021 Rev. A",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tiffin-allegro-bus-labels-2026",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin",
+   "model": "Allegro Bus, 2026",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Tiffin's 2026 Allegro Bus owner's manual says the serial number is on the side of the dashboard, the FMVSS label is at the motorhome door entry, and weight and GCWR information is on a sticker inside the motorhome closet.",
+   "source_label": "Tiffin Allegro Bus 2026 Owner's Manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/Allegro-Bus-Owners-Manual-2026-Final.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -6591,6 +6591,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Stoughton repair procedure for cracks in the rear door opening corners of steel version 1 roll-up door trailers, with a gusset kit for all units."
+  },
+  {
+   "slug": "truvac-trxx-om-manual",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor (TRUVAC)",
+   "models": "TRXX (Kubota diesel, 49 and 64 HP)",
+   "resource_kind": "manual",
+   "title": "TRUVAC TRXX Operation & Maintenance Manual (file 514294, release 6)",
+   "source_url": "https://www.vactor.com/hubfs/6860826/514294_TRXX_%20manual_r6.pdf",
+   "source_date": "Release 6, 9-16-2024 (pages effective April 4, 2025)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor operation and maintenance manual for the TRUVAC TRXX trailer vacuum excavator. It gives the serial plate location, a positive displacement blower that can convey material more than 600 feet, and a water pump rated 5 gpm at 3,000 psi."
+  },
+  {
+   "slug": "truvac-flxx-om-manual",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor (TRUVAC)",
+   "models": "FLXX-S, FLXX-C",
+   "resource_kind": "manual",
+   "title": "TRUVAC FLXX Operation & Maintenance Manual 513867, Release 8",
+   "source_url": "https://www.vactor.com/hubfs/6860826/513867_TV_FLXX_manual_r8.pdf",
+   "source_date": "Release 8, 2-4-2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor operation and maintenance manual for the TRUVAC FLXX vacuum excavator, with the serial plate location, a standard water system rated 10 gpm at 3,000 psi and pressure limits for excavation."
+  },
+  {
+   "slug": "winnebago-revel-2024-operators-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago",
+   "models": "Revel (44E Mercedes-Benz AWD Sprinter van chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago Revel operator's manual (2024 file, Part No. 161500-24-015)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/2024%20Revel.pdf",
+   "source_date": "Rev. 2408240910",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual for the Revel Class B camper van on the Mercedes-Benz AWD Sprinter, including where the Vehicle Certification Label and the Occupant and Cargo Carrying Capacity Label are."
+  },
+  {
+   "slug": "winnebago-revel-sport-2026-operators-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Winnebago",
+   "models": "Revel Sport (Mercedes-Benz AWD Sprinter van chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago Revel Sport operator's manual (2026 file, Part No. 161500-26-002)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202026/26Revel_Sport.pdf",
+   "source_date": "Rev. 2603260210",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual for the Revel Sport camper van, with the same Vehicle Certification Label and cargo capacity label guidance as the Revel."
+  },
+  {
+   "slug": "jayco-class-c-my27-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Jayco Class C motorhomes, model year 2027",
+   "resource_kind": "manual",
+   "title": "Jayco Class C Owner's Manual, MY27",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/657-Jayco-C---Book-MY27.pdf",
+   "source_date": "MY27",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco owner's manual for its 2027 Class C motorhomes. It says the occupant and cargo carrying capacity label is on the inward-facing surface of the main entry door and on the lower sidewall left of the driver's seat, and asks owners to record the 17-digit chassis VIN and 8-digit serial number."
+  },
+  {
+   "slug": "jayco-redhawk-2021-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Redhawk Class C, 2021",
+   "resource_kind": "manual",
+   "title": "2021 Jayco Redhawk Owner's Manual, Rev. A",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/2021%20Jayco%20Redhawk%20OM%20Color%20RevA.pdf",
+   "source_date": "2021 Rev. A",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco owner's manual for the 2021 Redhawk Class C motorhome, with weight and capacity label locations and a separate chassis guide."
+  },
+  {
+   "slug": "tiffin-allegro-bus-2026-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Tiffin",
+   "models": "Allegro Bus (Freightliner chassis), 2026",
+   "resource_kind": "manual",
+   "title": "Tiffin Allegro Bus 2026 Owner's Manual",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/Allegro-Bus-Owners-Manual-2026-Final.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Tiffin owner's manual for the 2026 Allegro Bus diesel pusher on a Freightliner chassis, with serial number, FMVSS label and weight sticker locations."
   }
  ]
 }
