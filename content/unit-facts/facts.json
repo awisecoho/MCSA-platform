@@ -11638,6 +11638,81 @@
    "source_url": "https://doa.louisiana.gov/media/ufdjk4ty/4400017445-base-model-price-list-pages-1-3-revised.pdf",
    "source_date": "October 18, 2021 (page 1); July 1, 2018 (pages 2 and 3)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "warwick-ri-2022-061-ambulance-label-and-plate-spots",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "City of Warwick RI spec",
+   "model": "Type 1 ambulance on 2022 Ford F-550 4x4",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Warwick's 2022 Type 1 ambulance spec calls for a label next to the DEF fill saying the fill is for DEF only, two mounting holes for the rear license plate on the streetside of the rear riser with an LED plate light, red reflectors on every patient compartment entry door, and a 2 x 12 in. strip of red Scotchlite across the top of each entry door.",
+   "source_label": "City of Warwick RI Bid2022-061, Type 1 ambulance",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-061_fire_apparatus_-_type_1_ambulance.pdf",
+   "source_date": "Notice June 15, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "warwick-ri-2022-061-ambulance-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "City of Warwick RI spec",
+   "model": "Type 1 ambulance on 2022 Ford F-550 4x4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Warwick's 2022 Type 1 ambulance spec calls for a 2022 Ford F-550 4x4 with a 193 in. wheelbase and 6.7L Power Stroke diesel, a module at least 167 in. long with at least 72 in. headroom, a centered Stryker Power Load with a Stryker Power-Pro XT cot and a yellow cot safety hook on the floor near the rear doors, an Intelliplex (or equal) electrical system, a Vanner 1050CUL inverter and charger, a 20A Kussmaul shoreline inlet, Vi-Tech body mounts, Ford QVM certification and compliance with KKK-A-1822F Change Notice 11.",
+   "source_label": "City of Warwick RI Bid2022-061, Type 1 ambulance",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-061_fire_apparatus_-_type_1_ambulance.pdf",
+   "source_date": "Notice June 15, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "warwick-ri-2022-063-mid-mount-build",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "City of Warwick RI spec",
+   "model": "95 ft mid-mount aerial platform",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Warwick's 95 ft mid-mount platform spec calls for cab, chassis, body and aerial from one manufacturer, a custom flat-roof cab, a Cummins X15 at 565 hp with an EVS4000 transmission, a 22,800 lb front axle and 54,000 lb rear tandem, a 65 gal stainless fuel tank and 5 gal DEF tank, dual 4 in. NST inlets feeding a 1,250 GPM platform monitor, and four outrigger pad extensions of 15 x 20 x 0.5 in.",
+   "source_label": "City of Warwick RI Bid2022-063, 95 ft mid-mount aerial platform",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-063_fire_apparatus_-_95_mid-mount_aerial_platform.pdf",
+   "source_date": "Notice June 15, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "warwick-ri-2022-063-mid-mount-tags",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "City of Warwick RI spec",
+   "model": "95 ft mid-mount aerial platform",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Warwick's 95 ft mid-mount platform spec requires a seating capacity tag for four occupants (location not given), PULL tags on the interior latch handle extensions of the L3 and R3 double doors, red and fluorescent yellow-green chevron striping on the rear of the body, both outriggers and the lower cab door panels, and yellow perimeter marking on standing and walking areas above 48 in.",
+   "source_label": "City of Warwick RI Bid2022-063, 95 ft mid-mount aerial platform",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-063_fire_apparatus_-_95_mid-mount_aerial_platform.pdf",
+   "source_date": "Notice June 15, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "warwick-ri-2022-031-side-loader-build",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "City of Warwick RI spec",
+   "model": "33 cu yd automated side loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Warwick's automated side loader spec calls for a 33 cu yd right-hand body, with at least 27 cu yd in the body excluding the hopper, a 6 cu yd tailgate and 6.5 cu yd hopper. The joystick arm handles 36 to 95 gal carts, reaches 144 in. to cart center, lifts 1,000 lb at full and minimum reach, and dumps at 107 7/8 in. and 47 degrees. Hydraulics are two Denison T6DC vane pumps (body 20 gpm at 3,000 psi, arm 13 gpm at 2,100 psi), with an Allison 4500 RDS, at least 355 hp and 1,260 lb-ft, and 20,000 lb front and 52,000 lb rear axles.",
+   "source_label": "City of Warwick RI Bid2022-031, automated side loader refuse vehicle",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-031_purchase_automated_side_-_loader_refuse_vehicle.pdf",
+   "source_date": "Notice May 6, 2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }

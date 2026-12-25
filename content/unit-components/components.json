@@ -10997,6 +10997,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Maker base model list on a state contract, giving model numbers with chassis, GVWR, pump and tank size and aerial height."
+  },
+  {
+   "slug": "warwick-ri-2022-061-type-1-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "City of Warwick RI bid spec (builder not named)",
+   "models": "2022 Ford F-550 4x4, 193 in. wheelbase, 6.7L Power Stroke; 167 in. module",
+   "resource_kind": "spec_guide",
+   "title": "City of Warwick RI Bid2022-061: Type 1 ambulance specification",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-061_fire_apparatus_-_type_1_ambulance.pdf",
+   "source_date": "Notice June 15, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a Type 1 ambulance on a Ford F-550 4x4, covering the module, Stryker cot and Power Load, electrical system, KKK-A-1822F compliance and label and plate locations."
+  },
+  {
+   "slug": "warwick-ri-2022-063-95ft-mid-mount-platform-spec",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "City of Warwick RI bid spec (builder not named)",
+   "models": "95 ft mid-mount aerial platform on a custom cab, Cummins X15",
+   "resource_kind": "spec_guide",
+   "title": "City of Warwick RI Bid2022-063: 95 ft mid-mount aerial platform specification",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-063_fire_apparatus_-_95_mid-mount_aerial_platform.pdf",
+   "source_date": "Notice June 15, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a 95 ft mid-mount platform covering the frame, cab, axles, engine, outriggers, waterway and required tags and striping."
+  },
+  {
+   "slug": "warwick-ri-2022-031-automated-side-loader-spec",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "City of Warwick RI bid spec (builder not named)",
+   "models": "33 cu yd automated right-hand side loader",
+   "resource_kind": "spec_guide",
+   "title": "City of Warwick RI Bid2022-031: automated side loader refuse vehicle specification",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-031_purchase_automated_side_-_loader_refuse_vehicle.pdf",
+   "source_date": "Notice May 6, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for an automated side loader covering body capacity, arm reach and lift, hydraulic pumps, transmission, engine and axle ratings."
   }
  ]
 }
