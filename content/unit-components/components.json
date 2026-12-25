@@ -11397,6 +11397,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Builder owner's manual for the 2026 Wayfarer, with where the federal standards label, weight information label, RVIA label, LP warning label and Tiffin serial number are found, and a Lippert hydraulic leveling section."
+  },
+  {
+   "slug": "entegra-2022-anthem-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Entegra Coach",
+   "models": "2022 Anthem",
+   "resource_kind": "manual",
+   "title": "Entegra Coach 2022 Anthem owner's manual (Rev. A)",
+   "source_url": "https://data.entegracoach.com/media/k5jp4htg/2022-entegra-anthem-om-color-reva.pdf",
+   "source_date": "2022 model year, Rev. A",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder owner's manual for the 2022 Anthem, with where the weight and federal certification labels are posted, the 17 digit chassis VIN and 9 digit serial number, and sections on hydraulic and Trueline leveling and electric slide rooms."
   }
  ]
 }

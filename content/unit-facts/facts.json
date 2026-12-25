@@ -12178,6 +12178,21 @@
    "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2023/07/2026-Wayfarer-Owner-Manual_Final.pdf",
    "source_date": "2026 model year (no print date)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "entegra-2022-anthem-weight-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Entegra Coach",
+   "model": "2022 Anthem",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Entegra's 2022 Anthem manual says the weight labels, including the Federal Certification label and the occupant and cargo carrying capacity label, are on the inward facing surface of the main entry door and on the lower sidewall left of the driver's seat, and it refers to a 17 digit chassis VIN and a 9 digit coach serial number.",
+   "source_label": "Entegra Coach 2022 Anthem owner's manual, Rev. A (0214769.2022)",
+   "source_url": "https://data.entegracoach.com/media/k5jp4htg/2022-entegra-anthem-om-color-reva.pdf",
+   "source_date": "2022 model year, Rev. A",
+   "checked_on": "2026-12-25"
   }
  ]
 }
