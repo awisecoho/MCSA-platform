@@ -4652,6 +4652,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "MoDOT's 2010 operator course for the TowPlow, hosted on an AASHTO site: cleared path, pintle hook rating, hydraulic pressure, electrical plugs and mirror needs."
+  },
+  {
+   "slug": "versalift-vst-8000-9500-i-om",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift (Time Manufacturing)",
+   "models": "VST-8000-I, VST-8500-I, VST-9000-I, VST-9500-I",
+   "resource_kind": "manual",
+   "title": "Versalift VST-8000/8500/9000/9500-I operator's manual, part 39026-03 (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-8000-8500-9000-9500-I.pdf",
+   "source_date": "February 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Time Manufacturing's operator's manual for the large Versalift VST-I insulated booms, with per-model reach, platform height, working height, platform and jib capacity and insulation options."
+  },
+  {
+   "slug": "versalift-sst-36-n-ne-om",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift (Time Manufacturing)",
+   "models": "SST-36-N-01, SST-36-NE-01",
+   "resource_kind": "manual",
+   "title": "Versalift SST-36-N/NE operator's manual, part 39045-01 (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/04/Versalift-SST-36-NE.pdf",
+   "source_date": "December 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator's manual for the non-insulated Versalift SST-36 (side or end mounted platform), with heights, reach and platform capacity."
+  },
+  {
+   "slug": "versalift-tel-29-n-ne-om",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Versalift (Time Manufacturing)",
+   "models": "TEL-29-N, TEL-29-NE",
+   "resource_kind": "manual",
+   "title": "Versalift TEL-29-N/NE operator's manual, part 22011-12 (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/05/Versalift-TEL-29-NE.pdf",
+   "source_date": "February 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Operator's manual for the non-insulated Versalift TEL-29 telescopic lift (side or end mounted platform), with heights, reach and platform capacity."
+  },
+  {
+   "slug": "terex-achiever-tc55-tracked-spec",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Terex Utilities (Optima TC-55 on a tracked carrier)",
+   "models": "Achiever TC-55, Hi-Ranger Optima TC-55",
+   "resource_kind": "spec_guide",
+   "title": "Achiever TC-55 58 ft tracked aerial with jib specifications (dealer copy, Custom Truck One Source)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2022/08/Achiever-TC-55-Specifications-3-Jul-29-2022.pdf",
+   "source_date": "July 29, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Spec sheet for the TC-55 aerial on a rubber-track carrier: 58 ft working height, 40 ft side reach, 700 lb basket, 1,500 lb jib, ANSI A92.2 Category C standard with a Category B option."
+  },
+  {
+   "slug": "terex-optima-tc-series-page",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Terex Utilities",
+   "models": "Optima TC50, TC55, TCX50, TCX55, TCX60",
+   "resource_kind": "product_page",
+   "title": "Terex Utilities Optima TC series product page",
+   "source_url": "https://www.terex.com/utilities/en/products/nonovercenter/tc-series",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Terex's product page for the non-overcenter Optima TC and TCX insulated aerials; lists the five models with a 700 lb platform capacity and 2,000 lb material handling capacity."
   }
  ]
 }

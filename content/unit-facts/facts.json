@@ -5254,6 +5254,201 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V104-9142.pdf",
    "source_date": "February 26, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "versalift-vst-i-insulation-ratings",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Versalift",
+   "model": "VST-8000-I to VST-9500-I",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Versalift's VST-8000/8500/9000/9500-I operator's manual (39026-03, Feb 2017) says the standard outer and inner boom assembly is tested and certified for electrical work at 46 kV and below under ANSI A92.2. Category B (46 or 69 kV) and Category A (up to 345 kV, 138 kV on the VST-9500-I) are options, and the Category D option is not designed for gloving work. Platform capacity is 800 lb (600 lb on the VST-9500-I), less with a jib.",
+   "source_label": "Versalift VST-8000/8500/9000/9500-I operator's manual 39026-03",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Versalift-VST-8000-8500-9000-9500-I.pdf",
+   "source_date": "February 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "versalift-sst-tel-non-insulated",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Versalift",
+   "model": "SST-36-N/NE and TEL-29-N/NE",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Versalift's SST-36 (39045-01) and TEL-29 (22011-12) operator's manuals say these lifts have no insulating value, and that the fiberglass platform has none with or without a liner. They are not rated for work near energized lines, unlike the insulated VST-I models. Standard platform capacity is 350 lb on the SST-36 and 300 lb on the TEL-29.",
+   "source_label": "Versalift SST-36 and TEL-29 operator's manuals",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/04/Versalift-SST-36-NE.pdf",
+   "source_date": "December 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v386-at-park-interlock",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AT Series aerial devices 2014 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V386 (Altec CSN-3331, June 12, 2026) covers 2014 to 2026 Altec AT Series aerial devices. Some units with JEMS were built without the transmission park interlock in the work order, so the aerial can run with the chassis out of Park. Altec updates the harness and control modules so the ePTO needs the transmission in Park, at no charge.",
+   "source_label": "NHTSA Part 573 report 26V386",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V386-9367.pdf",
+   "source_date": "June 12, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v637-platform-access-step",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AA, AN, AM Series, A-Class, Digger Derrick 2020 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V637 (Altec CSN-3374, Oct 2, 2026) covers Altec AA Series (2020 to 2026), AN Series (2021 to 2026), AM Series (2023 to 2026), A-Class (2024 to 2025) and Digger Derricks (2024 to 2026). The turntable mounted platform access step may have a weak weld between the step tube and mounting plate and could separate. Altec replaces the steps at no charge.",
+   "source_label": "NHTSA Part 573 report 26V637",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V637-9544.pdf",
+   "source_date": "October 2, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v310-ground-estop",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AM, AA, LR, TA, L, AN, AT Series 2020 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V310 (Altec CSN-3322, July 1, 2026) covers some Altec AM, AA, LR, TA, L, AN and AT Series aerial devices. With the unit in ePTO mode, incorrect wiring can keep the ground level emergency stop from halting hydraulic functions. Altec inspects and tests the stop and corrects the wiring at no charge.",
+   "source_label": "NHTSA Part 573 report 26V310",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V310-8416.pdf",
+   "source_date": "July 1, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v243-am-turntable-estop",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AM Series aerial devices 2025 to 2026 (custom option)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V243 (Altec CSN-3307, Apr 16, 2026) covers 2025 to 2026 Altec AM Series aerial devices with a custom option. A wrongly built harness keeps the upper or lower controls selector powered, so the turntable emergency stop does not halt motion until the interlock or selector is released. Altec supplies a harness with a diode at no charge.",
+   "source_label": "NHTSA Part 573 report 26V243",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V243-6792.pdf",
+   "source_date": "April 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v617-boom-stow-neutral",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "TA Series 2023 to 2025, Digger Derrick 2021 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V617 (Altec CSN-3370, Sept 24, 2026) covers some 2023 to 2025 Altec TA Series aerial devices and 2021 to 2026 Digger Derricks. The backbone harness was not wired for the boom stow auto-neutral function, so the truck can be shifted into gear with the boom out of stow. Altec corrects the power distribution module wiring at no charge.",
+   "source_label": "NHTSA Part 573 report 26V617",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V617-0141.pdf",
+   "source_date": "September 24, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v752-stow-valve-handle",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AM and AN Series aerial devices 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V752 (Altec CSN-3385, Nov 13, 2026) covers 2025 to 2026 Altec AM and AN Series aerial devices. The platform stow valve activation handle at the lower controls may lack thread locking compound and could loosen and separate. Owners check the valve lot number, and affected valves are replaced at no charge.",
+   "source_label": "NHTSA Part 573 report 26V752",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V752-9494.pdf",
+   "source_date": "November 13, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v071-pdm-diode",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "Digger Derrick and AM Series 2021 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V071 (Altec CSN-3281, Feb 6, 2026) covers some 2021 to 2025 Altec Digger Derricks and AM Series aerial devices. The power distribution module may lack a diode, letting 12 volt power backfeed into the chassis ignition circuit, so the engine could start during battery work or maintenance. Altec supplies a kit to add the diode at no charge.",
+   "source_label": "NHTSA Part 573 report 26V071",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V071-1905.pdf",
+   "source_date": "February 6, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v247-radar-mount",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "Digger Derrick and aerial device 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V247 (Altec CSN-3309, Apr 17, 2026) covers some 2025 to 2026 Altec Digger Derricks and aerial devices whose front radar was mounted 180 degrees off, which can impair adaptive cruise control and active brake assist. Owners take the truck to an OEM chassis dealer to remount and calibrate the radar at no charge.",
+   "source_label": "NHTSA Part 573 report 26V247",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V247-5924.pdf",
+   "source_date": "April 17, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-26v150-cert-label-tire",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "Service bodies, aerial devices, diggers, derricks 2023 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V150 (Altec CSN-3294, Mar 13, 2026) covers 2023 to 2026 Altec service bodies, aerial devices, pressure diggers, spray trucks and digger derricks. The final stage certification label printed a wrong, low tire pressure rating, which could lead to underinflation. Owners check the label against the tire ratings, and Altec installs a corrected label at no charge.",
+   "source_label": "NHTSA Part 573 report 26V150",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V150-6703.pdf",
+   "source_date": "March 13, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-25v890-taillight-module",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "Aerial device and Digger Derrick 2023 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V890 (Altec CSN-3271, report dated Jan 23, 2026) covers 2023 to 2025 Altec aerial devices and Digger Derricks. The electronic taillight module harness may lack proper fusing and may not be watertight, so water can cause a short and a fire risk. Owners check for the module and its inline circuit protection, and Altec supplies an update kit at no charge.",
+   "source_label": "NHTSA Part 573 report 25V890",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V890-8545.pdf",
+   "source_date": "January 23, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-25v651-a-class-platform-bolts",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "A-Class 2024 to 2025 (platform option)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V651 (Altec CSN-3253, Sept 25, 2025) covers 2024 to 2025 Altec A-Class trucks with the platform option. The platform retaining plate bolts may not have been torqued in assembly. Owners inspect them, replace missing or loose hardware and torque to specification, at no charge.",
+   "source_label": "NHTSA Part 573 report 25V651",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V651-2933.pdf",
+   "source_date": "September 25, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
