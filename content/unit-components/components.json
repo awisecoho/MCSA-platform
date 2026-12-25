@@ -6320,6 +6320,104 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Load King operator's manual for its 16 to 18 ft dump bodies, dealer copy on Custom Truck One Source's site. Covers bed controls and the optional high-lift tailgate."
+  },
+  {
+   "slug": "peterbilt-579-operators-manual-2024",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt Motors (PACCAR)",
+   "models": "Model 579",
+   "resource_kind": "manual",
+   "title": "Peterbilt 579 Operator's Manual (Y53-6110-1B1)",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2024_579_operators_manual-english.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt operator's manual for the Model 579, on Peterbilt's site. Covers controls, safety, maintenance and where the weight ratings label is."
+  },
+  {
+   "slug": "peterbilt-567-operators-manual-2021",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt Motors (PACCAR)",
+   "models": "Model 567",
+   "resource_kind": "manual",
+   "title": "Peterbilt Model 567 Operator's Manual (Y53-6126-1A1)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2021_model_567_operators_manual.pdf",
+   "source_date": "01/21",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt operator's manual for the Model 567 vocational and highway truck, on Peterbilt's site."
+  },
+  {
+   "slug": "peterbilt-medium-duty-operators-manual-2020",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt Motors (PACCAR)",
+   "models": "Models 535, 536, 537 and 548",
+   "resource_kind": "manual",
+   "title": "Peterbilt Medium Duty Operator's Manual (Y53-6113-1A1)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/md_opman_y53-6113-1a1_print_1.pdf",
+   "source_date": "11/20",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt operator's manual for its medium duty Models 535, 536, 537 and 548, on Peterbilt's site."
+  },
+  {
+   "slug": "peterbilt-hd-body-builder-manual-2024",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt Motors (PACCAR)",
+   "models": "Models 589, 579 and 567",
+   "resource_kind": "body_builder",
+   "title": "2024 Peterbilt Heavy Duty Body Builder Manual (Rev A)",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2024%20HD%20Body%20Builder%20Manual%20Rev%20A.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt body builder manual for the 589, 579 and 567, on Peterbilt's site. Covers the incomplete vehicle document and label, frame rail sizes and section modulus, and rules for drilling and modifying frames."
+  },
+  {
+   "slug": "peterbilt-579ev-operators-manual-2024",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt Motors (PACCAR)",
+   "models": "Model 579EV battery electric",
+   "resource_kind": "manual",
+   "title": "Peterbilt 579EV Operator's Manual supplement (Y53-6157-1C1)",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2024%20579ev%20operator's%20manual.pdf",
+   "source_date": "09/2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt supplemental operator's manual for the battery electric 579EV, on Peterbilt's site. Covers high voltage safety, first responder guidance, charging and towing."
+  },
+  {
+   "slug": "great-dane-operators-manual-van-platform-2024",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Van, controlled temperature, platform, extendable and meat rail trailers",
+   "resource_kind": "manual",
+   "title": "Great Dane Operator's Manual for Van and Platform Trailers (799 DMD 0624)",
+   "source_url": "https://greatdane.com/gd-opera-man-2024_digital",
+   "source_date": "0624 print code",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Great Dane operator's manual for its van and platform trailers, on Great Dane's site. A newer edition than the 2017 manual also listed."
   }
  ]
 }

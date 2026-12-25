@@ -6908,6 +6908,84 @@
    "source_url": "https://images.worktrucksolutions.com/img/pdf/vehicledocuments/ac5cc250-d015-4cfe-813c-8c2baa7db7b3.pdf",
    "source_date": "2015",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-579-567-weight-ratings-label",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "579 and 567",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt's 579 (Y53-6110-1B1) and 567 (Y53-6126-1A1) operator's manuals say the axle weight ratings are on the certification (weight ratings) label on the driver's door jamb or door edge. The 579 manual says the chassis serial number is needed to order maintenance manuals.",
+   "source_label": "Peterbilt 579 and 567 Operator's Manuals",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2024_579_operators_manual-english.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-body-builder-ivd-and-frame-rules",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "589, 579, 567 (2024)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt's 2024 Heavy Duty Body Builder Manual says an Incomplete Vehicle Document ships with the truck, the incomplete vehicle certification label with the chassis serial number is on the driver's door frame or edge, and the final stage manufacturer adds its own label after the body is done. It says not to drill holes in the upper or lower flange of a frame rail and never to make a hole with a torch. Single rails range from 10 5/8 in to 13 3/8 in tall.",
+   "source_label": "2024 Peterbilt Heavy Duty Body Builder Manual (Rev A)",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2024%20HD%20Body%20Builder%20Manual%20Rev%20A.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-579ev-towing-and-hv",
+   "unit_types": [
+    "tractor-trailer",
+    "electric-vehicle"
+   ],
+   "builder": "Peterbilt",
+   "model": "579EV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Peterbilt's 579EV manual says not to tow the truck after an accident if high voltage parts were damaged, not to let the propulsion motors spin while towing, and to put the transmission in neutral and remove the drive axle half shafts first, with a lowboy and all wheels off the ground preferred. If the truck is on fire, do not try to put it out and move at least 100 ft upwind. Never put chains or straps across electric cables, and give first responders the First Responders Field Guide or the QR-coded label.",
+   "source_label": "Peterbilt 579EV Operator's Manual (Y53-6157-1C1)",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2024%20579ev%20operator's%20manual.pdf",
+   "source_date": "09/2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wabash-26v506-abs-lamp-label",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wabash",
+   "model": "2027 van trailers built May 18 to Jul 24, 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V506 (Aug 4, 2026): on Wabash 2027 van trailers built May 18 to Jul 24, 2026, the external antilock malfunction lamp lacks the \"ABS\" label FMVSS 121 requires. Wabash is sending owners an ABS label with installation instructions.",
+   "source_label": "NHTSA Part 573 report 26V506",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V506-1312.pdf",
+   "source_date": "Aug 04, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wabash-26v391-rear-impact-guard-bolts",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wabash",
+   "model": "2027 van trailers built Apr 20 to Jun 5, 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V391 (Aug 17, 2026): on Wabash 2027 van trailers built Apr 20 to Jun 5, 2026, the bolts on the rear impact guard bumper tube may not be torqued to spec, so the guard may not meet FMVSS 223. The remedy is torquing the nuts and bolts to spec at no cost.",
+   "source_label": "NHTSA Part 573 report 26V391",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V391-1908.pdf",
+   "source_date": "Aug 17, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }
