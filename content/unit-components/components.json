@@ -10805,6 +10805,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Dealer proposal for a Vactor 2100i in a city council packet, listing blower, jet pump, water tank, debris body, boom and hose reels."
+  },
+  {
+   "slug": "gamber-johnson-ford-piu-2025-line-card",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Console and mounts",
+   "maker": "Gamber-Johnson",
+   "models": "2025+ Ford Police Interceptor Utility consoles, mounts, partitions, transport seat",
+   "resource_kind": "parts_catalog",
+   "title": "Gamber-Johnson line card: 2025 Ford Police Interceptor Utility",
+   "source_url": "https://www.gamberjohnson.com/wp-content/uploads/2024/08/Ford-PIU-2025-Line-Card.pdf",
+   "source_date": "July 2024 (072024)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Maker line card with part numbers for consoles, vehicle base, close-to-dash mounts, passenger partition, transport seat, push bumpers and light brackets for the Ford PIU."
+  },
+  {
+   "slug": "nfpa-1901-2009-tanker-equipment-list-cattco",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "NFPA 1901 (2009) summary, county posting",
+   "models": "Mobile water supply apparatus (tanker or tender)",
+   "resource_kind": "spec_guide",
+   "title": "NFPA 1901 (2009 edition) tanker equipment list, posted on the Cattaraugus County NY site",
+   "source_url": "https://www.cattco.gov/sites/default/files/nfpa_1901_2009_tanker_equipment_list.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "One-page summary of the tank, hose and minor equipment NFPA 1901 (2009) calls for on a mobile water supply apparatus. Not the standard itself."
+  },
+  {
+   "slug": "nwcg-water-handling-equipment-guide-2013",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Dump valve",
+   "maker": "National Wildfire Coordinating Group (NWCG)",
+   "models": "Wildland Type 1 and 2 water tenders, engines, portable pumps",
+   "resource_kind": "spec_guide",
+   "title": "NWCG Water Handling Equipment Guide, sixth edition (PMS 447-1)",
+   "source_url": "https://www.fs.usda.gov/eng/pubs/pdfpubs/pdfWHEG13/WHEG13.pdf",
+   "source_date": "June 2013",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Interagency guide to wildland water handling equipment: portable pumps, engine and tender pumps and tanks, dump arrangements, hose, nozzles and fittings."
   }
  ]
 }

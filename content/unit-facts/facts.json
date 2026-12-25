@@ -11428,6 +11428,51 @@
    "source_url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/sndpointid-meet-ae70dbde0da6404ea9e8e13f5a2ff9c6/ITEM-Attachment-001-04e97ec53b104d4aadd0244a9bdac9ff.pdf",
    "source_date": "December 10, 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gamber-johnson-ford-piu-2025-part-numbers",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Gamber-Johnson",
+   "model": "Ford Police Interceptor Utility (2025+)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Gamber-Johnson's 2024 line card for the 2025+ Ford Police Interceptor Utility lists console boxes 7160-1446 (low profile) and 7160-1335 (short), console kits 7170-0734-XX and 7170-0735-XX, vehicle base 7160-1336 that installs with the front passenger seat bolts, close-to-dash mount 7160-1337 (7160-1337-01 with a 3 in. arm extension) on the console's 3-hole pattern, passenger partition 7170-0974, full transport replacement seat 7170-1084-01, -02 or -03 (needs a Gamber-Johnson partition), and universal light bracket 7160-1594. The console boxes mount to the vehicle's existing studs at six locations.",
+   "source_label": "Gamber-Johnson Ford PIU 2025 line card",
+   "source_url": "https://www.gamberjohnson.com/wp-content/uploads/2024/08/Ford-PIU-2025-Line-Card.pdf",
+   "source_date": "July 2024 (072024)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nfpa-1901-2009-tanker-required-equipment",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "NFPA 1901 (2009 edition)",
+   "model": "Mobile water supply apparatus",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A county-posted summary of NFPA 1901 (2009) for mobile water supply apparatus lists a water tank of at least 1,000 gal certified capacity, at least 20 cu ft of enclosed equipment storage, at least 200 ft of 2.5 in. or larger hose, and minor equipment including a 6 lb axe, a 6 ft pike pole, two hand lights, an 80-B:C dry chemical extinguisher, a 2.5 gal water extinguisher, one SCBA per seat (at least two) with a spare cylinder for each, two wheel chocks, a traffic vest per seat, five 28 in. cones and an AED. If pumped it adds 400 ft of 1.5 to 2 in. hose and two 95 gpm nozzles.",
+   "source_label": "NFPA 1901 (2009) tanker equipment list, Cattaraugus County NY posting",
+   "source_url": "https://www.cattco.gov/sites/default/files/nfpa_1901_2009_tanker_equipment_list.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nwcg-wheg-tender-tanks-pumps-dumps",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "NWCG (interagency)",
+   "model": "Wildland Type 1 and 2 water tenders",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The NWCG Water Handling Equipment Guide (June 2013) lists the DOI 668 Type 1 tactical tender at 2,000 to 2,800 gal with a Waterous CLVK 500 pump, the USFS 22/24 Type 2 tactical tender at 1,500 gal with a Darley HM 350 pump and a 5 in. rear dump manifold, and Type 2 support tenders at 2,500 gal (LA County, Hale AP 500), 3,000 gal (Auburn 1293, Darley KSM-1000, quick 90 second dump) and 3,000 to 3,500 gal (DOI 669, Waterous CLVK 500, butterfly dump).",
+   "source_label": "NWCG Water Handling Equipment Guide (PMS 447-1)",
+   "source_url": "https://www.fs.usda.gov/eng/pubs/pdfpubs/pdfWHEG13/WHEG13.pdf",
+   "source_date": "June 2013",
+   "checked_on": "2026-12-25"
   }
  ]
 }
