@@ -7762,6 +7762,141 @@
    "source_url": "https://southbrunswicknj.gov/wp-content/uploads/wpmc-trash/2023/08/23-14-Ambulance-Specs.pdf",
    "source_date": "August 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-piu-2026-powertrains",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility 2026",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ford's 2026 Police Interceptor Utility (series 500A, K8A AWD) comes standard with the 3.3L V6 hybrid (codes 99W/44B, 318 hp). The 3.3L non-hybrid (99B/44U, 285 hp) and 3.0L EcoBoost (99C/44U, 400 hp) are optional; both delete the regenerative braking and lithium-ion battery, add a 250-amp alternator and use a 21.4 gallon tank instead of 19 gallons.",
+   "source_label": "2026 Police Interceptor Utility order guide (Ford, dealer copy)",
+   "source_url": "https://www.capitalfordonline.com/resrc/media/pdf/2026_Police_Interceptor_Utility_Order_Guide.pdf",
+   "source_date": "06/24/25",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-piu-2026-upfit-power",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility 2026",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Ford's 2026 PIU order guide lists a 220-amp DC/DC converter in place of an alternator on the hybrid, an H8 AGM battery, Vehicle Integration System 2.0, and two 50-amp battery power circuits through a junction block behind the second-row passenger seat floorboard. A full-size spare is required for the 75 mph rear-impact crash rating.",
+   "source_label": "2026 Police Interceptor Utility order guide (Ford, dealer copy)",
+   "source_url": "https://www.capitalfordonline.com/resrc/media/pdf/2026_Police_Interceptor_Utility_Order_Guide.pdf",
+   "source_date": "06/24/25",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-ssm-54425-piu-hybrid-p061b",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility Hybrid 2020-2026",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Ford service tips SSM 52941 and SSM 54425 say a MIL with DTC P061B on a PIU Hybrid may be due to incorrect installation of added police equipment. Equipment should use only the provided rear power access point and must not draw power from the 12V cranking or auxiliary batteries.",
+   "source_label": "Ford SSM 54425",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11026518-0001.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-f150-police-responder-2025-build",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Police Responder 2025 (W1P)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington DES lists the 2025 F-150 Police Responder Crew Cab 4WD (W1P) with the 3.5L EcoBoost V6 (code 998, 400 hp, 120 mph top speed), a 10-speed automatic, 7,075 lb GVWR and 2,030 lb payload, a 240-amp alternator, a rear power plug under the rear seat, and front seats with steel intrusion plates.",
+   "source_label": "Washington DES contract vehicle specification, 2025 F-150 Police Responder",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2596",
+   "source_date": "Model year 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tymco-500x-water-system",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "TYMCO",
+   "model": "Model 500X",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "TYMCO's 500X operator's manual says to fill the 250 gallon water tanks using the 2-1/2 in. fire hose provided with the sweeper.",
+   "source_label": "TYMCO Model 500X operator's manual",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be57c5ade2b74d8131aa2/1604052362330/500X+Operator_s.pdf",
+   "source_date": "2008 edition",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "modot-three-wheel-sweeper-minimums",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Missouri DOT (bid spec)",
+   "model": "Three wheel high dump sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "MoDOT's three wheel high dump sweeper specification calls for a front/rear loading hopper of at least 3.5 cubic yards, dumping at any height up to 9 ft 6 in., a water tank of at least 220 gallons, a hydraulically raised and lowered main broom, and flat steel wire gutter broom segments.",
+   "source_label": "MoDOT three wheel high dump street sweeper specifications",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/e1240c-3wheel-streetsweeperhighdump-item3.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bobcat-t770-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Bobcat",
+   "model": "T770 compact track loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Bobcat lists the T770 at 10,515 lb operating weight, 92 hp, and a 3,475 lb rated operating capacity with the standard ROC Solid undercarriage (up to 3,725 lb with a 400 lb counterweight). Auxiliary flow is 23 gpm standard and 36.6 gpm high flow, with 17.7 in. tracks and an optional roller suspension undercarriage.",
+   "source_label": "Bobcat T770 product page",
+   "source_url": "https://www.new.bobcat.com/na/en/equipment/loaders/compact-track-loaders/t770",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-544p-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "544 P-Tier wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere's MW544PAU sheet lists the 544 P-Tier with a PowerTech 6.8L engine at 166 hp net, about 30,520 lb operating weight (Z-bar, 2.3 cubic meter pin-on bucket), pin-on buckets of 2.75 to 3.25 cu. yd., and a 58 gpm closed-center hydraulic system. Optional couplers accept JRB-pattern or Euro (ISO) attachments.",
+   "source_label": "John Deere 544 P-Tier specifications (MW544PAU)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/wheel-loaders/544-p-mid-size-wheel-loaders-mw544pau.pdf",
+   "source_date": "22-01",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-644p-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "644 P-Tier wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere's MW644PAU sheet lists the 644 P-Tier with a PowerTech PSS 6068 engine at 249 hp net, about 41,246 lb operating weight (Z-bar, 3.2 cubic meter pin-on bucket), pin-on buckets of 4.25 to 4.75 cu. yd., breakout force of 34,334 lb, and an 82 gpm closed-center hydraulic system.",
+   "source_label": "John Deere 644 P-Tier specifications (MW644PAU)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/wheel-loaders/644-p-mid-size-wheel-loader-mw644pau.pdf",
+   "source_date": "22-01",
+   "checked_on": "2026-12-25"
   }
  ]
 }

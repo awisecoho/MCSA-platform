@@ -7168,6 +7168,150 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Township bid specification for a Type I ambulance on a 2024 Ford F-450 4x4, listing exterior, interior and overall module dimensions in inches, the electrical system and where the KKK-A-1822 stickers and payload statement go."
+  },
+  {
+   "slug": "ford-piu-2026-order-guide",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "Police Interceptor Utility, 2026 (K8A)",
+   "resource_kind": "spec_guide",
+   "title": "2026 Police Interceptor Utility order guide (Ford, dealer copy)",
+   "source_url": "https://www.capitalfordonline.com/resrc/media/pdf/2026_Police_Interceptor_Utility_Order_Guide.pdf",
+   "source_date": "06/24/25",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford order guide hosted by a Ford dealer (Capital Ford). Lists the 2026 PIU powertrain codes, police packages and upfit provisions."
+  },
+  {
+   "slug": "ford-ssm-52941-piu-hybrid-equipment-power",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "Police Interceptor Utility Hybrid 2020-2025",
+   "resource_kind": "service_bulletin",
+   "title": "Ford SSM 52941: PIU Hybrid MIL and DTC P061B from police equipment wiring",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11008211-0001.pdf",
+   "source_date": "No issue date (printed 9/30/24)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford service tip on NHTSA's site: added police equipment wired to the 12V batteries can set DTC P061B on the PIU Hybrid."
+  },
+  {
+   "slug": "ford-ssm-54425-piu-hybrid-equipment-power",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "Police Interceptor Utility Hybrid 2020-2026",
+   "resource_kind": "service_bulletin",
+   "title": "Ford SSM 54425: PIU Hybrid MIL and DTC P061B from police equipment wiring",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11026518-0001.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Later Ford service tip on NHTSA's site covering 2020-2026 PIU Hybrids, with the same equipment power guidance."
+  },
+  {
+   "slug": "wa-des-2025-f150-police-responder-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "2025 F-150 Police Responder Crew Cab 4WD (W1P)",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES contract vehicle specification, 2025 Ford F-150 Police Responder (W1P)",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2596",
+   "source_date": "Model year 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Washington State's contract vehicle spec page for the 2025 F-150 Police Responder, with engine, GVWR, payload and police equipment."
+  },
+  {
+   "slug": "tymco-500x-operators-manual",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "TYMCO",
+   "models": "500X",
+   "resource_kind": "manual",
+   "title": "TYMCO Model 500X Regenerative Air sweeper operator's manual",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be57c5ade2b74d8131aa2/1604052362330/500X+Operator_s.pdf",
+   "source_date": "2008 edition",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hosted on a Squarespace file server. Check that TYMCO's own site links to it before publishing."
+  },
+  {
+   "slug": "modot-three-wheel-high-dump-sweeper-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Hopper",
+   "maker": "Missouri DOT (bid spec)",
+   "models": "Three wheel high dump street sweeper",
+   "resource_kind": "spec_guide",
+   "title": "MoDOT three wheel high dump street sweeper specifications, item 3",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/e1240c-3wheel-streetsweeperhighdump-item3.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Missouri DOT purchase specification listing minimum hopper, dump height, water tank, broom and engine requirements."
+  },
+  {
+   "slug": "bobcat-t770-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Bobcat",
+   "models": "T770 compact track loader",
+   "resource_kind": "product_page",
+   "title": "Bobcat T770 compact track loader product page",
+   "source_url": "https://www.new.bobcat.com/na/en/equipment/loaders/compact-track-loaders/t770",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rated operating capacity, weight, horsepower, auxiliary flow and undercarriage options for the T770."
+  },
+  {
+   "slug": "deere-544p-spec-mw544pau",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "544 P-Tier wheel loader",
+   "resource_kind": "spec_guide",
+   "title": "John Deere 544 P-Tier wheel loader specifications (MW544PAU)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/wheel-loaders/544-p-mid-size-wheel-loaders-mw544pau.pdf",
+   "source_date": "22-01",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine, operating weight, bucket range, breakout force, hydraulics and couplers for the 544 P-Tier."
+  },
+  {
+   "slug": "deere-644p-spec-mw644pau",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "644 P-Tier wheel loader",
+   "resource_kind": "spec_guide",
+   "title": "John Deere 644 P-Tier wheel loader specifications (MW644PAU)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/wheel-loaders/644-p-mid-size-wheel-loader-mw644pau.pdf",
+   "source_date": "22-01",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Engine, operating weight, bucket range, breakout force and hydraulics for the 644 P-Tier."
   }
  ]
 }
