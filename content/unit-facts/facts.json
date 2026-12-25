@@ -2911,7 +2911,7 @@
    "model": null,
    "model_years": null,
    "kind": "build_spec",
-   "fact": "MCI VINs start with 1M8 for coaches built for US buyers by MCI-US or 2MG for MCI Canada. Position 4 is the fuel (B battery electric, C CNG, D diesel, H hybrid), position 5 the series (1 for J3500 and J4500, 2 for D4000 and D4500), position 6 the length (K 35 ft, F 40 ft, W 45 ft) and position 11 the plant (C Crookston, P Pembina, W Winnipeg).",
+   "fact": "On MCI VINs, position 1 is the buyer's country (1 US, 2 Canada) and positions 2 and 3 the builder (M8 MCI-US, MG MCI Canada). Position 4 is the fuel (B battery electric, C CNG, D diesel, H hybrid), position 5 the series (1 for J3500 and J4500, 2 for D4000 and D4500), position 6 the length (K 35 ft, F 40 ft, W 45 ft) and position 11 the plant (C Crookston, P Pembina, W Winnipeg).",
    "source_label": "MCI VIN methodology",
    "source_url": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/12e813be-53b2-4c25-9d6e-92a0fa8a4ae6",
    "source_date": "March 30, 2022",
