@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-24",
+ "checked_on": "2026-12-25",
  "facts": [
   {
    "slug": "federal-label-location",
@@ -808,6 +808,96 @@
    "source_url": "https://constructionrollers.tpub.com/TM-5-3895-382-10/css/TM-5-3895-382-10_85.htm",
    "source_date": null,
    "checked_on": "2026-12-24"
+  },
+  {
+   "slug": "beau-roc-dump-body-serial-plate",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Beau-Roc",
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Beau-Roc puts an aluminum serial number plate on the driver's side front post or front corner of the dump body. It shows the model, body dimensions, serial number, month and year built, and body weight. On a body with a cab shield, the last four digits of the serial number are also on the center support, inside the tailgate plate and on the front plate inside the recess.",
+   "source_label": "Beau-Roc user's manual (copy hosted by Cives)",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/DUMP-BODY-ASPHALT-MANUAL.pdf",
+   "source_date": "2013-04-07",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "load-king-dump-body-prop",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Load King",
+   "model": "10 ft dump body",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Load King says to rest the raised body on the body prop before anyone goes under it, to use the prop only with an empty body, and not to use a damaged prop. The prop hinge has grease fittings that are filled before first use and every month after. The manual calls for a walk-around before use and another after use to look for hydraulic leaks.",
+   "source_label": "Load King 10 ft dump body operator's manual OM-DMP-1000 Rev B",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/06/OM-DMP-1000-REV-B.pdf",
+   "source_date": "2019-05-28",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nwcg-water-tender-types",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NWCG sets minimums for wildland water tenders. Support Type 1: 4,000 gal and 300 gpm at 50 psi. Support Type 2: 2,500 gal and 200 gpm at 50 psi. Support Type 3: 1,000 gal and 200 gpm at 50 psi. Tactical Type 1: 2,000 gal and 250 gpm at 150 psi. Tactical Type 2: 1,000 gal and 250 gpm at 150 psi. Tactical tenders can pump while moving, need 2 people and must have a foam proportioner. Support tenders can't pump while moving and need 1 person.",
+   "source_label": "NWCG Water Tenders page (Equipment Technology Committee)",
+   "source_url": "https://nwcg.gov/page/water-tenders",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nwcg-water-tender-draft-test",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "testing",
+   "fact": "NWCG requires every water tender to prime and pump from a 10 foot lift. Its refill times for support tenders are 30 minutes for Type 1, 20 minutes for Type 2 and 15 minutes for Type 3. Tenders have to meet their gross vehicle weight ratings when fully loaded.",
+   "source_label": "NWCG Water Tenders page (Equipment Technology Committee)",
+   "source_url": "https://nwcg.gov/page/water-tenders",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-heavy-rescue-height-label",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue on Spartan Gladiator chassis",
+   "model_years": "2025",
+   "kind": "tag_location",
+   "fact": "SVI's production specification for a 2025 heavy rescue calls for a high-visibility label, placed where the seated driver can see it, showing the unequipped height, the length and the GVWR in tons. A separate label fixed to the vehicle certifies the GVWR and GAWR. The DEF capacity label goes on the back of the DEF fill door.",
+   "source_label": "SVI heavy rescue #1296 production specification (Houston Fire Department)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2025/12/Houston_TX_hr_1296_-Production-Specification_Customer_Updated.pdf",
+   "source_date": "2024-11-27",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "toyota-vin-plate-and-label",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Toyota",
+   "model": null,
+   "model_years": "1979 to 2020",
+   "kind": "tag_location",
+   "fact": "Toyota's metal VIN plate is riveted to the dashboard, and the vinyl certification label is on the driver door or door post (B-pillar). A dealer can order a replacement plate or label only when the vehicle was in an accident and the label was damaged or on a replaced part, or when it was stolen. A stolen vehicle needs a police report and photos of the stamped VIN, anti-theft label and engine serial number, and Toyota must approve each request.",
+   "source_label": "Toyota T-SB-0032-20, Replacement certification labels and VIN plates (filed with NHTSA)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10174890-9999.pdf",
+   "source_date": "2020-04-06",
+   "checked_on": "2026-12-25"
   }
  ]
 }
