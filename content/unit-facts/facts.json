@@ -15801,6 +15801,246 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V736-3821.PDF",
    "source_date": "October 5, 2022",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-16v395-emergency-door",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Thomas Built Buses Saf-T-Liner MVP-EF, Conventional, ER, MVP-ER, FS65, C2, HDX and Vista, 1998 to 2017 (outside emergency door handle stem)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 16V-395 (Daimler Trucks North America Part 573 report submitted December 12, 2016, Portland, OR, manufacturer recall FL-713) covers Thomas Built Buses school buses, including the Saf-T-Liner MVP-EF, Conventional, ER, MVP-ER, FS65, C2 and HDX and the Vista, model years 1998 to 2017 by model, built January 4, 1999 to July 19, 2016. The stem that joins the outside emergency door handle to the emergency door opening mechanism may corrode, and excessive corrosion could let the outside handle separate, so a person outside could be unable to open the emergency exit and evacuation could be delayed. Authorized Daimler service facilities inspect the stems and either replace them or protect them against further corrosion.",
+   "source_label": "NHTSA recall 16V-395 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V395-9465.PDF",
+   "source_date": "December 12, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-23v333-side-sheet-joint",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Thomas Built Buses Saf-T-Liner C2, 2021 to 2024, diesel (rear interior side sheet joint)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-333 (Daimler Trucks North America Part 573 report submitted May 9, 2023, Portland, OR, manufacturer recall FL973) covers 2021 to 2024 Thomas Built Buses Saf-T-Liner C2 school buses (diesel) built January 24, 2020 to April 18, 2023. The rear interior joint where the D-panel overlaps the side sheet at the last rafter may not meet the joint strength requirement of FMVSS 221 (school bus body joint strength), which may increase the risk of injury in a crash. Authorized Daimler Truck North America service facilities add mechanical fasteners to the joints, and owners who paid for the repair earlier may seek reimbursement.",
+   "source_label": "NHTSA recall 23V-333 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V333-2998.PDF",
+   "source_date": "May 9, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-23v259-tie-rod-pin",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Thomas Built Buses Saf-T-Liner C2 Jouley, EFX, HDX and School Bus Chassis, 2023 to 2024 (front steer axle tie rod cotter pin)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-259 (Daimler Trucks North America Part 573 report submitted May 31, 2023, Portland, OR, manufacturer recall FL970) covers 2023 Thomas Built Bus Saf-T-Liner C2 Jouley, Saf-T-Liner EFX, Saf-T-Liner HDX and TBB Chassis units and 2023 to 2024 School Bus Chassis built in 2022 with Detroit F2, F3 or F5 front steer axles. The front steer axle tie rod castle nut cotter pin may be missing, so the castle nut may back off and the tie rod end may separate from the steering arm, which may cause loss of steering response and raise crash risk. Daimler Truck North America authorized service facilities repair the units free; the report listed the remedy as under development.",
+   "source_label": "NHTSA recall 23V-259 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V259-9486.PDF",
+   "source_date": "May 31, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-bus-25v580-floor-reinforcement",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "IC Bus RE (RESB) 2016 to 2021 and CE (CESB) 2016 to 2026 with side emergency door, luggage compartment and dual riser seat (floor reinforcement)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V580 (International Motors Part 573 report September 16, 2025, Lisle, IL, manufacturer recall 25514) covers IC Bus RESB, model years 2016 to 2021, and IC Bus CESB, 2016 to 2026, built August 3, 2020 to May 29, 2025 with a side emergency door, luggage compartment and dual riser seat. An under-floor reinforcement (REINFORCEMENT, FLOOR SIDE EMER, part 2215878C2) may not have been installed, so the buses may not meet FMVSS 210 seat belt anchorage and FMVSS 222 school bus seat rearward performance requirements, which may increase passenger injury risk in a crash. Technicians inspect both sides and, where it is missing, remove undercoating, weld a reinforcement channel in place and reapply undercoating.",
+   "source_label": "NHTSA recall 25V580 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V580-8142.pdf",
+   "source_date": "September 16, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "collins-22v699-exit-labels",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Collins",
+   "model": "Collins SL, SH, DH, DE, TH and TL school buses on Ford and Chevrolet chassis, 2012 to 2020 (emergency exit window labels)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-699 (Collins Bus Corporation Part 573 report September 19, 2022, Hutchinson, KS) covers Collins school buses on Ford and Chevrolet chassis, models SL, SH, DH, DE, TH and TL, model years 2012 to 2020, built February 2, 2012 to April 3, 2020. The emergency exit identification labels on the left and right emergency exit windows have operating instruction letters 8 mm tall measured from the interior, below the 10 mm minimum of FMVSS 217 (bus emergency exits and window retention and release). Collins corrects units in production and sends labels and instructions to all affected owners.",
+   "source_label": "NHTSA recall 22V-699 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V699-3575.PDF",
+   "source_date": "September 19, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-15v828-sio-node",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Horton Ambulance 623, 603, 503, 553 and 453, 2015 (i4G electrical system SIO node)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 15V-828 (Halcore Group Part 573 report submitted April 28, 2016, Grove City, OH) covers 2015 Horton Ambulance 623, 603, 503, 553 and 453 units built October 1 to November 16, 2015. The assembler placed a diode backwards on the circuit board of the SIO node for the i4G electrical system, so the node is not protected against load dump failure if the battery is unplugged while the alternator is charging, and a load dump may cause electrical system failure. Horton/Weldon provides labor and materials at no charge; replacement nodes carry a green dot next to the serial number, with serial numbers 10150849 or after.",
+   "source_label": "NHTSA recall 15V-828 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V828-6981.PDF",
+   "source_date": "April 28, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-19v742-oxygen-bracket",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Horton Type I and Type III ambulances, 2018 to 2019 (D-cylinder oxygen tank bracket)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-742 (acknowledgement letter November 4, 2019; Halcore Group, Grove City, OH) covers 2018 to 2019 Horton Type I and Type III ambulances. The D-cylinder oxygen tank bracket may loosen and let the oxygen tank separate and become airborne in a crash, and an unsecured tank may strike ambulance occupants. Halcore notifies owners, and Ziamatic refunds the purchase price or provides replacement bracket assemblies free of charge.",
+   "source_label": "NHTSA recall 19V-742 acknowledgement letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V742-1582.pdf",
+   "source_date": "November 4, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-18v605-brake-lights",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Horton Type I and Type III ambulances, 2017 to 2018 (Whelen accessory brake lights)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-605 (acknowledgement letter September 26, 2018; Halcore Group, Grove City, OH) covers certain 2017 to 2018 Horton Type I and Type III ambulances equipped with Whelen accessory brake lights. Depending on the specific wiring of the vehicle, the brake lights may light when the brake pedal has not been pressed, so the vehicles fail to comply with FMVSS 108 and other drivers may be confused, raising crash risk. Halcore notifies owners and Whelen replaces the brake lights free of charge.",
+   "source_label": "NHTSA recall 18V-605 acknowledgement letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCAK-18V605-3766.pdf",
+   "source_date": "September 26, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-19v281-camera-display",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Horton Type I and Type III ambulances, 2016 to 2019 (backup camera display reversing image)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 19V-281 (acknowledgement letter May 15, 2019; Halcore Group, Grove City, OH, also listed as NEF-150MR) covers 2016 to 2019 Horton Type I and Type III ambulances. The back over camera displays may revert to the factory default settings, which may reverse the camera image, so the driver may turn the wrong way to avoid an object behind the vehicle. Dealers add a harness relay capacitor module to stop the image from reversing, free of charge.",
+   "source_label": "NHTSA recall 19V-281 acknowledgement letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V281-3057.pdf",
+   "source_date": "May 15, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-20v128-inverter-cord",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Horton Type I and Type III ambulances, 2016 to 2019 (Sensata inverter A/C input power cord)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-128 (acknowledgement letter March 17, 2020; Halcore Group, Grove City, OH) covers 2016 to 2019 Horton Emergency Vehicles Type I and Type III ambulances. The A/C input power cord for the Sensata inverter may be undersized for certain inverter applications, and an electrical short circuit increases the risk of a fire or a shock hazard. Halcore notified owners to contact Sensata for a free replacement power cord; the recall began March 10, 2020.",
+   "source_label": "NHTSA recall 20V-128 acknowledgement letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCAK-20V128-2724.pdf",
+   "source_date": "March 17, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "horton-14v558-liquidspring",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Horton ambulances on Ford E450, F450, F550 and GM G3500/4500 chassis with LiquidSpring suspension (fluid volume mount bracket)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "The Horton Emergency Vehicles owner letter dated October 22, 2014 (Grove City, OH) in NHTSA recall file 14V-558 covers Horton ambulances on Ford E450, F450 and F550 and GM G3500/4500 chassis with the LiquidSpring suspension system; it lists no model years. The fluid volume mount bracket may fracture, leaving the fluid volume supported only by its hose connections, and if driving continues the fluid volume could reach the ground, damage the chassis or other vehicles and possibly lead to a crash. LiquidSpring performs the remedy, and owners who paid for the repair before the letter may be reimbursed through Horton's warranty department.",
+   "source_label": "Horton owner letter, NHTSA recall file 14V-558",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCONL-14V558-8350.pdf",
+   "source_date": "October 22, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "frazer-18v890-brake-lights",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Frazer",
+   "model": "Frazer Type 1 Ambulance, Type 3 Ambulance and Mobile Stroke Unit, 2017 to 2018 (Whelen brake lights)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 18V-890 (acknowledgement letter February 6, 2019; Frazer, Houston, TX) covers 2017 to 2018 Frazer Mobile Stroke Unit, Type 1 Ambulance and Type 3 Ambulance units. Some vehicles with aftermarket Whelen brake lights may have brake lights that turn on without the brake pedal being pressed, depending on how the vehicle is wired, which can confuse other drivers and raise crash risk. Dealers replace the brake lights at no cost; owner notification began September 19, 2018.",
+   "source_label": "NHTSA recall 18V-890 acknowledgement letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2018/RCAK-18V890-4254.pdf",
+   "source_date": "February 6, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rev-orlando-21v289-vista",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "REV Ambulance Type I and Type IX, 2019 to 2021 (Weldon V-Mux Vista IV display)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-289 (acknowledgement letter May 27, 2021; REV Ambulance Group Orlando, Orlando, FL) covers 2019 to 2021 REV Ambulance Type I and Type IX units with Weldon V-Mux Vista IV LCD displays that control emergency lighting and HVAC functions. Low voltage spikes may cause the displays to lock up or stop working, which can delay emergency efforts and increase the risk of injury. Weldon, a division of Akron Brass, provides a free replacement display; owner letters were mailed May 5, 2021.",
+   "source_label": "NHTSA recall 21V-289 acknowledgement letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCAK-21V289-8138.pdf",
+   "source_date": "May 27, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-nw-21v305-vista",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Northwest",
+   "model": "NorthStar Ambulance, 2013 to 2020, built February to June 2020 (Weldon V-Mux Vista IV display)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-305 (Braun Northwest Part 573 report submitted June 17, 2021, Chehalis, WA) covers 2013 to 2020 NorthStar Ambulance units built February 14 to June 24, 2020 with Weldon V-Mux Vista IV displays. Displays from that period are more sensitive to low voltage spikes and may lock up, leaving the screen or whole unit dead until power is reset, so crews may lose immediate access to connected functions such as the backup camera, emergency warning lights or patient care devices. Weldon supplies updated, less voltage sensitive Vista IV units free with one hour of labor, and a revision decal marks the remedy part.",
+   "source_label": "NHTSA recall 21V-305 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V305-8915.PDF",
+   "source_date": "June 17, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "aev-20v783-vista-interface",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "AEV Traumahawk Type I Ram 4500 2020 to 2021, Type I Ford F450 and F550 2020, Medium Duty Ambulance Freightliner M2 2021 (Vista IV)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-783 (Halcore Group Part 573 report submitted April 21, 2021, Grove City, OH, manufacturer recall 20E-078) covers 2020 to 2021 American Emergency Vehicles Traumahawk Type I Ram 4500, 2020 Type I Ford F450 and F550, and 2021 Medium Duty Ambulance Freightliner M2 units built October 1, 2019 to December 8, 2020. The Weldon V-MUX IV interface driving the Vista IV display runs on 9 to 32 VDC and normally restarts after a brief voltage drop such as engine starting, but some units may not restart on their own below 9 volts, leaving a blank display and sometimes loss of button function, which can increase the risk of injury. Weldon supplies updated replacement Vista IV units with one hour of warranty labor.",
+   "source_label": "NHTSA recall 20V-783 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V783-9179.PDF",
+   "source_date": "April 21, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-20v805-vista-interface",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "SVI Trucks Fire Rescue Trucks, 2020 (Weldon V-MUX Vista IV interface)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-805 (SVI Trucks Part 573 report May 10, 2021, Fort Collins, CO, manufacturer recall 20E078) covers 2020 SVI Trucks Fire Rescue Trucks built May 20 to October 7, 2020, all emergency vehicles, with a Weldon V-MUX Vista IV interface. When voltage at the display drops the interface normally turns off and restarts, but some units may not restart on their own if the voltage dips out of range, leaving a blank display and sometimes loss of button function, which can increase the risk of injury. Weldon remedies affected units free of charge; until then, cycling the power resets the unit.",
+   "source_label": "NHTSA recall 20V-805 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V805-5413.PDF",
+   "source_date": "May 10, 2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }
