@@ -11045,6 +11045,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid spec for an automated side loader covering body capacity, arm reach and lift, hydraulic pumps, transmission, engine and axle ratings."
+  },
+  {
+   "slug": "warwick-ri-2022-017-piu-upfit-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Console and mounts",
+   "maker": "City of Warwick RI bid spec (Whelen, Havis, Pro Gard upfit)",
+   "models": "2021 Ford Police Interceptor Utility, 3.3L V6",
+   "resource_kind": "spec_guide",
+   "title": "City of Warwick RI Bid2022-017: Ford Police Interceptor Utility purchase and upfit specification",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-017_purchase_ford_police_interceptor_utility_vehicles.pdf",
+   "source_date": "Notice April 1, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec listing the police package codes and the Whelen, Havis and Pro Gard upfit part numbers for unmarked Interceptor Utilities."
+  },
+  {
+   "slug": "warwick-ri-2022-119-1-5-ton-side-load-compactor-spec",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "City of Warwick RI bid spec (body maker not named)",
+   "models": "8 cu yd side loading compactor on a 16,500 lb GVWR 4x2 chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Warwick RI Bid2022-119: 1.5 ton chassis with side loading compactor body",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/2022-119_purchase_1.5_ton_chassis_with_mounted_side_loading_compactor_body_or_equivalent.pdf",
+   "source_date": "Notice July 22, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a small side loading compactor that lifts to dump into a rear loader, covering chassis, body size, hydraulics and control locations."
   }
  ]
 }
