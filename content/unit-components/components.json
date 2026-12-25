@@ -4572,6 +4572,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Stryker's operations manual for the Power-PRO IT neonatal incubator transport cot; shows the serial number location and a 700 lb safe working load."
+  },
+  {
+   "slug": "western-ultramount2-om-79551",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Western (Douglas Dynamics)",
+   "models": "UltraMount 2: MVP Plus, MVP 3, Prodigy, Wide-Out, Wide-Out XL, straight blades",
+   "resource_kind": "manual",
+   "title": "Western UltraMount 2 snowplow owner's manual, Lit. No. 79551 Rev. 07",
+   "source_url": "https://library.westernplows.com/westernplows/pdffiles/79551.07_061522.pdf",
+   "source_date": "June 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western's owner's manual for UltraMount 2 plows; explains the blade serial number label and its date code, and the weight rating rules with blade and ballast."
+  },
+  {
+   "slug": "western-ultramount-om-44230",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Western (Douglas Dynamics)",
+   "models": "UltraMount: straight, HTS, MVP Plus, Wide-Out",
+   "resource_kind": "manual",
+   "title": "Western UltraMount snowplow owner's manual, Lit. No. 44230 Rev. 14",
+   "source_url": "https://library.westernplows.com/westernplows/pdffiles/44230.14_061522.pdf",
+   "source_date": "June 15, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Western's owner's manual for the original UltraMount plows; same serial label and weight rating guidance as the UltraMount 2 manual."
+  },
+  {
+   "slug": "boss-rt3-htx-install-stb10145",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "BOSS (Toro)",
+   "models": "RT3 HTX straight blade",
+   "resource_kind": "manual",
+   "title": "BOSS RT3 HTX straight blade plow installation instructions STB10145 Rev C",
+   "source_url": "https://content.bossplow.com/content/servicecenter/documents/STB10145.pdf",
+   "source_date": "2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "BOSS installation instructions for the RT3 HTX straight blade (serial 400000000 and up), with part numbers, hydraulic fill, harness, controller and pushbeam height."
+  },
+  {
+   "slug": "meyer-operation-maintenance-4-550",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Front plow",
+   "maker": "Meyer Products",
+   "models": "Drive Pro, Lot Pro, Diamond Edge, Super-V, Road Pro",
+   "resource_kind": "manual",
+   "title": "Meyer plow operation and maintenance manual, Form 4-550R1 (part 90764)",
+   "source_url": "https://www.meyerproducts.com/Portals/0/Meyer/OwnerManuals/Meyer-Universal-Owners-Manual.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Meyer's owner's manual for its truck plows; covers moldboard and hydraulic unit serial numbers, weight ratings and rear ballast placement."
+  },
+  {
+   "slug": "modot-towplow-training-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Tow plow",
+   "maker": "Viking-Cives (TowPlow)",
+   "models": "TowPlow",
+   "resource_kind": "manual",
+   "title": "Missouri DOT TowPlow operator training manual (hosted by AASHTO)",
+   "source_url": "https://aii.transportation.org:443/Documents/TowPlow/TowPlow-training-manual.pdf",
+   "source_date": "September 24, 2010",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "MoDOT's 2010 operator course for the TowPlow, hosted on an AASHTO site: cleared path, pintle hook rating, hydraulic pressure, electrical plugs and mirror needs."
   }
  ]
 }

@@ -5127,6 +5127,133 @@
    "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6507/2108/Operation/6507-009-001AJ.0.pdf",
    "source_date": "January 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "western-blade-serial-label",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Western",
+   "model": "UltraMount and UltraMount 2 plows",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Western's June 2022 UltraMount owner's manuals say the serial number label is on the back of the blade. The serial reads as a date code (year, month, day), a plant location code, a sequence number and the blade assembly part number. The hydraulic unit carries its own serial number. The manuals say the truck with plow, ballast and occupants must stay within GVWR and GAWR, shown on the rating label on the driver side door cornerpost.",
+   "source_label": "Western UltraMount 2 owner's manual, Lit. No. 79551",
+   "source_url": "https://library.westernplows.com/westernplows/pdffiles/79551.07_061522.pdf",
+   "source_date": "June 15, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meyer-plow-ballast-serials",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Meyer",
+   "model": "Drive Pro, Lot Pro, Diamond Edge, Super-V",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Meyer's plow operation and maintenance manual (Form 4-550R1) records separate serial numbers for the moldboard and the hydraulic unit. It says the loaded truck with plow must not exceed front or rear GAWR or GVWR from the driver door certification label, and that any rear ballast must be secured at least 24 in behind the rear axle.",
+   "source_label": "Meyer operation and maintenance manual 4-550R1",
+   "source_url": "https://www.meyerproducts.com/Portals/0/Meyer/OwnerManuals/Meyer-Universal-Owners-Manual.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "towplow-modot-requirements",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Viking-Cives",
+   "model": "TowPlow",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Missouri DOT's 2010 TowPlow operator manual says a TowPlow behind a truck with a 12 ft front plow can clear a path up to 25 ft wide. It calls for a 90,000 lb pintle hook, 2300 psi moldboard operating pressure, at least 1/2 in steering hoses, 7 wire and 6 wire plugs, and power adjustable mirrors on the tow truck. The TowPlow has two 16,000 lb steering axles and ABS air brakes.",
+   "source_label": "Missouri DOT TowPlow operator training manual",
+   "source_url": "https://aii.transportation.org:443/Documents/TowPlow/TowPlow-training-manual.pdf",
+   "source_date": "September 24, 2010",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-26v726-piu-map-lights",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Explorer Police Interceptor Utility 2026 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V726 (Ford 26C50, Nov 2, 2026) covers 2026 to 2027 Ford Police Interceptor Utility vehicles built March 3, 2025 to Oct 23, 2026. The overhead console can go into a state that keeps the map lights on and won't let occupants turn them off (FMVSS 101). Dealers replace or check the overhead console at no charge.",
+   "source_label": "NHTSA Part 573 report 26V726",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V726-1756.pdf",
+   "source_date": "November 2, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-26v155-f53-f59-hydroboost",
+   "unit_types": [
+    "rv",
+    "straight-truck"
+   ],
+   "builder": "Ford",
+   "model": "F53 motorhome and F59 commercial stripped chassis 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V155 (Ford 26C17, Mar 17, 2026) covers 2025 to 2026 Ford F59 commercial and F53 motorhome stripped chassis built May 2025 to January 2026. Friction in the hydroboost booster push rod can keep the brake pedal from fully returning, leaving the brake lamps on. Dealers inspect the pedal and articulate the push rod where needed at no charge.",
+   "source_label": "NHTSA Part 573 report 26V155",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V155-9330.pdf",
+   "source_date": "March 17, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-26v121-explorer-bending-light",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "Explorer 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V121 (Ford 26C12, Mar 3, 2026) covers 2025 to 2026 Ford Explorers whose headlight control module software can swivel the right headlamp the wrong way in a turn (dynamic bending light, FMVSS 108). The fix is a module software update, over the air or at a dealer.",
+   "source_label": "NHTSA Part 573 report 26V121",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V121-2528.pdf",
+   "source_date": "March 3, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-26v606-super-duty-headlamps",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck",
+    "straight-truck",
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "F-250 to F-550 Super Duty 2026, Expedition 2025 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V606 (Ford 26C43, Sept 22, 2026) covers 2026 Ford F-250, F-350, F-450 and F-550 Super Duty trucks built Aug 4, 2025 to Aug 4, 2026, and 2025 to 2027 Expeditions. Contaminated LED chips can dim or disable headlamp functions. Dealers inspect both headlamp assemblies and replace any that fail, at no charge.",
+   "source_label": "NHTSA Part 573 report 26V606",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V606-9603.pdf",
+   "source_date": "September 22, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-26v104-trailer-module",
+   "unit_types": [
+    "trailer",
+    "straight-truck",
+    "plow-truck",
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "Super Duty, F-150, Expedition, Navigator, Ranger, Maverick, E-Transit",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V104 (Ford 26C10, Feb 26, 2026) covers 2021 to 2027 Ford and Lincoln trucks and SUVs, including F-250 to F-600 Super Duty and E-Transit, with the integrated trailer module. A software fault at power-up can drop communication, losing trailer stop lamps and turn signals and, on high series modules, trailer brakes. A Trailer Brake Module Fault message may show. The fix is a software update, over the air or at a dealer.",
+   "source_label": "NHTSA Part 573 report 26V104",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V104-9142.pdf",
+   "source_date": "February 26, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }
