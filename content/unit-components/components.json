@@ -12706,6 +12706,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Turtle Top Part 573 defect report for recall 26V-462 on 2026 Terra Ford Transit buses whose Ricon wheelchair lift motor can stay energized, tied to Ricon recall 26E038."
+  },
+  {
+   "slug": "svi-ashland-ky-1152-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue SVI #1152 on 2020 Gladiator chassis",
+   "resource_kind": "spec_guide",
+   "title": "SVI Trucks production specification #1152: Ashland, KY Fire Department heavy rescue",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2021/05/Ashland_KY_hr_1152_PCMSpecifications.pdf",
+   "source_date": "October 11, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI Trucks production specification for Ashland Fire Department heavy rescue #1152 on a 2020 Gladiator chassis, with Spartan Chassis warranty and compliance terms, the Cummins L9 engine, Allison EVS 3000 transmission, axle ratings and overall dimensions."
+  },
+  {
+   "slug": "road-rescue-17v334-cot-hardware",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Road Rescue Type I 2012 to 2013, Type III 2013 to 2016, Type IX 2014 to 2017",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-334 Part 573 report: Road Rescue cot system mounting hardware",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V334-4003.PDF",
+   "source_date": "May 23, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "REV Ambulance Group Orlando Part 573 report for recall 17V-334 on Road Rescue Type I, Type III and Type IX units with a 2 in subfloor where incorrect cot mount hardware may have been installed, with build windows and the remedy."
+  },
+  {
+   "slug": "rev-orlando-24v281-vmux-hc17-node",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Type I, Type III and Type IX, 2019 to 2024",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V-281 Part 573 report: Weldon V-MUX HC1.7 node short circuit protection",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V281-8421.PDF",
+   "source_date": "April 19, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "REV Ambulance Group Orlando Part 573 report for recall 24V-281 on Type I, III and IX units built 2019 to January 2024 with a Weldon V-MUX HC1.7 input/output node whose short circuit protection may not work, with the part number and the firmware remedy."
+  },
+  {
+   "slug": "rev-orlando-23v873-vmux-8x16-node",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Type I, Type III and Type IX, 2020 to 2024",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-873 Part 573 report: Weldon V-MUX 8 x 16 node short circuit protection",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V873-3525.PDF",
+   "source_date": "December 21, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "REV Ambulance Group Orlando Part 573 report for recall 23V-873 on Type I, III and IX units built 2020 to June 2023 with a Weldon V-MUX 8 x 16 input/output node, with the part number and the firmware remedy."
+  },
+  {
+   "slug": "rev-orlando-20v616-trimark-door-latch",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "REV Ambulance Group Orlando",
+   "models": "Units on 2019 RAM 4500, Ford F550, Ford E450 and Ford F450 chassis",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-616 Part 573 report: TriMark rotary door latches with incorrect trip lever steel",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V616-5194.PDF",
+   "source_date": "October 6, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "REV Ambulance Group Orlando Part 573 report for recall 20V-616 on 2019 units with TriMark rotary door latches and a cable bracket made from the wrong steel, listing the latch, trip lever and bracket part numbers and the replacement remedy."
+  },
+  {
+   "slug": "pl-custom-21v654-weldon-vista-iv",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "PL Custom Emergency Vehicles",
+   "models": "Type III on 2021 Ford E450",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-654 Part 573 report: PL Custom Weldon V-MUX Vista IV display lock-up",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V654-8458.PDF",
+   "source_date": "September 27, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "PL Custom Emergency Vehicles Part 573 report for recall 21V-654 on a 2021 Ford E450 Type III emergency vehicle with a Weldon Vista IV touch-button screen and display that may freeze, with part numbers and the replace or retrofit remedy."
   }
  ]
 }

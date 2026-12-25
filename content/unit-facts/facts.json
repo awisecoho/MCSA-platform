@@ -13752,6 +13752,96 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V462-2941.pdf",
    "source_date": "July 17, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-ashland-ky-1152-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue SVI #1152 on 2020 Gladiator chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The SVI Trucks production specification for Ashland, KY Fire Department heavy rescue #1152 (dated October 11, 2019) calls for a 2020 Gladiator chassis, with Spartan Chassis named for the chassis warranty and compliance terms. It lists a Cummins L9 engine at 450 hp at 2100 RPM with 1250 lb-ft torque, an Allison EVS 3000 automatic transmission, a Wabco SS318 air compressor, a 23,000 lb front and 27,000 lb rear axle rating, and an overall length of about 426 in (35 ft 6 in), overall height of about 129 in (10 ft 9 in) and body width of 100 in.",
+   "source_label": "SVI Trucks production specification #1152",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2021/05/Ashland_KY_hr_1152_PCMSpecifications.pdf",
+   "source_date": "October 11, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "road-rescue-17v334-cot",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Road Rescue Type I 2012 to 2013, Type III 2013 to 2016, Type IX 2014 to 2017",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 17V-334 (Part 573 report May 23, 2017) from REV Ambulance Group Orlando covers Road Rescue Emergency Vehicles: Type I built 2012 to 2013, Type III built 2013 to 2016 and Type IX built January 1, 2014 to May 19, 2017. Units equipped with a 2 in subfloor may have incorrect hardware installed for the cot system, and failure to restrain the cot could be a hazard. REV Ambulance Group Orlando will provide replacement hardware for affected units.",
+   "source_label": "NHTSA recall 17V-334 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V334-4003.PDF",
+   "source_date": "May 23, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rev-orlando-24v281-vmux",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Type I, Type III and Type IX, 2019 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-281 (Part 573 report April 19, 2024) covers REV Ambulance Group Orlando Type I, Type III and Type IX units built January 1, 2019 to January 31, 2024 with a Weldon (Akron Brass) V-MUX HC1.7 input/output node, part number 6060-2010-00. Short circuit protection may not function properly, so a short in the wiring or connected load can overheat and, depending on the installation, increase the risk of a vehicle fire. The remedy is a firmware update to the node, with Weldon reimbursing the repair facility.",
+   "source_label": "NHTSA recall 24V-281 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V281-8421.PDF",
+   "source_date": "April 19, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rev-orlando-23v873-vmux",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Type I, Type III and Type IX, 2020 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 23V-873 (Part 573 report December 21, 2023) covers REV Ambulance Group Orlando Type I, Type III and Type IX units built January 1, 2020 to June 30, 2023 with a Weldon (Akron Brass) V-MUX 8 x 16 input/output node, part number 6030-2000-00. Short circuit protection may not function properly, so a short in the wiring or connected load can overheat and, depending on the installation, increase the risk of a vehicle fire. The remedy is a firmware update to the node, with Weldon reimbursing the repair facility.",
+   "source_label": "NHTSA recall 23V-873 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V873-3525.PDF",
+   "source_date": "December 21, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rev-orlando-20v616-latch",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "REV Ambulance Group Orlando",
+   "model": "Units on 2019 RAM 4500, Ford F550, Ford E450 and Ford F450 chassis",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 20V-616 (Part 573 report October 6, 2020) covers REV Ambulance Group Orlando units built in 2019 on RAM 4500, Ford F550, Ford E450 and Ford F450 chassis with TriMark rotary door latches (part numbers 24301-02, 24302-02, 26756-02 and 26757-02) and an inside high handle release cable bracket (part 36221). TriMark's steel supplier provided low carbon steel instead of high-strength low-alloy steel for the trip levers, which may fatigue or deform and cause loss of door function and a possible lock-in or lock-out. The latches and brackets will be replaced at no charge.",
+   "source_label": "NHTSA recall 20V-616 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V616-5194.PDF",
+   "source_date": "October 6, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pl-custom-21v654-vista-iv",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "PL Custom Emergency Vehicles",
+   "model": "Type III on 2021 Ford E450",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 21V-654 (Part 573 report September 27, 2021) from PL Custom Emergency Vehicles covers a 2021 Ford E450 Type III emergency vehicle built between December 26, 2019 and September 16, 2020 with a Weldon (Akron Brass) V-MUX Vista IV touch-button screen (part 6241-0110-40) and display (part 6241-1110-41). The units are more sensitive to negative voltage spikes, so the LCD or the whole unit may lock up until power is reset, leaving the operator unable to use the controls and delaying emergency operations. The units will be replaced or retrofitted as a factory recall.",
+   "source_label": "NHTSA recall 21V-654 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V654-8458.PDF",
+   "source_date": "September 27, 2021",
+   "checked_on": "2026-12-25"
   }
  ]
 }
