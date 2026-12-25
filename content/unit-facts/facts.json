@@ -7897,6 +7897,126 @@
    "source_url": "https://www.deere.com/assets/pdfs/common/products/wheel-loaders/644-p-mid-size-wheel-loader-mw644pau.pdf",
    "source_date": "22-01",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wa-ospi-school-bus-label-locations",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Washington OSPI (state spec)",
+   "model": "School buses, 2026",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Washington's 2026 school bus specifications say the label showing the bus's maximum design capacity goes near or in the body identification label, and the battery location must be marked on the outside of the body near the battery in black letters 1 to 2 in. high.",
+   "source_label": "Washington State Specifications for School Buses 2026",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/2026-state-bus-specification-manual.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wa-ospi-school-bus-emergency-equipment",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Washington OSPI (state spec)",
+   "model": "School buses, 2026",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington's 2026 specifications put the fire extinguisher (at least 2A:10B:C, 5 lb) in a bracket in the driver's compartment, along with the first aid kit. Buses with a rear emergency door and an inside body length of 215 in. or more also need a left-side emergency door, and roof exits are 1 for up to 45 passengers and 2 for 46 or more.",
+   "source_label": "Washington State Specifications for School Buses 2026",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/2026-state-bus-specification-manual.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "labrie-expert-series-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Labrie",
+   "model": "Expert series side loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Labrie's Expert Series brochure lists split bodies from 15 to 37 cubic yards, an arm with 400 lb lift capacity and 84 in. reach (120 in. optional), a dual Helping-Hand option, and a packer cycle of 12 seconds at 1,200 rpm without regeneration.",
+   "source_label": "Labrie Expert Series brochure (dealer copy)",
+   "source_url": "https://jjei.com/wp-content/uploads/2017/08/Expert-Series-Brochure.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-rapid-rail-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Rapid Rail",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil lists the Rapid Rail in 16 to 32 cubic yard bodies with a 3 cubic yard hopper, an 8 ft reach arm lifting up to 1,600 lb, an 8 second grip-dump-return cycle, and minimum chassis GVWR from 33,000 to 52,000 lb depending on body size.",
+   "source_label": "Heil Rapid Rail brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/Rapid-Rail-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "devils-lake-side-loader-build",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "City of Devils Lake, ND (bid spec)",
+   "model": "Dual automated side loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Devils Lake's 2025 RFP calls for a conventional tandem-axle chassis (46,000 lb rear, 20,000 lb front), a body of at least 27 cubic yards with a 4 cubic yard tailgate, left and right automated arms reaching at least 10 ft curbside and 7 ft streetside for 32 to 96 gallon carts, and cameras on both arms, the hopper and the rear.",
+   "source_label": "Devils Lake RFP: new dual auto side load refuse truck",
+   "source_url": "https://www.dvlnd.com/media/userfiles/subsite_207/files/engineering/bid-opportunities/2025%20Automated%20Truck%20-%20Devils%20Lake%20RFP%20-%20FINAL%204-4-25.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "bangor-combination-sewer-cleaner-build",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Bangor, ME (bid spec)",
+   "model": "Combination sewer cleaner",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Bangor's P25-01 specification calls for a Freightliner tandem chassis of at least 66,000 lb GVW, a 12 cubic yard debris tank (11 usable), at least 1,500 gallons of water, a triplex pump to 80 gpm and 2,500 psi, a three-stage centrifugal fan vacuum, a reel holding 800 ft of 1 in. hose, and a front boom with 210 degrees of rotation lifting 1,000 lb.",
+   "source_label": "Bangor P25-01 combination sewer cleaner and vacuum truck RFP",
+   "source_url": "https://bangormaine.gov/filestorage/318/360/1271/P25-01_-_Combination_Sewer_Cleaner_and_Vacuum_Truck_-_RFP_.pdf",
+   "source_date": "July 12, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "guc-60ft-aerial-tower-build",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Greenville Utilities Commission (bid spec)",
+   "model": "60 ft aerial tower",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Greenville Utilities' 2020 specification calls for a 60 ft working height aerial tower for work under 46 kV per ANSI A92.2, on a chassis of at least 37,600 lb GVWR, with an underslung jib and winch lifting at least 1,250 lb, X-frame primary and A-frame auxiliary outriggers, and a galvanneal steel line body about 156 in. long. It lists the basket capacity both as 600 lb minimum and as 500 lb with a 50 kV liner.",
+   "source_label": "Greenville Utilities specifications for two 60 ft aerial tower units",
+   "source_url": "https://www.guc.com/sites/default/files/uploads/bids/rebid_20-04_for_two_60_aerial_tower_units_1.29.20_3pm.pdf",
+   "source_date": "January 29, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wv-parkways-aerial-build",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "West Virginia Parkways Authority (bid spec)",
+   "model": "Truck mounted aerial device",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "West Virginia Parkways Authority's 2020 RFQ calls for at least 55 ft working height and 42 ft 6 in. reach, an upper boom certified to ANSI A92.2 Category C at 46 kV and below, a two-person fiberglass platform rated 700 lb, dual A-frame outriggers spreading about 158 in., a 37,000 lb GVWR chassis, and an overall height placard inside the cab in the driver's view.",
+   "source_label": "West Virginia Parkways Authority RFQ: truck mounted aerial device",
+   "source_url": "https://transportation.wv.gov/Turnpike/Purchasing/Documents/RFQ%20Truck%20Mounted%20Aerial%20Device%201920.pdf",
+   "source_date": "May 2020",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -7312,6 +7312,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Engine, operating weight, bucket range, breakout force and hydraulics for the 644 P-Tier."
+  },
+  {
+   "slug": "wa-ospi-2026-school-bus-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Washington OSPI (state spec)",
+   "models": "Type A, B, C and D school buses, 2026",
+   "resource_kind": "spec_guide",
+   "title": "Washington State Specifications for School Buses 2026",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/2026-state-bus-specification-manual.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Washington's state school bus specification manual: bus type definitions, identification and capacity labels, emergency equipment and emergency exits."
+  },
+  {
+   "slug": "labrie-expert-series-brochure",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Labrie",
+   "models": "Expert series automated side loader",
+   "resource_kind": "product_page",
+   "title": "Labrie Expert Series brochure (dealer copy)",
+   "source_url": "https://jjei.com/wp-content/uploads/2017/08/Expert-Series-Brochure.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Labrie brochure hosted by a Labrie dealer (J&J Equipment). Body sizes, Helping-Hand arm reach, lift capacity and packing cycle."
+  },
+  {
+   "slug": "heil-rapid-rail-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Heil",
+   "models": "Rapid Rail automated side loader",
+   "resource_kind": "product_page",
+   "title": "Heil Rapid Rail brochure",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/Rapid-Rail-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Body sizes, arm reach, lift capacity, cycle time and minimum chassis GVWR for the Rapid Rail."
+  },
+  {
+   "slug": "devils-lake-2025-dual-side-load-rfp",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "City of Devils Lake, ND (bid spec)",
+   "models": "Dual automated side load refuse truck",
+   "resource_kind": "spec_guide",
+   "title": "Devils Lake RFP: new dual auto side load refuse truck",
+   "source_url": "https://www.dvlnd.com/media/userfiles/subsite_207/files/engineering/bid-opportunities/2025%20Automated%20Truck%20-%20Devils%20Lake%20RFP%20-%20FINAL%204-4-25.pdf",
+   "source_date": "April 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City purchase specification for a tandem-axle dual-arm automated side loader, with body, arm reach and camera requirements."
+  },
+  {
+   "slug": "bangor-p25-01-combination-sewer-cleaner-rfp",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "City of Bangor, ME (bid spec)",
+   "models": "Combination sewer cleaner on Freightliner tandem chassis",
+   "resource_kind": "spec_guide",
+   "title": "Bangor P25-01 combination sewer cleaner and vacuum truck RFP",
+   "source_url": "https://bangormaine.gov/filestorage/318/360/1271/P25-01_-_Combination_Sewer_Cleaner_and_Vacuum_Truck_-_RFP_.pdf",
+   "source_date": "July 12, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City purchase specification listing minimum debris body, water tank, jetter pump, fan vacuum, hose reel and boom requirements."
+  },
+  {
+   "slug": "guc-60ft-aerial-tower-spec-2020",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Greenville Utilities Commission (bid spec)",
+   "models": "60 ft aerial tower with line body and material handling",
+   "resource_kind": "spec_guide",
+   "title": "Greenville Utilities specifications for two 60 ft aerial tower units",
+   "source_url": "https://www.guc.com/sites/default/files/uploads/bids/rebid_20-04_for_two_60_aerial_tower_units_1.29.20_3pm.pdf",
+   "source_date": "January 29, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Utility purchase specification for a 46 kV insulated 60 ft aerial tower with jib and winch, outriggers and line body."
+  },
+  {
+   "slug": "wv-parkways-truck-mounted-aerial-rfq-2020",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "West Virginia Parkways Authority (bid spec)",
+   "models": "Truck mounted aerial device, 55 ft",
+   "resource_kind": "spec_guide",
+   "title": "West Virginia Parkways Authority RFQ: truck mounted aerial device",
+   "source_url": "https://transportation.wv.gov/Turnpike/Purchasing/Documents/RFQ%20Truck%20Mounted%20Aerial%20Device%201920.pdf",
+   "source_date": "May 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State authority purchase specification with chassis, ANSI A92.2 Category C rating, platform capacity, outriggers and body."
   }
  ]
 }
