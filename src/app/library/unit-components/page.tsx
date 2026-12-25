@@ -5,6 +5,7 @@ import { allComponents, type UnitComponentRow } from '@/lib/reference/unit-compo
 import { RESOURCE_KIND_LABELS } from '@/lib/reference/unit-components'
 import { unitTypeBySlug } from '@/lib/reference/unit-types'
 import UnitFactActions from '@/components/reference/UnitFactActions'
+import ApproveAllDrafts from '@/components/reference/ApproveAllDrafts'
 
 export const metadata = { title: 'Components · Fleet Resource Center Library' }
 
@@ -58,6 +59,14 @@ export default async function UnitComponentsPage() {
         <>
           <section className="space-y-3">
             <h2 className="text-lg font-semibold text-[#063456]">Waiting on your check ({drafts.length})</h2>
+            <ApproveAllDrafts
+              drafts={drafts.map(d => ({ id: d.id, unit_types: d.unit_types }))}
+              unitTypeLabels={Object.fromEntries(
+                Array.from(new Set(drafts.flatMap(d => d.unit_types))).map(t => [t, unitTypeBySlug(t)?.label ?? t]),
+              )}
+              endpoint="/api/unit-components/publish-many"
+              noun="rows"
+            />
             {drafts.length === 0 ? <p className="text-sm text-gray-500">Nothing waiting.</p> : (
               <ul className="space-y-3">{drafts.map(c => <ComponentRow key={c.id} c={c} />)}</ul>
             )}

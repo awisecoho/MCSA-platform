@@ -5,6 +5,7 @@ import { allFacts, type UnitFactRow } from '@/lib/reference/unit-facts-repo'
 import { FACT_KIND_LABELS, modelLine } from '@/lib/reference/unit-facts'
 import { unitTypeBySlug } from '@/lib/reference/unit-types'
 import UnitFactActions from '@/components/reference/UnitFactActions'
+import ApproveAllDrafts from '@/components/reference/ApproveAllDrafts'
 
 export const metadata = { title: 'Unit facts · Fleet Resource Center Library' }
 
@@ -57,6 +58,14 @@ export default async function UnitFactsPage() {
         <>
           <section className="space-y-3">
             <h2 className="text-lg font-semibold text-[#063456]">Waiting on your check ({drafts.length})</h2>
+            <ApproveAllDrafts
+              drafts={drafts.map(d => ({ id: d.id, unit_types: d.unit_types }))}
+              unitTypeLabels={Object.fromEntries(
+                Array.from(new Set(drafts.flatMap(d => d.unit_types))).map(t => [t, unitTypeBySlug(t)?.label ?? t]),
+              )}
+              endpoint="/api/unit-facts/publish-many"
+              noun="facts"
+            />
             {drafts.length === 0 ? <p className="text-sm text-gray-500">Nothing waiting.</p> : (
               <ul className="space-y-3">{drafts.map(f => <FactRow key={f.id} f={f} />)}</ul>
             )}

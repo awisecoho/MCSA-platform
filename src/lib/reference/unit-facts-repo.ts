@@ -57,3 +57,17 @@ export async function unpublishFact(id: string): Promise<UnitFactRow | null> {
       RETURNING id, slug, status`, [id])
   return (rows[0] as UnitFactRow) ?? null
 }
+
+/**
+ * Publish many draft facts at once, stamping the review date. Rows that are no
+ * longer drafts are left alone. Returns the slugs that were published.
+ */
+export async function publishFactsByIds(ids: string[], userId: string, isoDate: string): Promise<string[]> {
+  if (ids.length === 0) return []
+  const { rows } = await pool.query(
+    `UPDATE mcsa_unit_facts
+        SET status = 'published', reviewed_on = $2::date, published_by = $3, published_at = now(), updated_at = now()
+      WHERE id = ANY($1::uuid[]) AND status = 'draft'
+      RETURNING slug`, [ids, isoDate, userId])
+  return rows.map(r => (r as { slug: string }).slug)
+}
