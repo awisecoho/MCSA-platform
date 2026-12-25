@@ -5312,6 +5312,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Nissan position statement hosted on I-CAR's OEM information portal. Restricts repairs in the ARIYA's side radar zones and requires a post-repair scan with CONSULT 4 and VI3."
+  },
+  {
+   "slug": "elgin-electric-broom-bear-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin Sweeper (Federal Signal)",
+   "models": "Electric Broom Bear (Model LNT)",
+   "resource_kind": "spec_guide",
+   "title": "The Electric Broom Bear Truck Mounted Mechanical Sweeper Specifications (P/N 0705443-B)",
+   "source_url": "https://www.federalsignal.com/hubfs/Electric%20BB%20Brochure%202023%20WEB.pdf",
+   "source_date": "Effective 06/23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin spec sheet for the battery-electric Broom Bear. Lists a 4.5 cubic yard hopper, 360 gallon water tank, 46 inch side brooms, a 10 ft sweeping path and a variable dump height from 38 in to 11 ft 2 in."
+  },
+  {
+   "slug": "elgin-replacement-brooms-guide",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Brooms",
+   "maker": "Elgin Sweeper (Federal Signal)",
+   "models": "Broom Badger, Broom Bear, Eagle, Road Wizard, Pelican, Whirlwind, Crosswind, GeoVac and others",
+   "resource_kind": "parts_catalog",
+   "title": "Elgin Replacement Brooms (P/N 0705350-E)",
+   "source_url": "https://www.vactor.com/hubfs/Elgin_August2020/Docs/ReplacementBrooms.pdf",
+   "source_date": "Revision 10/12",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin broom guide that matches main, extension, center and side broom types and lengths to each Elgin sweeper model. Main brooms run 58 in (Broom Badger, Broom Bear H), 60 in (Broom Bear, Eagle, Road Wizard) and 66 in (Pelican)."
+  },
+  {
+   "slug": "elgin-regenx-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "Elgin Sweeper (Federal Signal)",
+   "models": "RegenX regenerative air sweeper",
+   "resource_kind": "spec_guide",
+   "title": "RegenX Truck Mounted Regenerative Air Sweeper Specifications (P/N 0705430-E)",
+   "source_url": "https://www.federalsignal.com/hubfs/RegenX%20Brochure%202023%2006%20Web.pdf",
+   "source_date": "Effective 04/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin spec sheet for the RegenX regenerative air sweeper. Lists a 7.3 cubic yard hopper, 250 gallon water tank, 12 ft sweeping path, Hardox steel fan and a John Deere 4045T auxiliary engine; sold as a skid for mounting on several chassis brands."
+  },
+  {
+   "slug": "elgin-crosswind1-brochure",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "Elgin Sweeper (Federal Signal)",
+   "models": "Crosswind1 regenerative air sweeper",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Crosswind brochure (P/N 0705429-A)",
+   "source_url": "https://www.vactor.com/hubfs/Elgin_August2020/Docs/Brochure%20-%20Crosswind1.pdf",
+   "source_date": "Effective 4/19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin brochure for the Crosswind1 single-engine regenerative air sweeper. Lists an 8 cubic yard hopper, 240 gallon water tank, 12 ft sweeping path and a 90 in pickup head, with the fan driven off the chassis engine instead of an auxiliary engine."
+  },
+  {
+   "slug": "elgin-whirlwind-brochure",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "Elgin Sweeper (Federal Signal)",
+   "models": "Whirlwind vacuum sweeper",
+   "resource_kind": "spec_guide",
+   "title": "The Elgin Whirlwind brochure (P/N 0705312-H)",
+   "source_url": "https://www.vactor.com/hubfs/Elgin_August2020/Docs/WhirlwindBrochure.pdf",
+   "source_date": "Effective 4/17",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Elgin brochure for the Whirlwind vacuum sweeper. Lists an 8 cubic yard hopper, 335 gallons of water in two tanks, single or dual 32 in suction nozzles and a John Deere 4045T auxiliary engine, on a conventional or cab-over chassis."
+  },
+  {
+   "slug": "johnston-vt652-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Johnston Sweepers (Bucher Municipal)",
+   "models": "VT652 truck-mounted sweeper",
+   "resource_kind": "spec_guide",
+   "title": "Johnston VT652 Sweeper spec sheet (VT652SPEC.0819)",
+   "source_url": "https://www.buchermunicipal.com/sites/default/files/johnston_specsheet_vt652_web.pdf",
+   "source_date": "Issue 08-19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Johnston spec sheet for the VT652 truck-mounted sweeper. Lists an 8.5 cubic yard usable hopper, 415 gallon water tank, 30 in nozzle, 28 in gutter broom, a JCB Ecomax 444 auxiliary engine and a 33,000 to 35,000 lb chassis requirement."
   }
  ]
 }

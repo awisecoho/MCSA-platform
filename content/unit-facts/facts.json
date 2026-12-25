@@ -6049,6 +6049,96 @@
    "source_url": "https://rts.i-car.com/images/pdf/oem-info/nissan/position-statements/50757.pdf",
    "source_date": "January 1, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-electric-broom-bear-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Electric Broom Bear (Model LNT)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's Electric Broom Bear spec sheet (P/N 0705443-B, effective 06/23) lists a 4.5 cubic yard (3.4 cubic meter) hopper, a 360 gallon (1,362 L) water tank, 46 inch trailing-arm side brooms sweeping a 10 ft path, and a variable dump height between 38 in and 11 ft 2 in. It is a lithium-ion battery-electric unit.",
+   "source_label": "Elgin Electric Broom Bear specifications P/N 0705443-B",
+   "source_url": "https://www.federalsignal.com/hubfs/Electric%20BB%20Brochure%202023%20WEB.pdf",
+   "source_date": "Effective 06/23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-main-broom-lengths",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Broom Badger, Broom Bear, Eagle, Road Wizard, Pelican, Crosswind",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Elgin's Replacement Brooms guide (P/N 0705350-E) gives main broom lengths by model: 58 in for Broom Badger, Broom Bear H and Athey; 60 in for Broom Bear, Eagle and Road Wizard; 66 in for Pelican. Extension brooms are 54 in (Whirlwind MV, Megawind) or 60 in (Whirlwind L, GeoVac), and the Crosswind J and NX center broom is 78 in. Broom part numbers vary by model, so match the model first.",
+   "source_label": "Elgin Replacement Brooms P/N 0705350-E",
+   "source_url": "https://www.vactor.com/hubfs/Elgin_August2020/Docs/ReplacementBrooms.pdf",
+   "source_date": "Revision 10/12",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-regenx-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "RegenX",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's RegenX spec sheet (P/N 0705430-E, effective 04/24) lists a 7.3 cubic yard hopper, a 250 gallon polyethylene water tank, a 12 ft sweeping path, a 56 in roll-off dump height at a 50 degree dump angle, a Hardox steel fan and a John Deere 4045T Tier 4 auxiliary engine rated 74 hp. The body is sold as a skid for mounting on many chassis brands.",
+   "source_label": "Elgin RegenX specifications P/N 0705430-E",
+   "source_url": "https://www.federalsignal.com/hubfs/RegenX%20Brochure%202023%2006%20Web.pdf",
+   "source_date": "Effective 04/24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-crosswind1-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Crosswind1",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's Crosswind brochure (P/N 0705429-A, effective 4/19) describes the Crosswind1 as a single-engine regenerative air sweeper: a drive between the chassis engine and transmission powers the fan, so there is no auxiliary engine. It lists an 8 cubic yard hopper, a 240 gallon water tank, a 12 ft sweeping path and a 90 in pickup head, on a conventional or cab-over chassis.",
+   "source_label": "Elgin Crosswind brochure P/N 0705429-A",
+   "source_url": "https://www.vactor.com/hubfs/Elgin_August2020/Docs/Brochure%20-%20Crosswind1.pdf",
+   "source_date": "Effective 4/19",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "elgin-whirlwind-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin",
+   "model": "Whirlwind",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's Whirlwind brochure (P/N 0705312-H, effective 4/17) lists an 8 cubic yard hopper, two polyethylene water tanks holding 335 gallons total, single or dual 32 in suction nozzles, a sweeping path up to 144 in with dual nozzles, two side brooms and an extension broom, and a John Deere 4045T Tier 4F auxiliary engine driving the fan.",
+   "source_label": "Elgin Whirlwind brochure P/N 0705312-H",
+   "source_url": "https://www.vactor.com/hubfs/Elgin_August2020/Docs/WhirlwindBrochure.pdf",
+   "source_date": "Effective 4/17",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "johnston-vt652-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Johnston",
+   "model": "VT652",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Johnston's VT652 spec sheet (issue 08-19) lists an 8.5 cubic yard usable hopper, a 415 gallon water tank, a 30 in suction nozzle, a 28 in gutter broom, a 16 x 50 in wide sweep broom and a JCB Ecomax 444 auxiliary engine rated 74 hp gross. It calls for a 33,000 to 35,000 lb chassis with a 164 to 178 in wheelbase.",
+   "source_label": "Johnston VT652 spec sheet VT652SPEC.0819",
+   "source_url": "https://www.buchermunicipal.com/sites/default/files/johnston_specsheet_vt652_web.pdf",
+   "source_date": "Issue 08-19",
+   "checked_on": "2026-12-25"
   }
  ]
 }
