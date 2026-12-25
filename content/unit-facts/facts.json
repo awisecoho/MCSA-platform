@@ -1259,6 +1259,224 @@
    "source_url": "https://www.thermoking.com:443/content/dam/thermoking/documents/technical-literature/TK-56703-1-OP-EN-T-590-T-690-T-890-and-T-1090-Series.pdf",
    "source_date": "September 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kkk-certification-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Under KKK-A-1822F, the final-stage ambulance maker's certification label goes inside the patient module in a conspicuous place. It gives the date of manufacture, maker name and address, VIN, chassis model and year, and vehicle type.",
+   "source_label": "Federal Specification KKK-A-1822F, section 1.1.3",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kkk-battery-conditioner-decal",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "component",
+   "fact": "KKK-A-1822F calls for a permanent decal or engraved plate in the cab saying the ambulance has a battery conditioner and must be plugged into 125-volt shore power when not in use.",
+   "source_label": "Federal Specification KKK-A-1822F, section 3.7.7.1",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kkk-oxygen-sign",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": null,
+   "model": null,
+   "model_years": null,
+   "kind": "handling",
+   "fact": "KKK-A-1822F requires a \"No Smoking Oxygen Equipped\" sign in both the cab and the patient compartment.",
+   "source_label": "Federal Specification KKK-A-1822F, section 3.15.2",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferno-inx-serial-label",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "iN∫X cot",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The iN∫X serial number label is on the patient-left main frame, under the battery cover.",
+   "source_label": "Ferno iN∫X users' manual 234-3622-00",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/user_manual_inx_eng-PDF-20200729161504.pdf",
+   "source_date": "March 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferno-proflexx-serial",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "PROFlexx 35X and 35X-ST",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The PROFlexx serial number is on the crosstube under the shock frame.",
+   "source_label": "Ferno PROFlexx users' manual 234-3346-02",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/FERNO_PROFlexx_Users.pdf",
+   "source_date": "August 2013",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "lion-garment-labels",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Structural turnout garments",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Garment information labels are on the shell inside the closure and on the liner. They give the model, size, fabric, date of manufacture, barcode and serial number. Shell and liner serials match except the last digit: 1 for the shell, 2 for the liner.",
+   "source_label": "LION structural turnout user guide",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3643_StructuralTurnout%20UG_11-10-21.pdf?hsLang=en",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "lion-garment-inspection-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Structural turnout garments",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Routine inspection is after each use or at least monthly, and advanced inspection at least once a year. Under NFPA 1850, garments are retired no more than 10 years from the date of manufacture.",
+   "source_label": "LION structural turnout user guide",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3643_StructuralTurnout%20UG_11-10-21.pdf?hsLang=en",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fire-dex-glove-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Fire-Dex",
+   "model": "Structural firefighter gloves",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Gloves are inspected at least once a month or after damage or contamination, and retired no more than 10 years from the date of manufacture.",
+   "source_label": "Fire-Dex glove user information guide Doc 7.5.5-26",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/resources/files/apparatus/fire_dex2016usagedoc.pdf",
+   "source_date": "Rev A",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "scott-cylinder-hydro-life",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "3M Scott",
+   "model": "Air-Pak X3 Pro",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "The manufacture date marked on an SCBA cylinder is also its first hydrostatic test date. Composite cylinders have a maximum life of 15 years from the date of manufacture. 3M recommends a service center inspection and test at least once a year.",
+   "source_label": "3M Scott Air-Pak X3 Pro inspection and cleaning P/N 595360-01 Rev G",
+   "source_url": "https://multimedia.3m.com/mws/media/1749397O/air-pak-x3-pro-inspection-cleaning-595360-01-f.pdf",
+   "source_date": "April 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "genesis-eforce-type-plate",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Genesis Rescue Systems",
+   "model": "E-FORCE battery hydraulic tools",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On every E-FORCE tool the type plate is on the body. It shows the serial number, production date, nominal pressure and device designation.",
+   "source_label": "Genesis E-FORCE battery hydraulic user guide",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Tool_Information/Eforce_2_User_Guide.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-lightning-hv-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Lightning, 2022 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Ford's guide disables the high-voltage system by removing the left underhood trim panel and cutting the wires next to the Low Voltage Service Disconnect, then cutting the 12-volt negative cable at two points 3 inches apart. The high-voltage battery is a 400-volt lithium-ion pack.",
+   "source_label": "Ford F-150 Lightning emergency response guide",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2022-2025_F-150_Lightning_Rescue_Card_v0725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-lightning-silent",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Lightning, 2022 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "An electric truck makes no engine noise, so silence does not mean it is off. Ford warns it can move silently or restart until fully shut down.",
+   "source_label": "Ford F-150 Lightning emergency response guide",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2022-2025_F-150_Lightning_Rescue_Card_v0725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-f150-hybrid-identify",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Hybrid, 2021 on",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The hybrid has PowerBoost badging on the door. In the VIN, an 8th character of D means the 3.5L V6 hybrid powertrain.",
+   "source_label": "Ford F-150 Hybrid rescue card",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_F-150_Hybrid_Rescue_Card_v0725.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-f150-hybrid-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "F-150 Hybrid, 2021 on",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "For an urgent shutdown, Ford says to cut the wires at the underhood Low Voltage Service Disconnect, cut the 12-volt negative cable, and cut the auxiliary battery negative under the right rear seat if one is fitted. The non-urgent steps include waiting at least 5 minutes after opening the disconnect.",
+   "source_label": "Ford F-150 Hybrid rescue card",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_F-150_Hybrid_Rescue_Card_v0725.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }

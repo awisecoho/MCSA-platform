@@ -2312,6 +2312,172 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Heavy-duty rear air suspension for trucks and tractors. Says the ride height is on the identification label; 8-1/2 and 10 inches are the most common."
+  },
+  {
+   "slug": "kkk-a-1822f-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": null,
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Federal Specification KKK-A-1822F, Star-of-Life ambulance (Alabama Public Health copy)",
+   "source_url": "https://www.Alabamapublichealth.gov/ems/assets/gsa.kkk.1822f061915.pdf",
+   "source_date": "August 2007",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Federal purchase spec for ambulances. Sets the certification, payload, fuel, oxygen and electrical labels and where they go."
+  },
+  {
+   "slug": "ferno-inx-users-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "iN∫X integrated patient transport and loading system",
+   "resource_kind": "manual",
+   "title": "Ferno iN∫X users' manual (234-3622-00, Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/user_manual_inx_eng-PDF-20200729161504.pdf",
+   "source_date": "March 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the serial number label location, maintenance intervals and service life section."
+  },
+  {
+   "slug": "ferno-proflexx-35x-users-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "PROFlexx 35X and 35X-ST",
+   "resource_kind": "manual",
+   "title": "Ferno PROFlexx 35X series users' manual (234-3346-02, Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/FERNO_PROFlexx_Users.pdf",
+   "source_date": "August 2013",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gives the serial number location on the cot."
+  },
+  {
+   "slug": "lion-structural-turnout-user-guide",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "LION",
+   "models": "Structural firefighter garments",
+   "resource_kind": "manual",
+   "title": "LION structural turnout garment user instruction, safety and training guide",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3643_StructuralTurnout%20UG_11-10-21.pdf?hsLang=en",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Label locations and contents, inspection schedule, cleaning and the 10-year retirement rule."
+  },
+  {
+   "slug": "fire-dex-structural-glove-guide",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Fire-Dex",
+   "models": "Structural firefighter gloves",
+   "resource_kind": "manual",
+   "title": "Fire-Dex structural glove user information guide (Doc 7.5.5-26 Rev A, Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/resources/files/apparatus/fire_dex2016usagedoc.pdf",
+   "source_date": "Rev A",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Inspection schedule and the 10-year retirement rule for gloves."
+  },
+  {
+   "slug": "scott-x3-pro-inspection-cleaning",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "3M Scott",
+   "models": "Air-Pak X3 Pro",
+   "resource_kind": "manual",
+   "title": "3M Scott Air-Pak X3 Pro inspection and cleaning instructions (P/N 595360-01 Rev G)",
+   "source_url": "https://multimedia.3m.com/mws/media/1749397O/air-pak-x3-pro-inspection-cleaning-595360-01-f.pdf",
+   "source_date": "April 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Inspection schedule, cylinder hydrostatic test dates and cylinder service life. Does not say where the serial number is."
+  },
+  {
+   "slug": "genesis-eforce-user-guide",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "Genesis Rescue Systems",
+   "models": "E-FORCE battery hydraulic cutters, spreaders and rams",
+   "resource_kind": "manual",
+   "title": "Genesis E-FORCE battery hydraulic user guide (Montgomery County MD copy)",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Tool_Information/Eforce_2_User_Guide.pdf",
+   "source_date": null,
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Type plate location and contents, specs by model, 28V Milwaukee battery."
+  },
+  {
+   "slug": "ford-f150-lightning-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "F-150 Lightning, 2022 on",
+   "resource_kind": "manual",
+   "title": "Ford F-150 Lightning emergency response guide",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2022-2025_F-150_Lightning_Rescue_Card_v0725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "How to shut down the high-voltage system and disconnect the 12-volt battery. Battery location is shown in a drawing."
+  },
+  {
+   "slug": "ford-f150-hybrid-rescue-card",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "F-150 Hybrid (PowerBoost), 2021 on",
+   "resource_kind": "manual",
+   "title": "Ford F-150 Hybrid rescue card",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_F-150_Hybrid_Rescue_Card_v0725.pdf",
+   "source_date": "November 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Urgent and non-urgent shutdown steps, hybrid badging and the VIN code for the hybrid powertrain."
+  },
+  {
+   "slug": "toyota-prius-2026-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Toyota",
+   "models": "Prius, 2026 on",
+   "resource_kind": "manual",
+   "title": "Toyota Prius emergency response guide (PRIUSHV60, NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Prius-2026.pdf",
+   "source_date": "July 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Badge, battery and 12-volt access locations are shown in drawings, not words."
   }
  ]
 }
