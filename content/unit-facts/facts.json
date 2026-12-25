@@ -12299,6 +12299,71 @@
    "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/11914",
    "source_date": "February 20, 2012 (latest filing)",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-wmi",
+   "unit_types": [
+    "refuse-truck",
+    "dump-truck",
+    "tractor-trailer"
+   ],
+   "builder": "Mack",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Mack Trucks with world manufacturer identifiers 1M1, 1M2 and 1M3 for trucks and incomplete vehicles in Class 6 through Class 8, including truck-tractors and chassis for refuse, concrete mixer and dump bodies. Registered model codes include CT, CTP, CV and GU (Granite), CHU, CXP and CXU (Pinnacle), LEU and MRU (TerraPro), CX and CXN (Vision), MV (Freedom), TD (Titan), Anthem, LR and MR.",
+   "source_label": "NHTSA vPIC decoder, Mack Trucks manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/1027",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sterling-trucks-wmi",
+   "unit_types": [
+    "dump-truck",
+    "straight-truck",
+    "tractor-trailer"
+   ],
+   "builder": "Sterling Trucks",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Sterling Trucks (a Daimler division, Ford Sterling Trucks before 2001) as producing trucks from 1980 to 2008 under world manufacturer identifiers 2FW, 2FZ, 3SD, 480 and 49H. Registered models include the Acterra (M5500 to M8500), L7500, L8500 and L9500 series, A9500 series, the T-2 low cab forward, the SC series and the 6500 Sportchassis.",
+   "source_label": "NHTSA vPIC decoder, Sterling Trucks manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/2496",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mac-trailer-wmi",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "MAC Trailer",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists MAC Trailer Mfg of Alliance, Ohio with world manufacturer identifiers 5MA and 1M9096 for complete trailers in Class 8 (33,001 lb and above).",
+   "source_label": "NHTSA manufacturer database, MAC Trailer",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/5950",
+   "source_date": "May 29, 2024 (latest filing)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mickey-truck-bodies-wmi",
+   "unit_types": [
+    "straight-truck",
+    "trailer"
+   ],
+   "builder": "Mickey Truck Bodies",
+   "model": null,
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "NHTSA lists Mickey Truck Bodies of High Point, North Carolina with world manufacturer identifier 5CW, covering truck bodies in Class 2G (8,001 to 9,000 lb) through Class 8 and trailers in Class 6 through Class 8.",
+   "source_label": "NHTSA vPIC decoder, Mickey Truck Bodies manufacturer record",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/10121",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

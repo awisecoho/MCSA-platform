@@ -11526,6 +11526,74 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA record for American LaFrance, LLC of Summerville, SC: its world manufacturer identifiers, weight classes and the model names it registered."
+  },
+  {
+   "slug": "mack-vin-record-nhtsa",
+   "unit_types": [
+    "refuse-truck",
+    "dump-truck",
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Mack",
+   "models": "Granite, Pinnacle, Anthem, TerraPro, LR and older series",
+   "resource_kind": "spec_guide",
+   "title": "Mack Trucks on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/1027",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Mack Trucks: its world manufacturer identifiers, the truck and incomplete vehicle weight classes, and the model codes it registered, such as CT and GU for Granite and LEU and MRU for TerraPro."
+  },
+  {
+   "slug": "sterling-trucks-vin-record-nhtsa",
+   "unit_types": [
+    "dump-truck",
+    "straight-truck",
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Sterling Trucks",
+   "models": "Acterra, L, A and SC series and others (1980 to 2008)",
+   "resource_kind": "spec_guide",
+   "title": "Sterling Trucks on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/Manufacturer/Details/2496",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Sterling Trucks, the Daimler division that built trucks from 1980 to 2008: its world manufacturer identifiers and registered model names."
+  },
+  {
+   "slug": "mac-trailer-vin-record-nhtsa",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "MAC Trailer",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "MAC Trailer on the NHTSA manufacturer database",
+   "source_url": "https://vpic.nhtsa.dot.gov/mid/manufacturer/details/5950",
+   "source_date": "May 29, 2024 (latest filing)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for MAC Trailer Mfg of Alliance, Ohio: its world manufacturer identifiers and trailer weight class."
+  },
+  {
+   "slug": "mickey-truck-bodies-vin-record-nhtsa",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Mickey Truck Bodies",
+   "models": null,
+   "resource_kind": "spec_guide",
+   "title": "Mickey Truck Bodies on the NHTSA VIN decoder",
+   "source_url": "https://vpic.nhtsa.dot.gov/decoder/manufacturer/details/10121",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA record for Mickey Truck Bodies of High Point, North Carolina: its world manufacturer identifier and the truck body and trailer weight classes it registered."
   }
  ]
 }
