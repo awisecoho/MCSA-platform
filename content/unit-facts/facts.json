@@ -13842,6 +13842,81 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V654-8458.PDF",
    "source_date": "September 27, 2021",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-22v794-interlock",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec Industries",
+   "model": "AT41ME, 2019 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-794 (Part 573 report October 21, 2022) covers Altec AT41ME units built July 3, 2019 to April 8, 2022. The material handling system is interlocked when the outriggers are not in use, but the normally open interlock valve (part 990591015) could lose 12-volt power with the outriggers not set, allowing material handling with the outriggers up and a risk of tipping while lifting with the jib winch. Altec will add turntable lower control lights that show whether the outriggers are set and a new pre-operation placard to test the interlock, free of charge.",
+   "source_label": "NHTSA recall 22V-794 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V794-5505.PDF",
+   "source_date": "October 21, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-22v072-bearing-bolts",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec Industries",
+   "model": "ATXX-M, ATXX-P and ATXX-S, 2019 to 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-072 (Part 573 report February 9, 2022) covers Altec ATXX-M, ATXX-P and ATXX-S units built March 18, 2019 to October 1, 2021. One or more Grade 8 capscrews (part 990277217) in the rotation bearing outer race could have been over-torqued, and a broken fastener could let the pedestal and turntable separate. Under service notice CSN 849, a qualified technician replaces the outer race rotation bolts free of charge.",
+   "source_label": "NHTSA recall 22V-072 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V072-7599.PDF",
+   "source_date": "February 9, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-22v071-subbase",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec Industries",
+   "model": "DC and DM series digger derricks and AM series aerial devices, 2018 to 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-071 (Part 573 report February 9, 2022) covers Altec DC and DM series digger derricks and AM series aerial devices built April 1, 2018 to January 20, 2021. The subbase bulkhead plate (parts 970498549 and 970513646) could crack and break, which could separate the subbase from the truck frame. Under service notice CSN 851 owners inspect the subbase and have a reinforcement plate added free of charge.",
+   "source_label": "NHTSA recall 22V-071 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V071-2011.PDF",
+   "source_date": "February 9, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-22v147-fuel-lines",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec Industries",
+   "model": "AT and TA series aerial devices, 2016 to 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-147 (Part 573 report March 11, 2022) covers Altec AT and TA aerial devices built September 1, 2016 to May 31, 2021. Chassis fuel line clamps removed to install an aftermarket accessory may not have been resecured on the frame rail, so the fuel lines could rub on the streetside rear shock absorber and leak, creating a fire risk. Under service notice CSN 855 owners inspect the fuel line, Altec supplies a kit and instructions if it is loose, and a damaged line is repaired at a Ford Service Center, free of charge.",
+   "source_label": "NHTSA recall 22V-147 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V147-1368.PDF",
+   "source_date": "March 11, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-22v577-stow-sensor",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec Industries",
+   "model": "AT200A, AT235, AT235P, AT237, AT37G, AT40G, AT41M and CB5-132D-S, 2017 to 2021",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 22V-577 (Part 573 report dated July 25, 2023, Altec CSN 3015 and CSN 3097) covers Altec AT200A, AT235, AT235P, AT237, AT37G, AT40G, AT41M and CB5-132D-S units built March 15, 2017 to April 22, 2021. A wire to the boom stow sensor carries 12-volt power whenever the ignition is on and can rub against a sharp edge, short to ground and blow the ignition circuit fuse, so the chassis loses engine power whether parked or in gear. Altec will add a separately fused ignition-hot relay to power the boom out-of-stow sensor, free of charge, and notifies owners by letter because it has no dealer network.",
+   "source_label": "NHTSA recall 22V-577 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V577-3248.PDF",
+   "source_date": "July 25, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

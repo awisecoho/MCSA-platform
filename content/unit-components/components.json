@@ -12802,6 +12802,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "PL Custom Emergency Vehicles Part 573 report for recall 21V-654 on a 2021 Ford E450 Type III emergency vehicle with a Weldon Vista IV touch-button screen and display that may freeze, with part numbers and the replace or retrofit remedy."
+  },
+  {
+   "slug": "altec-22v794-at41me-interlock",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Altec Industries",
+   "models": "AT41ME, 2019 to 2022",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-794 Part 573 report: Altec AT41ME material handling interlock with outriggers not set",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V794-5505.PDF",
+   "source_date": "October 21, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 22V-794 on 2019 to 2022 AT41ME units whose material handling interlock valve could lose power with the outriggers not set, with the valve part number and the indicator light and placard remedy."
+  },
+  {
+   "slug": "altec-22v072-rotation-bearing-bolts",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec Industries",
+   "models": "ATXX-M, ATXX-P and ATXX-S, 2019 to 2021",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-072 Part 573 report: Altec AT series rotation bearing outer race bolts over-torqued",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V072-7599.PDF",
+   "source_date": "February 9, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 22V-072 on 2019 to 2021 ATXX-M, P and S aerial devices whose rotation bearing outer race capscrews may have been over-torqued, with the capscrew part number and service notice CSN 849."
+  },
+  {
+   "slug": "altec-22v071-subbase-bulkhead",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec Industries",
+   "models": "DC and DM series digger derricks and AM series aerial devices, 2018 to 2021",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-071 Part 573 report: Altec subbase bulkhead plate cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V071-2011.PDF",
+   "source_date": "February 9, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 22V-071 on 2018 to 2021 DC and DM digger derricks and AM aerial devices whose subbase bulkhead plates could crack, with the plate part numbers and service notice CSN 851."
+  },
+  {
+   "slug": "altec-22v147-fuel-line-clamps",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Altec Industries",
+   "models": "AT and TA series aerial devices, 2016 to 2021",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-147 Part 573 report: Altec AT and TA chassis fuel line clamps not resecured",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V147-1368.PDF",
+   "source_date": "March 11, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 22V-147 on 2016 to 2021 AT and TA aerial device units where chassis fuel line clamps may not have been resecured after installing an accessory, with service notice CSN 855."
+  },
+  {
+   "slug": "altec-22v577-boom-stow-sensor-wire",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec Industries",
+   "models": "AT200A, AT235, AT235P, AT237, AT37G, AT40G, AT41M and CB5-132D-S, 2017 to 2021",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-577 Part 573 report: Altec boom stow sensor wire chafing and engine power loss",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V577-3248.PDF",
+   "source_date": "July 25, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec Part 573 report for recall 22V-577 (CSN 3015 and CSN 3097) on 2017 to 2021 Altec units whose boom stow sensor wire can chafe and blow the ignition fuse, with the relay remedy."
   }
  ]
 }
