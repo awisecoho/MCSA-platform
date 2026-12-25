@@ -12118,6 +12118,51 @@
    "source_url": "https://download.fargond.gov/0/high_compaction_front_load_refuse_truck_rfp24016.pdf",
    "source_date": "Dec 4, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fffpd-type-iii-ambulance-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Frederick-Firestone FPD spec",
+   "model": "Type III on Ford E450 or GM G4500 cutaway",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Frederick-Firestone's Type III ambulance RFP allows a 2024-25 Ford E450 cutaway with the 7.3 L gas V-8 or a Chevrolet/GMC G4500 cutaway with the Vortec 6.0L gas V-8, GVWR 14,500 lb and GCWR 20,000, with a patient compartment about 171 in. long, Weldon HC nodes grounded to the chassis batteries, a Samlex 1200 W 60 A inverter charger, an InPower LVD20-100-SPC540 low voltage disconnect, and a Kussmaul shoreline.",
+   "source_label": "Frederick-Firestone Fire Protection District RFP 2023-04, Type III ambulance",
+   "source_url": "https://fffpd.specialdistrict.org/files/3e890f022/FFFPD+Type+III+Ambulance+RFP+2023-04.pdf",
+   "source_date": "June 26, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fffpd-type-iii-ambulance-cot-oxygen-labels",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Frederick-Firestone FPD spec",
+   "model": "Type III on Ford E450 or GM G4500 cutaway",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Frederick-Firestone's Type III ambulance RFP has the vendor install a customer supplied Stryker Power-LOAD 6390 cot fastener, an electric oxygen system with manual bypass, 50 PSI regulator and three Ohio outlets with an H or M cylinder in compartment 1, a green \"OK to Engage High Idle\" light next to the high idle switch, an \"ELECT. 02\" switch on the attendant panel, and \"NO SMOKING\" and \"OXYGEN EQUIPPED\" signs in both the cab and the patient compartment, which the district applies itself.",
+   "source_label": "Frederick-Firestone Fire Protection District RFP 2023-04, Type III ambulance",
+   "source_url": "https://fffpd.specialdistrict.org/files/3e890f022/FFFPD+Type+III+Ambulance+RFP+2023-04.pdf",
+   "source_date": "June 26, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hoffman-estates-horton-m2-chassis-labels",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Horton Emergency Vehicles",
+   "model": "Ambulance on 2025 Freightliner M2 106",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Horton ambulance spec in Hoffman Estates' packet lists a 2025 Freightliner M2 106 with a Cummins B6.7 rated 260 hp, Allison 2100 EVS, Detroit 10,000 lb front and 17,500 lb rear axles and a 12,000 lb Airliner rear suspension, three starting batteries in a frame mounted box on the left side, jump start posts on the frame next to the starter, and a 6 by 4 in. EPA emissions label low and forward of the driver door.",
+   "source_label": "Village of Hoffman Estates committee packet (Jan 15, 2024), Horton ambulance specification",
+   "source_url": "https://hoffmanestates.org/home/showpublisheddocument/28375/638406528751370000",
+   "source_date": "Spec dated Oct 13, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

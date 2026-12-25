@@ -11349,6 +11349,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid spec for a front load packer on a Peterbilt 520 cab-over, covering body and hopper size, lift arms and forks, the Denison vane pump and drive, tailgate locks and warnings, and labeled controls."
+  },
+  {
+   "slug": "fffpd-rfp-2023-04-type-iii-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Frederick-Firestone FPD bid spec (builder not named)",
+   "models": "Type III on 2024-25 Ford E450 7.3L or Chevrolet/GMC G4500 6.0L cutaway",
+   "resource_kind": "spec_guide",
+   "title": "Frederick-Firestone Fire Protection District RFP 2023-04: Type III ambulance",
+   "source_url": "https://fffpd.specialdistrict.org/files/3e890f022/FFFPD+Type+III+Ambulance+RFP+2023-04.pdf",
+   "source_date": "June 26, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire district bid spec for a Type III ambulance on a Ford E450 or GM G4500 cutaway, listing the Weldon node electrical parts, Stryker Power-LOAD mount, electric oxygen system and the switch labels and signs."
+  },
+  {
+   "slug": "hoffman-estates-2024-horton-m2-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Horton Emergency Vehicles (village packet)",
+   "models": "2025 Freightliner M2 106 ambulance chassis, Cummins B6.7 260 hp",
+   "resource_kind": "spec_guide",
+   "title": "Village of Hoffman Estates: Horton ambulance on 2025 Freightliner M2 106 (committee packet)",
+   "source_url": "https://hoffmanestates.org/home/showpublisheddocument/28375/638406528751370000",
+   "source_date": "Spec dated Oct 13, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Village committee packet with the Horton ambulance chassis specification on a Freightliner M2 106, covering engine, transmission, axles, suspension, batteries, jump start post location and the EPA label location."
   }
  ]
 }
