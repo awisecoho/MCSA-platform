@@ -5449,6 +5449,164 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V651-2933.pdf",
    "source_date": "September 25, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "kme-elliptical-dump-valve-locations",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "KME",
+   "model": "Elliptical Tanker LE and LX",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "KME's Elliptical Tanker sheet says the tank holds up to 4,000 gallons and is baffled for safe running full, partly full or empty. Pumps run from about 250 to 4,000 gpm, mounted midship or in the front body compartment. Dump valves can sit at the rear, on either side ahead of the axle or axles, or between tandem axles, and it fits most commercial fire chassis or a KME custom chassis.",
+   "source_label": "KME Elliptical Tanker product sheet",
+   "source_url": "https://kmefire.com//wp-content/uploads/2024/04/Tanker_Elliptical_2021.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "rosenbauer-fx-2000-tanker-axles",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Rosenbauer",
+   "model": "FX stock tanker, 2,000 gal",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rosenbauer's stock tanker sheet lists a Freightliner M2 106+ chassis with 16,000 lb front and 30,000 lb rear axle ratings, an FX body, a 2,000 gallon water tank, a Darley PSP 1,250 gpm pump, a rear square dump with swivel and body side storage for a 2,100 gallon folding tank.",
+   "source_label": "Rosenbauer stock 2,000 gallon commercial tanker sheet",
+   "source_url": "https://rosenbaueramerica.com/wp-content/uploads/2024/02/STOCK-2000-GAL-COMMERCIAL-1250-GPM-TANKER-FX.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-sewer-cleaner-minimums",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Combination sewer cleaner, spec 226-000C",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD's spec 226-000C (Nov 17, 2023) asks for a Class 8 chassis of at least 66,000 lb GVWR, a 12 cubic yard debris tank, 1,500 gallons of water, a 4,000 cfm blower at 18 in Hg, an 87 gpm at 2,000 psi triplex water pump, an 800 ft hose reel with 600 ft of 1 in hose, and a front boom with 8 ft 6 in telescoping travel and 1,000 lb lift. The reference unit is a Freightliner 114SD with a VacAll AJV 1215.",
+   "source_label": "Louisiana DOTD equipment specification 226-000C",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8375400-02.pdf",
+   "source_date": "November 17, 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexis-25v706-cab-door-latch",
+   "unit_types": [
+    "fire-engine",
+    "water-tender",
+    "rescue-truck"
+   ],
+   "builder": "Alexis Fire Equipment",
+   "model": "Pumper, tanker and rescue 2020 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V706 (Oct 22, 2025) covers 2020 to 2025 Alexis pumpers, 2020 to 2024 tankers and a 2024 rescue. A cab door latch logic assembly (left part 0557-EE3-001, right part 0534-EE3-001) may have a short actuator lever arm that can bind and lock occupants in or out. Units are inspected by Spartan's procedure and affected latches replaced at no charge.",
+   "source_label": "NHTSA Part 573 report 25V706",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V706-7134.pdf",
+   "source_date": "October 22, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "spartan-25v910-ladder-lock-handle",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Spartan Fire",
+   "model": "Star Series, Legend, UST body",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V910 (Spartan 26001, Dec 23, 2025) covers Spartan Fire Star Series (2015 to 2026), Legend (2021 to 2023 and 2025) and UST bodies (2019 to 2020). The ground ladder lock handle may not be installed right and can come off, letting a ladder fall from the rack. Dealers check thread engagement and replace the threaded rod and handle at no charge.",
+   "source_label": "NHTSA Part 573 report 25V910",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V910-9643.pdf",
+   "source_date": "December 23, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "spartan-26v654-metrostar-io-node",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Spartan Fire",
+   "model": "MetroStar 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V654 (Spartan 26017, Oct 6, 2026) covers a 2024 Spartan MetroStar whose Fire Research Corporation 8x16 S-Node I/O node can go idle during engine cranking, which can disable alarms, HVAC, pump mode and DOT and ground lights. The node is replaced at no charge, and the new node has a green dot on its face.",
+   "source_label": "NHTSA Part 573 report 26V654",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V654-6016.pdf",
+   "source_date": "October 6, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-26v474-revamp-hv-cabinet",
+   "unit_types": [
+    "refuse-truck",
+    "electric-vehicle"
+   ],
+   "builder": "Heil",
+   "model": "ReVamp electric side loader 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V474 (Heil PN-26-354, July 15, 2026) covers 2025 to 2026 Heil ReVamp electric side loaders. Water can get into the high voltage cabinet through the upper door seals in long rain or humidity, and through HV connectors during pressure washing, causing shorts or corrosion. Heil installs a protective enclosure around the cabinet and connectors at no charge.",
+   "source_label": "NHTSA Part 573 report 26V474",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V474-7188.pdf",
+   "source_date": "July 15, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-26v085-2022-tahoe-valve-body",
+   "unit_types": [
+    "police-car",
+    "passenger-car"
+   ],
+   "builder": "Chevrolet, GMC, Cadillac",
+   "model": "2022 Tahoe, Suburban, Yukon, Escalade (gas, 10-speed)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V085 (GM N252536750, Feb 18, 2026) covers 2022 Chevrolet Tahoe and Suburban, GMC Yukon and Yukon XL and Cadillac Escalade and ESV with gas engines and the 10-speed transmission. Valve body wear can drop pressure and briefly lock the rear wheels; drivers may notice harsh shifts. Dealers load transmission software that detects the wear and limits the vehicle to fifth gear until the next key cycle. The report does not say whether police Tahoes are included.",
+   "source_label": "NHTSA Part 573 report 26V085",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V085-3557.pdf",
+   "source_date": "February 18, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-26v304-24in-wheel-hub-bolts",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Chevrolet, GMC, Cadillac",
+   "model": "2025 to 2026 Tahoe, Suburban, Yukon, Escalade with 24 in wheels",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V304 (GM N262554630, May 21, 2026) covers 2025 to 2026 Tahoe, Suburban, Yukon and Escalade models with 24 inch wheels that got the dealer installed brake package (RPO 5JL) or a front hub replacement. Dealers may have used the wrong hub bolts, which can loosen or deform. Dealers replace the left and right front hub bolts at no charge.",
+   "source_label": "NHTSA Part 573 report 26V304",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V304-4275.pdf",
+   "source_date": "May 21, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fca-26v528-durango-rear-spoiler",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Dodge",
+   "model": "Durango 2021 to 2023",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V528 (FCA 61D, Sept 1, 2026) covers 2021 to 2023 Dodge Durangos built July 13, 2020 to March 28, 2023. Some rear spoilers sit too flush to the roof and can hit it as the liftgate cycles, then crack and come off. Dealers modify or replace the spoiler and adjust the liftgate if needed. The report does not name the Durango Pursuit.",
+   "source_label": "NHTSA Part 573 report 26V528",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V528-8235.pdf",
+   "source_date": "September 1, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

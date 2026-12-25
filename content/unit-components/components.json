@@ -4732,6 +4732,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Terex's product page for the non-overcenter Optima TC and TCX insulated aerials; lists the five models with a 700 lb platform capacity and 2,000 lb material handling capacity."
+  },
+  {
+   "slug": "kme-eliminator-tanker-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "KME (REV Group)",
+   "models": "Eliminator Tanker",
+   "resource_kind": "spec_guide",
+   "title": "KME Eliminator Tanker spec sheet",
+   "source_url": "https://kmefire.com//wp-content/uploads/2024/08/REVF0105_KME-Spec-Sheet_Eliminator-Tanker.pdf",
+   "source_date": "2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME's sheet for the Eliminator tanker: 1,000 to 4,000 gallon tanks, 1,500 gpm rated pump performance, several dump valve options, on a custom or commercial chassis."
+  },
+  {
+   "slug": "kme-elliptical-tanker-sheet",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "KME (REV Group)",
+   "models": "Elliptical Tanker LE and LX",
+   "resource_kind": "spec_guide",
+   "title": "KME Elliptical Tanker product sheet",
+   "source_url": "https://kmefire.com//wp-content/uploads/2024/04/Tanker_Elliptical_2021.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "KME's sheet for its baffled elliptical tanker (LE and LX versions): tanks up to 4,000 gallons, pumps from about 250 to 4,000 gpm, and dump valves at the rear, the sides or between tandem axles."
+  },
+  {
+   "slug": "rosenbauer-fx-2000-gal-1250-stock-tanker",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Rosenbauer America",
+   "models": "FX tanker, 2,000 gal, 1,250 gpm",
+   "resource_kind": "spec_guide",
+   "title": "Rosenbauer stock 2,000 gallon commercial tanker (FX body, 1,250 gpm) sheet",
+   "source_url": "https://rosenbaueramerica.com/wp-content/uploads/2024/02/STOCK-2000-GAL-COMMERCIAL-1250-GPM-TANKER-FX.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Rosenbauer's sheet for a stock FX tanker on a Freightliner M2 106+ with a 2,000 gallon tank, Darley PSP 1,250 gpm pump, rear square dump with swivel and side storage for a 2,100 gallon folding tank."
+  },
+  {
+   "slug": "oregon-osfm-2000-gal-tender-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Rosenbauer America (for Oregon OSFM)",
+   "models": "2,000 gallon water tender on International chassis",
+   "resource_kind": "spec_guide",
+   "title": "Oregon State Fire Marshal 2,000 gallon water tender proposal and specification",
+   "source_url": "https://www.oregon.gov/osfm/Documents/Tender%20Specifications.pdf",
+   "source_date": "August 4, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "A full bid specification Rosenbauer prepared for the Oregon State Fire Marshal's 2,000 gallon tenders, citing NFPA 1901 throughout; the file is an OCR scan, so check figures against the page."
+  },
+  {
+   "slug": "louisiana-dotd-sewer-cleaner-spec-226",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Louisiana DOTD (VacAll AJV 1215 as the reference unit)",
+   "models": "Combination sewer vacuum and jet cleaner on a Class 8 chassis",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment specification 226-000C, combination sewer cleaner",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8375400-02.pdf",
+   "source_date": "November 17, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "A state DOT bid specification for a combination sewer cleaner, built around a Freightliner 114SD with a VacAll AJV 1215; gives minimum chassis, debris tank, water tank, blower, pump, hose reel and boom figures."
   }
  ]
 }
