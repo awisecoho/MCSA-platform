@@ -10261,6 +10261,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid spec for a tandem dump truck with chassis, frame, axles, brakes, engine, transmission, AR400 body, Class 90 hoist and tarp minimums."
+  },
+  {
+   "slug": "ga-doas-2022-cat2-heavy-duty-transit-bus",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Fire suppression",
+   "maker": "Georgia DOAS (state spec)",
+   "models": "Heavy-duty low floor transit bus, 30 to 60 ft (diesel, CNG, hybrid, battery-electric)",
+   "resource_kind": "spec_guide",
+   "title": "Georgia DOAS 2022 Category 2 transit bus technical and performance specification",
+   "source_url": "https://doas.ga.gov/sites/default/files/assets/State%20Purchasing/2022%20Mass%20Transit%20Vehicles%20Specifications/Cat%202%20Transit%20Bus%20Specification.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State technical spec for heavy-duty low floor transit buses with length classes, step heights, powertrain, fire suppression, energy storage and marking rules."
+  },
+  {
+   "slug": "odot-2019-spa-cat-b-medium-heavy-bus",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Oregon DOT RPTD (state price agreement spec)",
+   "models": "Category B medium heavy duty bus, low floor and high floor, 30 ft",
+   "resource_kind": "spec_guide",
+   "title": "2019 State Price Agreement base specifications, Category B (hosted on ODOT's Rail and Public Transit document library)",
+   "source_url": "https://www.oregon.gov/odot/RPTD/RPTD%20Document%20Library/2019-SPA-Base-Specifications-Cat-B.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State price agreement base spec for 30 ft medium heavy duty buses with seating, ramp or lift, doors, HVAC and label requirements."
+  },
+  {
+   "slug": "odot-2019-spa-cat-d-medium-light-bus",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Wheelchair ramp",
+   "maker": "Oregon DOT RPTD (state price agreement spec)",
+   "models": "Category D medium light duty bus, low floor ramp and high floor lift, 22 ft",
+   "resource_kind": "spec_guide",
+   "title": "2019 State Price Agreement base specifications, Category D (hosted on ODOT's Rail and Public Transit document library)",
+   "source_url": "https://www.oregon.gov/odot/RPTD/RPTD%20Document%20Library/2019-SPA-Base-Specifications-Cat-D.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State price agreement base spec for 22 ft medium light duty buses with ramp or lift, seating, HVAC and label locations."
+  },
+  {
+   "slug": "ladotd-rfx-3000024460-ford-transit-ada",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Wheelchair ramp",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Ford Transit high roof with ADA lift option",
+   "resource_kind": "spec_guide",
+   "title": "LADOTD RFx 3000024460 Attachment E: Ford Transit with ADA option technical specifications",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8663000-06.pdf",
+   "source_date": "2025 (Rev. 3)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State transit bid spec for a Ford Transit high roof van with Braun lift, seating layouts, doors, HVAC and decal placement."
   }
  ]
 }

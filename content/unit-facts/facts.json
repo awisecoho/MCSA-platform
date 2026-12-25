@@ -10858,6 +10858,66 @@
    "source_url": "https://www.daytonohio.gov/DocumentCenter/View/17285",
    "source_date": "Issued February 26, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ga-cat2-transit-bus-markings",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Georgia DOAS",
+   "model": "Category 2 heavy-duty transit bus (2022)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Georgia's 2022 Category 2 transit bus spec (low floor, 30 to 60 ft classes, step height no more than 16.5 in. unkneeled) requires each fuel tank to be permanently marked with its capacity, date of manufacture, maker, place of manufacture and FMCSR compliance, readable and not covered by undercoating, permanent metal tags at fluid fill locations, high-voltage labels visible when access doors are opened, and CNG fuel system labels per NFPA 52. Diesel, CNG and hybrid buses get fire suppression where the agency asks; battery-electric buses need none.",
+   "source_label": "Georgia DOAS 2022 Category 2 transit bus spec",
+   "source_url": "https://doas.ga.gov/sites/default/files/assets/State%20Purchasing/2022%20Mass%20Transit%20Vehicles%20Specifications/Cat%202%20Transit%20Bus%20Specification.pdf",
+   "source_date": "2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "odot-cat-b-certification-label",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Oregon DOT RPTD",
+   "model": "Category B medium heavy duty bus (2019 SPA)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The 2019 Oregon price agreement Category B spec calls for a 30 ft minimum bus with 24 fixed seats and two front wheelchair stations: the low floor version has a 62 in. minimum entry ramp rated 1,000 lb and an Allison six-speed, and the high floor version has a minimum 26,001 lb GVWR and a curbside ADA lift rated 1,000 lb behind the entry door. A certification label stating \"Original Seating Capacity - Design To Transport\" and the GVWR goes in a location protected from wear, and the high floor circuit legend goes on the circuit panel door.",
+   "source_label": "2019 State Price Agreement base specifications, Category B",
+   "source_url": "https://www.oregon.gov/odot/RPTD/RPTD%20Document%20Library/2019-SPA-Base-Specifications-Cat-B.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "odot-cat-d-medium-light-bus-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Oregon DOT RPTD",
+   "model": "Category D medium light duty bus (2019 SPA)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2019 Oregon price agreement Category D spec calls for a bus of at least 22 ft and 14,000 lb GVWR with a gas V8 of at least 6.0 L, 12 fixed seats and two front wheelchair stations. The low floor version uses air suspension front and rear and a 62 in. entry ramp rated 1,000 lb; the high floor version uses a front lift with a 34 in. by 51 in. platform behind the entry door. Both carry a certification label with original seating capacity and GVWR in a location protected from wear, the fusing legend on the circuit panel door, and a triangular yield sign on the rear driver side.",
+   "source_label": "2019 State Price Agreement base specifications, Category D",
+   "source_url": "https://www.oregon.gov/odot/RPTD/RPTD%20Document%20Library/2019-SPA-Base-Specifications-Cat-D.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ladotd-ford-transit-ada-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Ford",
+   "model": "Transit high roof ADA (LADOTD RFx 3000024460)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD's 2025 spec asks for a Ford Transit high roof with at least an 80 in. center aisle height, dual rear wheels and a chassis GVWR of at least 10,360 lb, the 3.5 L engine and 10-speed automatic, a Braun lift rated at least 1,000 lb with 30 in. usable width, Freedman GO ES three-point seats, and an electric dual-swing passenger door with at least a 30 in. by 76 in. clear opening, in layouts of 5 passengers with 2 wheelchairs, 8 with 1, or 12 with no lift.",
+   "source_label": "LADOTD RFx 3000024460 Attachment E",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8663000-06.pdf",
+   "source_date": "2025 (Rev. 3)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
