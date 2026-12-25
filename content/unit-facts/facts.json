@@ -11518,6 +11518,36 @@
    "source_url": "https://procurement.sc.gov/files/attach/Backhoe%20Specs%20Attach%20H.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fairbanks-ak-type-i-f450-build-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Fairbanks Fire Department AK",
+   "model": "Type I on Ford F-450 4x4 (ITB 24-11)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Fairbanks AK's ITB 24-11 asks for a 2024 or newer Ford F-450 XLT 4x4 with the ambulance prep package, 16,500 lb GVWR, a 169 in. wheelbase, 84 in. cab to axle and the 7.3 L gas V8, with LiquidSpring replacing the rear stabilizer bar and kneeling the chassis when the rear streetside door opens. The module is at least 151 in. long, 96 in. wide and 92.37 in. high outside with 72 in. headroom, on 2 in. square aluminum tubing with 0.125 in. 5052-H32 skin. A customer-supplied Stryker Power-LOAD 6390 goes in with its anchor 11 in. forward of the rear doors. Electrical is Weldon V-MUX with an InPower low-voltage disconnect at 13.0 V, a 1,200 W Samlex inverter and a 20 A shore power plug; heat is 36,000 BTU/hr with a Webasto auxiliary heater.",
+   "source_label": "Fairbanks AK ITB 24-11 bid specifications",
+   "source_url": "https://fairbanksalaska.us/sites/default/files/fileattachments/finance/page/33173/attachment_a_-_bid_specifications_-_itb_24-11_ambulance.pdf",
+   "source_date": "No date printed (ITB 24-11)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pike-county-fire-type-i-ram-5500-build-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Pike County Fire Department",
+   "model": "Type I on Dodge 5500 (bid spec)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Pike County Fire Department's Type I spec asks for a Dodge 5500 cab chassis with a 193 in. wheelbase, 108 in. cab to axle, 19,500 lb GVWR, the 6.7 L turbo diesel I6, a 6-speed automatic, a 40 gal tank and 440 A of alternator output. The module is at least 169 in. long and 96 in. wide with 72 in. headroom, built from welded 6061-T6 and 6063-T5 extrusions with 0.125 in. 3003 alloy walls on 12 to 14 in. centers. It lists a customer-supplied Stryker power load with floorplate, a Vanner 20-1050 inverter and SAE J1292 wiring, and cites KKK-A-1822F and AMD standards 001 to 027. The cover says 4x4 while the body text says 4x2.",
+   "source_label": "Pike County Fire Department ambulance bid specification",
+   "source_url": "https://www.pikecommission.com/_files/ugd/472c7b_f8b5a25965534b7bb058369f3523cf32.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -10901,6 +10901,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State contract spec defining three backhoe loader classes by minimum weight, horsepower, dig depth, loader capacity and breakout force."
+  },
+  {
+   "slug": "fairbanks-ak-type-i-f450-ambulance-itb-24-11",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Fairbanks Fire Department AK (bid spec)",
+   "models": "Type I on 2024+ Ford F-450 4x4, 151 in. module",
+   "resource_kind": "spec_guide",
+   "title": "Fairbanks AK ITB 24-11 Attachment A: Type I ambulance bid specifications",
+   "source_url": "https://fairbanksalaska.us/sites/default/files/fileattachments/finance/page/33173/attachment_a_-_bid_specifications_-_itb_24-11_ambulance.pdf",
+   "source_date": "No date printed (ITB 24-11)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire department bid spec for a cold-weather Type I ambulance with chassis, module dimensions and construction, power load placement, multiplex electrical and heating."
+  },
+  {
+   "slug": "pike-county-fire-type-i-ram-5500-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Pike County Fire Department (bid spec)",
+   "models": "Type I modular on Dodge 5500 diesel cab chassis, 169 in. module",
+   "resource_kind": "spec_guide",
+   "title": "Pike County Fire Department: emergency medical care vehicle (Type I) bid specification",
+   "source_url": "https://www.pikecommission.com/_files/ugd/472c7b_f8b5a25965534b7bb058369f3523cf32.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire department bid spec for a Type I ambulance on a Dodge 5500 cab chassis with module dimensions, welded aluminum construction, power load and electrical system. The spec contradicts itself on 4x4 vs 4x2."
   }
  ]
 }
