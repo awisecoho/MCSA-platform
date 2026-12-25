@@ -14170,6 +14170,166 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Wheeled Coach Industries owner notice for recall 13V-213 on 2008 Dodge Sprinter 2500 Road Rescue ambulances whose power disconnect solenoid may fail and shut off the siren, warning lights and patient compartment lights."
+  },
+  {
+   "slug": "eldorado-16v012-recaro-ergo-m-j-bracket",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ElDorado National (California)",
+   "models": "ElDorado National CA Axess, EZRM, XHF and Arrivo, 2010 to 2016 (Recaro ERGO-M driver seat)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-012 Part 573 report: ElDorado National Recaro ERGO-M driver seat J-bracket missing welds",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V012-6141.PDF",
+   "source_date": "January 13, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 16V-012 on Axess, EZRM, XHF and Arrivo buses whose Recaro ERGO-M operator seat J-bracket may be missing welds at the seat belt anchorage."
+  },
+  {
+   "slug": "eldorado-17v685-recaro-buckle",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ElDorado National (California)",
+   "models": "ElDorado National CA Axess, E-Z Rider, XHF and Arrivo, 2017 (Recaro driver seat belt buckle)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-685 Part 573 report: ElDorado National Recaro driver seat belt pre-locked buckle",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V685-6777.PDF",
+   "source_date": "October 27, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 17V-685 on 2017 Axess, E-Z Rider, XHF and Arrivo buses whose Recaro driver seat belt buckle can stick in a pre-locked state (Adient-Recaro recall 17E-035)."
+  },
+  {
+   "slug": "eldorado-15v260-starter-cable-chafe",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "ElDorado National (California)",
+   "models": "ElDorado National CA Passport HD, 2012 to 2014 (Navistar IC chassis, MaxxForce 7)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-260 Part 573 report: ElDorado National Passport HD starter to alternator cable chafing",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V260-5171.pdf",
+   "source_date": "May 1, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 15V-260 on 2012 to 2014 Passport HD buses on Navistar IC chassis whose starter to alternator cable can chafe on an auxiliary air conditioning compressor bracket."
+  },
+  {
+   "slug": "eldorado-15v716-door-actuator-board",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Doors",
+   "maker": "ElDorado National (California)",
+   "models": "ElDorado Passport, 2009 to 2010 (A&M Systems electric door actuator)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-716 Part 573 report: ElDorado Passport A&M electric door actuator PC board overheating",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V716-5013.PDF",
+   "source_date": "October 28, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 15V-716 on 2009 to 2010 Passport buses whose A&M Systems electric door actuator PC board (model 3230) can overheat, replaced with model 3333."
+  },
+  {
+   "slug": "eldorado-17v557-link-rod-clamp-torque",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ElDorado National (California)",
+   "models": "ElDorado National CA Axess 35 ft and 40 ft, 2015 (front suspension link rod clamps)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-557 Part 573 report: ElDorado National Axess front suspension link rod clamp torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V557-1797.PDF",
+   "source_date": "September 7, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 17V-557 on 2015 Axess 35 and 40 foot buses whose Pailton front suspension link rod clamps may not be torqued properly."
+  },
+  {
+   "slug": "eldorado-kansas-16v447-ep4-module-board",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ElDorado National (Kansas)",
+   "models": "ElDorado Aerotech, Aero Elite and Advantage on Ford, Chevy and Navistar, 2016 (EP4 module board)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-447 Part 573 report: ElDorado Aerotech, Aero Elite and Advantage power distribution EP4 board solder",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V447-1516.PDF",
+   "source_date": "April 17, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-Kansas Part 573 report for recall 16V-447 on 2016 Aerotech, Aero Elite and Advantage buses whose power distribution center EP4 module board socket was hand soldered and can arc."
+  },
+  {
+   "slug": "eldorado-15v316-crankcase-vent-elbow",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "ElDorado National (California)",
+   "models": "ElDorado National CA Axess, E-Z Rider and XHF, 2007 to 2015 (Cummins Westport ISL G)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V-316 Part 573 report: ElDorado National Cummins Westport ISL G crankcase vent elbow detachment",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V316-1999.PDF",
+   "source_date": "May 18, 2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 15V-316 on 2007 to 2015 Axess, E-Z Rider and XHF buses with Cummins Westport ISL G engines whose crankcase ventilation elbow can detach and let oil reach hot surfaces."
+  },
+  {
+   "slug": "eldorado-14v685-williams-pedal-springs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "ElDorado National (California)",
+   "models": "ElDorado National Axess, E-Z Rider II, XHF, Escort RE-A and Transmark RE, 2008 to 2009 (Williams pedal)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V-685 Part 573 report: ElDorado National Williams throttle pedal return spring fracture",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V685-2943.PDF",
+   "source_date": "October 29, 2014",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 14V-685 on 2008 to 2009 buses with Williams pedal assemblies 351599 and 350826 whose throttle return springs may fracture early."
+  },
+  {
+   "slug": "eldorado-23v811-allison-yoke-bolt",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "ElDorado National (California)",
+   "models": "ENC Axess and EZR, 2019 to 2023 (Allison B400R and B3400xFE_R output yoke bolt)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-811 Part 573 report: ENC Axess and EZR Allison transmission output yoke bolt torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V811-3355.PDF",
+   "source_date": "December 7, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 23V-811 on 2019 to 2023 Axess and EZR buses whose Allison B400R or B3400xFE_R transmission output yoke bolt may loosen and let the driveline separate."
+  },
+  {
+   "slug": "eldorado-20v223-cng-prd",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ElDorado National (California)",
+   "models": "ENC EZ Rider, XHF and Axess CNG buses, 2018 to 2020 (Agility pressure relief devices)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 20V-223 Part 573 report: ENC CNG fuel system pressure relief devices may not vent",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V223-7941.PDF",
+   "source_date": "April 18, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ElDorado National-California Part 573 report for recall 20V-223 on 2018 to 2020 CNG EZ Rider, XHF and Axess buses whose Agility fuel system pressure relief devices may not vent when heated (FMVSS 304)."
   }
  ]
 }
