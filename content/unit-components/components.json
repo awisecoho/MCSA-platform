@@ -1954,6 +1954,150 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Overview of Cat work tools by machine: hammers, tilt rotate system, grapples, mulchers, cutters and more. No downloadable catalog."
+  },
+  {
+   "slug": "altec-at40g-spec-sheet",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Altec",
+   "models": "AT40G",
+   "resource_kind": "spec_guide",
+   "title": "AT40G telescopic articulating aerial device spec sheet",
+   "source_url": "https://d3jb3ygwra587q.cloudfront.net/49237/listings/13740208/AT40G_onesheet-web.pdf",
+   "source_date": "AIOSAT40G-0220-v1 (2020)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Says the AT40G mounts on a 19,500 lb GVWR chassis, with specs based on a 40 in chassis frame height. Working height 45.6 ft, platform capacity 400 lb, stowed travel height 10.3 ft. Names no chassis makes. Copy hosted on a dealer listing site."
+  },
+  {
+   "slug": "vactor-2100i-brochure-chassis",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Vactor (Federal Signal)",
+   "models": "2100i",
+   "resource_kind": "spec_guide",
+   "title": "2100i combination sewer cleaner brochure",
+   "source_url": "https://www.vactor.com/hubfs/2025%2004%20Vactor%202100i%20Brochure.pdf",
+   "source_date": "Effective 05/2025, P/N 00107-6",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Built on a single or tandem axle chassis, with tri-drive and drop axles available. The vacuum and water pump run from the chassis engine through a direct drive, with no auxiliary engine. Names no chassis makes or GVWR."
+  },
+  {
+   "slug": "sutphen-sl75-literature",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Body",
+   "maker": "Sutphen",
+   "models": "SL 75 single axle aerial ladder",
+   "resource_kind": "spec_guide",
+   "title": "SL 75 single axle aerial ladder literature",
+   "source_url": "https://www.sutphen.com/wp-content/uploads/sl75-literature.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "304 stainless steel body Huck-bolted to a stainless sub-frame, roll-up doors, about 217 cu ft of compartments with each compartment's size listed. Hosebed for 1,000 ft of 5 in hose, 300 to 500 gal tank, Hale or Waterous pump of 1,500 to 2,000 gpm."
+  },
+  {
+   "slug": "north-stonington-tanker-spec-chassis",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "567, 6x4 tandem axle",
+   "resource_kind": "spec_guide",
+   "title": "Bid specifications for a 2019 tanker/pumper (Town of North Stonington, CT)",
+   "source_url": "https://www.northstoningtonct.gov/sites/g/files/vyhlif4806/f/uploads/final_draft_2019_tanker_spec_1.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "A town's bid specification, not a maker document. Calls for a two-door Peterbilt 567 6x4 tandem axle chassis with a 121 in cab and double frame rails, and asks bidders to show the GVWR is enough for the build."
+  },
+  {
+   "slug": "north-stonington-tanker-spec-dump-valve",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Dump valve",
+   "maker": "Newton",
+   "models": "Kwik Dump side dumps 1080 or 1085",
+   "resource_kind": "spec_guide",
+   "title": "Bid specifications for a 2019 tanker/pumper (Town of North Stonington, CT)",
+   "source_url": "https://www.northstoningtonct.gov/sites/g/files/vyhlif4806/f/uploads/final_draft_2019_tanker_spec_1.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "A town's bid specification, not a maker document. Calls for three Newton Kwik Dump valves with a 10 by 10 in flip-up plate, one on each side between the rear wheels and one at the rear, electrically operated with a 5018 extension."
+  },
+  {
+   "slug": "north-stonington-tanker-spec-tank-rack",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Portable tank rack",
+   "maker": "Zico",
+   "models": "QUIC-LIFT Portable Tank System",
+   "resource_kind": "spec_guide",
+   "title": "Bid specifications for a 2019 tanker/pumper (Town of North Stonington, CT)",
+   "source_url": "https://www.northstoningtonct.gov/sites/g/files/vyhlif4806/f/uploads/final_draft_2019_tanker_spec_1.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "A town's bid specification, not a maker document. Calls for a Zico QUIC-LIFT drop-down rack for a 3,500 gal aluminum frame tank, rated for 300 lb, lowered by two 12 volt actuators from a switch at the pump panel."
+  },
+  {
+   "slug": "braun-chief-xl-bid-spec-electrical",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Braun Industries",
+   "models": "Chief XL Type III on Ford E-450",
+   "resource_kind": "spec_guide",
+   "title": "Chief XL Type III E-450 bid specification",
+   "source_url": "https://www.penncare.net/download/13271",
+   "source_date": "BPES-P-896-200A",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Two 12 volt batteries rated 1,500 CCA, a Kussmaul auto-eject shoreline inlet, a Progressive Dynamics PD9245C 45 amp charger, a Weldon V-MUX multiplex system, and a load manager that sheds non-critical loads at low voltage. Copy posted by a dealer."
+  },
+  {
+   "slug": "ic-bus-entrance-door-adjustment",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Doors",
+   "maker": "IC Bus (Navistar)",
+   "models": "BE, CE, FE and RE built before 9/15/2011",
+   "resource_kind": "service_bulletin",
+   "title": "Bus entrance door adjustment procedures",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10130784-9999.pdf",
+   "source_date": "IK2200087 Rev 3, 12/5/2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Adjustment for air-operated doors and electric door controllers. Door regulator pressure 40 to 60 psi, forward door bracket gap about 1/8 in at 90 degrees, and micro-switch settings that stop the motor running on. Copy filed with NHTSA."
+  },
+  {
+   "slug": "deere-624k-ii-parts-guide-hydraulics",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Hydraulics",
+   "maker": "John Deere",
+   "models": "624K-II loader",
+   "resource_kind": "parts_catalog",
+   "title": "624K-II loader replacement parts guide, oils and service intervals",
+   "source_url": "https://www.deere.com/assets/pdfs/common/qrg/4wd/624k-iif677549.pdf",
+   "source_date": "T387125X19, Apr 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Hydraulic oil capacity 118.7 L (31.4 gal), changed every 4,000 hours. Return filter AT335977 and reservoir breather T225008 with their intervals, plus daily oil level checks and 500 hour oil samples. For the PIN range listed on the guide."
   }
  ]
 }
