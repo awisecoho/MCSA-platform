@@ -7310,6 +7310,143 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V271-1602.PDF",
    "source_date": "JUN 10, 2022",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-granite-dump-engines",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Mack Trucks",
+   "model": "Granite",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mack's Granite dump brochure lists the MP7 11 liter engine at up to 425 HP and 1,550 lb-ft, the MP8 13 liter at up to 505 HP and 1,850 lb-ft, and the Cummins L9N 9 liter at 320 HP and 1,000 lb-ft, with the mDRIVE HD automated manual transmission. It says the Granite comes in true set-forward and set-back front axle positions.",
+   "source_label": "Mack Granite Dump brochure (BRO-GRAN-DUMP-OX-0523)",
+   "source_url": "https://tt.macktrucks.com/media/files/body-builder/2023/mack-granite-dump-brochure.pdf",
+   "source_date": "05/23",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-lr-cab-configurations",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Mack Trucks",
+   "model": "LR",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mack's refuse brochure says the LR comes in four driving configurations: standup, seated, left-hand and right-hand, with standard, flip or bi-fold doors. It lists the MP7 (325 to 425 HP) and the Cummins Westport L9N natural gas engine (up to 320 HP) for the LR.",
+   "source_label": "Mack Refuse brochure (BRO-REF-OX-0219)",
+   "source_url": "https://www.macktrucks.com/media/files/info/mack-refuse-brochure-32p-0219-web.pdf",
+   "source_date": "02/19",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mack-md-electric-hv-emergency",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Mack Trucks",
+   "model": "MD Electric",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Mack's MD Electric body builder guidelines say the traction system is 400 V nominal, orange cables and conduit must never be cut or unplugged, and battery packs must never be opened. In an electrical accident, use the 24 V isolation switch to cut power. For a fire in or near the traction batteries, evacuate, call emergency services and do not try to put the fire out yourself, because the smoke is very toxic.",
+   "source_label": "Mack MD Electric Body Builder guidelines (December 2025)",
+   "source_url": "https://www.macktrucks.com/media/documents/mmd-bev-12-2025.pdf",
+   "source_date": "December 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fluvanna-t480-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Fluvanna County, VA (bid spec)",
+   "model": "Kenworth T480 tandem tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Fluvanna County's tanker specification calls for a Kenworth T480 tandem chassis, a 3,000 gallon tank of PT3 polypropylene, a Darley Champion LDM 1,500 GPM pump rated at 150 PSI net, and a Newton 1070-34C 10 inch square stainless steel dump valve.",
+   "source_label": "Fluvanna County Exhibit A detailed specifications (KW T480 tanker)",
+   "source_url": "https://www.fluvannacounty.org/sites/default/files/fileattachments/procurement/page/23454/exhibit_a_-_detailed_specifications.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-520-incomplete-vehicle-label",
+   "unit_types": [
+    "refuse-truck",
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 520",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt's 520 body builder manual says an Incomplete Vehicle Information label is affixed to the driver's side door frame or edge, and the Incomplete Vehicle Document ships with the vehicle.",
+   "source_label": "Peterbilt 520 Body Builder Manual, 2024 Rev A",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/520%20Body%20Builder%20Manual%20-%202024%20Rev%20A.pdf",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-520-frame-rail",
+   "unit_types": [
+    "refuse-truck",
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 520",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Peterbilt's 520 body builder manual lists the single frame rail as 10-3/4 in. high with a 3.50 in. flange and 0.375 in. web, a 17.8 cu. in. section modulus and 2,136,000 in-lb RBM per rail.",
+   "source_label": "Peterbilt 520 Body Builder Manual, 2024 Rev A",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/520%20Body%20Builder%20Manual%20-%202024%20Rev%20A.pdf",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-bev-hd-hv-disconnects",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Peterbilt",
+   "model": "567EV, 579EV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Peterbilt's BEV HD body builder manual says a Master Service Disconnect sits on each relay box and is only for EV certified personnel, a low voltage disconnect switch is on the 12V battery box, and a marked low voltage cut loop lets first responders disable the high-voltage system. It lists the ePTO operating voltage range as 538V to 672V.",
+   "source_label": "Peterbilt BEV Phase 3 HD Body Builder Manual (September 2025)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/BEV%20Ph%203%20HD%20Body%20Builder%20Manual.pdf",
+   "source_date": "September 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "peterbilt-bev-hd-labels",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Peterbilt",
+   "model": "567EV, 579EV",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Peterbilt's BEV HD body builder manual says the Incomplete Vehicle Certification label is affixed to the driver's side door frame or edge, and shows the chassis serial number, emission control and tire and rim labels on the driver's door and frame.",
+   "source_label": "Peterbilt BEV Phase 3 HD Body Builder Manual (September 2025)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/BEV%20Ph%203%20HD%20Body%20Builder%20Manual.pdf",
+   "source_date": "September 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "warwick-pumper-build",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "City of Warwick Fire Department, RI (bid spec)",
+   "model": "Custom tilt-cab 1,500 GPM pumper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Warwick's pumper specification calls for a custom tilt-cab chassis with a Cummins L9 engine at 450 hp, a minimum GVW of 43,500 lb, and a 750 gallon polypropylene booster tank by United Plastic Fabricating.",
+   "source_label": "City of Warwick 1,500 GPM pumper specification (2018-278)",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/specs_technical_2018-278.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -6767,6 +6767,119 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Elliott Equipment operation manual for the E160 truck-mounted aerial platform, with platform range diagrams for 600 lb and 1,200 lb main boom ratings."
+  },
+  {
+   "slug": "mack-granite-dump-brochure-2023",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack Trucks",
+   "models": "Granite (set-forward and set-back front axle)",
+   "resource_kind": "spec_guide",
+   "title": "Mack Granite Dump brochure (BRO-GRAN-DUMP-OX-0523)",
+   "source_url": "https://tt.macktrucks.com/media/files/body-builder/2023/mack-granite-dump-brochure.pdf",
+   "source_date": "05/23",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mack Trucks brochure for Granite vocational dump trucks, listing MP7, MP8 and Cummins L9N engines, the mDRIVE HD automated manual transmission, and front axle ratings."
+  },
+  {
+   "slug": "mack-refuse-brochure-2019",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack Trucks",
+   "models": "LR, TerraPro, Granite / Granite MHD",
+   "resource_kind": "spec_guide",
+   "title": "Mack Refuse brochure (BRO-REF-OX-0219)",
+   "source_url": "https://www.macktrucks.com/media/files/info/mack-refuse-brochure-32p-0219-web.pdf",
+   "source_date": "02/19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mack Trucks refuse brochure covering the LR and TerraPro cabovers and the Granite / Granite MHD, with engine ratings and LR cab driving configurations."
+  },
+  {
+   "slug": "mack-md-electric-body-builder-2025",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Mack Trucks",
+   "models": "MD Electric (MD6 BE, MD7 BE)",
+   "resource_kind": "body_builder",
+   "title": "Mack MD Electric Body Builder, General Guidelines and Certification (December 2025)",
+   "source_url": "https://www.macktrucks.com/media/documents/mmd-bev-12-2025.pdf",
+   "source_date": "December 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mack Trucks body builder guidelines for the MD Electric medium duty truck, with frame specifications, 150 or 240 kWh battery configurations, charging connectors and high-voltage safety and emergency steps."
+  },
+  {
+   "slug": "fluvanna-kw-t480-3000-gal-tanker-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Fluvanna County, VA (bid spec)",
+   "models": "Kenworth T480 tandem, 1500P/3000W tanker",
+   "resource_kind": "spec_guide",
+   "title": "Fluvanna County Exhibit A detailed specifications: Kenworth T480 square body tanker 1500P/3000W",
+   "source_url": "https://www.fluvannacounty.org/sites/default/files/fileattachments/procurement/page/23454/exhibit_a_-_detailed_specifications.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid specification for a 3,000 gallon tanker on a Kenworth T480 tandem chassis, naming the tank material, fire pump, dump valve and NFPA 1900 (2024) compliance."
+  },
+  {
+   "slug": "peterbilt-520-body-builder-2024-rev-a",
+   "unit_types": [
+    "refuse-truck",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Model 520 (EPA 2024, including natural gas)",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt 520 Body Builder Manual, 2024 Rev A",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/520%20Body%20Builder%20Manual%20-%202024%20Rev%20A.pdf",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt body builder manual for the Model 520 low cab forward chassis, with frame rail tables, dimensions, label locations and body mounting guidance."
+  },
+  {
+   "slug": "peterbilt-bev-ph3-hd-body-builder",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Peterbilt",
+   "models": "567EV, 579EV",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt BEV Phase 3 HD Body Builder Manual (September 2025)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/BEV%20Ph%203%20HD%20Body%20Builder%20Manual.pdf",
+   "source_date": "September 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Peterbilt body builder manual for the 567EV and 579EV battery electric trucks, covering battery packs, high-voltage disconnects, the first responder cut loop and ePTO installation."
+  },
+  {
+   "slug": "warwick-ri-1500-gpm-pumper-spec",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Water tank",
+   "maker": "City of Warwick Fire Department, RI (bid spec)",
+   "models": "Custom tilt-cab 1,500 GPM pumper",
+   "resource_kind": "spec_guide",
+   "title": "City of Warwick specification for two 1,500 GPM pumper apparatus (bid 2018-278)",
+   "source_url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/bids/specs_technical_2018-278.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid specification for two custom tilt-cab 1,500 GPM pumpers, naming the engine, minimum GVW and the polypropylene booster tank."
   }
  ]
 }
