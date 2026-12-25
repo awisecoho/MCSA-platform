@@ -4972,6 +4972,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Federal Signal's install and maintenance manual for the Pathfinder PF400 siren and light controller: amplifier mounting, speaker loads, wiring and airbag cautions."
+  },
+  {
+   "slug": "ferno-inline-fastening-users-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "iNLINE-S, iNLINE-M and iNLINE-L fastening systems for the iNX cot",
+   "resource_kind": "manual",
+   "title": "Ferno iNLINE Fastening System users' manual 234-3621-02",
+   "source_url": "https://ferno.com/getattachment/cbf5c63d-dcd8-4e25-8115-f95e3f1946d8/um_inline-users-en-latest.pdf?lang=en-US",
+   "source_date": "October 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ferno's users' manual for the iNLINE floor-mounted cot fastening system that holds the iNX cot in a ground ambulance, with sizes, load rating, standards and label location."
+  },
+  {
+   "slug": "ferno-power-x1-sales-sheet",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "POWER X1 powered ambulance cot, item 0015807",
+   "resource_kind": "spec_guide",
+   "title": "Ferno POWER X1 ambulance cot sales sheet (US, V9)",
+   "source_url": "https://www.ferno.com/getmedia/8aa4540c-8d08-4ee8-8482-2722e84f20cc/PowerX1_SalesSheet_V9_2024_04_26_US.pdf?ext=.pdf",
+   "source_date": "April 26, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ferno's US spec sheet for the POWER X1 powered cot: capacities, cot weight, battery, fastener compatibility and listed crash standards."
+  },
+  {
+   "slug": "prevost-x3-45-vip-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Prevost",
+   "models": "X3-45 VIP motorhome shell, model year 2020 and later from vehicle L-6292",
+   "resource_kind": "manual",
+   "title": "Prevost PA-1638 Owner's Manual, X3-45 VIP",
+   "source_url": "https://techpub.prevostcar.com/content/media/19456/view",
+   "source_date": "PA-1638 rev 3, February 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Prevost's owner's manual for the X3-45 VIP coach shell that converters build into luxury motorhomes, posted on Prevost's own technical publications site."
+  },
+  {
+   "slug": "whelen-core-c-ccp9-install",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "Whelen",
+   "models": "Core-C CCP9 controller for WeCanX lightbars",
+   "resource_kind": "manual",
+   "title": "Whelen Core-C CCP9 installation guide, form 14E44B",
+   "source_url": "https://www.whelen.com/wp-content/uploads/2023/12/core-c-ccp9-install.pdf",
+   "source_date": "Form 14E44B rev 042523",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Whelen's install guide for the Core-C control head that runs WeCanX lightbars, with its mounting strap and airbag cautions."
+  },
+  {
+   "slug": "havis-sbx-5009-durango-drawer-base",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Console and mounts",
+   "maker": "Havis",
+   "models": "SBX-5009 and SBX-5009-PROKIT drawer base, 2011 to 2020 Dodge Durango",
+   "resource_kind": "manual",
+   "title": "Havis SBX-5009 and SBX-5009-PROKIT installation instructions",
+   "source_url": "https://www.havis.com/wp-content/uploads/2022/01/SBX-5009-PROKIT_INST_2-21.pdf",
+   "source_date": "SBX-5009-INST_2-21",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Havis install sheet for the standalone base that holds SBX-1000 series cargo drawers in a 2011 to 2020 Durango with a Pro-Gard rear partition, with the kit's part list."
+  },
+  {
+   "slug": "wa-des-2026-durango-pursuit-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Dodge",
+   "models": "2026 Durango Pursuit AWD",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES contract vehicle specification, 2026 Dodge Durango Pursuit AWD",
+   "source_url": "https://apps.des.wa.gov/cars/VehicleSpecifications.aspx?id=3094",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Washington State's contract vehicle spec page for the 2026 Durango Pursuit AWD, listing the standard engine, GVWR, payload and police package equipment."
   }
  ]
 }

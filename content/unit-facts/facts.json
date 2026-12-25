@@ -5728,6 +5728,66 @@
    "source_url": "https://www.gamberjohnson.com/wp-content/uploads/2024/08/Installation-Guide-929.pdf",
    "source_date": "2019",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferno-inline-fastening-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "iNLINE fastening system",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Ferno's iNLINE fastening system users' manual (234-3621-02, October 2022) says the system works only with the iNX cot and comes in three lengths: iNLINE-S 86 in, iNLINE-M 95 in and iNLINE-L 102 in. It is rated for a 400 lb safe working load, the S model weighs 72 lb, and the serial label is at the end of the fastening system. Ferno states it meets SAE J3027, AMD Standard 004 and NFPA 1917 when properly installed.",
+   "source_label": "Ferno iNLINE Fastening System users' manual 234-3621-02",
+   "source_url": "https://ferno.com/getattachment/cbf5c63d-dcd8-4e25-8115-f95e3f1946d8/um_inline-users-en-latest.pdf?lang=en-US",
+   "source_date": "October 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferno-power-x1-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "POWER X1 cot",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ferno's POWER X1 US sales sheet (V9, April 26, 2024) lists the base cot as item 0015807, rated 700 lb unassisted and 1,100 lb collapsed, weighing 143 lb without mattress and restraints, with a 36 V lithium-ion battery (replacement 0822484). It works with Ferno and Stryker antler-and-rail fasteners, and with the PRO F1 cot fastener and Stryker Performance-LOAD through the PRO F1 Compatibility Kit. Ferno says its listed standards, including SAE J3027 and NFPA 1917, apply when used with that kit.",
+   "source_label": "Ferno POWER X1 sales sheet V9",
+   "source_url": "https://www.ferno.com/getmedia/8aa4540c-8d08-4ee8-8482-2722e84f20cc/PowerX1_SalesSheet_V9_2024_04_26_US.pdf?ext=.pdf",
+   "source_date": "April 26, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "whelen-core-c-airbag-warning",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Whelen",
+   "model": "Core-C CCP9",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Whelen's Core-C install guide (form 14E44B) says not to install the control head or route any wires in the airbag deployment area, and that the installer must make sure it does not interfere with the airbag or the SRS wiring or sensors. The head mounts with a bail strap using customer-supplied hardware.",
+   "source_label": "Whelen Core-C CCP9 installation guide 14E44B",
+   "source_url": "https://www.whelen.com/wp-content/uploads/2023/12/core-c-ccp9-install.pdf",
+   "source_date": "Form 14E44B rev 042523",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dodge-durango-pursuit-2026-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "2026 Durango Pursuit AWD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington State's contract spec page for the 2026 Durango Pursuit AWD lists a standard 3.6L V6 with stop-start, 6,500 lb GVWR, 1,250 lb maximum payload, 220 amp alternator, 650 CCA battery, Nivomat rear suspension, Class IV tow hitch and a 24.6 gallon fuel tank.",
+   "source_label": "Washington DES contract vehicle specification",
+   "source_url": "https://apps.des.wa.gov/cars/VehicleSpecifications.aspx?id=3094",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }
