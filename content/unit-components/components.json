@@ -8305,6 +8305,198 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "ENC's product page for the AXESS EVO-BE, with lengths, battery packs, charging, seating, dimensions and chassis construction."
+  },
+  {
+   "slug": "altec-sil-3205-a-at37-40g-torsion-bar",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec",
+   "models": "AT37G and AT40G on 60 in. CA chassis (built Aug 2017 to Sep 2018)",
+   "resource_kind": "service_bulletin",
+   "title": "Altec service information letter SIL-3205-A: AT37/40G torsion bar cap screws",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11014468-0001.pdf",
+   "source_date": "February 25, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec customer satisfaction campaign letter, filed with NHTSA, for torsion bar frame plate cap screws that may have been torqued to the wrong value."
+  },
+  {
+   "slug": "altec-sil-794-at37-40g-shear-plate",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec",
+   "models": "AT37-G and AT40-G on Ford F550 60 in. CA (built 2016 to 2018)",
+   "resource_kind": "service_bulletin",
+   "title": "Altec service information letter SIL 794: rear shear plate fastener inspection",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10187972-0001.pdf",
+   "source_date": "February 26, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Altec letter, filed with NHTSA, asking owners to inspect the rear shear plate fasteners on the subbase for contact with the suspension U-bolt."
+  },
+  {
+   "slug": "burlington-electric-rfp007-26-electric-bucket",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Burlington Electric Department, VT (bid spec)",
+   "models": "60 ft overcenter material handler on International eMV electric chassis",
+   "resource_kind": "spec_guide",
+   "title": "Burlington Electric RFP #007-26: all-electric bucket truck",
+   "source_url": "https://www.burlingtonelectric.com/wp-content/uploads/RFP007-26-All-Electric-Bucket-Truck.pdf",
+   "source_date": "6/16/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Utility bid specification for an insulated Category C aerial device on a battery electric chassis with a plug-in electric PTO."
+  },
+  {
+   "slug": "coachmen-motorized-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Forest River (Coachmen)",
+   "models": "Coachmen motorized motorhomes",
+   "resource_kind": "manual",
+   "title": "Coachmen motorized owner's manual (Forest River)",
+   "source_url": "https://coachmenrv.com/OwnersManuals/COA-Motorized-owners-manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Forest River owner's manual on its Coachmen site, covering VIN and weight labels, slide-outs, leveling jacks and the LP gas system."
+  },
+  {
+   "slug": "jayco-ford-e450-hydroboost-recall-24v245",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Jayco and Ford",
+   "models": "Greyhawk, Redhawk, Greyhawk Prestige on 2021-2022 Ford E-450 chassis",
+   "resource_kind": "service_bulletin",
+   "title": "Jayco recall 24V-245 (Ford 24V-097, 24S07): power steering pressure line at the Hydroboost unit",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RIONL-24V245-8512.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Joint Jayco and Ford recall notice on NHTSA's site for Class C motorhomes on certain E-450 chassis."
+  },
+  {
+   "slug": "crysteel-marathon-cylinder-recall-21e104",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hoist",
+   "maker": "Crysteel",
+   "models": "Marathon trunnion mounted telescopic dump cylinders with Black Armor finish",
+   "resource_kind": "service_bulletin",
+   "title": "Crysteel recall 21E-104: Marathon telescopic dump cylinders",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCONL-21E104-0127.pdf",
+   "source_date": "January 31, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Crysteel dealer recall letter on NHTSA's site for Marathon cylinders sold January 2020 to October 2021."
+  },
+  {
+   "slug": "pik-rite-dump-body-safety-manual",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Pik Rite",
+   "models": "Steel, aluminum and stainless dump bodies",
+   "resource_kind": "manual",
+   "title": "Pik Rite dump body safety manual and operating instructions",
+   "source_url": "https://www.pikrite.com/wp-content/uploads/2020/06/Safety-Manual.pdf",
+   "source_date": "Updated 3/1/16",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Pik Rite operator's manual for its commercial dump bodies, with safety, loading, tailgate and body prop instructions."
+  },
+  {
+   "slug": "heil-petroleum-trailer-owners-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Heil Trailer International",
+   "models": "Petroleum tank trailers",
+   "resource_kind": "manual",
+   "title": "Heil petroleum trailer owner's/operator's manual",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10166613-9999.pdf",
+   "source_date": "Revision 6/2012",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil Trailer manual, filed with NHTSA, covering overfill vents, ABS, wheel bearings, hub oil and pressure relief on petroleum tank trailers."
+  },
+  {
+   "slug": "viking-cives-pro-line-flat-floor-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Viking-Cives",
+   "models": "Pro-Line flat floor combination spreader bodies (PLFF)",
+   "resource_kind": "manual",
+   "title": "Viking-Cives Pro-Line flat floor owner's manual",
+   "source_url": "https://cives.com/wp-content/uploads/2024/05/M00050.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Viking-Cives owner's manual for Pro-Line combination spreader bodies, with model code decoding and service safety."
+  },
+  {
+   "slug": "swenson-spreader-calibration-guide",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader controls",
+   "maker": "Swenson (Aebi Schmidt)",
+   "models": "Swenson spreaders, manual and automatic controls",
+   "resource_kind": "spec_guide",
+   "title": "Swenson spreader calibration reference guide",
+   "source_url": "https://www.aebi-schmidt.com/CMS/Blog/2025/12-Swenson-From-Forecast-to-Finish/Swenson%20Spreader%20Calibration%20Reference%20Guide.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Swenson guide hosted by Aebi Schmidt with calibration steps for manual controls, automatic controls and hopper gate openings."
+  },
+  {
+   "slug": "meyer-elite-spreader-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader",
+   "maker": "Meyer Products",
+   "models": "Elite and Elite HC insert hopper spreaders",
+   "resource_kind": "manual",
+   "title": "Meyer Elite spreader installation, operation and maintenance manual (form 67207)",
+   "source_url": "https://www.meyerproducts.com/MeyerProducts/media/MeyerMediaLibrary/WingMan/MeyerELITE_Manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Meyer manual for its Elite hopper spreaders for pickups and utility trucks, electric/hydraulic and gas engine drives."
+  },
+  {
+   "slug": "boss-drag-pro-180z-owners-manual",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Wing plow",
+   "maker": "BOSS",
+   "models": "Drag Pro 180Z rear-mounted expanding-wing plow (RPL24500, RPL24516)",
+   "resource_kind": "manual",
+   "title": "BOSS Drag Pro 180Z owner's manual (MSC24994 Rev E)",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/MSC24994E.pdf",
+   "source_date": "Copyright 2021 (Rev E)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "BOSS owner's manual for its rear-mounted expanding-wing plow, with serial decal locations, controller modes and maintenance."
   }
  ]
 }

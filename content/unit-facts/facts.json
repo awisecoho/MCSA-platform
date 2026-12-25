@@ -8963,6 +8963,186 @@
    "source_url": "https://eldorado-ca.com/axess-evo-be/",
    "source_date": "Page updated December 15, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-sil-3205-a-fix",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AT37G and AT40G",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Altec SIL-3205-A covers AT37/40G units on 60 in. CA chassis built August 2017 to September 2018, where the torsion bar frame plate cap screws could be torqued to the wrong value. The fix is cap screw kit 991860747, due by the next preventive maintenance cycle or within 60 days of the notice, about 2 hours of labor. Altec says damage from not doing it in time is not covered.",
+   "source_label": "Altec SIL-3205-A",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11014468-0001.pdf",
+   "source_date": "February 25, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "altec-sil-794-inspection",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AT37-G and AT40-G",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Altec SIL 794 asks owners of 2016-2018 AT37-G and AT40-G units on Ford F550 60 in. CA chassis to inspect the rear shear plates on both sides of the subbase within 90 days. If the subbase-to-shear-plate distance is over 4 in., order plug kit 991251493. If HuckBolts show U-bolt contact such as denting or chipping, bolt kit 991251495 replaces them with hex bolts and nuts.",
+   "source_label": "Altec SIL 794",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10187972-0001.pdf",
+   "source_date": "February 26, 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "burlington-electric-bucket-spec",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Burlington Electric Department, VT",
+   "model": "All-electric bucket truck (RFP 007-26)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Burlington Electric's RFP 007-26 asks for a 60 ft working height overcenter material handler insulated to ANSI A92.2-2015 Category C (46 kV), with a 24 x 30 x 42 in. side-mount platform rated 500 lb, on an International eMV electric chassis with a 210 kWh pack and 33,000 lb GVWR. A separate Viatec SmartPTO with 28.8 kWh of its own batteries runs the aerial device.",
+   "source_label": "Burlington Electric RFP 007-26",
+   "source_url": "https://www.burlingtonelectric.com/wp-content/uploads/RFP007-26-All-Electric-Bucket-Truck.pdf",
+   "source_date": "6/16/2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "coachmen-motorized-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Forest River (Coachmen)",
+   "model": "Coachmen motorized",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "The Coachmen motorized owner's manual says the VIN label is generally mounted on the inside wall of the kitchen cabinet above the sink, and the weight label with GVWR and axle ratings is on the back wall of the kitchen cabinet over the sink. It says the VIN is 17 characters and parts orders need its last 8 digits.",
+   "source_label": "Coachmen motorized owner's manual",
+   "source_url": "https://coachmenrv.com/OwnersManuals/COA-Motorized-owners-manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jayco-e450-hydroboost-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Jayco and Ford",
+   "model": "Greyhawk, Redhawk, Greyhawk Prestige",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Jayco recall 24V-245 (Ford 24V-097, safety recall 24S07, which supersedes 22S08) covers 2020-2022 Entegra Esteem and Odyssey and Jayco Greyhawk, Redhawk and Greyhawk Prestige on certain 2021-2022 Ford E-450 dual rear wheel chassis. The power steering pressure line may not be fully connected to the Hydroboost unit, so fluid can leak and steering and brake assist drop. Ford dealers replace the pressure line and Hydroboost jumper line free.",
+   "source_label": "Jayco and Ford recall notice 24V-245",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RIONL-24V245-8512.pdf",
+   "source_date": "May 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "crysteel-marathon-cylinder-recall",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Crysteel",
+   "model": "Marathon telescopic dump cylinders",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Crysteel recall 21E-104 covers Marathon trunnion mounted telescopic dump cylinders with the Black Armor nitrocarburized finish sold January 2020 to October 2021. Dealers swap the cylinder, return the old one as a core, and Crysteel pays up to $500 labor. The letter on NHTSA's site does not describe the defect itself.",
+   "source_label": "Crysteel recall letter 21E-104",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCONL-21E104-0127.pdf",
+   "source_date": "January 31, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pik-rite-dump-body-safety",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Pik Rite",
+   "model": "Dump bodies",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Pik Rite's dump body manual says never to work under a raised body without the safety stop engaged, to release air from air suspension bags before raising the body so the truck does not tip, to dump only on solid level ground, and not to engage PTO-driven equipment at 32 F or below until the truck warms up.",
+   "source_label": "Pik Rite dump body safety manual",
+   "source_url": "https://www.pikrite.com/wp-content/uploads/2020/06/Safety-Manual.pdf",
+   "source_date": "Updated 3/1/16",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-petroleum-trailer-plates",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Heil Trailer International",
+   "model": "Petroleum tank trailers",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's petroleum trailer manual says model and serial numbers are on the identification plate (shown in its Figure 1), the maximum product load is on the metal specification plate or the VIN plate with the GVWR, and recommended tire inflation is on the VIN data plate. It does not say where on the trailer the plates are mounted.",
+   "source_label": "Heil petroleum trailer owner's/operator's manual",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10166613-9999.pdf",
+   "source_date": "Revision 6/2012",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "viking-cives-plff-model-code",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Viking-Cives",
+   "model": "Pro-Line flat floor (PLFF)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Viking-Cives builds Pro-Line flat floor model codes from the body line (PL, RP or VBS), inside length, Pro-Line model (JM, LW or HW), body material (AL or SS) and discharge direction (RR-DI rear or BI-DI both ways), with front discharge the default when none is listed. Its manual says to service under a raised body only with the prop pins up, the body and tanks empty, and the PTO off and locked out.",
+   "source_label": "Viking-Cives Pro-Line flat floor owner's manual",
+   "source_url": "https://cives.com/wp-content/uploads/2024/05/M00050.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "swenson-calibration-method",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Swenson (Aebi Schmidt)",
+   "model": "Swenson spreaders",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Swenson's calibration guide has manual systems warmed up and run at 2,000 RPM or more, counts shaft turns per minute at each setting and weighs material per turn, then multiplies lb per minute by minutes per mile (3.0 at 20 mph, 2.0 at 30 mph). For automatic controls, it weighs material over 1,000 ft (times 5.3) or 100 ft (times 52.8) for lb per mile, and says each control setting must be checked.",
+   "source_label": "Swenson spreader calibration reference guide",
+   "source_url": "https://www.aebi-schmidt.com/CMS/Blog/2025/12-Swenson-From-Forecast-to-Finish/Swenson%20Spreader%20Calibration%20Reference%20Guide.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "meyer-elite-spreader-safety",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Meyer Products",
+   "model": "Elite spreaders",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Meyer's Elite spreader manual says never to stand or ride on the spreader or enter the hopper while it can run, to keep bystanders 50 ft away, to stay within the GVWR and axle ratings on the driver door label, and to use only clean, dry, free-flowing salt, sand or salt-sand mix, not gravel, rock, cinders or ag lime.",
+   "source_label": "Meyer Elite spreader manual (form 67207)",
+   "source_url": "https://www.meyerproducts.com/MeyerProducts/media/MeyerMediaLibrary/WingMan/MeyerELITE_Manual.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "boss-drag-pro-180z-limits",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "BOSS",
+   "model": "Drag Pro 180Z",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "BOSS's Drag Pro 180Z manual covers part numbers RPL24500 and RPL24516, serial 400000000 and up, with a serial number decal on the plow and a separate serial on the blade crate. It sets limits of 14 mph while plowing and 40 mph in transport, and says to replace the hydraulic fluid yearly. Only the controller's 180Z mode gives 180 degree wing rotation and float.",
+   "source_label": "BOSS Drag Pro 180Z owner's manual",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/MSC24994E.pdf",
+   "source_date": "Copyright 2021 (Rev E)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
