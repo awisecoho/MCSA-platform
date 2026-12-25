@@ -6878,6 +6878,36 @@
    "source_url": "https://psta.net/media/5716/gillig-technical-qualifications-no-price.pdf",
    "source_date": "September 21, 2021",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "roush-blue-bird-vision-cng-pressures",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird (ROUSH CleanTech fuel system)",
+   "model": "Vision with Ford 6.8L V10 CNG",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "ROUSH CleanTech's Blue Bird Vision CNG service manual says the CNG tanks run at up to about 3,600 psi and the fuel is regulated down to about 101 psig on the low-pressure side, with a 225 psi relief valve shown on the regulator. For venting CNG it points to NFPA 52, local codes and proper training.",
+   "source_label": "ROUSH CleanTech Blue Bird Vision CNG Service Manual",
+   "source_url": "https://www.roushcleantech.com/wp-content/uploads/sites/all/themes/roushcleantech/pdf/servicemanuals/2017CNGservicemanual.pdf",
+   "source_date": "2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "crysteel-e-tipper-construction",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Crysteel",
+   "model": "E-Tipper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Crysteel's E-Tipper brochure says the bodies are built of hi-tensile A1011 steel with a 10 gauge floor, a double panel tailgate on rigid-side bodies and 12 gauge smooth single wall sides, and lists Lo-Boy 400, 500 and 510 hoists. Example sizes are 8 ft 1 in inside length at 2.2 to 3.2 yd or 3.9 to 5.0 yd, and 12 ft at 3.8 to 5.4 yd.",
+   "source_label": "Crysteel E-Tipper and Lo-Boy brochure (9003162)",
+   "source_url": "https://images.worktrucksolutions.com/img/pdf/vehicledocuments/ac5cc250-d015-4cfe-813c-8c2baa7db7b3.pdf",
+   "source_date": "2015",
+   "checked_on": "2026-12-25"
   }
  ]
 }

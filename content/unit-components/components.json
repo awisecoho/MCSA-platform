@@ -6240,6 +6240,86 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "GILLIG technical proposal for battery electric Low Floor buses, posted by the Pinellas Suncoast Transit Authority with prices removed. Gives battery, weight and supplier details."
+  },
+  {
+   "slug": "ic-bus-operators-manuals-index-ik2200119",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "IC Bus (Navistar)",
+   "models": "All IC Bus models, CE, BE, RE, FE, AC, HC/LC, FC/RC and Enova hybrid, 2004 to 2015",
+   "resource_kind": "manual",
+   "title": "IC Bus Operator's Manuals index, Knowledge Base Article IK2200119 Rev 5 (filed with NHTSA)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10115420-9999.pdf",
+   "source_date": "12/2/2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Navistar index of IC Bus operator's manuals by model and date with their part numbers, filed with NHTSA. Use it to find the right manual number for a given IC bus."
+  },
+  {
+   "slug": "roush-blue-bird-vision-cng-service-manual",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "ROUSH CleanTech",
+   "models": "Blue Bird Vision with Ford 6.8L V10 CNG fuel system",
+   "resource_kind": "manual",
+   "title": "ROUSH CleanTech Blue Bird Vision Compressed Natural Gas (CNG) Service Manual",
+   "source_url": "https://www.roushcleantech.com/wp-content/uploads/sites/all/themes/roushcleantech/pdf/servicemanuals/2017CNGservicemanual.pdf",
+   "source_date": "2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "ROUSH CleanTech service manual for the CNG fuel system it fits to the Ford 6.8L V10 in Blue Bird Vision buses, on ROUSH CleanTech's site."
+  },
+  {
+   "slug": "beau-roc-diamond-dump-body-users-manual",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Les Ateliers Beau-Roc",
+   "models": "Diamond line dump bodies (DLS, DHS, DL, DH, DBL, DBH)",
+   "resource_kind": "manual",
+   "title": "Beau-Roc User's Manual (dump bodies), copy hosted on Cives' site",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/DUMP-BODY-ASPHALT-MANUAL.pdf",
+   "source_date": "04/07/2013",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Beau-Roc user's manual for its Diamond line dump bodies, a copy hosted on Cives Steel's site. Covers tailgate latches, care and where the serial plate and serial digits are."
+  },
+  {
+   "slug": "crysteel-e-tipper-lo-boy-brochure",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Crysteel Manufacturing (TBEI)",
+   "models": "E-Tipper dump bodies with Lo-Boy 400, 500 and 510 hoists",
+   "resource_kind": "spec_guide",
+   "title": "Crysteel E-Tipper Dump Bodies and Lo-Boy Hoists brochure (9003162), copy on Work Truck Solutions' document host",
+   "source_url": "https://images.worktrucksolutions.com/img/pdf/vehicledocuments/ac5cc250-d015-4cfe-813c-8c2baa7db7b3.pdf",
+   "source_date": "2015",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Crysteel brochure for E-Tipper dump bodies and Lo-Boy hoists, a copy on Work Truck Solutions' dealer document host. Gives construction, body sizes, yardage and weights."
+  },
+  {
+   "slug": "load-king-16-18-dump-body-operators-manual",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Load King",
+   "models": "16 to 18 ft dump bodies",
+   "resource_kind": "manual",
+   "title": "Load King 16'-18' Dump Bodies Operators Manual (Rev B)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/06/16-18FT-Dump-Body-Operators-Manual-REV-B.pdf",
+   "source_date": "3/6/2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Load King operator's manual for its 16 to 18 ft dump bodies, dealer copy on Custom Truck One Source's site. Covers bed controls and the optional high-lift tailgate."
   }
  ]
 }
