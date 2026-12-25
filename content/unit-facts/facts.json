@@ -6139,6 +6139,51 @@
    "source_url": "https://www.buchermunicipal.com/sites/default/files/johnston_specsheet_vt652_web.pdf",
    "source_date": "Issue 08-19",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-2100i-cb-options",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i Catch Basin",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Vactor's 2100i Catch Basin sell sheet (P/N 00124-A, rev 7/19) lists single-stage or dual-stage fan or positive displacement blower vacuum options, boom choices of 5x5, Rapid Deployment Boom (RDB 1015), 10 ft telescoping or 10 ft extendable, debris bodies of 5, 10, 12 or 15 cubic yards, and pumps of 10 gpm at 1000 psi (wash-down), 30 gpm at 3000 psi or 40 gpm at 2500 psi (jet rodder). Optional water heaters are 400k or 800k BTU.",
+   "source_label": "Vactor 2100i Catch Basin sell sheet P/N 00124-A",
+   "source_url": "https://www.Vactor.com/hubfs/vactor/files/2100i-catchbasin-sellsheet.pdf",
+   "source_date": "Rev 7/19",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "truvac-apxx-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "TRUVAC",
+   "model": "APXX",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "TRUVAC's APXX sell sheet (P/N 300281-B, effective 11/24) lists a 12 or 14 cubic yard spoils tank, a 1,200 gallon fresh water tank, a 27 in Hg tri-lobe blower rated 5,250 cfm and a 24.5 ft reach boom with 320 degree rotation, on a Class 8 chassis with tandem-with-pusher, tandem-with-pusher-and-tag, tri-drive or SPIF axle setups.",
+   "source_label": "TRUVAC APXX sell sheet P/N 300281-B",
+   "source_url": "https://www.federalsignal.com/hubfs/APXX%20Sell%20Sheet_04.2024_WEB.pdf",
+   "source_date": "Effective 11/24",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "truvac-hxx-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "TRUVAC",
+   "model": "HXX",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "TRUVAC's HXX sell sheet (P/N 300072-D, effective 6/21) lists a 50 degree tilting 12 or 15 cubic yard debris body, positive displacement blower options rated at 18 in Hg and 4,970 cfm among others, an 8 in vacuum system on an extendable or telescopic boom with 22 ft reach and 320 degree rotation, and water pumps of 10, 20 or 25 gpm at 2500 or 3000 psi.",
+   "source_label": "TRUVAC HXX sell sheet P/N 300072-D",
+   "source_url": "https://www.vactor.com/hubfs/TRUVAC_HXX_SellSheet_WEB.pdf",
+   "source_date": "Effective 6/21",
+   "checked_on": "2026-12-25"
   }
  ]
 }

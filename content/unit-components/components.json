@@ -5408,6 +5408,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Johnston spec sheet for the VT652 truck-mounted sweeper. Lists an 8.5 cubic yard usable hopper, 415 gallon water tank, 30 in nozzle, 28 in gutter broom, a JCB Ecomax 444 auxiliary engine and a 33,000 to 35,000 lb chassis requirement."
+  },
+  {
+   "slug": "vactor-2100i-catch-basin-sellsheet",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor Manufacturing (Federal Signal)",
+   "models": "2100i Catch Basin (CB)",
+   "resource_kind": "spec_guide",
+   "title": "Vactor 2100i Catch Basin sell sheet (P/N 00124-A)",
+   "source_url": "https://www.Vactor.com/hubfs/vactor/files/2100i-catchbasin-sellsheet.pdf",
+   "source_date": "Rev 7/19",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor sell sheet for the 2100i catch basin cleaner. Lists fan or positive displacement blower options, boom choices including the Rapid Deployment Boom and 10 ft telescoping boom, debris bodies of 5 to 15 cubic yards, and wash-down and jet rodder pump ratings."
+  },
+  {
+   "slug": "truvac-apxx-sellsheet",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "TRUVAC (Vactor Manufacturing, Federal Signal)",
+   "models": "APXX hydro excavator",
+   "resource_kind": "spec_guide",
+   "title": "TRUVAC APXX sell sheet (P/N 300281-B)",
+   "source_url": "https://www.federalsignal.com/hubfs/APXX%20Sell%20Sheet_04.2024_WEB.pdf",
+   "source_date": "Effective 11/24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "TRUVAC sell sheet for the APXX Class 8 hydro excavator. Lists a 12 or 14 cubic yard spoils tank, 1,200 gallon fresh water tank, a 27 in Hg tri-lobe blower rated 5,250 cfm and a 24.5 ft boom with 320 degree rotation."
+  },
+  {
+   "slug": "truvac-hxx-sellsheet",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Hose reel and boom",
+   "maker": "TRUVAC (Vactor Manufacturing, Federal Signal)",
+   "models": "HXX hydro excavator",
+   "resource_kind": "spec_guide",
+   "title": "TRUVAC HXX sell sheet (P/N 300072-D)",
+   "source_url": "https://www.vactor.com/hubfs/TRUVAC_HXX_SellSheet_WEB.pdf",
+   "source_date": "Effective 6/21",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "TRUVAC sell sheet for the HXX hydro excavator. Lists a 50 degree tilting 12 or 15 cubic yard debris body, positive displacement blower options, an 8 in vacuum boom reaching 22 ft with 320 degree rotation, and 10 to 25 gpm water pump options."
   }
  ]
 }
