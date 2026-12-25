@@ -17407,6 +17407,141 @@
    "source_url": "https://www.meyerproducts.com/MeyerProducts/media/MeyerMediaLibrary/manuals/STCC-October-2015-Rev_.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-2026-silverado-9c1-equipment",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "2026 Silverado Crew Cab 9C1 PPV (CK10543)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "GM's 2026 Silverado 9C1 PPV guide lists a 4WD Crew Cab Short Box (model CK10543, 147 inch wheelbase) with the 5.3L V8 (L84), 10-speed transmission and column shift (MI2). Police equipment includes a 220-amp alternator (KW5), a horn and siren circuit (6J4) and optional driver and passenger LED spotlights (7X2). GVWR is listed as 7,100 lb.",
+   "source_label": "GM Upfitter 2026 Silverado 9C1 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/04/2026-Silverado-9C1-Specification-Guide-041426.pdf",
+   "source_date": "V041426",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-2027-tahoe-5w4-electrical-seats",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "2027 Tahoe 4x4 Special Service Vehicle 5W4 (CK10706)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "GM's 2027 Tahoe 5W4 Special Service guide lists a 4WD-only CK10706 with the 5.3L V8 (L84) and 10-speed automatic, a 250-amp alternator, a 900 cca primary battery and an isolated 760 cca auxiliary battery. Upfitter wiring runs in two branch harnesses, one between the front seats and one in the cargo area. Front seat backs and bolsters are skived for duty belts, the third row is deleted, and GVWR is 7,600 lb.",
+   "source_label": "GM Upfitter 2027 Tahoe 5W4 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/08/2027-Tahoe-4x4-Special-Service-5W4-072726.pdf",
+   "source_date": "V072726",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-2025-silverado-ssv-equipment",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "2025 Silverado Crew Cab 5W4 SSV (CC10543, CK10543, CC10743, CK10743)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "GM's 2025 Silverado 5W4 SSV catalog says the package requires a Crew Cab model (CC10543/CK10543 short bed or CC10743/CK10743 standard bed) with the 5.3L V8 (L84) and 10-speed automatic. It lists a 220-amp charging system with idle boost, a 730 CCA battery, a 120-volt 400-watt outlet in the bed and additional underbody shields as standard with the SSV.",
+   "source_label": "GM Upfitter 2025 Silverado SSV catalog",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2024/12/2025-Silverado-SSV-Specification-Guide-V081325.pdf",
+   "source_date": "V081325",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-2025-tahoe-9c1-equipment",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "2025 Tahoe 9C1 Police Pursuit Vehicle (CC10706, CK10706)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "GM's 2025 Tahoe 9C1 guide lists the 5.3L V8 (L84) in model CC10706 (2WD) or CK10706 (4WD, single-speed Autotrac transfer case), a 250 amp high output alternator, a 900 cca primary battery and a dual battery isolator with a 760 cca auxiliary battery. Spotlamp option 7X2 is left and right pillar-mounted 6-inch LED, and 7X3 is left only. GVWR is 7,400 lb (2WD) or 7,600 lb (4WD).",
+   "source_label": "GM Upfitter 2025 Tahoe 9C1 specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2024/12/2025-Police-Tahoe-9C1-Specification-Guide-clean-JC-112124.pdf",
+   "source_date": "V112124",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ford-tsb-26-2200-dark-car-mode",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "2025 Police Interceptor Utility",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Ford TSB 26-2200 (April 30, 2026) says some 2025 Police Interceptor Utility vehicles may have an inoperative dark car mode, with features such as the odometer, compass and courtesy lighting staying on when it is enabled. The fix is to reprogram the BCM and APIM with current software and update the GWM, TCU and APIM where updates are available.",
+   "source_label": "Ford TSB 26-2200 (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11032266-0001.pdf",
+   "source_date": "April 30, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gm-pit6247a-where-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "Police and special service vehicles (9C1 PPV, 5W4 SSV): Tahoe 2011-2025, Caprice PPV 2011-2017, Silverado 1500, Impala, Express, Suburban, Blazer EV",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "GM bulletin PIT6247A (August 2025) says police and special service equipment details for vehicles with RPO 9C1 (Police Pursuit Vehicle) or 5W4 (Special Service Vehicle) are not readily available in Service Information. The police and municipal specification guides list standard equipment, available RPOs, optional special equipment and schematics for optional wiring provisions. Covered models include the Tahoe 2011-2025 and Caprice PPV 2011-2017.",
+   "source_label": "GM PIT6247A bulletin (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11022071-0001.pdf",
+   "source_date": "August 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dodge-2020-durango-pursuit-equipment",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "2020 Durango Pursuit V-6 AWD and V-8 AWD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2020 Durango Pursuit fact sheet lists two models, V-6 AWD and V-8 AWD, with the 3.6-liter Pentastar V-6 (293 hp) or 5.7-liter HEMI V-8 (360 hp). Pursuit-rated hardware includes load-leveling NIVOMAT shocks and 13.8-inch front and 13.0-inch rear brakes. Police equipment includes a spot lamp wiring prep package, a red/white auxiliary dome lamp, a certified speedometer and a 220-amp alternator.",
+   "source_label": "Dodge 2020 Durango Pursuit fact sheet",
+   "source_url": "https://media.stellantisnorthamerica.com/pdf.do?id=21034",
+   "source_date": "August 31, 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dodge-2019-durango-pursuit-drivetrain",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "2019 Durango Pursuit V-6 AWD and V-8 AWD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2019 Durango Pursuit fact sheet says all models are all-wheel drive, with a 3.6-liter V-6 or a 5.7-liter V-8 rated at 360 horsepower; the V-8 adds an active transfer case. Optional police features include a spot lamp wiring prep package and a red/white auxiliary dome lamp, and the V-8 can have an 800 cold cranking amp battery.",
+   "source_label": "Dodge 2019 Durango Pursuit fact sheet",
+   "source_url": "https://media.stellantisnorthamerica.com/pdf.do?id=19987",
+   "source_date": "June 28, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "dodge-durango-special-service-equipment",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "Durango Special Service (2012 Durango base)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Chrysler Group's Durango Special Service release says it uses the 3.6-liter Pentastar V-6 or available 5.7-liter HEMI V-8, in rear- or all-wheel drive. Changes include a heavy-duty brake package, heavy-duty battery, 220-amp alternator, heavy-duty water pump and engine oil cooler, spot lamp wiring prep, a special service dome lamp and headliner, and a deleted third row of seats.",
+   "source_label": "Dodge Durango Special Service press release",
+   "source_url": "https://media.stellantisnorthamerica.com/pdf.do?id=12118",
+   "source_date": "March 18, 2012",
+   "checked_on": "2026-12-25"
   }
  ]
 }

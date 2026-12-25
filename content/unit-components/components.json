@@ -16652,6 +16652,150 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Meyer installation, operation and maintenance manual 04050-046-03 for the STCC cross conveyor that mounts on the rear of a dump body below the tailgate."
+  },
+  {
+   "slug": "gm-2026-silverado-9c1-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "2026 Silverado Crew Cab 9C1 PPV (CK10543)",
+   "resource_kind": "spec_guide",
+   "title": "2026 Silverado Crew Cab 9C1 Police Package Vehicle specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/04/2026-Silverado-9C1-Specification-Guide-041426.pdf",
+   "source_date": "V041426",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM Upfitter specification guide for the 2026 Silverado Crew Cab 9C1 police package truck. Lists standard equipment, RPO codes, dimensions and police wiring provisions."
+  },
+  {
+   "slug": "gm-2027-tahoe-5w4-ssv-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "2027 Tahoe 4x4 Special Service Vehicle 5W4 (CK10706)",
+   "resource_kind": "spec_guide",
+   "title": "2027 Tahoe 4x4 Special Service Package (5W4) specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2026/08/2027-Tahoe-4x4-Special-Service-5W4-072726.pdf",
+   "source_date": "V072726",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM Upfitter specification guide for the 2027 Tahoe 5W4 Special Service Vehicle, 4WD only. Covers standard equipment, upfitter wiring, RPO codes and fleet key options."
+  },
+  {
+   "slug": "gm-2025-silverado-ssv-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "2025 Silverado Crew Cab 5W4 SSV (CC10543, CK10543, CC10743, CK10743)",
+   "resource_kind": "spec_guide",
+   "title": "2025 Silverado Crew Cab 5W4 Special Service Vehicle catalog",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2024/12/2025-Silverado-SSV-Specification-Guide-V081325.pdf",
+   "source_date": "V081325",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM Upfitter catalog for the 2025 Silverado Crew Cab 5W4 Special Service Vehicle. Lists qualifying models, standard equipment, RPO codes and fleet key options."
+  },
+  {
+   "slug": "gm-2025-tahoe-9c1-spec",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "2025 Tahoe 9C1 Police Pursuit Vehicle (CC10706, CK10706)",
+   "resource_kind": "spec_guide",
+   "title": "2025 Tahoe 9C1 Police Package specification guide",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2024/12/2025-Police-Tahoe-9C1-Specification-Guide-clean-JC-112124.pdf",
+   "source_date": "V112124",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM Upfitter specification guide for the 2025 Tahoe 9C1 police package, 2WD (CC10706) and 4WD (CK10706). Covers standard equipment, spotlamp options, seating, RPO codes and fleet keys."
+  },
+  {
+   "slug": "ford-tsb-26-2200-dark-car",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "Ford",
+   "models": "2025 Police Interceptor Utility",
+   "resource_kind": "service_bulletin",
+   "title": "Ford TSB 26-2200, Dark Car Mode Inoperative (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11032266-0001.pdf",
+   "source_date": "April 30, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Ford technical service bulletin 26-2200 for the 2025 Police Interceptor Utility, North American markets, filed with NHTSA. Covers an inoperative dark car mode and the module reprogramming fix."
+  },
+  {
+   "slug": "gm-pit6247a-police-guides",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "Police and special service vehicles (9C1 PPV, 5W4 SSV): Tahoe 2011-2025, Caprice PPV 2011-2017, Silverado 1500, Impala, Express, Suburban, Blazer EV",
+   "resource_kind": "service_bulletin",
+   "title": "GM bulletin PIT6247A, Police and Municipal Option and Technical Information Guide (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11022071-0001.pdf",
+   "source_date": "August 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GM preliminary information bulletin PIT6247A, filed with NHTSA, for vehicles with RPO 9C1 (Police Pursuit Vehicle) or 5W4 (Special Service Vehicle). Points dealers and upfitters to the police and municipal specification guides."
+  },
+  {
+   "slug": "dodge-2020-durango-pursuit-facts",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Dodge",
+   "models": "2020 Durango Pursuit V-6 AWD and V-8 AWD",
+   "resource_kind": "product_page",
+   "title": "2020 Dodge Durango Pursuit fact sheet (Stellantis media)",
+   "source_url": "https://media.stellantisnorthamerica.com/pdf.do?id=21034",
+   "source_date": "August 31, 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stellantis (then FCA) media fact sheet for the 2020 Dodge Durango Pursuit. Covers engines, AWD, pursuit-rated hardware and police equipment."
+  },
+  {
+   "slug": "dodge-2019-durango-pursuit-facts",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Dodge",
+   "models": "2019 Durango Pursuit V-6 AWD and V-8 AWD",
+   "resource_kind": "product_page",
+   "title": "2019 Dodge Durango Pursuit fact sheet (Stellantis media)",
+   "source_url": "https://media.stellantisnorthamerica.com/pdf.do?id=19987",
+   "source_date": "June 28, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Stellantis (then FCA) media fact sheet for the 2019 Dodge Durango Pursuit. Covers engines, AWD, pursuit-rated hardware and optional police features."
+  },
+  {
+   "slug": "dodge-2012-durango-special-service",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Dodge",
+   "models": "Durango Special Service (2012 Durango base)",
+   "resource_kind": "product_page",
+   "title": "Dodge Durango Special Service press release (Stellantis media)",
+   "source_url": "https://media.stellantisnorthamerica.com/pdf.do?id=12118",
+   "source_date": "March 18, 2012",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Chrysler Group press release introducing the Dodge Durango Special Service for police and fire departments and government agencies. A Special Service, not a Durango Pursuit."
   }
  ]
 }
