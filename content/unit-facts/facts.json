@@ -8137,6 +8137,82 @@
    "source_url": "https://cityofmentor.com/wp-content/uploads/Mentor-Fire-Department-Purchase-of-Aerial-Mid-Mount-Ladder-Truck-August-2024.pdf",
    "source_date": "August 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-adventurer-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "Adventurer",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's Adventurer operator's manual says the Vehicle Certification Label, which lists the chassis VIN, the Winnebago serial number, model and series, and tire and inflation data, is on the lower driver side armrest panel, driver door or driver door jamb depending on model. The Occupant and Cargo Carrying Capacity label is in the driver's area next to or near it.",
+   "source_label": "Winnebago Adventurer operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/22Adventurer.pdf",
+   "source_date": "2024 (Rev. 2207240507)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "winnebago-ekko-vin-year",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago",
+   "model": "Ekko",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Winnebago's Ekko operator's manual puts the Vehicle Certification Label (VIN, Winnebago serial number, tire and rim data) on the lower driver side armrest panel, driver door or driver door jamb depending on model, and says the 10th digit of the VIN gives the chassis model year.",
+   "source_label": "Winnebago Ekko operator's manual",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/24Ekko.pdf",
+   "source_date": "2024 (Rev. 2409240920)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-bae-hybrid-pump-fill",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "BAE hybrid bus",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Gillig bulletin FS-2016-04 says its original BAE hybrid cooling fill instructions ran the EMP pump at 20% speed, which could leave air in the pump and damage its shaft seals. The revised procedure prefers vacuum fill, otherwise running the pump at maximum speed with the surge tank kept full and the cooling override set to 100%.",
+   "source_label": "Gillig field service bulletin FS-2016-04",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10083505-2280.pdf",
+   "source_date": "September 9, 2016",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jackson-county-dump-box-build",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "builder": "Jackson County, IA (bid spec)",
+   "model": "14 ft dump box with plow equipment",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jackson County's 2025 bid calls for a stainless center web dump box at least 14 ft long by 84 in. wide inside (12/14 cubic yards) with an AR400 floor and 36 in. sides, an NTEA class 100 telescopic hoist, an 11 ft two-way plow, an 8 ft mid-mount right wing and a dual motor hopper spreader on load sense hydraulics. Acceptable bodies named are Air-Flo, Henderson Muni-body II, Viking Proline and Flo'N Dump FND-14.",
+   "source_label": "Jackson County RFB: 14 ft dump box, plow, wing and spreader",
+   "source_url": "https://jacksoncounty.iowa.gov/files/bid_notices/rfb_dump_body_fy26_092045.pdf",
+   "source_date": "March 20, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ocean-county-galion-433u-build",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "County of Ocean, NJ (bid spec)",
+   "model": "6 yard single axle dump truck",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ocean County's 2025 bid calls for its 6 yard dump truck to have a Galion 433U body of 304 stainless steel, 10 ft 6 in. inside length by 84 in. wide (5.9/6.8 cubic yards water level) with an AR450 floor, a three-stage NTEA class 50 telescopic hoist, a six panel double-acting tailgate and a Pioneer side-mount tarp, on a chassis with a Cummins L9 engine and an Allison RDS 3500 transmission.",
+   "source_label": "County of Ocean bid: dump, tandem and tri-axle trucks",
+   "source_url": "https://webhost.co.ocean.nj.us/ocbidportal.nsf/0/a929eb6492fef52e85258cf10044f484/$FILE/FINAL%20-MOTOR%20VEHICLES%20-%20DUMP,%20TANDEM%20AND%20TRI-AXLE%20TRUCKS.pdf",
+   "source_date": "August 27, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }

@@ -7520,6 +7520,87 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid specification for a mid-mount aerial ladder truck with a 2,000 gpm pump on a custom chassis."
+  },
+  {
+   "slug": "winnebago-adventurer-operators-manual-2024",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Winnebago",
+   "models": "Adventurer (Ford F53 chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago Adventurer operator's manual (Part No. 161500-22-010)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/22Adventurer.pdf",
+   "source_date": "2024 (Rev. 2207240507)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual on its own site, with label locations, slideout (Power Gear) troubleshooting, leveling and generator sections."
+  },
+  {
+   "slug": "winnebago-ekko-operators-manual-2024",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Winnebago",
+   "models": "Ekko 23B (Sprinter AWD chassis)",
+   "resource_kind": "manual",
+   "title": "Winnebago Ekko operator's manual (Part No. 161500-24-002)",
+   "source_url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202024/24Ekko.pdf",
+   "source_date": "2024 (Rev. 2409240920)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Winnebago operator's manual on its own site, with label locations, generator and lithium house battery sections."
+  },
+  {
+   "slug": "gillig-fsb-2016-04-bae-hybrid-pump-fill",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Gillig",
+   "models": "BAE hybrid buses",
+   "resource_kind": "service_bulletin",
+   "title": "Gillig field service bulletin FS-2016-04: BAE hybrid cooling pump fill procedure",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10083505-2280.pdf",
+   "source_date": "September 9, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gillig bulletin on NHTSA's site, with an enclosed EMP bulletin, changing the hybrid cooling system fill procedure to prevent pump dry running."
+  },
+  {
+   "slug": "jackson-county-ia-dump-box-plow-rfb-2025",
+   "unit_types": [
+    "plow-truck",
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Jackson County, IA (bid spec)",
+   "models": "14 ft center web dump box with plow, wing and spreader",
+   "resource_kind": "spec_guide",
+   "title": "Jackson County RFB: 14 ft center web dump box, 11 ft two-way plow, wing and spreader",
+   "source_url": "https://jacksoncounty.iowa.gov/files/bid_notices/rfb_dump_body_fy26_092045.pdf",
+   "source_date": "March 20, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid specification for a dump body with front plow, mid-mount wing, hopper spreader and load sense hydraulics; names acceptable body models."
+  },
+  {
+   "slug": "ocean-county-nj-dump-truck-bid-2025",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "County of Ocean, NJ (bid spec)",
+   "models": "Single axle, tandem and tri-axle dump trucks",
+   "resource_kind": "spec_guide",
+   "title": "County of Ocean bid: dump, tandem and tri-axle trucks",
+   "source_url": "https://webhost.co.ocean.nj.us/ocbidportal.nsf/0/a929eb6492fef52e85258cf10044f484/$FILE/FINAL%20-MOTOR%20VEHICLES%20-%20DUMP,%20TANDEM%20AND%20TRI-AXLE%20TRUCKS.pdf",
+   "source_date": "August 27, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid specification for dump trucks, including a Galion 433U stainless body, hoist, tailgate and tarp details."
   }
  ]
 }
