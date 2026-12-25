@@ -7522,6 +7522,96 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCMN-23V083-9300.pdf",
    "source_date": "Jun 23, 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-compliance-stickers-oxygen-compartment",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Chief XL I, Liberty I",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Braun's Chief XL I and Liberty I bid specifications say the KKK-A-1822F compliance sticker, the electrical load analysis sticker and the payload sticker are installed in the oxygen compartment. The Ram 4500 Chief XL specification puts the shoreline inlet on the module exterior, forward streetside near the driver's door.",
+   "source_label": "Braun Chief XL I and Liberty I bid specifications",
+   "source_url": "https://www.penncare.net/download/13292",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-chief-xl-i-f450-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Chief XL I on Ford F-450",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Chief XL I F-450 bid specification lists a Ford F-450 4x2 diesel with a 193 in. wheelbase and 16,500 lb GVWR, a 169 in. module with at least 72 in. interior height, 307 in. overall length, 98 in. overall width and no more than 112 in. overall height, a Weldon V-MUX multiplex electrical system and a Stat-Trac center mount cot fastener.",
+   "source_label": "Braun Chief XL I F-450 4x2 bid specification",
+   "source_url": "https://www.penncare.net/download/13292",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-liberty-i-f450-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Liberty I on Ford F-450",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Liberty I F-450 bid specification lists a Ford F-450 4x2 diesel with a 169 in. wheelbase and 16,500 lb GVWR, a 156 in. module with at least 72 in. interior height, 294 in. overall length, 98 in. overall width and no more than 112 in. overall height, and a Stat-Trac center position cot fastener.",
+   "source_label": "Braun Liberty I F-450 4x2 bid specification",
+   "source_url": "https://www.penncare.net/download/13305",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-chief-xl-i-ram4500-build",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Chief XL I on Ram 4500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Chief XL I Ram 4500 bid specification lists a Ram 4500 4x2 with a 192.5 in. wheelbase, the 6.7L Cummins turbo diesel and 16,500 lb GVWR, a 169 in. module with at least 72 in. interior height, 306.5 in. overall length and 98 in. overall width, and dual 220 amp alternators.",
+   "source_label": "Braun Chief XL I Ram 4500 bid specification",
+   "source_url": "https://www.penncare.net/download/13288",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "demers-25v327-equipment-cushion",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries (Demers)",
+   "model": "Transit TSE, Transit TXE, MXP150E, MX164E",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 25V327 (Braun Industries): certain 2016-2024 Demers Transit TSE, 2024 Transit TXE, 2016-2018 MXP150E and MX164E ambulances may have an equipment cushion whose rivet nuts or mounting cover were not installed correctly, so the cushion and its equipment could come loose in a crash. Remedy: Demers sends a replacement cushion assembly, with parts and labor covered.",
+   "source_label": "NHTSA Part 573 report 25V327",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V327-4001.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "braun-25v914-pran-isolator",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Chief XL, Express Plus, Liberty, Select Chief XL, Super Chief, Express III",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 25V914 (Braun Industries, 2025-02): Braun ambulances built Jul 1 to Dec 30, 2025 may have a Pran ECU04 battery isolator/disconnect switch that fails at startup and cuts power to the control screens, which can disable lighting, heat and air conditioning, and oxygen functions. Remedy: replace it with an InPower battery isolator, with wiring and programming updates.",
+   "source_label": "NHTSA Part 573 report 25V914",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V914-8461.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }

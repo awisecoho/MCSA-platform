@@ -6976,6 +6976,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "New Flyer service bulletin, filed with NHTSA, setting quarterly inspection and four-year replacement of the battery enclosure drain valves on Xcelsior Electric buses."
+  },
+  {
+   "slug": "braun-chief-xl-i-f450-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Chief XL Type I, 169 in. module, Ford F-450 4x2",
+   "resource_kind": "spec_guide",
+   "title": "Braun Chief XL I F-450 4x2 bid specification (dealer copy, PennCare)",
+   "source_url": "https://www.penncare.net/download/13292",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun bid specification for a Chief XL Type I ambulance with a 169 inch module on a Ford F-450 diesel chassis, listing module dimensions in inches, the Weldon V-MUX electrical system, the Stat-Trac cot fastener and required compliance stickers."
+  },
+  {
+   "slug": "braun-liberty-i-f450-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Liberty Type I, 156 in. module, Ford F-450 4x2",
+   "resource_kind": "spec_guide",
+   "title": "Braun Liberty I F-450 4x2 bid specification (dealer copy, PennCare)",
+   "source_url": "https://www.penncare.net/download/13305",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun bid specification for a Liberty Type I ambulance with a 156 inch module on a Ford F-450 diesel chassis, listing module dimensions in inches, the Weldon V-MUX electrical system and the Stat-Trac cot fastener."
+  },
+  {
+   "slug": "braun-chief-xl-i-ram4500-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Chief XL Type I, 169 in. module, Ram 4500 4x2",
+   "resource_kind": "spec_guide",
+   "title": "Braun Chief XL I Ram 4500 bid specification (dealer copy, PennCare)",
+   "source_url": "https://www.penncare.net/download/13288",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Braun bid specification for a Chief XL Type I ambulance with a 169 inch module on a Ram 4500 Cummins diesel chassis, listing module dimensions in inches, the Weldon V-MUX electrical system and label locations."
   }
  ]
 }
