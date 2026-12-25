@@ -5,7 +5,7 @@ import { allPublished } from '@/lib/library/repo'
 import FileReviewChecklist from './FileReviewChecklist'
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'File review checklist · MCSA Admin' }
+export const metadata = { title: 'File review checklist · Fleet Resource Center Admin' }
 
 /** Admin only. A checklist for reviewing a claim file; nothing is saved. */
 export default async function FileReviewPage() {

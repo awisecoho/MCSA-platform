@@ -39,7 +39,7 @@ export default function TrainingPage() {
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 text-sm text-amber-400 mb-3">
               <BookOpen className="w-4 h-4" />
-              <span>MCSA Training Curriculum</span>
+              <span>Fleet Resource Center Training Curriculum</span>
             </div>
             <h1 className="text-4xl font-bold mb-4">Municipal Claims Training</h1>
             <p className="text-gray-300 text-lg leading-relaxed">

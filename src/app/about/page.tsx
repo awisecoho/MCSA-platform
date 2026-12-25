@@ -4,10 +4,10 @@ import Link from 'next/link'
 import { Shield, Target, ChevronRight, ArrowRight, CheckCircle } from 'lucide-react'
 
 const values = [
-  { title: 'Standards Over Guesswork', desc: 'Every MCSA tool — from labor matrices to valuation bands — replaces informal judgment with documented, repeatable methodology.' },
-  { title: 'Field-Built, Not Academic', desc: 'MCSA standards are derived from real municipal claims failure patterns, not theoretical frameworks. If it causes supplements and disputes, we address it.' },
-  { title: 'System Thinking', desc: 'Municipal vehicles are integrated systems. Every MCSA standard starts from this doctrine and works outward to classification, estimation, and repair.' },
-  { title: 'Defensible Outcomes', desc: 'A well-handled MCSA-standard claim produces a file that is auditable, documented, and defensible — before the carrier, the municipality, or anyone else.' },
+  { title: 'Standards Over Guesswork', desc: 'Every Fleet Resource Center tool — from labor matrices to valuation bands — replaces informal judgment with documented, repeatable methodology.' },
+  { title: 'Field-Built, Not Academic', desc: 'Fleet Resource Center standards are derived from real municipal claims failure patterns, not theoretical frameworks. If it causes supplements and disputes, we address it.' },
+  { title: 'System Thinking', desc: 'Municipal vehicles are integrated systems. Every Fleet Resource Center standard starts from this doctrine and works outward to classification, estimation, and repair.' },
+  { title: 'Defensible Outcomes', desc: 'A well-handled Fleet Resource Center-standard claim produces a file that is auditable, documented, and defensible — before the carrier, the municipality, or anyone else.' },
 ]
 
 export default function AboutPage() {
@@ -24,10 +24,10 @@ export default function AboutPage() {
           </div>
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{fontFamily:'var(--font-display)'}}>
-              About MCSA
+              About Fleet Resource Center
             </h1>
             <p className="text-slate-300 text-lg leading-relaxed">
-              The Municipal Claims Standards Association exists because municipal property and equipment claims have no industry authority — no standards body, no training system, no credential. We're building all of it.
+              The Fleet Resource Center exists because municipal property and equipment claims have no industry authority — no standards body, no training system, no credential. We're building all of it.
             </p>
           </div>
         </div>
@@ -62,7 +62,7 @@ export default function AboutPage() {
             ))}
           </div>
           <p className="text-slate-600 leading-relaxed">
-            MCSA bridges the gap between engineering documentation and real-world claim execution. We translate what manufacturers know about how their equipment is built into the classification systems, labor ranges, valuation bands, and compliance frameworks that adjusters and carriers actually need.
+            Fleet Resource Center bridges the gap between engineering documentation and real-world claim execution. We translate what manufacturers know about how their equipment is built into the classification systems, labor ranges, valuation bands, and compliance frameworks that adjusters and carriers actually need.
           </p>
         </div>
 
@@ -88,7 +88,7 @@ export default function AboutPage() {
           <p className="text-xl md:text-2xl font-bold text-white leading-snug mb-6" style={{fontFamily:'var(--font-display)'}}>
             "We don't just teach municipal claims — we define how they are properly handled from intake through settlement."
           </p>
-          <p className="text-slate-400 text-sm mb-8">MCSA is the standards authority, not a training company. Training is how we deliver the standards.</p>
+          <p className="text-slate-400 text-sm mb-8">Fleet Resource Center is the standards authority, not a training company. Training is how we deliver the standards.</p>
           <Link href="/training" className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-full transition-colors">
             Browse Training <ArrowRight className="w-4 h-4" />
           </Link>

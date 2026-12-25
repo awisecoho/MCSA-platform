@@ -14,7 +14,7 @@ export default function ContactPage() {
             <ChevronRight className="w-3.5 h-3.5" />
             <span className="text-white">Contact</span>
           </div>
-          <h1 className="text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-display)'}}>Contact MCSA</h1>
+          <h1 className="text-4xl font-bold text-white mb-4" style={{fontFamily:'var(--font-display)'}}>Contact Fleet Resource Center</h1>
           <p className="text-slate-300 max-w-xl">Questions about training, the reference library, or the standards? We're here to help.</p>
         </div>
       </div>

@@ -16,8 +16,8 @@ export default function Footer() {
                 <Shield className="w-5 h-5 text-navy-900" strokeWidth={2.5} />
               </div>
               <div>
-                <span className="font-bold text-lg text-white leading-none" style={{fontFamily:'var(--font-display)'}}>MCSA</span>
-                <span className="block text-xs text-slate-400 mt-0.5">Municipal Claims Standards</span>
+                <span className="font-bold text-lg text-white leading-none" style={{fontFamily:'var(--font-display)'}}>Fleet Resource Center</span>
+                <span className="block text-xs text-slate-400 mt-0.5">Reference library for appraisers</span>
               </div>
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed mb-6">
@@ -56,7 +56,7 @@ export default function Footer() {
             <h3 className="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Association</h3>
             <ul className="space-y-2.5">
               {[
-                ['About MCSA', '/about'],
+                ['About Fleet Resource Center', '/about'],
                 ['Resource Library', '/resources'],
                 ['Standards & SOPs', '/resources'],
                 ['Contact', '/contact'],
@@ -86,7 +86,7 @@ export default function Footer() {
             </ul>
             <Link href="/sign-up"
               className="inline-block bg-gold-500 hover:bg-gold-400 text-navy-900 font-semibold text-sm px-4 py-2.5 rounded-full transition-colors">
-              Join MCSA →
+              Join →
             </Link>
           </div>
         </div>
@@ -94,7 +94,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-slate-500">
-            © {new Date().getFullYear()} Municipal Claims Standards Association. All rights reserved.
+            © {new Date().getFullYear()} Fleet Resource Center. All rights reserved.
           </p>
           <div className="flex gap-6">
             <Link href="/privacy" className="text-xs text-slate-500 hover:text-slate-300 transition-colors">Privacy Policy</Link>

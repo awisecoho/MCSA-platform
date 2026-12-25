@@ -45,8 +45,8 @@ export default function Navigation() {
               <Shield className="w-5 h-5 text-[#eacc38]" />
             </div>
             <div>
-              <div className="font-display font-semibold text-[#063456] leading-none text-base tracking-[0.25em]">MCSA</div>
-              <div className="text-[10px] uppercase tracking-[0.12em] text-gray-500 leading-none mt-1">Municipal Claims Standards</div>
+              <div className="font-display font-semibold text-[#063456] leading-none text-base tracking-[0.04em]">Fleet Resource Center</div>
+              <div className="text-[10px] uppercase tracking-[0.12em] text-gray-500 leading-none mt-1">Reference library for appraisers</div>
             </div>
           </Link>
 
@@ -94,7 +94,7 @@ export default function Navigation() {
             <SignedOut>
               <Link href="/sign-in" className="text-sm text-gray-600 hover:text-[#063456] transition-colors">Sign In</Link>
               <Link href="/sign-up" className="group inline-flex items-center bg-[#eacc38] text-[#063456] text-sm font-semibold rounded-full shadow-sm hover:bg-[#f0d65a] transition-colors">
-                <span className="pl-5 pr-3">Join MCSA</span>
+                <span className="pl-5 pr-3">Join</span>
                 <span className="w-10 h-10 rounded-full bg-[#063456] text-white flex items-center justify-center">
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
                 </span>
@@ -130,7 +130,7 @@ export default function Navigation() {
           <div className="pt-2 border-t border-gray-100 flex items-center gap-2">
             <SignedOut>
               <Link href="/sign-in" className="flex-1 text-center py-2 text-sm border border-gray-200 rounded-lg text-gray-700" onClick={() => setMobileOpen(false)}>Sign In</Link>
-              <Link href="/sign-up" className="flex-1 text-center py-2 text-sm bg-[#eacc38] text-[#063456] font-semibold rounded-full" onClick={() => setMobileOpen(false)}>Join MCSA</Link>
+              <Link href="/sign-up" className="flex-1 text-center py-2 text-sm bg-[#eacc38] text-[#063456] font-semibold rounded-full" onClick={() => setMobileOpen(false)}>Join</Link>
             </SignedOut>
             <SignedIn>
               {badge && <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${badge.color}`}>{badge.label}</span>}

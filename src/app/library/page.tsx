@@ -7,7 +7,7 @@ import { listItems, reviewQueue, PAGE_SIZE } from '@/lib/library/repo'
 import { displayNames } from '@/lib/library/people'
 import { getUserAccess } from '@/lib/auth'
 
-export const metadata = { title: 'Library · MCSA' }
+export const metadata = { title: 'Library · Fleet Resource Center' }
 
 export default async function LibraryPage({ searchParams }: { searchParams: Record<string, string | undefined> }) {
   const parsed = listQuerySchema.safeParse(searchParams)

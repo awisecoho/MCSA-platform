@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { LIBRARY_CATEGORIES } from '@/lib/library/categories'
 
-export const metadata = { title: 'Pre-inspection quick start · MCSA' }
+export const metadata = { title: 'Pre-inspection quick start · Fleet Resource Center' }
 
 export default function QuickStartListPage() {
   return (

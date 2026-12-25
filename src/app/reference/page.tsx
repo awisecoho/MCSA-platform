@@ -5,7 +5,7 @@ import { listPublished, PAGE_SIZE } from '@/lib/library/repo'
 import { LIBRARY_CATEGORIES, CATEGORY_SLUGS, categoryLabel } from '@/lib/library/categories'
 import ReferenceNotice from '@/components/reference/ReferenceNotice'
 
-export const metadata = { title: 'Reference library · MCSA' }
+export const metadata = { title: 'Reference library · Fleet Resource Center' }
 
 const querySchema = z.object({
   q: z.string().trim().max(200).optional(),

@@ -3,7 +3,7 @@ import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import { normalizeCertificateNumber } from '@/lib/training/certificates'
 
-export const metadata = { title: 'Check a certificate of completion · MCSA' }
+export const metadata = { title: 'Check a certificate of completion · Fleet Resource Center' }
 
 export default function CertificateLookupPage({ searchParams }: { searchParams: { number?: string } }) {
   if (searchParams.number?.trim()) redirect(`/certificates/${encodeURIComponent(normalizeCertificateNumber(searchParams.number))}`)

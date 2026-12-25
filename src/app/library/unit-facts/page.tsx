@@ -6,7 +6,7 @@ import { FACT_KIND_LABELS, modelLine } from '@/lib/reference/unit-facts'
 import { unitTypeBySlug } from '@/lib/reference/unit-types'
 import UnitFactActions from '@/components/reference/UnitFactActions'
 
-export const metadata = { title: 'Unit facts · MCSA Library' }
+export const metadata = { title: 'Unit facts · Fleet Resource Center Library' }
 
 function FactRow({ f }: { f: UnitFactRow }) {
   const types = f.unit_types.map(t => unitTypeBySlug(t)?.label ?? t)
