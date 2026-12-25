@@ -12998,6 +12998,96 @@
    "source_url": "https://rosap.ntl.bts.gov/view/dot/88264/dot_88264_DS1.pdf",
    "source_date": "December 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fl70-tender-2000gal-center-baffle",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Freightliner",
+   "model": "FL70 water tender (2003)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NIOSH fire fighter fatality report F2017-06 (Oklahoma, 2017), a 2003 Freightliner FL70 2,000-gallon water tender had one baffle in the center of the tank. After a rollover with a full tank, investigators found the baffling intact and in apparent good condition, and the highway patrol inspection found no defects that contributed to the collision.",
+   "source_label": "NIOSH Fire Fighter Fatality Investigation and Prevention Program, report F2017-06",
+   "source_url": "https://cdc.gov/niosh/firefighters/programs/pdfs/face201706.pdf",
+   "source_date": "July 2, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f700-converted-tender-plastic-tank",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Ford",
+   "model": "F700 flat bed tender conversion (1982)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NIOSH fire fighter fatality report F2000-06 (Texas), a 1982 Ford F700 two-door flat bed, formerly a power company utility/boom truck, was rebuilt by a volunteer fire department with a rectangular plastic tank about 1 in thick, 8 ft long, 6 ft wide and 4 ft high, holding 1,180 gallons, with plastic baffles, centered in the bed. Gross vehicle weight was 23,100 lb, the loaded tank 9,829 lb and the wheelbase about 136 in. It had air brakes and three-point belts.",
+   "source_label": "NIOSH Fire Fighter Fatality Investigation and Prevention Program, report F2000-06",
+   "source_url": "https://www.cdc.gov/niosh/fire/reports/face200006.html",
+   "source_date": "August 22, 2000",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gmc-us-tank-1800-elliptical",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "U.S. Tank",
+   "model": "1,800-gallon elliptical tank on 1994 GMC",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NIOSH fire fighter fatality report F2000-10 (Indiana), a 1994 GMC tanker carried a U.S. Tank 1,800-gallon elliptical water tank with baffles. Its gross vehicle weight was 32,499 lb including the fully loaded tank. After it rolled several times, the cab was crushed and the passenger had to be extricated.",
+   "source_label": "NIOSH Fire Fighter Fatality Investigation and Prevention Program, report F2000-10",
+   "source_url": "https://www.cdc.gov/niosh/fire/reports/face200010.html",
+   "source_date": "July 28, 2000",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "c50-handmade-641gal-tank",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Chevrolet",
+   "model": "C-50 tender conversion (1969)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NIOSH fire fighter fatality report F2000-18 (Missouri), a 1969 Chevrolet C-50 with dual rear wheels had a department-converted pickup bed and a handmade T-shaped steel tank of 641 gallons with no baffles. The full water load weighed 5,320 lb and the gross vehicle weight with water was 18,000 lb. Only the passenger side had a lap belt.",
+   "source_label": "NIOSH Fire Fighter Fatality Investigation and Prevention Program, report F2000-18",
+   "source_url": "https://www.cdc.gov/niosh/fire/reports/face200018.html",
+   "source_date": "November 1, 2000",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-35ft-transit-firewall",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Gillig",
+   "model": "35-ft (2009) and 35-ft hybrid (2020)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA report DOT HS 813 282 (June 2022), the rear-engine firewall measured 3,247 sq in with one penetration on a 2009 Gillig 35-ft transit bus and 3,968 sq in with one penetration on a 2020 Gillig 35-ft hybrid. On the rear-engine transit buses surveyed, the main penetration was the engine access panel.",
+   "source_label": "NHTSA report DOT HS 813 282, Firewall Design in Buses to Mitigate the Propagation of Engine Fires",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/62561/dot_62561_DS1.pdf",
+   "source_date": "June 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-school-bus-firewall-penetrations",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC",
+   "model": "Full-length (2021), long (2004) and short (2006) school buses",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA report DOT HS 813 282 (June 2022), a 2021 IC full-length school bus firewall measured 1,733 sq in with 62 penetrations, including a 40 sq in open slit for a conduit. A 2004 IC long bus had 1,467 sq in and 34 penetrations, and a 2006 IC short bus 1,479 sq in and 33. Penetrations included cables, tubing, hoses, HVAC lines and fasteners, many with plastic or rubber parts.",
+   "source_label": "NHTSA report DOT HS 813 282, Firewall Design in Buses to Mitigate the Propagation of Engine Fires",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/62561/dot_62561_DS1.pdf",
+   "source_date": "June 2022",
+   "checked_on": "2026-12-25"
   }
  ]
 }

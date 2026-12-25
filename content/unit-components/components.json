@@ -11981,6 +11981,87 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA remote investigation of a Utah move-over-law crash in April 2022, in which a tractor-trailer struck a 2020 Ford F-150 police pickup stopped with lights on across two interstate lanes. Covers the truck's safety features, warning lights and markings, restraints and the rear damage."
+  },
+  {
+   "slug": "niosh-f2017-06-fl70-tender",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "FL70 (2003) with 2,000-gallon tank",
+   "resource_kind": "spec_guide",
+   "title": "NIOSH fire fighter fatality report F2017-06: 2003 Freightliner FL70 water tender rollover",
+   "source_url": "https://cdc.gov/niosh/firefighters/programs/pdfs/face201706.pdf",
+   "source_date": "July 2, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NIOSH investigation of an Oklahoma rollover in February 2017 involving a 2003 Freightliner FL70 2,000-gallon water tender with a full tank. Covers the tank baffling, the rollover sequence and the post-crash inspection."
+  },
+  {
+   "slug": "niosh-f2000-06-ford-f700-tender",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "Ford",
+   "models": "F700 (1982) flat bed converted to a tender",
+   "resource_kind": "spec_guide",
+   "title": "NIOSH fire fighter fatality report F2000-06: 1982 Ford F700 converted tanker rollover",
+   "source_url": "https://www.cdc.gov/niosh/fire/reports/face200006.html",
+   "source_date": "August 22, 2000",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NIOSH investigation of a Texas rollover involving a 1982 Ford F700 flat bed, formerly a power company utility truck, that a volunteer fire department rebuilt as a tender. Covers the tank size, material and baffles, weights, wheelbase, brakes and restraints."
+  },
+  {
+   "slug": "niosh-f2000-10-us-tank-gmc-tender",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "U.S. Tank",
+   "models": "1,800-gallon elliptical tank on a 1994 GMC",
+   "resource_kind": "spec_guide",
+   "title": "NIOSH fire fighter fatality report F2000-10: 1994 GMC tanker with U.S. Tank water tank rollover",
+   "source_url": "https://www.cdc.gov/niosh/fire/reports/face200010.html",
+   "source_date": "July 28, 2000",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NIOSH investigation of an Indiana rollover in October 1999 involving a 1994 GMC tanker with a U.S. Tank 1,800-gallon elliptical water tank. Covers the tank, the loaded weight, the cab and belts, and the rollover and cab crush."
+  },
+  {
+   "slug": "niosh-f2000-18-chevrolet-c50-tender",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "Chevrolet",
+   "models": "C-50 (1969) with handmade tank",
+   "resource_kind": "spec_guide",
+   "title": "NIOSH fire fighter fatality report F2000-18: 1969 Chevrolet C-50 tanker rollover",
+   "source_url": "https://www.cdc.gov/niosh/fire/reports/face200018.html",
+   "source_date": "November 1, 2000",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NIOSH investigation of a Missouri rollover in January 2000 involving a 1969 Chevrolet C-50 with a department-converted bed and a handmade steel water tank. Covers the tank shape, size and lack of baffles, the weights, the belts and the maintenance findings."
+  },
+  {
+   "slug": "nhtsa-813282-bus-firewall-survey",
+   "unit_types": [
+    "transit-bus",
+    "school-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "MCI, Prevost, Gillig, IC, Starcraft, Lion, Microbird",
+   "models": "MCI 102-DL3, D4505; Prevost X3-45; Gillig 35-ft and 35-ft hybrid; IC school and commercial buses; Starcraft Prodigy; Lion 360; Van-Con Type B; Microbird MB-11",
+   "resource_kind": "spec_guide",
+   "title": "Firewall design in buses to limit engine fire spread (NHTSA DOT HS 813 282)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/62561/dot_62561_DS1.pdf",
+   "source_date": "June 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA-sponsored Southwest Research Institute survey of engine firewalls on 16 buses from model years 1994 to 2021: motorcoaches, transit buses, cutaway and medium-size buses and school buses. Gives firewall area, number of penetrations and penetration share for each bus."
   }
  ]
 }
