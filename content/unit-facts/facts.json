@@ -11473,6 +11473,51 @@
    "source_url": "https://www.fs.usda.gov/eng/pubs/pdfpubs/pdfWHEG13/WHEG13.pdf",
    "source_date": "June 2013",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "blue-bird-bbcv-3303-electric-2027-build-specs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird",
+   "model": "BBCV 3303 Type C electric (2027)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A 2026 Washington state price quote for a 2027 Blue Bird BBCV 3303 electric Type C lists a 273 in. wheelbase, 470.29 in. overall length, a Hendrickson front axle (12,000 lb capacity) and Dana rear axle (23,000 lb capacity), 14 traction batteries at about 196 kWh, a Prestolite TM4 LSM200CHV3000 motor at 315 HP, two Group 31 12 V batteries, an outward-opening electric split service door, and a Braun NCL-919-FIB2 lift with Q-Straint Q-8106-L2 tie-downs. Seating is 71 without the lift and 61 with it.",
+   "source_label": "WA OSPI SPI 1394-5 price quote, Bryson Sales and Service",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/bryson-1394-5-type-c-electric-71-pass-2026.pdf",
+   "source_date": "Quote dated August 3, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "florida-itb-2026-07-bus-body-chassis-decode",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Blue Bird, Thomas (bid tabulation)",
+   "model": "Type A, C and D base units (ITB 2026-07)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Florida's school bus ITB 2026-07 ordering guide pairs body and chassis models by size: Thomas 041MS and 051MS Type A bodies on Chevrolet CG33503 and CG33803 chassis with the 6.6 L gas V8; Thomas 161TS Type C on a Freightliner B2 106; Blue Bird Vision 221TS on BBCV 2311 (47 passenger), 310TS on BBCV 3011 (65), 311TS on BBCV 3303 (71) and 341TS on BBCV 3507 (77) with Cummins ISB or B6.7 and Allison PTS 2500; Blue Bird All American FE on T3FE 3800 (77) and T3FE 4004 (83); Thomas 401ES on CHS8 (89); and Blue Bird All American RE on T3RE 4006 or Thomas 380DS on CHSY (84).",
+   "source_label": "Florida school bus ITB 2026-07 price ordering guide",
+   "source_url": "https://www.fldoe.org/core/fileparse.php/7585/urlt/PriceOrderingGuide.pdf",
+   "source_date": "No date printed (ITB 2026-07)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "south-carolina-backhoe-class-minimums",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "South Carolina state contract (spec)",
+   "model": "Backhoe loader classes (Attachment H)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "South Carolina's backhoe loader contract spec sets three classes by minimum base weight, engine and dig depth: medium duty at 13,800 lb, 71 HP, 14 ft and a 1.0 cu. yd. loader bucket; heavy duty at 14,800 lb, 95 HP, 14.4 ft and 1.25 cu. yd.; and super duty at 15,500 lb, 100 HP, 14.5 ft, 1.25 cu. yd., a hydraulic extendable dipper of at least 3 ft 5 in. and a 48 in. cleanup bucket. All classes call for four or all wheel drive and an enclosed cab with roll-over protection to SAE J1040.",
+   "source_label": "South Carolina backhoe specs, Attachment H",
+   "source_url": "https://procurement.sc.gov/files/attach/Backhoe%20Specs%20Attach%20H.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

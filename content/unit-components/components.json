@@ -10853,6 +10853,54 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Interagency guide to wildland water handling equipment: portable pumps, engine and tender pumps and tanks, dump arrangements, hose, nozzles and fittings."
+  },
+  {
+   "slug": "wa-ospi-blue-bird-bbcv-electric-type-c-2027",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Blue Bird (dealer quote, Bryson Sales and Service)",
+   "models": "Blue Bird BBCV 3303 Type C electric, model year 2027",
+   "resource_kind": "spec_guide",
+   "title": "WA OSPI 2026-27 state price quote (SPI 1394-5): Blue Bird Type C electric, 71 passenger",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2026-09/bryson-1394-5-type-c-electric-71-pass-2026.pdf",
+   "source_date": "Quote dated August 3, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Washington state school bus price quote specification filled in by the dealer, listing chassis, axles, traction battery, motor, doors and wheelchair lift."
+  },
+  {
+   "slug": "florida-doe-school-bus-itb-2026-07-ordering-guide",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Engine and transmission",
+   "maker": "Florida Department of Education posting (ITB 2026-07)",
+   "models": "Blue Bird, Thomas, Collins and Ride Type A, C and D base units",
+   "resource_kind": "spec_guide",
+   "title": "School bus base unit and configuration price ordering guide, ITB 2026-07 (Florida Department of Education posting)",
+   "source_url": "https://www.fldoe.org/core/fileparse.php/7585/urlt/PriceOrderingGuide.pdf",
+   "source_date": "No date printed (ITB 2026-07)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Statewide bid tabulation listing each bus type and capacity with its body model, chassis model, engine and transmission, plus lift, electric and activity bus versions."
+  },
+  {
+   "slug": "south-carolina-backhoe-loader-specs-attachment-h",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "South Carolina state procurement posting (Attachment H)",
+   "models": "Backhoe loader, medium, heavy and super duty classes (JCB, Deere, Case, Cat or equal)",
+   "resource_kind": "spec_guide",
+   "title": "Backhoe loader specifications, Attachment H (South Carolina state procurement posting)",
+   "source_url": "https://procurement.sc.gov/files/attach/Backhoe%20Specs%20Attach%20H.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State contract spec defining three backhoe loader classes by minimum weight, horsepower, dig depth, loader capacity and breakout force."
   }
  ]
 }
