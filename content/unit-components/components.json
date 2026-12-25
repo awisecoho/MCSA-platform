@@ -10597,6 +10597,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State DOT minimum spec for a vacuum or regenerative air sweeper: chassis, hopper, brooms, water system and auxiliary engine."
+  },
+  {
+   "slug": "albany-or-piu-2020-upfit-equipment-list",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Partition and prisoner seat",
+   "maker": "Setina",
+   "models": "2020+ Ford Police Interceptor Utility: 10VS partition, transport seat, PB450L push bumper",
+   "resource_kind": "spec_guide",
+   "title": "City of Albany OR police vehicle upfit, Attachment C: description of equipment",
+   "source_url": "https://albanyoregon.gov/images/stories/finance/bids/549-Police_Vehicle_Lease_Purchase__Upfit_Police_Vehicles____Equipment_Maintenance/4_Attachment_C_Police_Vehicle_Upfit_Description_of_Equipment_21522.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City equipment list for upfitting 2020 Ford Police Interceptor Utility patrol vehicles, naming each Setina, Havis and Whelen part and where some of it mounts."
+  },
+  {
+   "slug": "sparks-nv-2024-piu-upfit-bid-recap",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Lights and siren",
+   "maker": "Whelen",
+   "models": "2020 to 2023 Ford Police Interceptor Utility upfit: Inner Edge RST, Cencom Core, SA315P",
+   "resource_kind": "spec_guide",
+   "title": "City of Sparks NV bid 23/24-010 emergency vehicle upfit, Lehr bid recap",
+   "source_url": "https://portal.cityofsparks.us/bids/docs/download/1412",
+   "source_date": "Bid opening February 7, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Upfitter's bid recap for 2023 Ford Police Interceptor Utility patrol builds listing each Whelen, Setina and Havis part number and mounting position."
+  },
+  {
+   "slug": "moraga-orinda-tactical-water-tender-rfp-22-05",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Moraga-Orinda Fire District (RFP)",
+   "models": "Tactical water tender, 1,800 gal stainless tank on 2024 Freightliner M2 106",
+   "resource_kind": "spec_guide",
+   "title": "Moraga-Orinda Fire Protection District RFP 22-05: tactical water tender",
+   "source_url": "https://mofd.org/home/showpublisheddocument/2517/638016979055930000",
+   "source_date": "Issued October 18, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire district RFP for a tactical tender with chassis, stainless tank construction, booster pump, pressure governor and rear dump chute."
+  },
+  {
+   "slug": "webb-county-tx-3000-gal-tanker-line-sheet",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Siddons-Martin Emergency Group (dealer line sheet)",
+   "models": "3,000 gal high side tanker on Freightliner M2-106 6x4 (BXT program)",
+   "resource_kind": "spec_guide",
+   "title": "Webb County TX bid 325 tanker line sheet (Siddons-Martin Emergency Group)",
+   "source_url": "https://agenda.webbcountytx.gov:8085/docs/2022/REG/20220509_1020/13366%5FBackup%5F%2D%5FTanker%5FLine%5FSheet%2Epdf",
+   "source_date": "Bid date October 31, 2021 (printed May 4, 2022)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer line sheet in a county agenda for a tandem axle 3,000 gallon tanker with pump, dump and chassis details. The sheet names Pierce parts and a Bradenton FL build location."
   }
  ]
 }

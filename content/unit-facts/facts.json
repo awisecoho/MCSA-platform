@@ -11233,6 +11233,66 @@
    "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/streetsweeperspecifications-item1.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "albany-or-piu-upfit-parts-and-locations",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility 2020+ (Albany OR upfit)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Albany OR's upfit list for the 2020 Ford Police Interceptor Utility names a Setina 10VS partition with a tall man option and a #12 cargo partition, a Setina full replacement transport seat with center pull-down belts, a Setina PB450L lighted push bumper with Whelen ION heads, a 22 in. angled console with Havis C-PM-124 listed, a 50 in. Liberty II DUO light bar with Cencom CORE controls and an SA315P speaker, and a Setina dual T-rail gun mount. It puts the 911 Circuits L1 bracket under the driver's front seat, the battery charge plug on the passenger side front of the push bumper, Vertex red corner lights in the headlight housings and Vertex blue lights in the reverse housings and hatch lip.",
+   "source_label": "City of Albany OR police upfit Attachment C",
+   "source_url": "https://albanyoregon.gov/images/stories/finance/bids/549-Police_Vehicle_Lease_Purchase__Upfit_Police_Vehicles____Equipment_Maintenance/4_Attachment_C_Police_Vehicle_Upfit_Description_of_Equipment_21522.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sparks-nv-piu-upfit-part-numbers",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "Police Interceptor Utility 2020 to 2023 (Sparks NV upfit)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The 2024 Sparks NV upfit recap for 2023 Ford Police Interceptor Utility units lists a Havis C-VS-1012-INUT 22 in. console, a Setina 10VSC RP partition with window screen and a #12VS rear partition, a Setina replacement rear seat with center pull belts, a Setina PB450L4 push bumper with ION Trio lights, a Whelen Inner Edge RST 10-lamp interior light bar, a Whelen SA315P 100 W speaker with Cencom Core and a CCTL7 control head, an Arges spotlight on the passenger side fender, Vertex tail lights on each rear tail, ION T-Series lights on the rear hatch, two interior lights on the roof (one between the front seats, one center rearward) and Level IIIA ballistic panels in both front doors.",
+   "source_label": "City of Sparks NV bid 23/24-010 upfit recap",
+   "source_url": "https://portal.cityofsparks.us/bids/docs/download/1412",
+   "source_date": "Bid opening February 7, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "moraga-orinda-tactical-tender-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Moraga-Orinda Fire District",
+   "model": "Tactical water tender on Freightliner M2 106 (RFP 22-05)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Moraga-Orinda Fire District's 2022 RFP asks for a 2024 Freightliner M2 106 with a 170 in. wheelbase, Cummins L9 at 330 hp and an Allison 3000 EVS, carrying an 1,800 gallon oval barrel tank about 55 by 72 in. and 10 ft long in 10 gauge 304L stainless built in an ASME U-stamped shop, a 40 gallon foam cell inside the water tank, a Hale CBP PTO booster pump rated up to 400 gpm at 100 psi from the tank, a Fire Research PumpBoss governor and one Newton 36 in. Telesco rear dump chute.",
+   "source_label": "Moraga-Orinda Fire Protection District RFP 22-05",
+   "source_url": "https://mofd.org/home/showpublisheddocument/2517/638016979055930000",
+   "source_date": "Issued October 18, 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "webb-county-bxt-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Siddons-Martin line sheet",
+   "model": "3,000 gal high side tanker (BXT program, Webb County TX)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Siddons-Martin line sheet for Webb County TX's tanker lists a Freightliner M2-106 6x4 with a 210 in. wheelbase, Cummins L9 at 360 hp, an Allison 3000 EVS and a 54,600 lb GVW, a 3,000 gallon poly tank with high side compartments, a Waterous CXPA 1,250 gpm single stage PTO pump with pump and roll, a 10 in. Newton manual stainless rear dump with a swivel chute and telescoping extension, no side dumps, and a 30 gallon foam cell with no foam system. The sheet lists a Bradenton FL build location and Pierce-named parts.",
+   "source_label": "Webb County TX tanker line sheet (Siddons-Martin)",
+   "source_url": "https://agenda.webbcountytx.gov:8085/docs/2022/REG/20220509_1020/13366%5FBackup%5F%2D%5FTanker%5FLine%5FSheet%2Epdf",
+   "source_date": "Bid date October 31, 2021 (printed May 4, 2022)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
