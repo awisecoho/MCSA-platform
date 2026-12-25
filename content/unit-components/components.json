@@ -10389,6 +10389,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Town bid spec for a custom cab stainless body pumper with engine, transmission, pump, tank and cab label locations."
+  },
+  {
+   "slug": "vdoe-virginia-public-school-bus-specs-2025",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Virginia Department of Education (state spec)",
+   "models": "Type A, C and D school buses and MFSAB",
+   "resource_kind": "spec_guide",
+   "title": "Virginia Public School Bus Specifications (VDOE Office of Support Services)",
+   "source_url": "https://virginia1.prod-as.govaccess.org/home/showpublisheddocument/76002/639069196864770000",
+   "source_date": "Effective July 31, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State school bus spec with type definitions, seating, emergency exits, color, and where lettering, fuel, battery, stop arm and crossing arm markings go."
+  },
+  {
+   "slug": "alexis-hawk-3000-tanker-demo-2209",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Dump valve",
+   "maker": "Alexis Fire Equipment",
+   "models": "3000 gallon Hawk tanker with portable pump (demo 2209)",
+   "resource_kind": "body_builder",
+   "title": "Alexis Fire Equipment demo unit 2209 body specifications: 3000 gallon Hawk tanker",
+   "source_url": "https://www.alexisfire.com/FireEquipment/DemoUnits/Demo_2209/Demo2209_BodySpecs.pdf",
+   "source_date": "03/15/13",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Builder body spec for a 3,000 gallon polypropylene tanker with a Newton swivel dump, folding tank rack, Waterous portable pump and cab label locations."
   }
  ]
 }

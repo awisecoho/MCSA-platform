@@ -10993,6 +10993,51 @@
    "source_url": "https://southbury-ct.org/filestorage/20556/20679/47174/2025-010_Bid_Fire_Fighting_Apparatus.pdf",
    "source_date": "October 29, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vdoe-school-bus-marking-locations",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Virginia Department of Education",
+   "model": "Type A, C and D school buses (2025 spec)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Virginia's 2025 school bus spec puts the fuel type in 2 in. letters next to the fuel or charging port door, an alternative fuel sign on the side near the entrance door, the optional \"Battery\" lettering on the battery compartment door, the bus number (4 in. high, with a fuel code such as D, P, EV, G or CN) on the left side behind the front warning sign, the right side behind the entrance door, the left of the front bumper and the rear, the stop arm on the left side near the front just below the window line, the crossing control arm on the right side of the front bumper, and a fire suppression placard, if equipped, in clear view of the driver.",
+   "source_label": "Virginia Public School Bus Specifications (VDOE)",
+   "source_url": "https://virginia1.prod-as.govaccess.org/home/showpublisheddocument/76002/639069196864770000",
+   "source_date": "Effective July 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vdoe-school-bus-type-definitions",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Virginia Department of Education",
+   "model": "Type A, C and D school buses (2025 spec)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Virginia's 2025 spec defines Type A as a cutaway conversion (A1 at 14,500 lb GVWR or less, A2 over 14,500 up to 21,500 lb), Type C as a flat-back cowl chassis with hood and fenders (C2 over 21,500 lb and more than 30 students), and Type D as a front or rear engine stripped transit chassis, all with dual rear wheels. It sets a 60 mph speed limiter, at least 72 in. inside height (62 in. for A1), a rear emergency door at least 24 in. by 45 in. on Types C and D (left side on rear engine Type D), and National School Bus Yellow bodies with black chassis, wheels and bumpers.",
+   "source_label": "Virginia Public School Bus Specifications (VDOE)",
+   "source_url": "https://virginia1.prod-as.govaccess.org/home/showpublisheddocument/76002/639069196864770000",
+   "source_date": "Effective July 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "alexis-hawk-tanker-2209-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Alexis Fire Equipment",
+   "model": "3000 gallon Hawk tanker (demo 2209)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Alexis's 2013 body spec for its 3,000 gallon Hawk tanker uses a polypropylene tank at least 1/2 in. thick, a rear 10 in. by 10 in. Newton stainless swivel dump (model 6000SW-34) with a 36 in. extension, a folding tank rack on top of the right side compartment with a suction hose tray on the left, a Waterous PB18-3030C portable pump on a Honda GX630 engine, and 3/16 in. aluminum compartments. A permanent fluids plate goes in the driving compartment, with the personnel capacity label and the dimensions sign visible to the seated driver.",
+   "source_label": "Alexis Fire Equipment demo 2209 body specifications",
+   "source_url": "https://www.alexisfire.com/FireEquipment/DemoUnits/Demo_2209/Demo2209_BodySpecs.pdf",
+   "source_date": "03/15/13",
+   "checked_on": "2026-12-25"
   }
  ]
 }
