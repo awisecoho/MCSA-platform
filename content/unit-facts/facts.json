@@ -11338,6 +11338,36 @@
    "source_url": "https://sedgwickcounty.org/media/36672/17-0090.pdf",
    "source_date": "Issued November 15, 2017",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cherokee-county-ga-type-i-electrical-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Cherokee County GA",
+   "model": "Type I on Ford F-550 (RFP 2024-011)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cherokee County GA's 2024 Type I RFP asks for a Ford F-550 XLT 2WD with a 193 in. wheelbase, 108 in. cab to axle, the 6.7 L High Output Power Stroke diesel and an 18,000 lb maximum GVWR, a welded seamless aluminum body with rubber mounts to the frame and at least 5,400 lb usable payload, a Stryker PowerPro cot with PowerLoad, a Weldon V-MUX multiplex system with OLED button consoles, two 750 CCA batteries, a Kussmaul 3,000 W inverter charger and a Kussmaul 20 A auto-eject shoreline. It bars electrical equipment from any exterior compartment and cites KKK-A-1822F and NFPA 1917 (2019).",
+   "source_label": "Cherokee County GA RFP 2024-011",
+   "source_url": "https://www.cherokeecountyga.gov/Procurement/RFPs-RFBs/docs/2024-011%20Type%20I%20Ambulance%20Purchases_RFP.pdf",
+   "source_date": "Issued February 1, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "union-county-nj-weight-statement-location",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Union County NJ",
+   "model": "Modular ambulance on Ford F-550 4x4 (bid BA 25-2022)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Union County NJ's 2022 ambulance bid asks for a Ford F-550 4x4 gas chassis with a module at least 167 in. long, 96.25 in. wide and about 91 in. high outside with 72 in. headroom, 0.125 in. 5052-H34 aluminum walls, 6063-T5 corner extrusions, skin attached with polyurethane tape and perimeter welds, no wood inside, and independent Hyge sled testing to at least 30 G. It asks that a written statement of the vehicle's weights be fixed to the inside of the street side front number 1 compartment door.",
+   "source_label": "County of Union NJ bid BA 25-2022 specifications",
+   "source_url": "https://ucnj.org/vendor-opportunities/wp-content/uploads/sites/9/2022/09/BA-25-2022-ambulances-specs.pdf",
+   "source_date": "Bids due October 13, 2022",
+   "checked_on": "2026-12-25"
   }
  ]
 }

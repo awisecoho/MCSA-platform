@@ -10709,6 +10709,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "County RFP for a 100 ft aerial with custom chassis dimensions, engine and the plates and placards the builder must mount."
+  },
+  {
+   "slug": "cherokee-county-ga-type-i-ambulance-rfp-2024-011",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "Cherokee County GA (RFP)",
+   "models": "Type I on Ford F-550 2WD, 193 in. wheelbase, Weldon V-MUX multiplex",
+   "resource_kind": "spec_guide",
+   "title": "Cherokee County GA RFP 2024-011: Type I ambulance purchases (Fire and Emergency Services)",
+   "source_url": "https://www.cherokeecountyga.gov/Procurement/RFPs-RFBs/docs/2024-011%20Type%20I%20Ambulance%20Purchases_RFP.pdf",
+   "source_date": "Issued February 1, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County RFP for Type I ambulances with chassis, body construction, Stryker power load, multiplex electrical, shoreline and standards requirements."
+  },
+  {
+   "slug": "union-county-nj-ambulance-bid-ba-25-2022",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Union County NJ (bid spec)",
+   "models": "Modular ambulance on Ford F-550 4x4 gas, 167 in. module",
+   "resource_kind": "spec_guide",
+   "title": "County of Union NJ bid BA 25-2022: ambulance specifications",
+   "source_url": "https://ucnj.org/vendor-opportunities/wp-content/uploads/sites/9/2022/09/BA-25-2022-ambulances-specs.pdf",
+   "source_date": "Bids due October 13, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid spec for five modular ambulances with module dimensions, aluminum construction, sled testing and where the weight statement goes."
   }
  ]
 }
