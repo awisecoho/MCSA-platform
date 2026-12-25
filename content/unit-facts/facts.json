@@ -11548,6 +11548,36 @@
    "source_url": "https://www.pikecommission.com/_files/ugd/472c7b_f8b5a25965534b7bb058369f3523cf32.pdf",
    "source_date": "No date printed",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "isle-of-palms-ladder-chassis-label-locations",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "City of Isle of Palms SC",
+   "model": "75 ft ladder truck (RFB 2018-01)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Isle of Palms SC's 2018 ladder truck spec puts the fluid capacity plate and the chassis filter part number plate below the driver's seat, a tire pressure label near each wheel, the cab occupancy capacity label next to the transmission shifter, and a placard with the DEF specification at the DEF fill. It asks for a 6-person full tilt aluminum cab with a 10 in. raised rear roof from the chassis builder, a Cummins ISL9 at 450 HP, an Allison EVS3000 and a Hale QMAX-150 midship pump rated 1,500 GPM to NFPA 1901.",
+   "source_label": "City of Isle of Palms SC RFB 2018-01",
+   "source_url": "https://www.isleofpalms.gov/sites/default/files/uploads/rfbs/2018/rfb-2018.01-new-75-ladder-truck-and-equip.pdf",
+   "source_date": "Bids due March 5, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ferrara-base-model-aerial-decode",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Ferrara",
+   "model": "Cinder, Igniter and Inferno aerials (base models)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A Ferrara base model list posted by South Carolina state procurement names three custom cab lines, Cinder, Igniter and Inferno, all 4-door full tilt. It lists a 77 ft rear-mount telescoping ladder on a single axle under all three, and on the tandem axle Inferno a 107 ft rear-mount ladder, a 100 ft rear-mount platform, a 100 ft mid-mount platform and a 100 ft tractor-drawn ladder. Pumpers are 1,250 GPM on a Freightliner M2 or 1,500 GPM on the custom cabs, tankers are 3,000 gal with 1,250 GPM, and rescues run from light on a Ford 550 to heavy walk-in on the custom cabs.",
+   "source_label": "Ferrara base models list, SC state procurement posting",
+   "source_url": "https://www.procurement.sc.gov/files/attach/1643167842_Ferrara%20Base%20Model%20Prices%20%283%29.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

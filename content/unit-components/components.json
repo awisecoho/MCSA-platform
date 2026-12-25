@@ -10933,6 +10933,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Fire department bid spec for a Type I ambulance on a Dodge 5500 cab chassis with module dimensions, welded aluminum construction, power load and electrical system. The spec contradicts itself on 4x4 vs 4x2."
+  },
+  {
+   "slug": "isle-of-palms-sc-75-ft-ladder-rfb-2018-01",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "City of Isle of Palms SC (bid spec)",
+   "models": "75 ft ladder truck with pump and tank on a custom chassis",
+   "resource_kind": "spec_guide",
+   "title": "City of Isle of Palms SC RFB 2018-01: new 75 ft ladder truck and equipment",
+   "source_url": "https://www.isleofpalms.gov/sites/default/files/uploads/rfbs/2018/rfb-2018.01-new-75-ladder-truck-and-equip.pdf",
+   "source_date": "Bids due March 5, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid spec for a 75 ft ladder truck covering the custom cab, engine, pump, performance and where the chassis labels go."
+  },
+  {
+   "slug": "ferrara-base-models-list-sc-procurement",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Ferrara (base model list, SC state procurement posting)",
+   "models": "Cinder, Igniter and Inferno custom cabs; 77 ft to 107 ft aerials; M2 and Ford 550 rescues and tankers",
+   "resource_kind": "product_page",
+   "title": "Ferrara base models list (posted on the South Carolina state procurement site)",
+   "source_url": "https://www.procurement.sc.gov/files/attach/1643167842_Ferrara%20Base%20Model%20Prices%20%283%29.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "List of 30 Ferrara base apparatus covering aerials, pumpers, rescues and tankers, giving cab, axle, body, ladder height and pump or tank size for each."
   }
  ]
 }
