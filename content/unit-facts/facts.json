@@ -9310,6 +9310,126 @@
    "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8653200-02.pdf",
    "source_date": "Rev. 3/17/2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-mechanical-sweeper-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "Mechanical sweeper (256-850E)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD's spec 256-850E asks for a 5.4 cubic yard hopper with 11,000 lb lift and 38 to 134 in. dump height, 46 in. side brooms, a 34 in. by 60 in. main broom and a 360 gallon water tank, all run by one PTO-driven variable pump of at least 15.4 GPM. It names an International MV607 chassis with a 300 hp 8.9 L diesel and an Elgin Broom Bear as representative.",
+   "source_label": "Louisiana DOTD spec 256-850E",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8934800-02.pdf",
+   "source_date": "Rev. 11/10/2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "madera-regen-air-sweeper-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "City of Madera, CA",
+   "model": "Regenerative air sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Madera's 2018 RFP asks for an 8 cubic yard regenerative air sweeper on a 33,000 lb GVW Freightliner M2 or equal, with a steel turbine blower turning at least 3,300 RPM, a pickup head at least 90 in. wide and 30 in. long, a removable 240 gallon water tank with two 8 GPM pumps, and an optional Tier 4 Final auxiliary diesel of at least 99 hp.",
+   "source_label": "City of Madera RFP #201819-01",
+   "source_url": "https://www.madera.gov/wp-content/uploads/2016/03/Diesel-Regenerative-Air-Sweeper-RFP-2018.pdf",
+   "source_date": "Issued October 29, 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "deere-k-series-backhoe-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "K-Series backhoes",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Deere's K-Series brochure lists the 310K at 88 hp, 14,030 lb and a 14 ft 3 in. dig depth; the 310SK at 96 hp and 14,708 lb; the 410K at 107 hp, 16,391 lb and 15 ft 10 in.; and the 710K at 130 hp, 23,802 lb and 17 ft 10 in. TC models add an extendable dipperstick.",
+   "source_label": "John Deere K-Series backhoes brochure",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/backhoes/Backhoes-K-Series.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vactor-2100i-jetting-interlock-recall",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Vactor safety recall bulletin SB 0304 covers 2100i units with serials 17-03V through 20-01V. In recirculation or flusher mode, switching to jetting with the truck in drive may not be blocked, because chassis CAN bus signals the interlocks use have changed. The fix is a software update that blocks work in drive and a new visor decal (512098C-30), about 2 hours of labor.",
+   "source_label": "Vactor service bulletin SB 0304",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCMN-20V050-0273.pdf",
+   "source_date": "February 3, 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gillig-beb-my26-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "GILLIG",
+   "model": "Battery Electric Bus",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "GILLIG's MY26 battery electric sheet lists 35 ft buses with 490 or 588 kWh and 40 ft buses with 490, 588 or 686 kWh, a direct drive permanent magnet motor rated 195 kW continuous and 350 kW peak, a standard curb side rear DC charge port with overhead rail options, 31 or 38 seats, a 135 in. maximum height, and GVWRs of 47,180 and 48,200 lb.",
+   "source_label": "GILLIG battery electric bus configuration sheet, MY26",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2020/09/AL-MY26-GILLIG_BEB-Spec-Sheet-260226.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jefferson-parish-bus-fire-doors",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Jefferson Parish Transit, LA",
+   "model": "35 and 40 ft transit buses",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jefferson Parish's transit bus spec calls for 102 in. wide buses no taller than 133 in., a Cummins L9 with Allison B400R or an Allison eGen Flex hybrid, an Amerex V25 automatic fire suppression system in the engine compartment and main electrical box (required on hybrids) that shuts off fans and HVAC on discharge, rear and mid doors that open only under 2 mph, and a master switch labeled Battery Emergency Shut-Off Switch.",
+   "source_label": "Jefferson Parish transit bus specification",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8441800.pdf",
+   "source_date": "No date printed (insurance section rev. 5.31.2019)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "craig-sewer-body-spec",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Craig, CO",
+   "model": "Combination sewer cleaner body",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Craig, CO's 2025 bid packet asks for a 12 cubic yard 3/16 in. Corten debris tank, 1,500 gallons of polyethylene water tanks, a three stage fan with centrifugal separator on an 8 in. intake hose, a 60 GPM at 2,000 psi jetter pump, a front-mounted reel for 800 ft of 3/4 in. hose and a four-way boom with 270 degree rotation. The trade-in is a 2005 International Vac-Con.",
+   "source_label": "City of Craig, CO sewer cleaning truck body bid packet",
+   "source_url": "https://cms3.revize.com/revize/craigco/Wastewater%20Combination%20Sewer%20Cleaning%20Truck%20Body%20Bid%20Packet_Addendum%201.pdf",
+   "source_date": "Addendum 1 dated 10/3/2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "lee-county-vacuum-truck-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Lee County, FL",
+   "model": "GapVax and Vac-Con vacuum trucks",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Lee County's addendum accepts a GapVax MC1312/1511 on a Freightliner 114SD with a Roots PD blower rated 4,500 CFM at 18 in. Hg and a Giant 80 GPM at 2,500 psi pump, and a Vac-Con VPD3616LHAEN with a 5,197 CFM lobe blower, at least 1,500 gallons of water and 16 cubic yards of liquid capacity in 1/4 in. Corten. Both specs carry 800 ft hose reels.",
+   "source_label": "Lee County, FL bid B230226JJB addendum 3",
+   "source_url": "https://www.leegov.com/procurement/Project%20Documents/B230226JJB%20-%20Purchase%20of%20a%20Sewage%20Pump%20Truck%20and%20a%20Liquid%20Vacuum%20Truck/Addendum%203%20-%20B230226JJB.pdf",
+   "source_date": "Posted July 21, 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }

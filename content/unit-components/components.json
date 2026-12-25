@@ -8675,6 +8675,134 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "State DOT trailer specification with dimensions, axles, air ride suspension, brakes, ABS and decking."
+  },
+  {
+   "slug": "louisiana-dotd-mechanical-sweeper-256-850e",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "Mechanical broom sweeper on 33,000 lb GVWR chassis (Elgin Broom Bear representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 256-850E: mechanical sweeper truck",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8934800-02.pdf",
+   "source_date": "Rev. 11/10/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT specification for a truck-mounted mechanical broom sweeper, with hopper, brooms, water tank, hydraulics and chassis."
+  },
+  {
+   "slug": "madera-ca-regenerative-air-sweeper-rfp-2018",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Vacuum system",
+   "maker": "City of Madera, CA (bid spec)",
+   "models": "8 cubic yard diesel regenerative air sweeper on Freightliner M2 or equal",
+   "resource_kind": "spec_guide",
+   "title": "City of Madera RFP #201819-01: clean diesel regenerative air sweeper",
+   "source_url": "https://www.madera.gov/wp-content/uploads/2016/03/Diesel-Regenerative-Air-Sweeper-RFP-2018.pdf",
+   "source_date": "Issued October 29, 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid specification for a regenerative air sweeper, with blower, pickup head, water system and optional auxiliary engine."
+  },
+  {
+   "slug": "john-deere-k-series-backhoes-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "310K EP, 310K, 310SK, 310SK TC, 410K, 410K TC, 710K",
+   "resource_kind": "spec_guide",
+   "title": "John Deere K-Series backhoes brochure",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/backhoes/Backhoes-K-Series.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Deere brochure for its K-Series backhoe loaders with engine power, operating weights, dig depths and loader breakout forces."
+  },
+  {
+   "slug": "vactor-sb-0304-2100i-jetting-interlock",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vactor",
+   "models": "2100i, serials 17-03V through 20-01V",
+   "resource_kind": "service_bulletin",
+   "title": "Vactor service bulletin SB 0304 (safety recall): 2100i jetting interlock",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCMN-20V050-0273.pdf",
+   "source_date": "February 3, 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Vactor safety recall bulletin on NHTSA's site adding a software interlock so jetting cannot run with the truck in drive."
+  },
+  {
+   "slug": "gillig-battery-electric-bus-my26-sheet",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "GILLIG",
+   "models": "Battery Electric Bus, 35 and 40 ft (MY26)",
+   "resource_kind": "spec_guide",
+   "title": "GILLIG battery electric bus vehicle configuration sheet, MY26 (hosted on the California HVIP site)",
+   "source_url": "https://californiahvip.org/wp-content/uploads/2020/09/AL-MY26-GILLIG_BEB-Spec-Sheet-260226.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "GILLIG configuration sheet hosted on California's HVIP voucher site, with battery options, motor ratings, charging ports, seating and GVWR."
+  },
+  {
+   "slug": "jefferson-parish-transit-bus-spec",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Fire suppression",
+   "maker": "Jefferson Parish Transit, LA (bid spec)",
+   "models": "35 and 40 ft heavy duty diesel and hybrid transit buses",
+   "resource_kind": "spec_guide",
+   "title": "Jefferson Parish heavy duty transit bus specification (Louisiana procurement posting)",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8441800.pdf",
+   "source_date": "No date printed (insurance section rev. 5.31.2019)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Parish transit bus specification covering dimensions, Cummins L9 and Allison hybrid drives, fire suppression, door interlocks and labeling."
+  },
+  {
+   "slug": "craig-co-sewer-combination-body-2025",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "City of Craig, CO (bid spec)",
+   "models": "12 cubic yard combination sewer cleaner body",
+   "resource_kind": "spec_guide",
+   "title": "City of Craig, CO combination sewer cleaning truck body bid packet, addendum 1",
+   "source_url": "https://cms3.revize.com/revize/craigco/Wastewater%20Combination%20Sewer%20Cleaning%20Truck%20Body%20Bid%20Packet_Addendum%201.pdf",
+   "source_date": "Addendum 1 dated 10/3/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "City bid packet for a combination vacuum and jetter body, with debris tank, water tanks, fan, pump, hose reel and boom."
+  },
+  {
+   "slug": "lee-county-fl-b230226jjb-vacuum-truck",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Lee County, FL (bid spec)",
+   "models": "GapVax MC1312/1511 and Vac-Con VPD3616LHAEN accepted specs",
+   "resource_kind": "spec_guide",
+   "title": "Lee County, FL bid B230226JJB addendum 3: sewage pump truck and liquid vacuum truck",
+   "source_url": "https://www.leegov.com/procurement/Project%20Documents/B230226JJB%20-%20Purchase%20of%20a%20Sewage%20Pump%20Truck%20and%20a%20Liquid%20Vacuum%20Truck/Addendum%203%20-%20B230226JJB.pdf",
+   "source_date": "Posted July 21, 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County addendum accepting a GapVax and a Vac-Con specification, with chassis, tanks, blowers, water pumps and hose reels."
   }
  ]
 }
