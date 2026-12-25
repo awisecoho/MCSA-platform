@@ -10,7 +10,7 @@ export default function SignInPage() {
               <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/>
             </svg>
           </div>
-          <h1 className="text-2xl font-bold text-[#063456]">MCSA Member Portal</h1>
+          <h1 className="text-2xl font-bold text-[#063456]">Fleet Resource Center Member Portal</h1>
           <p className="text-gray-500 text-sm mt-1">Sign in to access your training and resources</p>
         </div>
         <SignIn

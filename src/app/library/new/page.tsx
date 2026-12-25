@@ -2,7 +2,7 @@ import Link from 'next/link'
 import ItemEditor from '@/components/library/ItemEditor'
 import { ENTRY_TEMPLATE } from '@/lib/library/entry-rules'
 
-export const metadata = { title: 'New item · MCSA Library' }
+export const metadata = { title: 'New item · Fleet Resource Center Library' }
 
 export default function NewItemPage() {
   return (

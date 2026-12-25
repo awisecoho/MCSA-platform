@@ -27,7 +27,7 @@ const VIDEOS: Record<string, { title: string; desc: string; id: string; src: str
   ],
   'mcsa-104-labor-control': [
     { title: 'Emergency Equipment Upfitting — Labor Reality', desc: 'A shop walk-through showing the actual work involved in emergency equipment installation. Context for understanding labor scope.', id: '7n_pYfjRsvM', src: 'Emergency Vehicle Upfitter', mod: 'Module 1' },
-    { title: 'How Long Does It Take to Upfit a Police Vehicle?', desc: 'Real-world labor breakdown for a complete police interceptor upfit — helps calibrate MCSA labor ranges.', id: 'msVEhQENp3g', src: 'Emergency Vehicle Upfitter', mod: 'Module 2' },
+    { title: 'How Long Does It Take to Upfit a Police Vehicle?', desc: 'Real-world labor breakdown for a complete police interceptor upfit — helps calibrate Fleet Resource Center labor ranges.', id: 'msVEhQENp3g', src: 'Emergency Vehicle Upfitter', mod: 'Module 2' },
   ],
   'mcsa-105-valuation': [
     { title: 'Whelen Engineering Product Line Overview', desc: 'Full Whelen product family — understanding the range helps identify what band a damaged component falls into for valuation.', id: 'zv64bVE00XY', src: 'Whelen Engineering', mod: 'Module 2' },
@@ -83,25 +83,25 @@ const OUTCOMES: Record<string, string[]> = {
     'Recognize system trigger conditions that require adjacent-system inspection',
   ],
   'mcsa-103-documentation-standards': [
-    'Execute the complete MCSA photo sequence for each vehicle tier',
+    'Execute the complete Fleet Resource Center photo sequence for each vehicle tier',
     'Build a carrier-ready component inventory from a field inspection',
-    'Apply MCSA file naming conventions and folder structure standards',
+    'Apply Fleet Resource Center file naming conventions and folder structure standards',
     'Identify the 6 elements a carrier quality reviewer looks for in a municipal file',
   ],
   'mcsa-104-labor-control': [
     'Decompose any emergency equipment labor estimate into task-level line items',
-    'Apply MCSA labor reasonableness ranges to the 10 highest-variance task categories',
+    'Apply Fleet Resource Center labor reasonableness ranges to the 10 highest-variance task categories',
     'Identify and reject lump-sum labor billing on any file',
     'Apply quantity scaling rules to repetitive identical tasks',
   ],
   'mcsa-105-valuation': [
-    'Apply MCSA 2024 valuation bands to all major emergency equipment categories',
+    'Apply Fleet Resource Center 2024 valuation bands to all major emergency equipment categories',
     'Determine when an OEM quote is required versus when a band applies',
     'Apply condition factors based on equipment age and pre-loss condition',
     'Evaluate whether a shop invoice constitutes valid market evidence',
   ],
   'mcsa-106-repair-facility': [
-    'Apply the MCSA repair hierarchy to any vehicle tier and damage type combination',
+    'Apply the Fleet Resource Center repair hierarchy to any vehicle tier and damage type combination',
     'Structure split routing decisions and document the rationale',
     'Explain hidden damage triggers for fire apparatus, ambulance, and police vehicle losses',
     'Define return-to-service standards for municipal emergency apparatus',
@@ -131,7 +131,7 @@ const OUTCOMES: Record<string, string[]> = {
     'Identify aerial boom truck damage requiring OEM involvement',
   ],
   'mcsa-301-file-compliance': [
-    'Score any municipal claim file against the 25-point MCSA compliance checklist',
+    'Score any municipal claim file against the 25-point Fleet Resource Center compliance checklist',
     'Identify and apply the 5 automatic failure triggers',
     'Deliver actionable compliance feedback by category',
     'Build a QA sampling program with appropriate triggers and KPIs',

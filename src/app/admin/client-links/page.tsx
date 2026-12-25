@@ -9,7 +9,7 @@ import { isMissingTable } from '@/lib/training/certificates'
 import ClientLinksManager from './ClientLinksManager'
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Client sample links · MCSA Admin' }
+export const metadata = { title: 'Client sample links · Fleet Resource Center Admin' }
 
 /** Admin only. Make, copy and turn off the private links to the client sample page. */
 export default async function ClientLinksPage() {

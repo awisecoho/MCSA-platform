@@ -172,10 +172,10 @@ export const QUIZZES: CourseQuiz[] = [
     questions: [
       {
         id: 'q1',
-        prompt: 'A shop estimate reads "Emergency equipment R&I, 18 hours" with no breakdown. Under MCSA standards, what is this?',
+        prompt: 'A shop estimate reads "Emergency equipment R&I, 18 hours" with no breakdown. Under Fleet Resource Center standards, what is this?',
         choices: ['A non-compliant file until the labor is broken into tasks', 'Acceptable if the total looks reasonable', 'Acceptable if the shop is experienced', 'Acceptable for police vehicles only'],
         answer: 0,
-        explain: 'The hard rule: no lump-sum labor is accepted on any MCSA-standard file. A file submitted with lump-sum labor is non-compliant.',
+        explain: 'The hard rule: no lump-sum labor is accepted on any Fleet Resource Center-standard file. A file submitted with lump-sum labor is non-compliant.',
       },
       {
         id: 'q2',
@@ -238,9 +238,9 @@ export const QUIZZES: CourseQuiz[] = [
       {
         id: 'q4',
         prompt: 'A replacement part would be an upgrade over the damaged one. Who decides whether betterment applies?',
-        choices: ['The adjuster alone', 'The shop', 'MCSA sets the betterment rule', 'The carrier, as a policy decision, with the adjuster flagging and documenting it'],
+        choices: ['The adjuster alone', 'The shop', 'Fleet Resource Center sets the betterment rule', 'The carrier, as a policy decision, with the adjuster flagging and documenting it'],
         answer: 3,
-        explain: 'Betterment is a carrier policy decision. MCSA does not set betterment rules. Flag a meaningful upgrade and document it for the carrier.',
+        explain: 'Betterment is a carrier policy decision. Fleet Resource Center does not set betterment rules. Flag a meaningful upgrade and document it for the carrier.',
       },
       {
         id: 'q5',

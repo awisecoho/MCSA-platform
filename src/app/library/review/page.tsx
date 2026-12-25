@@ -7,7 +7,7 @@ import StatusActions from '@/components/library/StatusActions'
 import ReviewPublishButton from '@/components/library/ReviewPublishButton'
 import { checkEntryRules, onlyNeedsReviewDate, stampReviewed, todayInNewYork } from '@/lib/library/entry-rules'
 
-export const metadata = { title: 'Review queue · MCSA Library' }
+export const metadata = { title: 'Review queue · Fleet Resource Center Library' }
 
 function waited(iso: string | null): { text: string; old: boolean } {
   if (!iso) return { text: '—', old: false }

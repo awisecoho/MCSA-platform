@@ -59,7 +59,7 @@ export default function ResourcesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2 text-amber-400 text-sm mb-3">
             <BookOpen className="w-4 h-4" />
-            <span>MCSA Resource Library</span>
+            <span>Resource Library</span>
           </div>
           <h1 className="text-3xl font-bold mb-2">OEM Documentation & Field References</h1>
           <p className="text-gray-300 max-w-2xl">

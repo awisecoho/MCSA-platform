@@ -3,7 +3,7 @@ import { allPublished } from '@/lib/library/repo'
 import { buildIndex, sortTitle, type IndexEntry } from '@/lib/reference/index-builder'
 import ReferenceNotice from '@/components/reference/ReferenceNotice'
 
-export const metadata = { title: 'Library index · MCSA' }
+export const metadata = { title: 'Library index · Fleet Resource Center' }
 
 const VIEWS = [
   { key: 'category', label: 'By vehicle type' },

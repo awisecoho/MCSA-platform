@@ -10,7 +10,7 @@ export default function SignUpPage() {
               <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/>
             </svg>
           </div>
-          <h1 className="text-2xl font-bold text-[#063456]">Join MCSA</h1>
+          <h1 className="text-2xl font-bold text-[#063456]">Join Fleet Resource Center</h1>
           <p className="text-gray-500 text-sm mt-1">Create your free account to start training</p>
         </div>
         <SignUp

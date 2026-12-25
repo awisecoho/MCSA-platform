@@ -12,7 +12,7 @@ import { isMissingTable } from '@/lib/training/certificates'
 
 export const dynamic = 'force-dynamic'
 export const metadata = {
-  title: 'Reference library sample · MCSA',
+  title: 'Reference library sample · Fleet Resource Center',
   robots: { index: false, follow: false },
   // The page address carries the client's key, so don't pass it on to other sites.
   referrer: 'no-referrer' as const,

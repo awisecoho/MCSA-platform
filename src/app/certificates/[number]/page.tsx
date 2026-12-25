@@ -7,7 +7,7 @@ import { certificateByNumber } from '@/lib/training/records'
 import { CERTIFICATE_NUMBER_PATTERN, isMissingTable, normalizeCertificateNumber } from '@/lib/training/certificates'
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Certificate of completion · MCSA' }
+export const metadata = { title: 'Certificate of completion · Fleet Resource Center' }
 
 async function lookup(number: string) {
   if (!CERTIFICATE_NUMBER_PATTERN.test(number)) return null
@@ -37,7 +37,7 @@ export default async function CertificatePage({ params }: { params: { number: st
               {valid ? 'This certificate of completion is valid.' : 'This certificate of completion has been withdrawn.'}
             </div>
             <div className="bg-white border-4 border-double border-[#063456] rounded-xl p-10 text-center space-y-4">
-              <p className="text-xs tracking-widest uppercase text-gray-500">Municipal Claims Standards Association</p>
+              <p className="text-xs tracking-widest uppercase text-gray-500">Fleet Resource Center</p>
               <h1 className="text-3xl font-bold text-[#063456]">Certificate of Completion</h1>
               <p className="text-gray-600">This is to confirm that</p>
               <p className="text-2xl font-semibold text-[#063456]">{cert.recipient_name}</p>
@@ -46,7 +46,7 @@ export default async function CertificatePage({ params }: { params: { number: st
               <p className="text-gray-600">on {new Date(cert.issued_at).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'America/New_York' })}</p>
               <p className="text-sm text-gray-700 pt-4">Issued by Andy Wise, Legacy Claims Services</p>
               <p className="text-xs text-gray-500">Certificate number {cert.certificate_number}</p>
-              <p className="text-xs text-gray-400">Check it at /certificates on the MCSA website.</p>
+              <p className="text-xs text-gray-400">Check it at /certificates on the Fleet Resource Center website.</p>
             </div>
             {isOwner && valid && <div className="text-center print:hidden"><PrintButton /></div>}
           </>

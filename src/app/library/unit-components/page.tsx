@@ -6,7 +6,7 @@ import { RESOURCE_KIND_LABELS } from '@/lib/reference/unit-components'
 import { unitTypeBySlug } from '@/lib/reference/unit-types'
 import UnitFactActions from '@/components/reference/UnitFactActions'
 
-export const metadata = { title: 'Components · MCSA Library' }
+export const metadata = { title: 'Components · Fleet Resource Center Library' }
 
 function ComponentRow({ c }: { c: UnitComponentRow }) {
   const types = c.unit_types.map(t => unitTypeBySlug(t)?.label ?? t)

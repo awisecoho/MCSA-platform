@@ -118,7 +118,7 @@ export default function TestersPage() {
           <div className="bg-white rounded-xl border border-gray-200 p-12 text-center">
             <Users className="w-10 h-10 text-gray-300 mx-auto mb-3" />
             <h3 className="font-semibold text-gray-600 mb-2">No testers invited yet</h3>
-            <p className="text-gray-400 text-sm mb-5">Invite someone to test the MCSA platform with tester-level access</p>
+            <p className="text-gray-400 text-sm mb-5">Invite someone to test the Fleet Resource Center platform with tester-level access</p>
             <Link href="/admin/invite-tester"
               className="inline-flex items-center gap-2 bg-amber-400 text-[#063456] font-semibold px-5 py-2.5 rounded-lg hover:bg-amber-300 text-sm">
               <UserPlus className="w-4 h-4" />

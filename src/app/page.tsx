@@ -8,7 +8,7 @@ const stats = [
   { value: '10', label: 'Vehicle Categories', sub: 'Passenger auto to heavy equipment' },
   { value: '11', label: 'Training Courses', sub: 'MCSA-101 through 301' },
   { value: '1', label: 'Reference Library', sub: 'Briefings, guides, diagrams' },
-  { value: '0', label: 'Published Standards', sub: 'Before MCSA' },
+  { value: '0', label: 'Published Standards', sub: 'Before Fleet Resource Center' },
 ]
 
 const problems = [
@@ -68,7 +68,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed mb-8 max-w-2xl animate-fade-in-up delay-200">
-              Fire apparatus. Police interceptors. Ambulances. Public works fleet. Municipal property and equipment claims demand specialized knowledge — and MCSA provides it.
+              Fire apparatus. Police interceptors. Ambulances. Public works fleet. Municipal property and equipment claims demand specialized knowledge — and Fleet Resource Center provides it.
             </p>
 
             <div className="mb-8 animate-fade-in-up delay-200">
@@ -173,7 +173,7 @@ export default function HomePage() {
           <div className="text-center mt-10">
             <div className="inline-flex items-center gap-2 text-navy-700 font-semibold text-sm">
               <ArrowRight className="w-4 h-4 text-gold-500" />
-              MCSA replaces all four failure points with documented standards.
+              Fleet Resource Center replaces all four failure points with documented standards.
             </div>
           </div>
         </div>
@@ -188,7 +188,7 @@ export default function HomePage() {
               A complete system, not just training.
             </h2>
             <p className="text-slate-600 max-w-2xl mx-auto">
-              MCSA is the first organization to combine classification standards, labor control, valuation methodology, vendor reference, and file compliance into one integrated framework.
+              Fleet Resource Center is the first organization to combine classification standards, labor control, valuation methodology, vendor reference, and file compliance into one integrated framework.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -211,9 +211,9 @@ export default function HomePage() {
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="h-1 w-16 gold-bar rounded-full mx-auto mb-8" />
           <blockquote className="text-3xl md:text-4xl font-bold text-white leading-snug mb-6" style={{fontFamily:'var(--font-display)'}}>
-            "Municipal vehicles are purpose-built systems — not standard vehicles with add-ons. Every MCSA standard starts here."
+            "Municipal vehicles are purpose-built systems — not standard vehicles with add-ons. Every Fleet Resource Center standard starts here."
           </blockquote>
-          <p className="text-slate-400 text-sm">— MCSA Core Doctrine</p>
+          <p className="text-slate-400 text-sm">— Fleet Resource Center Core Doctrine</p>
         </div>
       </section>
 
@@ -262,7 +262,7 @@ export default function HomePage() {
                 Know the unit before you inspect it.
               </h2>
               <p className="text-slate-300 leading-relaxed mb-6">
-                MCSA is building its reference library around ten vehicle categories, from passenger autos and EVs to fire apparatus, school buses and heavy equipment. Every entry will cite its sources and show the date they were checked.
+                Fleet Resource Center is building its reference library around ten vehicle categories, from passenger autos and EVs to fire apparatus, school buses and heavy equipment. Every entry will cite its sources and show the date they were checked.
               </p>
               <ul className="space-y-2 mb-8">
                 {['Pre-inspection briefings', 'Repair guides and procedures from public manufacturer sources', 'Diagrams and manufacturer resources', 'Safety and special operations notes'].map(item => (

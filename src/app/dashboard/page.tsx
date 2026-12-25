@@ -50,7 +50,7 @@ export default function Dashboard() {
         {/* Header */}
         <div className="mb-8">
           <h1 className="text-2xl font-bold text-[#063456]">Welcome back, {firstName}</h1>
-          <p className="text-gray-500 mt-1">Your MCSA member dashboard</p>
+          <p className="text-gray-500 mt-1">Your Fleet Resource Center member dashboard</p>
         </div>
 
         {/* Stats */}

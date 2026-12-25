@@ -21,11 +21,11 @@ export default function PrivacyPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 prose-mcsa">
           <h2>Information We Collect</h2>
-          <p>When you create an MCSA account, we collect your name, email address, and optionally your organization and job title.</p>
+          <p>When you create a Fleet Resource Center account, we collect your name, email address, and optionally your organization and job title.</p>
           <p>We collect information about your course progress, completed modules, and assessment results. This data is used to track your learning progress.</p>
 
           <h2>How We Use Your Information</h2>
-          <p>We use the information we collect to operate the MCSA platform, deliver training content, send account and transactional communications, and improve our services. We do not sell your personal information to third parties.</p>
+          <p>We use the information we collect to operate the Fleet Resource Center platform, deliver training content, send account and transactional communications, and improve our services. We do not sell your personal information to third parties.</p>
 
           <h2>Data Storage and Security</h2>
           <p>Your account and course data are stored in a Neon Postgres database, and files uploaded to the reference library are stored in Neon storage. Data is sent over encrypted connections. We implement appropriate technical and organizational measures to protect your information.</p>

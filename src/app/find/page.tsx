@@ -20,7 +20,7 @@ import { publishedComponentsFor } from '@/lib/reference/unit-components-repo'
 const SEARCH_TYPES = withMakerTerms(withBuilderTerms(UNIT_TYPES, DRAFT_FACTS), DRAFT_COMPONENTS)
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Find a unit type · MCSA' }
+export const metadata = { title: 'Find a unit type · Fleet Resource Center' }
 
 interface CourseRow { slug: string; course_code: string; title: string; description: string | null }
 

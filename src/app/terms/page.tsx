@@ -21,22 +21,22 @@ export default function TermsPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 prose-mcsa">
           <h2>Acceptance of Terms</h2>
-          <p>By accessing or using the MCSA platform at municipalclaims.org, you agree to be bound by these Terms of Use. If you do not agree, do not use the platform.</p>
+          <p>By accessing or using the Fleet Resource Center platform at municipalclaims.org, you agree to be bound by these Terms of Use. If you do not agree, do not use the platform.</p>
 
           <h2>Accounts and Access</h2>
-          <p>An MCSA account gives you access to training courses and resources. Your account is personal and non-transferable. You may not share your account credentials.</p>
+          <p>A Fleet Resource Center account gives you access to training courses and resources. Your account is personal and non-transferable. You may not share your account credentials.</p>
 
           <h2>Intellectual Property</h2>
-          <p>All MCSA content — including course materials, SOPs, matrices, standards documents, and the MCSA name and logo — is the intellectual property of the Municipal Claims Standards Association. You may not reproduce, distribute, or create derivative works from MCSA content without written permission.</p>
+          <p>All Fleet Resource Center content — including course materials, SOPs, matrices, standards documents, and the Fleet Resource Center name and logo — is the intellectual property of the Fleet Resource Center. You may not reproduce, distribute, or create derivative works from Fleet Resource Center content without written permission.</p>
 
           <h2>Disclaimer</h2>
-          <p>MCSA training and standards are provided for educational purposes. Nothing in MCSA materials constitutes legal, regulatory, or professional advice. MCSA does not guarantee specific outcomes from applying its standards. Users are responsible for compliance with applicable laws and regulations in their jurisdiction.</p>
+          <p>Fleet Resource Center training and standards are provided for educational purposes. Nothing in Fleet Resource Center materials constitutes legal, regulatory, or professional advice. Fleet Resource Center does not guarantee specific outcomes from applying its standards. Users are responsible for compliance with applicable laws and regulations in their jurisdiction.</p>
 
           <h2>Limitation of Liability</h2>
-          <p>To the maximum extent permitted by law, MCSA shall not be liable for indirect, incidental, or consequential damages arising from use of the platform or its content.</p>
+          <p>To the maximum extent permitted by law, Fleet Resource Center shall not be liable for indirect, incidental, or consequential damages arising from use of the platform or its content.</p>
 
           <h2>Changes to Terms</h2>
-          <p>MCSA may update these Terms at any time. Continued use of the platform after changes constitutes acceptance of the updated Terms. Material changes will be communicated by email to account holders.</p>
+          <p>Fleet Resource Center may update these Terms at any time. Continued use of the platform after changes constitutes acceptance of the updated Terms. Material changes will be communicated by email to account holders.</p>
 
           <h2>Contact</h2>
           <p>Questions about these Terms? Contact us at <a href="mailto:info@municipalclaims.org" className="text-navy-700">info@municipalclaims.org</a>.</p>

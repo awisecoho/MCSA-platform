@@ -6,7 +6,7 @@ import { getUserAccess, isStaffMetadata } from '@/lib/auth'
 import StaffToggle from './StaffToggle'
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Library team · MCSA Admin' }
+export const metadata = { title: 'Library team · Fleet Resource Center Admin' }
 
 export default async function LibraryTeamPage({ searchParams }: { searchParams: { q?: string } }) {
   const access = await getUserAccess()
