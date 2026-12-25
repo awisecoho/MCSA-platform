@@ -11789,6 +11789,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA Special Crash Investigation of an Osage Type III ambulance on a 2008 Ford E-350 diesel cutaway. Covers the chassis placard ratings, patient compartment seating, cot fastening, crush on two planes, wheelbase change and cab intrusion."
+  },
+  {
+   "slug": "nhtsa-sci-812830-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "American Emergency Vehicles",
+   "models": "Type III on 2004 Ford E-350",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2004 Ford E-350 Type III ambulance (DOT HS 812 830)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/812830",
+   "source_date": "October 2019",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of an American Emergency Vehicles Type III ambulance that rolled five quarter turns in Colorado in April 2016. Covers the chassis ratings, module size, seating, the Stryker cot and antler mount, and the damage found."
+  },
+  {
+   "slug": "nhtsa-sci-812943-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Frazer",
+   "models": "Type I on 2016 Ford F-350",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2016 Ford F-350 Type I ambulance (DOT HS 812 943)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812943",
+   "source_date": "May 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Frazer Type I ambulance on a Ford F-350 chassis cab that struck an impact attenuator and rolled over in Oklahoma in August 2017. Covers the module construction and mounting, seating, airbags, the Stryker cot and Power-Load system, and crush measurements."
+  },
+  {
+   "slug": "nhtsa-sci-812583-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "Mirage LT2 Type II on 2013 Chevrolet Express 3500",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2013 Chevrolet Express 3500 Type II ambulance (DOT HS 812 583)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812583",
+   "source_date": "July 2018",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Demers Mirage LT2 Type II ambulance in a New York crash in May 2017. Covers the chassis placard and the secondary manufacturer payload label, raised fiberglass roof, cabinet construction, the Stryker MX-Pro cot and 6371 fastener, and severe right-front damage."
+  },
+  {
+   "slug": "nhtsa-sci-813635-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "Type II on 2016 Mercedes-Benz Sprinter",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2016 Mercedes-Benz Sprinter Type II ambulance (DOT HS 813 635)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813635",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Demers Type II ambulance on a Mercedes-Benz Sprinter in a Texas crash and rollover in April 2021. Covers weight ratings and payload, the composite interior, seating, airbags, the Stryker cot and 6371 fastener, and crush and intrusion measurements."
   }
  ]
 }

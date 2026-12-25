@@ -12683,6 +12683,111 @@
    "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813412",
    "source_date": "February 2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "e350-aev-ratings-cot-mount-failure",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "Type III on 2004 Ford E-350",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 812 830, a 2004 Ford E-350 diesel cutaway completed as a Type III ambulance by American Emergency Vehicles in December 2004 was placarded at GVWR 11,500 lb (4,600 lb front, 7,800 lb rear), with a 10,175 lb curb weight and 1,325 lb maximum payload. The patient compartment was 148.0 in long and 95.0 in wide. In a five-quarter-turn rollover the outside showed no measurable crush, but the Stryker antler floor mount's lower frame rail fractured at both ends and the cot separated.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 812 830 (2004 Ford E-350 Type III ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/812830",
+   "source_date": "October 2019",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f350-frazer-module-construction",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Frazer",
+   "model": "Type I on 2016 Ford F-350",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 812 943, the Frazer, Ltd. (Houston, TX) Type I body built in June 2016 on a 2016 Ford F-350 chassis cab with the Ford ambulance preparation package was welded aluminum square tubing covered with aluminum sheet, with aluminum and composite interior walls and an aluminum floor on welded aluminum supports. The module was anchored to the frame rails with steel bolts and brackets. In the rollover the module walls, top and floor sections separated and collapsed.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 812 943 (2016 Ford F-350 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812943",
+   "source_date": "May 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "f350-frazer-cot-strap-anchors-failure",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Frazer",
+   "model": "Type I on 2016 Ford F-350",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 812 943, the Stryker 6506 Power Pro XT cot was held by a Stryker Power-Load system, but its shoulder and chest straps were attached to the backrest and its waist straps to the mid-section plate, not at the frame points the maker specifies, and the knee straps were missing. The backrest separated after both plastic hinges and the lift cylinder yoke fractured, and the mid-section plate came off after six cap screws failed.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 812 943 (2016 Ford F-350 Type I ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812943",
+   "source_date": "May 2021",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "express-3500-demers-secondary-label-payload",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "Mirage LT2 Type II on 2013 Chevrolet Express 3500",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "In NHTSA crash investigation DOT HS 812 583, a 2013 Chevrolet Express 3500 completed in May 2013 as a Demers Mirage LT2 Type II ambulance carried the chassis manufacturer placard (GVWR 9,900 lb, 4,600 lb front, 6,084 lb rear) and a secondary manufacturer label in the patient compartment giving a usable payload of 2,146 lb.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 812 583 (2013 Chevrolet Express 3500 Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812583",
+   "source_date": "July 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "express-3500-demers-body-construction",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "Mirage LT2 Type II on 2013 Chevrolet Express 3500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 812 583, the Demers Mirage LT2 Type II conversion added a raised fiberglass roof to the van cargo area, with plywood and aluminum cabinets bonded with glue, wooden pegs and metal screws, a laminate finish and aluminum corner bead, plus fiberglass and foam insulation. It had double rear and double right-side entry doors. In the right-front offset crash the cot frame rail sheared at the locking pin and the pin was found loose on the floor.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 812 583 (2013 Chevrolet Express 3500 Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812583",
+   "source_date": "July 2018",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sprinter-demers-ratings-interior",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "Type II on 2016 Mercedes-Benz Sprinter",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 635, a 2016 Mercedes-Benz Sprinter (2.0 L diesel) completed as a Type II ambulance by Demers in October 2016 had GVWR 8,550 lb (3,970 lb front, 5,360 lb rear) and a 2,250 lb maximum payload. The patient compartment had a composite interior with gel-coat or vinyl-covered padding, left-side cabinets, a sliding right-side door and double rear doors. The report notes the vehicle had no event data recorder the Bosch CDR tool could read, since support began with model year 2019.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 635 (2016 Mercedes-Benz Sprinter Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813635",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sprinter-demers-cot-fastener-rollover",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "Type II on 2016 Mercedes-Benz Sprinter",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 635, the Stryker Power-Pro XT 6500 cot was held by a Stryker 6371 fastener (forward antler bracket and rear rail clamp), and the cot locking pin bracket fractured. The harness straps were anchored to the mattress platform rather than the frame. In the rollover the right rear door separated at the hinge, and the patient compartment right D-pillar crushed 13.8 in vertically.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 635 (2016 Mercedes-Benz Sprinter Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813635",
+   "source_date": "October 2024",
+   "checked_on": "2026-12-25"
   }
  ]
 }
