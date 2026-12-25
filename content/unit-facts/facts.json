@@ -5607,6 +5607,82 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V528-8235.pdf",
    "source_date": "September 1, 2026",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "jayco-my27-motorized-label-locations",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Jayco",
+   "model": "Class A, Class B and Super C, model year 2027",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Jayco's 2027 Class A, Class B and Super C owner's manuals say the weight and capacity labels, including the occupant and cargo carrying capacity label, are on the inward facing surface of the main entry door and on the lower sidewall left of the driver's seat. The Federal Certification Label lists the VIN, GVWR, GAWR, tire and rim sizes and cold tire pressures. The Super C manual asks owners to record the 17 digit chassis VIN and the 8 digit Jayco serial number, and the Class A manual says the Chassis Guide holds the chassis maker's owner's manual.",
+   "source_label": "Jayco Class A, Class B and Super C owner's manuals, MY27",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/655-Jayco-A---Book-MY27.pdf",
+   "source_date": "Model year 2027",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "tymco-210-build-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "TYMCO",
+   "model": "Model 210",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "TYMCO's Model 210 operator's manual (2008 edition) lists a 2.4 cubic yard hopper, a 78 in wide pick-up head and a 29 gallon water tank on the left side under the dust separator. The auxiliary engine is a Kubota diesel (turbo or not) or a Wisconsin power unit, with maximum speed of 2,400 rpm (2,000 rpm turbo).",
+   "source_label": "TYMCO Model 210 operator's manual, 2008 edition",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be3a67b34c73724e38276/1604051885991/210+Operator_s.pdf",
+   "source_date": "2008",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "global-m4-build-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Global Environmental Products",
+   "model": "Global M4",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Global's M4 spec sheet lists a 5.6 cubic yard hopper, a 91 in sweep path with one gutter broom or 125 in with two, a 250 gallon polyethylene water tank, a 32 by 58 in polypropylene main broom and 47 in gutter brooms. It uses hydrostatic traction drive with an engine mounted pump, not an auxiliary engine.",
+   "source_label": "Global M4 specifications (dealer copy)",
+   "source_url": "https://trucksite.blob.core.windows.net/inventory/inv_GlobalM4Specs3.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "global-sweeper-modot-list-prices",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Global Environmental Products",
+   "model": "M3, M4, M4HSD, R3AIR",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Global's undated price sheet posted by Missouri DOT lists base prices of $211,325 for the M3 mechanical broom sweeper (John Deere 4045T), $264,400 for the M4 (Cummins ISB), $274,300 for the M4 high side dump, and $218,900 for the R3 Air regenerative sweeper (Isuzu 5.2L). The CNG upcharge on the M4 is $83,900 and a stainless hopper is $9,600. The sheet says prices are subject to change.",
+   "source_label": "Global sweeper pricing sheet (hosted by Missouri DOT)",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/globalrenewalpricing.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "oshkosh-26v074-ngdv-brake-rod",
+   "unit_types": [
+    "straight-truck",
+    "electric-vehicle"
+   ],
+   "builder": "Oshkosh",
+   "model": "NGDV (Next Generation Delivery Vehicle) 2024 to 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V074 (Oshkosh NGDV_TSB_059, Feb 8, 2026) covers 2024 to 2025 Oshkosh NGDV mail delivery vehicles, gas and electric, built April 16, 2024 to January 27, 2026. The cotter pin and retaining clip holding the brake actuator rod to the brake pedal pin may be missing, so the rod could separate. Units are inspected and the parts added at no charge.",
+   "source_label": "NHTSA Part 573 report 26V074",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V074-8865.pdf",
+   "source_date": "February 8, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

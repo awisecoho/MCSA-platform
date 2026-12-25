@@ -4812,6 +4812,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "A state DOT bid specification for a combination sewer cleaner, built around a Freightliner 114SD with a VacAll AJV 1215; gives minimum chassis, debris tank, water tank, blower, pump, hose reel and boom figures."
+  },
+  {
+   "slug": "jayco-class-a-om-my27",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Class A motorhomes, model year 2027",
+   "resource_kind": "manual",
+   "title": "Jayco Class A owner's manual, MY27",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/655-Jayco-A---Book-MY27.pdf",
+   "source_date": "Model year 2027",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco's 2027 Class A owner's manual; explains the Federal Certification Label, where the weight and capacity labels are, and that the Chassis Guide holds the chassis maker's own manual."
+  },
+  {
+   "slug": "jayco-class-b-om-my27",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Class B motorhomes on Sprinter, ProMaster and Transit, model year 2027",
+   "resource_kind": "manual",
+   "title": "Jayco Class B owner's manual, MY27",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/656-Jayco-B---Book-MY27.pdf",
+   "source_date": "Model year 2027",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco's 2027 Class B (van camper) owner's manual, with the label locations and chassis notes for Sprinter, ProMaster and Transit builds."
+  },
+  {
+   "slug": "jayco-super-c-om-my27",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Coach body",
+   "maker": "Jayco",
+   "models": "Super C motorhomes, model year 2027",
+   "resource_kind": "manual",
+   "title": "Jayco Super C owner's manual, MY27",
+   "source_url": "https://www.jayco.com/uploads/rvs/manuals/658-Jayco-Super-C---Book-MY27.pdf",
+   "source_date": "Model year 2027",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Jayco's 2027 Super C owner's manual; lists what the Federal Certification Label carries and where the weight and capacity labels are."
+  },
+  {
+   "slug": "tymco-210-om-2008",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "TYMCO",
+   "models": "Model 210 regenerative air sweeper",
+   "resource_kind": "manual",
+   "title": "TYMCO Model 210 operator's manual, 2008 edition",
+   "source_url": "https://static1.squarespace.com/static/51912c61e4b054ba752d56d3/t/5f9be3a67b34c73724e38276/1604051885991/210+Operator_s.pdf",
+   "source_date": "2008",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "TYMCO's operator's manual for the compact Model 210 regenerative air sweeper: hopper, pick-up head width, water tank and auxiliary engine choices."
+  },
+  {
+   "slug": "global-m4-spec-sheet",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Global Environmental Products",
+   "models": "Global M4 mechanical broom sweeper",
+   "resource_kind": "spec_guide",
+   "title": "Global M4 specifications (dealer copy)",
+   "source_url": "https://trucksite.blob.core.windows.net/inventory/inv_GlobalM4Specs3.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Global's spec sheet for the M4 four wheel mechanical broom sweeper: hopper, sweep path with one or two gutter brooms, water tank, broom sizes and hydrostatic drive."
+  },
+  {
+   "slug": "modot-global-sweeper-pricing",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Global Environmental Products",
+   "models": "Global M3, M4, M4HSD, R3AIR",
+   "resource_kind": "price_list",
+   "title": "Global sweeper renewal pricing sheet (hosted by Missouri DOT)",
+   "source_url": "https://www.modot.org/sites/default/files/documents/general_services/sweepers/globalrenewalpricing.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Global's price sheet posted by Missouri DOT for its sweeper contract, with base list prices for four models and recommended options; prices are subject to change."
   }
  ]
 }
