@@ -5904,6 +5904,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Paratech operation manual for medium pressure (14.5 psi) rescue lifting cushions, from a copy on a Shopify file host. Lists cushion part numbers, diameters and lift capacities, and the controller and cribbing rules."
+  },
+  {
+   "slug": "gamber-johnson-piu-partitions-inst-932-1120",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Partition and prisoner seat",
+   "maker": "Gamber-Johnson",
+   "models": "7160-1387-02 rear cargo partition and 7170-0982-01 to -03 single cell partition, 2020 and later Ford PI Utility",
+   "resource_kind": "manual",
+   "title": "Gamber-Johnson installation guides INST-932 (Rev D) and INST-1120 (Rev C): Ford PI Utility partitions",
+   "source_url": "https://www.gamberjohnson.com/wp-content/uploads/2025/05/Installation-Guide-932-and-1120-REV-D-C.pdf",
+   "source_date": "2020 and 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Gamber-Johnson installation guides for its rear cargo partition and single cell partition for the 2020 and later Ford Police Interceptor Utility with OEM rear seats."
+  },
+  {
+   "slug": "westin-defender-single-cell-partition-piu",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Partition and prisoner seat",
+   "maker": "Westin",
+   "models": "Defender single cell partition 35-220455, 2020 to 2022 Ford PI Utility",
+   "resource_kind": "manual",
+   "title": "Westin Defender single cell partition installation instructions (75-35220455 RevB)",
+   "source_url": "https://westinpublicsafety.com/images/ePIM/original/75-35220455-RevB.pdf",
+   "source_date": "01/25/2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Westin installation instructions for the Defender single cell prisoner partition with side window for the 2020 to 2022 Ford Police Interceptor Utility."
+  },
+  {
+   "slug": "mcfrs-rescue-squad-715-drivers-manual",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Montgomery County Fire and Rescue Service (agency manual)",
+   "models": "2020 Cyclone II heavy rescue squad",
+   "resource_kind": "manual",
+   "title": "2020 Rescue Squad 715 Driver's Manual (Stock # 04-20-3005)",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/20150325/UnitKBRescueSquads/New%20RS715%20Driver's%20Manual%20FINAL_22Sept20.pdf",
+   "source_date": "August 2020",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Fire department driver's manual for a 2020 Cyclone II heavy rescue, posted on Montgomery County, Maryland's training site. Covers dimensions, drivetrain, the hydraulic generator, air system, light tower and compartment layout."
+  },
+  {
+   "slug": "doosan-dx225lc-shop-manual",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Doosan",
+   "models": "DX225LC excavator, serial 5001 and up",
+   "resource_kind": "manual",
+   "title": "Doosan DX225LC shop manual (Pub. No. K1015439E), dealer copy",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Doosan-DX225LC-Manual.pdf",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Doosan shop manual for the DX225LC crawler excavator, hosted by the equipment dealer Custom Truck One Source. Covers specifications and service."
   }
  ]
 }

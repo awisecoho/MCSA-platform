@@ -6578,6 +6578,66 @@
    "source_url": "https://cdn.shopify.com/s/files/1/0549/1798/8583/files/Operation-Manual-for-Rescue-Air-Cushions.pdf",
    "source_date": "08 February 2016",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "gamber-johnson-piu-partition-parts",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Gamber-Johnson",
+   "model": "Ford PI Utility 2020 and later",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Gamber-Johnson's guides list part 7160-1387-02 as the rear cargo partition for the 2020 and later Ford PI Utility (INST-932) and parts 7170-0982-01, -02 and -03 as the single cell partition for units with OEM rear seats (INST-1120). The single cell partition needs the 7160-1387 cargo partition installed first.",
+   "source_label": "Gamber-Johnson INST-932 Rev D and INST-1120 Rev C",
+   "source_url": "https://www.gamberjohnson.com/wp-content/uploads/2025/05/Installation-Guide-932-and-1120-REV-D-C.pdf",
+   "source_date": "2020 and 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "westin-defender-partition-fit",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Westin",
+   "model": "Ford PI Utility 2020 to 2022",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Westin's Defender single cell partition, application part 35-220455, fits the 2020 to 2022 Ford Police Interceptor Utility and comes with a side window, mounting brackets and hardware. The instructions mount the upper brackets at the air bag side relief plastics.",
+   "source_label": "Westin installation instructions 75-35220455 RevB",
+   "source_url": "https://westinpublicsafety.com/images/ePIM/original/75-35220455-RevB.pdf",
+   "source_date": "01/25/2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mcfrs-rs715-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Cyclone II heavy rescue",
+   "model": "Rescue Squad 715 (2020)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Montgomery County Fire and Rescue's 2020 Rescue Squad 715 driver's manual describes a Cyclone II with an aluminum cab and stainless steel body, 11 ft 2 in high, 39 ft long and 8 ft wide, with a GVWR of 70,800 lb. It runs a Cummins ISX 12 at 500 hp with an Allison EVS 4000 transmission, a 25 kW Harrison hydraulic generator, a 6,000 psi utility air system, a Will-Burt Night Scan Powerlite 3.0 light tower and E-One V-Mux controls.",
+   "source_label": "MCFRS 2020 Rescue Squad 715 Driver's Manual",
+   "source_url": "https://montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/20150325/UnitKBRescueSquads/New%20RS715%20Driver's%20Manual%20FINAL_22Sept20.pdf",
+   "source_date": "August 2020",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "doosan-dx225lc-weight",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Doosan",
+   "model": "DX225LC",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Doosan's DX225LC shop manual (Pub. No. K1015439E, serial 5001 and up) gives a shipping weight of 21.5 metric tons (47,399 lb) including 10 percent fuel.",
+   "source_label": "Doosan DX225LC shop manual K1015439E (dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/03/Doosan-DX225LC-Manual.pdf",
+   "source_date": "Not dated",
+   "checked_on": "2026-12-25"
   }
  ]
 }
