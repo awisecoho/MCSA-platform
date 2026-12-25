@@ -11853,6 +11853,70 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "NHTSA Special Crash Investigation of a Demers Type II ambulance on a Mercedes-Benz Sprinter in a Texas crash and rollover in April 2021. Covers weight ratings and payload, the composite interior, seating, airbags, the Stryker cot and 6371 fastener, and crush and intrusion measurements."
+  },
+  {
+   "slug": "nhtsa-sci-813284-school-bus",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "Thomas Built Buses",
+   "models": "Saf-T-Liner HDX (Type D)",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2013 Thomas Saf-T-Liner HDX school bus (DOT HS 813 284)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813284",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a Thomas Saf-T-Liner HDX Type D school bus that struck the side of a utility truck in Tennessee in October 2020. Covers the placard ratings, body construction, exits, seating, front crush, floor rib damage and intrusion by row."
+  },
+  {
+   "slug": "nhtsa-sci-813277-school-bus",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "IC Corporation",
+   "models": "CE-300",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2012 IC Corporation CE-300 school bus (DOT HS 813 277)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813277",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of a 54-passenger IC CE-300 conventional school bus struck in the side by a loaded dump truck in New Jersey in May 2018. Covers the ratings, body and ladder frame construction, fuel tank cage, lap belts, side crush and how the body separated from the frame."
+  },
+  {
+   "slug": "nhtsa-sci-813662-pierce-aerial",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Pierce",
+   "models": "Ascendant 107 ft heavy-duty aerial ladder",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2018 Pierce aerial fire truck (DOT HS 813 662)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813662",
+   "source_date": "December 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA remote investigation of a Colorado move-over-law crash in January 2022 involving a 2018 Pierce aerial fire truck with an Ascendant 107 ft ladder. Covers the truck dimensions, engine, seating, warning lights and reflective markings, and the left-side damage."
+  },
+  {
+   "slug": "nhtsa-sci-813489-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "American Emergency Vehicles",
+   "models": "Type II on 2017 Ford Transit 250",
+   "resource_kind": "spec_guide",
+   "title": "NHTSA crash investigation of a 2017 Ford Transit 250 Type II ambulance (DOT HS 813 489)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813489",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA Special Crash Investigation of an American Emergency Vehicles Type II ambulance on a Ford Transit 250 in an Alabama crash and rollover in March 2020. Covers the chassis, payload and cot placards, patient compartment layout and cabinets, airbags, the Stryker cot and Performance-LOAD fastener, and crush and intrusion."
   }
  ]
 }

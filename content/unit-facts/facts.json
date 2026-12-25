@@ -12788,6 +12788,111 @@
    "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813635",
    "source_date": "October 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-hdx-ratings-body-construction",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner HDX",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 284, a 2013 Thomas Saf-T-Liner HDX Type D school bus (built June 2012, rear-mounted 8.9 L diesel, 78 passengers) had an information placard listing GVWR 33,000 lb, front GAWR 13,200 lb and rear GAWR 21,000 lb. The body used riveted aluminum panels with four longitudinal rub rails, an electric right entry door, a left emergency door at row 8, emergency windows and two roof hatches.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 284 (2013 Thomas Saf-T-Liner HDX school bus)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813284",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "thomas-hdx-front-crush-floor-ribs",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner HDX",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 284, frontal crush on a Thomas Saf-T-Liner HDX ran the full 217 cm (85 in) width of the front end, with maximum crush of 92 cm (36 in) at the left front corner. The first 12 floor ribs shifted up to 10 cm (3.9 in) right and the first 17 up to 12 cm (4.7 in) vertically, the floor buckled at the driver's seat and first row, and ten seat cushions separated from their rear brackets.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 284 (2013 Thomas Saf-T-Liner HDX school bus)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813284",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-ce300-body-frame-construction",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Corporation",
+   "model": "CE-300",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA crash investigation DOT HS 813 277, a 2012 IC Corporation CE-300 54-passenger conventional school bus (7.6 L diesel, Allison automatic) was rated GVWR 31,000 lb, front GAWR 10,000 lb and rear GAWR 21,000 lb. It had riveted aluminum body panels with four steel rub rails, a roof of eight full-width aluminum panels, a ladder frame of two steel C-channels with seven cross members, and a steel fuel tank in a welded steel safety cage. All 54 passenger positions had color-coded lap belts.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 277 (2012 IC Corporation CE-300 school bus)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813277",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "ic-ce300-side-impact-body-separation",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Corporation",
+   "model": "CE-300",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 277, a side impact from a loaded dump truck crushed the IC CE-300 school bus sidewall up to 61 cm (24 in) at the beltline and 70 cm (27.6 in) at the sill, with sidewall intrusion up to 51 cm (20 in) at rows 7 to 10. The ladder frame bent up to 45 cm (17.7 in) laterally behind the left rear axle, and the body separated from the frame.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 277 (2012 IC Corporation CE-300 school bus)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813277",
+   "source_date": "May 2022",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "pierce-ascendant-107-dimensions-damage",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce",
+   "model": "Ascendant 107 ft aerial",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "In NHTSA investigation DOT HS 813 662, a 2018 Pierce Manufacturing aerial fire truck with an Ascendant 107 ft heavy-duty aerial ladder was 39.4 ft long and 97.6 in wide on a 233 in wheelbase, with a cab-over-engine cab, four doors, a Detroit DD13 12.8 L diesel and automatic transmission. When struck on the left side, damage included the frame ahead of the left rear wheel, both roll-up doors, the second-row door, the left front wheel and hydraulic and water piping and controls.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 662 (2018 Pierce aerial fire truck)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813662",
+   "source_date": "December 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "transit-250-aev-placards",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "Type II on 2017 Ford Transit 250",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "In NHTSA crash investigation DOT HS 813 489, a 2017 Ford Transit 250 completed as a Type II ambulance by American Emergency Vehicles (Jefferson, NC) in December 2017 had a chassis GVWR placard of 9,000 lb (4,130 lb front, 5,515 lb rear), a separate occupant and payload placard with a combined limit of 2,070 lb, and a cot placard of 700 lb. Curb weight was 5,000 lb.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 489 (2017 Ford Transit 250 Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813489",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "transit-250-aev-compartment-cot",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "American Emergency Vehicles",
+   "model": "Type II on 2017 Ford Transit 250",
+   "model_years": null,
+   "kind": "component",
+   "fact": "In NHTSA crash investigation DOT HS 813 489, the AEV Type II conversion turned the Transit cargo area into a patient compartment for up to five, with plywood and aluminum cabinets with laminate or vinyl surfaces, fiberglass and foam insulation, double rear doors and one right door. After a frontal-left crash with up to 33.5 in of crush and a rollover, the Stryker Performance Pro XT 6086 cot and Stryker 6392 Performance-LOAD floor fastener showed no discernible damage.",
+   "source_label": "NHTSA Special Crash Investigation, DOT HS 813 489 (2017 Ford Transit 250 Type II ambulance)",
+   "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813489",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-25"
   }
  ]
 }
