@@ -11038,6 +11038,66 @@
    "source_url": "https://www.alexisfire.com/FireEquipment/DemoUnits/Demo_2209/Demo2209_BodySpecs.pdf",
    "source_date": "03/15/13",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-powertrak-commercial-chassis-minimums",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "PowerTrak Commercial rear loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil's 2025 PowerTrak Commercial brochure lists 25, 27 and 32 yd bodies compacting up to 1,200 lb per yd with a 3.64 yd hopper (3.34 yd on the PLUS), a 21 to 23 second packing cycle and a 48 GPM, 2,500 psi pump. Minimum chassis GVWR is 56,000 lb for the 25 yd, 60,000 lb for the 27 yd and 62,000 lb for the 32 yd Commercial body, with usable CT of 150 to 156, 162 to 168 and 190 to 196 in. The body is 96 in. wide and 96 in. high above the frame (180 in. with the tailgate raised), and Heil will not mount on a chassis below these minimums.",
+   "source_label": "Heil PowerTrak Commercial brochure (2025)",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/PowerTrak-Commercial-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-pt1000-2025-chassis-minimums",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "PT1000 rear loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil's 2025 PT1000 brochure lists 13, 16, 18, 20 and 25 yd bodies (all 96 in. wide and 94 in. high above the frame) compacting up to 800 lb per yd with a 15 to 17 second packing cycle and a 48 GPM, 2,750 psi gear pump. Minimum chassis GVWR runs from 29,000 lb for the 13 yd body to 33,000 lb for the 20 yd and 48,000 lb for the 25 yd, and the 25 yd body cannot go on a single axle. Approximate body weights run from 10,350 lb (13 yd) to 12,300 lb (25 yd).",
+   "source_label": "Heil PT1000 brochure (2025)",
+   "source_url": "https://heil.com/wp-content/uploads/2021/09/PT1000-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fort-pierce-labrie-automizer-mack-lr",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Labrie",
+   "model": "Automizer right hand side loader on Mack LR (2026)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2025 dealer proposal to Fort Pierce pairs a Labrie Automizer right hand side loader with a 2026 Mack LR dual drive (LR 64R day cab), a Mack MP7-355C rated 355 hp and 1,250 lb-ft, and an Allison 4500 RDS six-speed, driven by a front engine PTO pump. The arm and grabber handle 32 to 95 gallon carts, reach 12 ft and lift up to 1,000 lb fully extended.",
+   "source_label": "Environmental Products Group proposal to Fort Pierce (agenda exhibit)",
+   "source_url": "https://public.destinyhosted.com/fortpdocs/2026/CCREG/20260706_4784/29224_Exhbit_B.pdf",
+   "source_date": "Proposals dated 7-22-25",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "fort-pierce-wittke-superduty-front-loader",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Wittke",
+   "model": "Superduty front loader on Mack TerraPro",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The same 2025 Fort Pierce proposal offers a Wittke Superduty 40 yd front loader on a Mack TerraPro 64R day cab with a Mack MP7-375C rated 375 hp and 1,350 lb-ft, a 10,000 lb arm lift capacity, telescopic double-acting packer cylinders and a two-handle pneumatic joystick for the arms and forks. The spec sheet lists an Allison 4500 RDS six-speed while the summary page says Allison 4000 Series.",
+   "source_label": "Environmental Products Group proposal to Fort Pierce (agenda exhibit)",
+   "source_url": "https://public.destinyhosted.com/fortpdocs/2026/CCREG/20260706_4784/29224_Exhbit_B.pdf",
+   "source_date": "Proposals dated 7-22-25",
+   "checked_on": "2026-12-25"
   }
  ]
 }

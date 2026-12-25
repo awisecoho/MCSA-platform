@@ -10421,6 +10421,38 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Builder body spec for a 3,000 gallon polypropylene tanker with a Newton swivel dump, folding tank rack, Waterous portable pump and cab label locations."
+  },
+  {
+   "slug": "heil-powertrak-commercial-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "PowerTrak Commercial and PowerTrak Commercial PLUS rear loaders, 25, 27 and 32 yd",
+   "resource_kind": "product_page",
+   "title": "Heil PowerTrak Commercial high-compaction rear loader brochure (2025)",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/PowerTrak-Commercial-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Heil brochure with capacities, cycle times, cylinders, hydraulics, minimum chassis ratings and body dimensions for the PowerTrak Commercial rear loader."
+  },
+  {
+   "slug": "fort-pierce-2025-labrie-wittke-proposal",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Labrie and Wittke (dealer proposal)",
+   "models": "Labrie Automizer side loader on Mack LR; Wittke Superduty front loader on Mack TerraPro",
+   "resource_kind": "spec_guide",
+   "title": "Environmental Products Group proposal to the City of Fort Pierce for side and front loader refuse trucks (city agenda exhibit)",
+   "source_url": "https://public.destinyhosted.com/fortpdocs/2026/CCREG/20260706_4784/29224_Exhbit_B.pdf",
+   "source_date": "Proposals dated 7-22-25",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Dealer proposal with Labrie and Wittke spec sheets on Mack chassis: engines, transmissions, arm reach and lift, body capacity and packer. Prices left out."
   }
  ]
 }
