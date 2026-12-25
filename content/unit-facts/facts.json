@@ -16747,6 +16747,246 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V703-1350.pdf",
    "source_date": "October 15, 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "new-flyer-25v898-abs-esc-lamp",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "New Flyer",
+   "model": "New Flyer XD, XDE, XN, XE, XHE and XT transit buses, 2013 to 2026 (WABCO ABS/ESC module dash lamp)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-898 (New Flyer of America Part 573 report submitted December 19, 2025, Winnipeg, MB) covers 2013 to 2026 New Flyer transit buses, models XD35, XD40, XD60, XDE35, XDE40, XDE60, XE35, XE40, XE60, XHE40, XHE60, XN35, XN40, XN60, XT40 and XT60. When the WABCO ABS or ESC control module loses power or communication, the ABS/ESC dash lamp does not light on certain buses; a non-working ABS or ESC system raises crash risk. New Flyer is releasing software that sends a heartbeat signal to the module.",
+   "source_label": "NHTSA recall 25V-898 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V898-6966.pdf",
+   "source_date": "December 19, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-25v822-cooling-pump",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS transit bus, 2021 and 2025 (Ametek electrical and mechanical cooling pumps)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-822 (Nova Bus (US) Part 573 report submitted December 16, 2025, Plattsburgh, NY; recall CR5803) covers 2021 and 2025 Nova Bus LFS transit buses. The impeller in the Ametek electrical cooling pump or mechanical cooling pump may slip on the shaft and lose pumping capability, which can cause a loss of motive power and raise crash risk. The pumps are inspected and replaced.",
+   "source_label": "NHTSA recall 25V-822 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V822-9569.pdf",
+   "source_date": "December 16, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-25v773-driver-seat-belt",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS transit bus, 2024 to 2025 (Ergo Metro driver seat belt pinched at partition)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-773 (Nova Bus (US) Part 573 report submitted November 10, 2025, Plattsburgh, NY; recall CR5818) covers 2024 to 2025 Nova Bus LFS transit buses. Because of an incorrect adjustment on the assembly line, the Ergo Metro driver seat belt may be pinched against the driver partition, and a non-compliant seat belt may raise the risk of injury in a crash. The seat base plate is re-adjusted to the original manufacturing instructions.",
+   "source_label": "NHTSA recall 25V-773 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V773-6130.pdf",
+   "source_date": "November 10, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-25v368-display-firmware",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS transit bus, 2022 to 2023 (digital display firmware turn signal tell-tale)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-368 (Nova Bus (US) Part 573 report submitted June 11, 2025, Plattsburgh, NY; recall CR5732) covers 2022 to 2023 Nova Bus LFS transit buses. The digital display may have defective firmware, so the interior turn signal tell-tale may not flash, which could confuse the driver; the exterior turn signal lamps work as intended. Buses with firmware version v1.02.046 or older get a display software update to version V1.02.047.",
+   "source_label": "NHTSA recall 25V-368 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V368-5558.pdf",
+   "source_date": "June 11, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-25v213-wire-harness-length",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS, 2022 to 2023 (engine compartment and hybrid cradle wire harness length)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-213 (Nova Bus (US) Part 573 report submitted August 12, 2025, Plattsburgh, NY; recall CR5719) covers 2022 to 2023 Nova Bus LFS buses. The engine compartment and hybrid cradle wire harness assemblies may be too short; cable tension can pull wires out of connector sockets and let water into the connectors, and the signal loss can cause a loss of motive power and raise crash risk. Nova Bus adds a wire extension kit at its expense.",
+   "source_label": "NHTSA recall 25V-213 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V213-1762.pdf",
+   "source_date": "August 12, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-25v184-akasol-battery",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS, 2022 to 2023 (BorgWarner Akasol Gen3 high voltage batteries)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-184 (Nova Bus (US) Part 573 report submitted July 22, 2025, Plattsburgh, NY; recall CR5687) covers 2022 to 2023 Nova Bus LFS buses built with BorgWarner Akasol Gen3 high voltage batteries that BorgWarner identified as suspect. Incorrectly torqued hardware may come loose and fall inside the battery pack, and a short circuit inside the cells may lead to a thermal event and fire. The suspect batteries are replaced with BorgWarner batteries that do not have this manufacturing issue.",
+   "source_label": "NHTSA recall 25V-184 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V184-8401.pdf",
+   "source_date": "July 22, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-25v101-emergency-exits",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS, 2006 to 2007 (emergency exit windows on 40 seat and larger buses)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-101 (Nova Bus (US) Part 573 report submitted December 16, 2025, Plattsburgh, NY; recall CR5772) covers 2006 to 2007 Nova Bus LFS buses. Buses with 40 seats or more may have been built with an incorrect number of emergency exits, which may increase the time needed to exit the bus and raise the risk of injury. Regular windows are replaced with emergency exit windows.",
+   "source_label": "NHTSA recall 25V-101 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V101-2428.pdf",
+   "source_date": "December 16, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-25v696-driver-door-glass",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS, 2019 to 2020 (driver door glass panel missing FMVSS 205 marking)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-696 (Nova Bus (US) Part 573 report submitted December 15, 2025, Plattsburgh, NY; recall CR5805) covers 2019 to 2020 Nova Bus LFS buses. A glass panel in the driver door assembly, supplied by Prelco, lacks the glass marking FMVSS 205 requires, so it may later be replaced with the wrong type of glass, reducing visibility and raising crash risk. The unmarked glass panels are replaced with marked panels at Nova Bus expense.",
+   "source_label": "NHTSA recall 25V-696 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V696-8083.pdf",
+   "source_date": "December 15, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-26v206-ricon-flush-windows",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS transit bus, 2025, and LFS Artic, 2024 (Ricon hidden frame flush windows)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-206 (Nova Bus (US) Part 573 report submitted April 16, 2026, Plattsburgh, NY; recall CR5877) covers 2025 Nova Bus LFS and 2024 LFS Artic transit buses. The Ricon flush type windows may have poor adhesion between the frame and glazing panel, so the panel may partly or fully detach and the windows may not meet FMVSS No. 217; a badly bonded panel may not keep passengers inside and a falling panel could harm other road users. The windows are inspected and replaced at no cost.",
+   "source_label": "NHTSA recall 26V-206 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V206-4412.pdf",
+   "source_date": "April 16, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-26v275-mc43-controller",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS transit bus, 2022 to 2025 (MC43 control module with added vehicle monitoring system)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-275 (Nova Bus (US) Part 573 report submitted September 4, 2026, Plattsburgh, NY; recall CR5882) covers 2022 to 2025 Nova Bus LFS transit buses where the Nova Bus telemetry control unit is combined with a customer specific vehicle monitoring system installed in parallel. That setup may overload the MC43 control unit and shut it down, causing a loss of drive power and raising crash risk. Nova Bus changes the connection setup to limit data sent to the MC43 and updates the software at its cost.",
+   "source_label": "NHTSA recall 26V-275 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V275-5877.pdf",
+   "source_date": "September 4, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nova-bus-26v604-parking-brake-valve",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus",
+   "model": "Nova Bus LFS transit bus, 2024 to 2025 (parking brake valve air line torque)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 26V-604 (Nova Bus (US) Part 573 report submitted September 22, 2026, Plattsburgh, NY; recall CR5494) covers 2024 to 2025 Nova Bus LFS transit buses. The emergency brake valve may have been assembled with too little torque; a sudden air leak could apply the parking brake automatically without lighting the brake lights, raising crash risk. The air line connections are inspected and reassembled to the correct torque.",
+   "source_label": "NHTSA recall 26V-604 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V604-0496.pdf",
+   "source_date": "September 22, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-25v749-cylinder-valve",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Heil side loader garbage truck, 2023 to 2025 (Agility fuel system manual cylinder valve)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-749 (The Heil Co. Part 573 report submitted October 31, 2025, Chattanooga, TN) covers 2023 to 2025 Heil side loader garbage trucks. The manual cylinder valve on the fuel system (Agility part) may develop stress corrosion cracking in the bottom plugged port; the port may crack or separate and let tank contents escape, which can cause a fire if an ignition source is present. Two valves per fuel system are replaced.",
+   "source_label": "NHTSA recall 25V-749 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V749-9037.pdf",
+   "source_date": "October 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-25v524-front-loader-arm-weld",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Heil front end loader garbage truck, 2021 to 2022 (loader arm vertical welds)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-524 (The Heil Co. Part 573 report submitted August 12, 2025, Chattanooga, TN) covers 2021 to 2022 Heil front end loader garbage trucks. The right and left loader arms may be missing vertical welds; an arm run with the missing weld may crack and drop on the cab, possibly injuring the occupants. Missing welds were installed on uncracked arms, and cracked arms were replaced.",
+   "source_label": "NHTSA recall 25V-524 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V524-1543.pdf",
+   "source_date": "August 12, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "heil-25v500-battery-bracket",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Heil side loader garbage truck, 2020 to 2023 (battery support bracket)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-500 (NHTSA acknowledgment letter dated August 8, 2025, for a report from The Heil Co.) covers 2020 to 2023 Heil side loader garbage trucks. The battery support bracket may break and damage the battery case, possibly rupturing the battery, which raises the risk of a fire. Heil will replace the batteries free of charge.",
+   "source_label": "NHTSA recall 25V-500 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25V500-0479.pdf",
+   "source_date": "August 8, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mcneilus-25v754-volterra-reflectors",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "McNeilus Volterra refuse truck, 2024 to 2025 (intermediate side reflex reflectors, FMVSS 108)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-754 (McNeilus Truck and Manufacturing Part 573 report submitted November 3, 2025, Dodge Center, MN) covers 2024 to 2025 McNeilus Volterra refuse vehicles 30 feet or longer. They were built without the intermediate side reflex reflectors FMVSS 108 requires, so they may be less visible to other drivers, raising crash risk. McNeilus technicians install the reflectors at no cost.",
+   "source_label": "NHTSA recall 25V-754 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V754-7812.pdf",
+   "source_date": "November 3, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mcneilus-25v800-volterra-zsl-grabber",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "McNeilus Volterra ZSL electric refuse truck, 2024 to 2025 (side grabber arm software)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 25V-800 (McNeilus Truck and Manufacturing Part 573 report submitted December 16, 2025, Dodge Center, MN) covers 2024 to 2025 McNeilus Volterra ZSL electric refuse trucks with a side collection (grabber) arm. A software error may make the grabber arm fingers close unexpectedly without operator input, and they could strike people or objects near the truck. McNeilus technicians update the software at no cost to prevent unintended grabber arm motion.",
+   "source_label": "NHTSA recall 25V-800 Part 573 report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V800-1049.pdf",
+   "source_date": "December 16, 2025",
+   "checked_on": "2026-12-25"
   }
  ]
 }
