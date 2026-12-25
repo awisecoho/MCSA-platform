@@ -10076,6 +10076,126 @@
    "source_url": "https://cityofalexandriala.com/sites/default/files/docs/rfp/Bid%23%202496%20Rear%20Loading%20Refuse%20Truck%2C%2025%20cubic%20yard.pdf",
    "source_date": "Prepared July 16, 2024",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-brevard-hazmat-1272-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Haz-Mat #1272 (Brevard County, FL)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SVI's spec for Brevard County Haz-Mat #1272 calls for a 2024 Metro Star chassis with a Cummins L9 rated 450 hp at 2100 RPM, an air system of two tanks and three reservoirs totaling 4,152 cubic inches with a Wabco SS318 compressor, and cab exterior compartments behind the rear doors with 10.00 x 21.19 in. openings. It requires a high-visibility GVWR label permanently affixed where the driver can see it while seated.",
+   "source_label": "SVI production specification: Brevard County Haz-Mat #1272",
+   "source_url": "https://svitrucks.com/wp-content/uploads/2024/06/BrevardCo_FL_hz22_1272_Production-Specification.pdf",
+   "source_date": "2024 chassis model year",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-butte-heavy-rescue-1311-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy Rescue #1311 (Cal Fire Butte County)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's spec for Butte County Heavy Rescue #1311 calls for an FC-94 chassis with a VIN reflecting a 2025 model year, a Cummins X12 (11.8 L) rated 500 hp at 1900 RPM and 1,700 lb-ft at 1000 RPM, a 202 in. wheelbase and 86 in. rear overhang, an aluminum cab 131.10 in. long, and a Wabco SS440 compressor feeding 4,152 cubic inches of air storage. It requires the GVWR and GAWR on a label on the vehicle and a height, length and GVWR label visible to the seated driver.",
+   "source_label": "SVI production specification: Butte County Heavy Rescue #1311",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/05/ButteCo_CA_hr20_1311_ProductionSpecification-1.pdf",
+   "source_date": "2025 chassis model year",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cherokee-type-i-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Cherokee County, GA",
+   "model": "Type I ambulance (RFP 2024-011)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cherokee County's 2024 RFP asks for a Ford F-550 XLT 2WD dual rear wheel chassis with a 193 in. wheelbase, 108 in. cab to axle, the 6.7 L Power Stroke diesel and 10-speed transmission, a maximum 18,000 lb GVWR, a welded seamless aluminum module about 26 ft overall with a floor no more than 34 in. high and at least 5,400 lb payload, compliance with NFPA 1917 (2019) and KKK-A-1822F, a Weldon V-MUX multiplex system, a Stryker PowerPro cot with PowerLoad, and a rear climate unit rated 32,000 BTU cooling and 35,000 BTU heating.",
+   "source_label": "Cherokee County RFP 2024-011",
+   "source_url": "https://www.cherokeecountyga.gov/Procurement/RFPs-RFBs/docs/2024-011%20Type%20I%20Ambulance%20Purchases_RFP.pdf",
+   "source_date": "Issued February 1, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "cherokee-type-i-ambulance-labels",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Cherokee County, GA",
+   "model": "Type I ambulance (RFP 2024-011)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Cherokee County's 2024 Type I spec requires a label near the shoreline inlet giving line voltage, amperage, phase and frequency, and one NO SMOKING and one OXYGEN EQUIPPED decal each in the cab and in the patient compartment. It does not name a builder data plate location.",
+   "source_label": "Cherokee County RFP 2024-011",
+   "source_url": "https://www.cherokeecountyga.gov/Procurement/RFPs-RFBs/docs/2024-011%20Type%20I%20Ambulance%20Purchases_RFP.pdf",
+   "source_date": "Issued February 1, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "sedgwick-type-iii-ambulance-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Sedgwick County, KS",
+   "model": "Type III ambulance (RFP 17-0055)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Sedgwick County's 2017 RFP asks for a Ford E450 Super Duty cutaway with a 158 in. wheelbase, the Ambulance 47A prep package, a 6.8 L V10, at least 14,500 lb GVW and a 225 amp alternator, carrying a remountable 172 x 96 in. Type III module with at least 2,000 lb payload, two independent crash tests at 40 mph, and a Class1 multiplex system. It places the weight and payload certification sticker in a conspicuous location per KKK-A-1822F and a jump-start placard near the jumpers in the battery compartment.",
+   "source_label": "Sedgwick County RFP 17-0055",
+   "source_url": "https://www.sedgwickcounty.org/media/36548/17-0055.pdf",
+   "source_date": "Issued May 15, 2017",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "louisiana-dotd-loader-867-750a-spec",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Louisiana DOTD",
+   "model": "3 cu. yd. class wheel loader (867-750A)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 867-750A (rev. 7/15/2025) asks for a 4WD wheel loader of at least 29,000 lb operating weight with a Tier 4 Final diesel of at least 160 hp at 1800 RPM, a 2.7 to 3.5 cubic yard general purpose bucket with bolt-on edge, a hydraulic quick coupler circuit and third function hydraulics, and 20.5R25 L2 tires. It names the Cat 930M, John Deere 544P and Volvo L70H as representative.",
+   "source_label": "Louisiana DOTD spec 867-750A",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8884100-03.pdf",
+   "source_date": "Rev. 7/15/2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wa-des-2025-durango-pursuit-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "2025 Durango Pursuit AWD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington DES lists the 2025 Durango Pursuit AWD with a 3.6 L V6, an 8-speed 850RE automatic, full-time all-wheel drive, a 220 amp alternator, a 650 CCA battery with run-down protection, and a 24.6 gallon fuel tank.",
+   "source_label": "Washington DES vehicle specifications: 2025 Dodge Durango Pursuit AWD",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2694",
+   "source_date": "2025 model year",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wa-des-2024-tahoe-ppv-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "2024 Tahoe PPV 2WD (CC10706)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington DES lists the 2024 Tahoe PPV 2WD (CC10706) with a 5.3 L EcoTec3 V8 rated 355 hp at 5600 rpm and a 10-speed automatic. Its police package adds a 250 amp alternator, a 760 CCA auxiliary battery with a customer connection circuit in the rear cargo area, power and vehicle signals at the center front floor, a heavy-duty air filter (K47) and police-rated suspension (Z56). The fuel tank holds about 24 gallons.",
+   "source_label": "Washington DES vehicle specifications: 2024 Chevrolet Tahoe PPV 2WD",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2421",
+   "source_date": "2024 model year",
+   "checked_on": "2026-12-25"
   }
  ]
 }

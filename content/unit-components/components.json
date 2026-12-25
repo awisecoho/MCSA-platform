@@ -9443,6 +9443,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City bid for a 25 yd rear loader with chassis, engine, transmission, hopper, compaction, tailgate and optional cart tippers."
+  },
+  {
+   "slug": "svi-brevard-county-hazmat-1272-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Haz-Mat SVI #1272 on 2024 Metro Star chassis",
+   "resource_kind": "spec_guide",
+   "title": "SVI production specification: Brevard County Fire Rescue Haz-Mat #1272",
+   "source_url": "https://svitrucks.com/wp-content/uploads/2024/06/BrevardCo_FL_hz22_1272_Production-Specification.pdf",
+   "source_date": "2024 chassis model year",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI build spec for a custom chassis hazmat rescue with chassis, engine, air system, cab compartments and required driver-visible labels."
+  },
+  {
+   "slug": "svi-butte-county-heavy-rescue-1311-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy Rescue SVI #1311 on FC-94 chassis (2025 model year)",
+   "resource_kind": "spec_guide",
+   "title": "SVI production specification: Cal Fire Butte County Heavy Rescue #1311",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/05/ButteCo_CA_hr20_1311_ProductionSpecification-1.pdf",
+   "source_date": "2025 chassis model year",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "SVI build spec for a custom chassis heavy rescue with engine, wheelbase, cab, frame, air system and required labels."
+  },
+  {
+   "slug": "cherokee-county-ga-type-i-ambulance-rfp-2024",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Cherokee County, GA (bid spec)",
+   "models": "Type I ambulance on Ford F-550 (2WD DRW, 193 in. wheelbase)",
+   "resource_kind": "spec_guide",
+   "title": "Cherokee County RFP 2024-011: Type I ambulance purchases",
+   "source_url": "https://www.cherokeecountyga.gov/Procurement/RFPs-RFBs/docs/2024-011%20Type%20I%20Ambulance%20Purchases_RFP.pdf",
+   "source_date": "Issued February 1, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid for Type I ambulances with chassis, welded seamless module, NFPA 1917 and KKK-A-1822F compliance, Weldon multiplex electrical, Stryker cot and load system, HVAC and lighting."
+  },
+  {
+   "slug": "sedgwick-county-ks-type-iii-ambulance-17-0055",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Sedgwick County, KS (bid spec)",
+   "models": "Type III ambulance on 2017 Ford E450 cutaway (158 in. wheelbase)",
+   "resource_kind": "spec_guide",
+   "title": "Sedgwick County RFP 17-0055: Type III ambulances for EMS",
+   "source_url": "https://www.sedgwickcounty.org/media/36548/17-0055.pdf",
+   "source_date": "Issued May 15, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "County bid for Type III ambulances with chassis, remountable 172 x 96 in. module, crash testing, KKK-A-1822F and AMD standards, multiplex electrical and label placement."
+  },
+  {
+   "slug": "louisiana-dotd-wheel-loader-867-750a",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Louisiana DOTD (bid spec)",
+   "models": "3 cu. yd. class wheel loader (Cat 930M, Deere 544P, Volvo L70H representative)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD equipment spec 867-750A: wheel loader, 3 cu. yd. class",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8884100-03.pdf",
+   "source_date": "Rev. 7/15/2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State DOT spec for a 3 cubic yard class wheel loader with operating weight, engine, bucket range, hydraulics, coupler and tires."
+  },
+  {
+   "slug": "wa-des-2025-dodge-durango-pursuit-awd",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Dodge",
+   "models": "2025 Durango Pursuit AWD",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES vehicle specifications: 2025 Dodge Durango Pursuit Rated Vehicle AWD",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2694",
+   "source_date": "2025 model year",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State vehicle contract spec page for the 2025 Durango Pursuit with engine, transmission, drivetrain, alternator, battery and fuel tank."
+  },
+  {
+   "slug": "wa-des-2024-chevrolet-tahoe-ppv-2wd",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "2024 Tahoe PPV 2WD (CC10706)",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES vehicle specifications: 2024 Chevrolet Tahoe PPV 2WD (CC10706), contract 05916",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2421",
+   "source_date": "2024 model year",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "State vehicle contract spec page for the 2024 Tahoe PPV with engine, power, transmission, police alternator, auxiliary battery and police package items."
   }
  ]
 }
