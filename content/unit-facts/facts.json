@@ -15275,6 +15275,96 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCLRPT-20V223-7941.PDF",
    "source_date": "April 18, 2020",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "glaval-14v004-harness",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Glaval Bus (Forest River)",
+   "model": "Glaval Concorde II, Entourage, Legacy, Titan, Titan II and Universal, 2010 to 2013 (alternator harness)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 14V-004 (Glaval Bus report January 8, 2014, Elkhart, IN) covers 2010 to 2013 Glaval Concorde II, Entourage, Legacy, Titan, Titan II and Universal transit buses built June 1, 2010 through June 30, 2013 with Ford 5.4L or 6.8L engines. Depending on harness routing and how the heater hose spring clamp at the front of the intake manifold is turned, the alternator harness may be pinched between the clamp and the air conditioner compressor bracket; the charging system may fail and stall the bus, or the clamp may pierce both wires and short them, which could cause a fire. Trans/Air dealers inspect the bus, correct the clamp installation and repair and reroute the harness as needed, free of charge.",
+   "source_label": "NHTSA recall 14V-004 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCAK-14V004-7275.pdf",
+   "source_date": "January 8, 2014",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "forest-river-bus-24v324-recliner",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Forest River Bus",
+   "model": "Glaval Universal and Mobility Trans Safetbus transit buses, 2024 (seat recliner)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 24V-324 (Forest River Bus report May 10, 2024, Goshen, IN) covers certain 2024 Glaval Universal and Mobility Trans Safetbus transit buses with GO-ES Space Saver foldaway seats. The recliner mechanism may not engage when the seat back is fully reclined, so the seat back could release under shoulder belt load in a crash. Dealers inspect and repair the seat as needed, free of charge.",
+   "source_label": "NHTSA recall 24V-324 acknowledgment letter",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V324-9190.pdf",
+   "source_date": "May 10, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "glaval-10v618-evaporator",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Glaval Bus (Forest River)",
+   "model": "Glaval buses with Trans/Air TA-73 evaporator (blower speed resistor)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 10V-618 (Glaval Bus defect report prepared November 2, 2010) covers Glaval buses with a Trans/Air Manufacturing TA-73 evaporator; the report gives no model names or years. If the low or medium speed circuit shorts while the blower runs on high, the evaporator power resistor that sets blower speed can overheat, melt and possibly ignite the plastic blower housing; smoke or a hot smell is the warning sign, and the report says a short can come from mis-installation, a maintenance error or an accessory install. The fix adds a thermal shutdown device in series with the speed resistors, and production after July 31, 2007 moved the resistor from the plastic blower housing to the metal top panel heat sink.",
+   "source_label": "NHTSA recall 10V-618 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2010/RCDNN-10V618-9139.pdf",
+   "source_date": "November 2, 2010",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "glaval-10v144-lift-software",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Glaval Bus (Forest River)",
+   "model": "Glaval Titan, Titan II, Sport, Concorde II, Universal and Apollo, 2009 to 2010 (Ricon lift control software)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 10V-144 (Glaval Bus defect report April 9, 2010, tied to Ricon recall 09E-061) covers 2009 to 2010 Glaval Titan, Titan II, Sport, Concorde II, Universal and Apollo buses on Ford, GMC, Chevy and Freightliner chassis built October 2007 to December 2009 with Ricon wheelchair lifts. If the operator lets go of the UP switch before the floor-level limit switch trips, the lift may keep rising for about one second, overrun the floor-level cutoff and tilt the platform front edge up, so a wheelchair user could tip or a standing passenger could fall. Ricon was rewriting the control software; until then operators are told to hold the function buttons until the lift finishes its movement.",
+   "source_label": "NHTSA recall 10V-144 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2010/RCDNN-10V144-1415.pdf",
+   "source_date": "April 9, 2010",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "glaval-10v143-belt-interlock",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Glaval Bus (Forest River)",
+   "model": "Glaval Universal, Titan, Titan II, Primetime, Concorde II, Sport and Apollo, 2006 to 2010 (Ricon lift belt interlock)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 10V-143 (Glaval Bus defect report April 9, 2010, tied to Ricon recall 09E-060) covers 2006 to 2010 Glaval Universal, Titan, Titan II, Primetime, Concorde II, Sport and Apollo buses on Chevy, GMC, Ford and Freightliner chassis built December 2007 through December 2009 with Ricon wheelchair lifts. The lift restraint belt buckle switch was changed in December 2007, and the lift can now operate when the belt tongue is not fully latched, so a wheelchair may not be held against movement; no audible click, or a tongue that pulls out when tugged, is the sign. The remedy adds a Click and Tug warning on the belt, instructional and warning decals, and updated operator manuals and training video.",
+   "source_label": "NHTSA recall 10V-143 defect report",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2010/RCDNN-10V143-5451.pdf",
+   "source_date": "April 9, 2010",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "eldorado-12v513-egress-window",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ElDorado National (California)",
+   "model": "ElDorado National Axess and EZ Rider II Max built October 2010 (Ricon egress windows)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "NHTSA recall 12V-513 (ElDorado National owner notice, undated) covers Axess and EZ Rider II Max buses built October 1 to October 31, 2010 with Ricon egress windows. The window release handle was cast from a material that cannot withstand the force needed to work it, so it may break and passengers may be unable to get out in an emergency. Owners schedule an inspection with an ElDorado National dealer or repair shop, which takes under an hour, and get replacement handles with no charge for parts or labor.",
+   "source_label": "NHTSA recall 12V-513 owner notice",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2012/RCONL-12V513-0123.pdf",
+   "source_date": "Not dated (owner notice)",
+   "checked_on": "2026-12-25"
   }
  ]
 }
