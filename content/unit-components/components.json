@@ -13529,6 +13529,199 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "KME defect report for recall 14V-455 on 2013 to 2014 Panther and Predator pumpers, aerials and tankers with IMMI L9 end-release seat belt buckles that may partly stay latched (FMVSS 209)."
+  },
+  {
+   "slug": "sutphen-21v580-cummins-fuel-rail",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Sutphen Corporation",
+   "models": "Sutphen fire trucks, 2017 to 2020 (Cummins engines)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-580 Part 573 report: Sutphen Cummins high pressure fuel rail leak",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V580-5467.PDF",
+   "source_date": "November 8, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sutphen Part 573 report for recall 21V-580 on 2017 to 2020 Sutphen fire trucks with Cummins engines whose high pressure fuel rail assembly (parts 4307034 and 4307377) may leak, remedied under Cummins campaign C2423."
+  },
+  {
+   "slug": "sutphen-21v891-zf-power-steering-pump",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Sutphen Corporation",
+   "models": "Sutphen fire trucks, 2020 (ZF power steering pump)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-891 Part 573 report: Sutphen ZF power steering pump shaft seal leak",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V891-4271.PDF",
+   "source_date": "November 17, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sutphen Part 573 report for recall 21V-891 on 2020 Sutphen fire trucks with a ZF power steering pump (Sutphen part 10079830, ZF part PS362815R10312) that may build pressure and leak past the shaft seal into the engine."
+  },
+  {
+   "slug": "sutphen-21v581-remote-fuel-filter-hoses",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Sutphen Corporation",
+   "models": "Sutphen fire trucks, 2020 to 2021 (diesel engines with remote Stage 2 fuel filter option)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-581 Part 573 report: Sutphen remote fuel filter hose leak",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V581-2820.PDF",
+   "source_date": "July 29, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sutphen Part 573 report for recall 21V-581 on 2020 to 2021 Sutphen fire trucks with the remote Stage 2 fuel filter option whose fuel hoses (parts 5563641, 5563642 and 5563643) between the fuel pump and remote filter head may leak."
+  },
+  {
+   "slug": "sutphen-21v823-ecco-led-lamp",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Body",
+   "maker": "Sutphen Corporation",
+   "models": "Sutphen fire trucks, 2017 to 2020 (ECCO 7x9 stop tail turn reverse LED lamp)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-823 Part 573 report: Sutphen ECCO 7x9 LED rear lamp too bright",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V823-3285.PDF",
+   "source_date": "November 8, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Sutphen Part 573 report for recall 21V-823 on 2017 to 2020 Sutphen fire trucks with ECCO 7x9 stop tail turn reverse LED lamps (part 795TTRBZ) that exceed FMVSS 108 candela limits, fixed with filter kit CZ0199."
+  },
+  {
+   "slug": "seagrave-22v010-frame-crossmember",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Seagrave Fire Apparatus",
+   "models": "Marauder and Capitol, 2011 to 2021 (frame crossmember behind the transmission)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V-010 Part 573 report: Seagrave Marauder and Capitol frame crossmember cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V010-3724.PDF",
+   "source_date": "January 13, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Seagrave Part 573 report for recall 22V-010 on 2011 to 2021 Marauder and Capitol apparatus whose frame crossmember behind the transmission may crack at the mounting plate, listing the crossmember part numbers."
+  },
+  {
+   "slug": "seagrave-21v964-injector-fuel-tubes",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Seagrave Fire Apparatus",
+   "models": "Marauder, Attacker and Capitol, 2019 to 2021 (injector fuel supply tubes)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-964 Part 573 report: Seagrave injector fuel supply tube cracking",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V964-3890.PDF",
+   "source_date": "April 19, 2022",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Seagrave Part 573 report for recall 21V-964 on 2019 to 2021 Marauder, Attacker and Capitol apparatus whose injector fuel supply tubes for cylinders 4, 5 and 6 (parts 5536516, 5486389 and 3695190) may crack and leak."
+  },
+  {
+   "slug": "seagrave-21v386-cummins-fuel-rail",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Seagrave Fire Apparatus",
+   "models": "Marauder, Attacker and Capitol, 2017 to 2020 (Cummins engines)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-386 Part 573 report: Seagrave Cummins high pressure fuel rail leak",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V386-7962.PDF",
+   "source_date": "May 25, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Seagrave Part 573 report for recall 21V-386 on 2017 to 2020 Marauder, Attacker and Capitol apparatus with Cummins engines whose high pressure fuel rail assembly (parts 4307034 and 4307377) may leak."
+  },
+  {
+   "slug": "seagrave-17v553-dana-tie-rod-nut",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Seagrave Fire Apparatus",
+   "models": "FDNY Aerialscope 75 ft, 2017 (Dana steer axle)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 17V-553 Part 573 report: Seagrave FDNY Aerialscope steer axle tie rod nut torque",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V553-4366.pdf",
+   "source_date": "September 6, 2017",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Seagrave Part 573 report for recall 17V-553 on 2017 FDNY Aerialscope 75 ft units whose Dana steer axle tie rod castellated nut and cotter pin may not have been torqued, letting the tie rod loosen."
+  },
+  {
+   "slug": "seagrave-16v743-metro-star-steering",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Seagrave Fire Apparatus",
+   "models": "Metro Star Rescue, 2010 (Spartan Metro Star chassis, Seagrave heavy rescue body)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-743 Part 573 report: Seagrave Metro Star heavy rescue power steering lock up",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V743-5459.PDF",
+   "source_date": "November 1, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Seagrave Part 573 report for recall 16V-743 on 2010 Seagrave Metro Star Rescue units (Spartan Metro Star chassis with Seagrave heavy rescue body) whose power steering fluid may overheat and briefly lock the steering."
+  },
+  {
+   "slug": "spartan-23v808-weldon-8x16-node",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck"
+   ],
+   "component": "Custom cab and chassis",
+   "maker": "Spartan Fire",
+   "models": "S-180 Pumper, Smeal Aerial, Smeal Pumper and Ladder Tower Aerial, 2019 to 2023 (Weldon 8x16 node)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 23V-808 Part 573 report: Spartan Fire and Smeal Weldon 8x16 node current sensing firmware",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V808-8031.PDF",
+   "source_date": "January 18, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Spartan Fire Part 573 report for recall 23V-808 on 2019 to 2023 S-180 Pumper, Smeal Aerial, Smeal Pumper and Ladder Tower Aerial apparatus with a Weldon 8x16 input output node (part 6030-2000-00) whose firmware may not cut power on a short."
+  },
+  {
+   "slug": "road-rescue-16v605-hale-es-key-supernode",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "REV Ambulance Group Orlando (Road Rescue)",
+   "models": "Road Rescue Ultramedic, Promedic, Duramedic, Metromedic and Transmedic ambulances, 2009 to 2016 (Hale ES-Key)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 16V-605 Part 573 report: Road Rescue Hale ES-Key Supernode overcurrent protection",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V605-6596.PDF",
+   "source_date": "August 24, 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "REV Ambulance Group Orlando Part 573 report for recall 16V-605 on 2009 to 2016 Road Rescue ambulances with the Hale ES-Key system whose Supernode utility flash output overcurrent protection may not work on a short, with the chassis list and build dates."
+  },
+  {
+   "slug": "crestline-21v003-cpr-seat-belt-inserts",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Ambulances",
+   "models": "Crestline CCL150 Type I (2019 to 2020) and Type III (2019 to 2021) ambulances",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 21V-003 acknowledgement: Crestline CCL150 CPR seat belt retractor and D-ring inserts",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2021/RCAK-21V003-3087.pdf",
+   "source_date": "January 8, 2021",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "NHTSA acknowledgement for recall 21V-003, filed by Braun Ambulances, on 2019 to 2021 Crestline CCL150 Type I and Type III ambulances whose street side CPR seat belt retractor and D-ring inserts may be crimped wrong."
   }
  ]
 }
