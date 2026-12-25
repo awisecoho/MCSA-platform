@@ -5833,6 +5833,161 @@
    "source_url": "https://www.aisequip.com/wp-content/uploads/en-US3CX3CXPlus3CXPRO4CXPROBackhoerLoaderLRSpecificationsP995-B.pdf",
    "source_date": "January 2025",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mercedes-full-scan-after-collision",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Mercedes-Benz",
+   "model": "1996 and newer",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Mercedes-Benz USA's collision position statement says a full scan with an up-to-date Xentry diagnostic computer is required after a collision regardless of how the damage looks, and after windshield replacement on cars with windshield-mounted driver assist sensors. It calls pre-repair scanning highly recommended and post-repair scanning necessary, and says some systems may need calibration, normalization or coding.",
+   "source_label": "Mercedes-Benz USA diagnostic repairs position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/mercedes-benz/position-statements/26689.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vw-unibody-repair-rules",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Volkswagen",
+   "model": "All models",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Volkswagen of America's unibody position statement (revised 03.05.26) says structural repairs should be done only on VW-approved straightening and measuring equipment, welded structural parts must be replaced with the car mounted on that equipment, and the car must never be held by pinch weld clamps or chains as the primary mount. It says VW does not authorize recycled, salvaged, aftermarket or reconditioned parts.",
+   "source_label": "Volkswagen unibody alignment and repair position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volkswagen/position-statements/21472x.pdf",
+   "source_date": "Revised 03.05.26",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mazda-pre-post-scan-requirement",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Mazda",
+   "model": "All models",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Mazda's October 31, 2025 position statement says every vehicle in a collision must get both a pre-repair and a post-repair diagnostic scan with a genuine Mazda scan tool, whether or not a warning light is on.",
+   "source_label": "Mazda pre- and post-repair scanning position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/mazda/position-statements/30996x.pdf",
+   "source_date": "October 31, 2025",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "mazda-non-oem-parts-position",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Mazda",
+   "model": "All models",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Mazda's December 6, 2024 position statement says Mazda does not authorize aftermarket, gray market, imitation, used, salvaged or recycled, or reconditioned parts, and that its parts warranty covers only Mazda Genuine Parts bought through a Mazda dealer.",
+   "source_label": "Mazda use of non-OEM parts position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/mazda/position-statements/30200x.pdf",
+   "source_date": "December 6, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "volvo-windshield-calibration",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Volvo",
+   "model": "Models with ASDM camera and radar",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Volvo Car USA's windshield statement says replacements should use only Volvo genuine windshields and PUR adhesive kits, and that the ASDM camera and radar must be calibrated after windshield replacement. Cars with the multi-dimensional head-up display need the correct windshield or the display can show double images.",
+   "source_label": "Volvo Car USA statement on replacement of windshields",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/34807.pdf",
+   "source_date": "Undated (I-CAR posted June 25, 2026)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nissan-adas-parts-and-calibration",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Nissan",
+   "model": "All models",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Nissan's ADAS position statement (NPSB/26-971, January 1, 2026) prohibits salvaged, aftermarket and secondary-market radars, cameras and sensors, and calls for calibration with Nissan CONSULT software and Nissan-approved targets after any ADAS part is removed or replaced, and even after a wheel alignment.",
+   "source_label": "Nissan ADAS components position statement NPSB/26-971",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/nissan/position-statements/82767.pdf",
+   "source_date": "January 1, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "porsche-no-rim-repair",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Porsche",
+   "model": "All models",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Porsche's rim position statement says only superficial paint damage on a rim may be repaired. Any damage to the metal requires replacing the rim, and heating or adding or removing metal is not allowed.",
+   "source_label": "Porsche prohibition of rim repairs position statement",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/porsche/position-statements/73940.pdf",
+   "source_date": "Undated (I-CAR posted September 18, 2024)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "hyundai-hv-battery-inspection-after-damage",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "Electrified vehicles",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "I-CAR's May 22, 2024 article on Hyundai's high-voltage battery position statement says Hyundai recommends inspecting the battery to make sure it is safe to remove, looking for missing fasteners from impact, signs of a thermal event, and coolant or electrolyte leaks. An uninspected vehicle should be stored outdoors away from anything flammable.",
+   "source_label": "I-CAR article on Hyundai high-voltage battery position statement",
+   "source_url": "https://rts.i-car.com/crn-2125.html",
+   "source_date": "May 22, 2024",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "vw-no-scan-position-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Volkswagen",
+   "model": "All models",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "I-CAR's March 17, 2026 update says Volkswagen has no position statement on pre- and post-repair scanning. VW's Safety Precautions and Repair Information document says to check fault memory with the vehicle diagnostic tester, process any stored fault, and check the systems again after the repair.",
+   "source_label": "I-CAR article: Volkswagen pre- and post-repair system scanning update",
+   "source_url": "https://rts.i-car.com/crn-2406.html",
+   "source_date": "March 17, 2026",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "audi-no-scan-position-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "builder": "Audi",
+   "model": "All models",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "I-CAR's March 17, 2026 update says Audi has no position statement on pre- and post-repair scanning. Audi's Safety Precautions and Repair Information document says to check fault memory with the vehicle diagnostic tester, process any stored fault, and check the systems again after the repair.",
+   "source_label": "I-CAR article: Audi pre- and post-repair system scanning update",
+   "source_url": "https://rts.i-car.com/crn-2405.html",
+   "source_date": "March 17, 2026",
+   "checked_on": "2026-12-25"
   }
  ]
 }

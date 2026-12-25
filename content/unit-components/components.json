@@ -5116,6 +5116,137 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "JCB North America's US spec sheet for the 3CX and 4CX backhoe family, as posted by a JCB dealer: engine, weights, dig depths, breakout and fuel tank."
+  },
+  {
+   "slug": "mercedes-diagnostic-repairs-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Mercedes-Benz USA",
+   "models": "1996 and newer (OBDII) Mercedes-Benz",
+   "resource_kind": "service_bulletin",
+   "title": "Mercedes-Benz USA collision position statement: diagnostic repairs following a collision",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/mercedes-benz/position-statements/26689.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mercedes-Benz USA position statement hosted on I-CAR's OEM information portal. Calls for a full Xentry scan after any collision and says post-repair scanning is necessary."
+  },
+  {
+   "slug": "vw-unibody-alignment-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Volkswagen of America",
+   "models": "All Volkswagen models",
+   "resource_kind": "service_bulletin",
+   "title": "Volkswagen collision repair standards position statement: unibody alignment and repair",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volkswagen/position-statements/21472x.pdf",
+   "source_date": "Revised 03.05.26",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Volkswagen of America position statement hosted on I-CAR's OEM information portal. Covers approved straightening and measuring equipment, mounting rules and which parts VW does not authorize."
+  },
+  {
+   "slug": "mazda-pre-post-scan-statement-2025",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Mazda",
+   "models": "All Mazda",
+   "resource_kind": "service_bulletin",
+   "title": "Mazda position statement: pre- and post-repair diagnostic scanning",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/mazda/position-statements/30996x.pdf",
+   "source_date": "October 31, 2025",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mazda position statement hosted on I-CAR's OEM information portal. Requires pre- and post-repair scans on every collision vehicle with a genuine Mazda scan tool."
+  },
+  {
+   "slug": "mazda-non-oem-parts-statement-2024",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Mazda",
+   "models": "All Mazda",
+   "resource_kind": "service_bulletin",
+   "title": "Mazda position statement: use of non-OEM parts",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/mazda/position-statements/30200x.pdf",
+   "source_date": "December 6, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Mazda position statement hosted on I-CAR's OEM information portal. Lists the kinds of parts Mazda does not authorize for repairs."
+  },
+  {
+   "slug": "volvo-windshield-replacement-statement",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": "Volvo Car USA",
+   "models": "Volvo models with windshield camera and radar (ASDM) or head-up display",
+   "resource_kind": "service_bulletin",
+   "title": "Volvo Car USA statement on replacement of windshields",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/volvo/position-statements/34807.pdf",
+   "source_date": "Undated (I-CAR posted June 25, 2026)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Volvo Car USA position statement hosted on I-CAR's OEM information portal. Calls for genuine Volvo glass and adhesive and ASDM camera and radar calibration after windshield replacement."
+  },
+  {
+   "slug": "nissan-adas-components-statement-2026",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Driver assistance sensors",
+   "maker": "Nissan North America",
+   "models": "All Nissan",
+   "resource_kind": "service_bulletin",
+   "title": "Nissan collision position statement NPSB/26-971: ADAS components",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/nissan/position-statements/82767.pdf",
+   "source_date": "January 1, 2026",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Nissan position statement hosted on I-CAR's OEM information portal. Prohibits salvaged and aftermarket ADAS parts and calls for calibration with CONSULT after removal, replacement or alignment."
+  },
+  {
+   "slug": "porsche-rim-repair-statement",
+   "unit_types": [
+    "passenger-car",
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Porsche",
+   "models": "All Porsche",
+   "resource_kind": "service_bulletin",
+   "title": "Porsche position statement: prohibition of Porsche rim repairs",
+   "source_url": "https://rts.i-car.com/images/pdf/oem-info/porsche/position-statements/73940.pdf",
+   "source_date": "Undated (I-CAR posted September 18, 2024)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Porsche position statement hosted on I-CAR's OEM information portal. Says only superficial paint damage on a rim may be repaired."
+  },
+  {
+   "slug": "hyundai-hv-battery-structural-damage-article",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Hyundai",
+   "models": "Hyundai electrified vehicles",
+   "resource_kind": "service_bulletin",
+   "title": "I-CAR article: Hyundai position statement on high-voltage battery inspection and replacement after structural damage",
+   "source_url": "https://rts.i-car.com/crn-2125.html",
+   "source_date": "May 22, 2024",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "I-CAR's summary of Hyundai's position statement on inspecting the high-voltage battery after structural damage, with damage signs and storage advice."
   }
  ]
 }
