@@ -11758,6 +11758,21 @@
    "source_url": "https://www.cityoftulsa.org/media/20689/tac-1177b-high-pressure-sewer-cleaner-vacuum.pdf",
    "source_date": "IFB issued November 18, 2022",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "nc-contract-22-06-0426-wheel-loader-model-list",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Case, Doosan, Hyundai, JCB, John Deere, Manitou, PB Loader",
+   "model": "Wheel loaders on contract 22-06-0426",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The wheel loader group of heavy equipment contract 22-06-0426 lists Case 21F, 121F, 221F and 321F and the 521G through 1121G, Doosan DL200 through DL580 in -5 and -7 series, Hyundai HL930A through HL980A with TM, XT and HD variants plus HL965 and HL975, JCB 407, 409, 411 HT and 417 HT, John Deere 744K, Manitou MLA-T 516-75 H telescoping and MLA 6-65 H-Z and 7-75 H-Z, and PB Loader L-100CT through L-250CT.",
+   "source_label": "Heavy equipment contract 22-06-0426, wheel loader group (posted on ncsheriffs.org)",
+   "source_url": "https://ncsheriffs.org/wp-content/uploads/Wheel-Loader-2.23.22.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25"
   }
  ]
 }

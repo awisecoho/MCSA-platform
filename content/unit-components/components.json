@@ -11093,6 +11093,22 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "City IFB spec naming Vactor as the only acceptable vacuum unit, covering chassis rating, debris body, water tank, pump, blower, boom and hose reel."
+  },
+  {
+   "slug": "nc-contract-22-06-0426-wheel-loader-models",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Contract 22-06-0426 wheel loader award (ncsheriffs.org)",
+   "models": "Case, Doosan, Hyundai, JCB, John Deere, Manitou and PB Loader wheel loaders",
+   "resource_kind": "spec_guide",
+   "title": "Heavy equipment contract 22-06-0426: wheel loader group award list",
+   "source_url": "https://ncsheriffs.org/wp-content/uploads/Wheel-Loader-2.23.22.pdf",
+   "source_date": "No date printed",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Award list for a heavy equipment contract posted on the North Carolina Sheriffs' Association site, giving the wheel loader makes and model numbers on contract."
   }
  ]
 }
