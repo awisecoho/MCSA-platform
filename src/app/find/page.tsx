@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { auth } from '@clerk/nextjs/server'
-import { BookOpen, FileText, ArrowRight, ExternalLink, Tag, Wrench } from 'lucide-react'
+import { BookOpen, FileText, ArrowRight, ExternalLink, Tag, Wrench, ClipboardCheck } from 'lucide-react'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 import UnitTypeSearch from '@/components/reference/UnitTypeSearch'
@@ -62,6 +62,7 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
   const entries = published.filter(e => e.category === type.category || mentionsUnitType(e, type))
   const signInHref = `/sign-in?redirect_url=${encodeURIComponent(`/find?type=${type.slug}`)}`
   const lookups = sourcesFor(type)
+  const checklistHref = `/find/checklist?type=${type.slug}`
 
   return (
     <div className="space-y-6">
@@ -69,6 +70,20 @@ async function UnitTypeResults({ type, signedIn }: { type: UnitType; signedIn: b
         <p className="text-sm text-gray-500">{categoryLabel(type.category)}</p>
         <h1 className="text-3xl font-bold text-[#063456]">{type.label}</h1>
       </div>
+
+      <Link
+        href={signedIn ? checklistHref : `/sign-in?redirect_url=${encodeURIComponent(checklistHref)}`}
+        className="flex items-center justify-between gap-3 bg-[#063456] text-white rounded-xl px-5 py-4 hover:bg-[#0a4773]"
+      >
+        <span className="flex items-center gap-3">
+          <ClipboardCheck className="w-6 h-6 text-amber-400" />
+          <span>
+            <span className="block font-semibold">On-site checklist</span>
+            <span className="block text-sm text-gray-200">Plates, each part in inspection order, required checks and recalls, with sources. Prints on paper.{signedIn ? '' : ' Sign in free to open it.'}</span>
+          </span>
+        </span>
+        <ArrowRight className="w-5 h-5 shrink-0" />
+      </Link>
 
       <section className="bg-white border border-gray-200 rounded-xl p-5 space-y-3">
         <h2 className="flex items-center gap-2 text-lg font-semibold text-[#063456]"><FileText className="w-5 h-5 text-amber-600" /> Data sources</h2>
