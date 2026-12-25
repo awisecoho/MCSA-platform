@@ -6503,6 +6503,81 @@
    "source_url": "https://www.fs.usda.gov/business/incident/static/checklists/2023/Tactical%20WT%20Incident%20Checklist.pdf",
    "source_date": "Updated 6/28/2023",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "east-trailer-vin-plate",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "East Manufacturing",
+   "model": "Platform, dump and refuse trailers",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "East Manufacturing's platform, dump and refuse trailer operation manuals each say the VIN plate is on the main chassis rail, roadside, directly to the rear of the landing gear.",
+   "source_label": "East Manufacturing trailer operation manuals",
+   "source_url": "https://eastmfg.com/wp-content/uploads/2023/04/East-Platform-Trailer-Operation-Manual.pdf",
+   "source_date": "Print code 8-22",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "east-platform-load-ratings",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "East Manufacturing",
+   "model": "Beast, Beast II, MMX",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "East's platform trailer manual rates 48 ft platforms on suitable spread air ride suspensions as follows. Beast: 52,000 lb concentrated in 4 ft, 60,000 lb in 10 ft, 90,000 lb distributed. Beast II: 65,000, 72,000 and 100,000 lb. MMX: 80,000, 89,000 and 145,000 lb distributed with added axles. Chain tiedown anchors are rated 6,600 lb, sliding tiedown hooks 7,200 lb and webbing winches 5,400 lb, and the manual says side rub rails are not anchor points.",
+   "source_label": "East Manufacturing platform trailers operation manual",
+   "source_url": "https://eastmfg.com/wp-content/uploads/2023/04/East-Platform-Trailer-Operation-Manual.pdf",
+   "source_date": "Print code 8-22",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "east-dump-trailer-tip-over",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "East Manufacturing",
+   "model": "Dump trailers",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "East's dump trailer manual says to dump only on firm, level ground with the rear of the trailer level side to side, to check for overhead power lines before raising the body, and to lower the body at once if the nose starts to lean. For underbody work it says to block an empty raised body with a crush-proof timber across both frame beams and never to block a loaded body.",
+   "source_label": "East Manufacturing dump trailers operation manual",
+   "source_url": "https://eastmfg.com/wp-content/uploads/2023/04/East-Dump-Trailer-Operation-Manual.pdf",
+   "source_date": "Not dated (posted April 2023)",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "wilson-trailer-plate-locations",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wilson Trailer",
+   "model": "Flatbed and Patriot self-unloader",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Wilson's flatbed owner's manual says the VIN is on the metal information plate near the road side landing gear, and the weight ratings are on the identification plate on the road side near the front. Wilson's self-unloader manual also puts the identification plate on the road side near the front.",
+   "source_label": "Wilson Trailer flatbed and self-unloader owner's manuals",
+   "source_url": "https://www.wilsontrailer.com/wp-content/uploads/pdfs/manuals/manual-flatbed-premier-roadbrute.pdf",
+   "source_date": "Revisions to 04-26",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "paratech-air-cushion-capacities",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Paratech",
+   "model": "A/K, B/K, C/K, D/K air cushions",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Paratech's manual (P/N 22-887071) rates its 14.5 psi rescue air cushions at 6,560 lb for the 24 in A/K, 10,252 lb for the 30 in B/K, 14,761 lb for the 36 in C/K and 26,241 lb for the 48 in D/K. Controller relief valves are preset at 14.5 psi. It says to crib as the lift goes up, never to work under a load held only by cushions, and never to run cushions without a safety controller.",
+   "source_label": "Paratech rescue air cushions manual P/N 22-887071 (copy on Shopify file host)",
+   "source_url": "https://cdn.shopify.com/s/files/1/0549/1798/8583/files/Operation-Manual-for-Rescue-Air-Cushions.pdf",
+   "source_date": "08 February 2016",
+   "checked_on": "2026-12-25"
   }
  ]
 }

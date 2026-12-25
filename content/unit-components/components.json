@@ -5808,6 +5808,102 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Inspection checklist for contracted tactical water tenders under the VIPR agreement program, posted on the US Forest Service site. Lists tender types by capacity and required pump, foam, spray bar and baffle items."
+  },
+  {
+   "slug": "east-platform-trailer-operation-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "East Manufacturing",
+   "models": "Platform trailers including Beast, Beast II and MMX",
+   "resource_kind": "manual",
+   "title": "East Manufacturing platform trailers operation manual (East-PlatOp)",
+   "source_url": "https://eastmfg.com/wp-content/uploads/2023/04/East-Platform-Trailer-Operation-Manual.pdf",
+   "source_date": "Print code 8-22",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "East operation manual for its aluminum platform trailers. Gives the VIN plate location, load distribution ratings for Beast, Beast II and MMX, tiedown working load limits and maintenance torques."
+  },
+  {
+   "slug": "east-dump-trailer-operation-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "East Manufacturing",
+   "models": "Dump trailers",
+   "resource_kind": "manual",
+   "title": "East Manufacturing dump trailers operation manual",
+   "source_url": "https://eastmfg.com/wp-content/uploads/2023/04/East-Dump-Trailer-Operation-Manual.pdf",
+   "source_date": "Not dated (posted April 2023)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "East operation manual for its end dump trailers. Covers the VIN plate location, dump site and tip-over safety, overhead line clearance and blocking a raised body for service."
+  },
+  {
+   "slug": "east-refuse-trailer-operation-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "East Manufacturing",
+   "models": "Refuse trailers, tipper and live floor",
+   "resource_kind": "manual",
+   "title": "East Manufacturing refuse trailers operation manual",
+   "source_url": "https://eastmfg.com/wp-content/uploads/2023/04/East-Refuse-Trailer-Operation-Manual.pdf",
+   "source_date": "Not dated (posted April 2023)",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "East operation manual for refuse trailers unloaded on a tipping platform or through a live floor. Covers the VIN plate location, loading and unloading."
+  },
+  {
+   "slug": "wilson-flatbed-owners-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Wilson Trailer Company",
+   "models": "Flatbed trailers (Premier and RoadBrute manual)",
+   "resource_kind": "manual",
+   "title": "Wilson Trailer flatbed trailer owner's manual",
+   "source_url": "https://www.wilsontrailer.com/wp-content/uploads/pdfs/manuals/manual-flatbed-premier-roadbrute.pdf",
+   "source_date": "Revisions to 04-26",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Wilson owner's manual for its flatbed trailers. Covers the VIN and identification plates, load securement, operation and maintenance."
+  },
+  {
+   "slug": "wilson-patriot-self-unloader-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Wilson Trailer Company",
+   "models": "Patriot self-unloader (belt) trailer",
+   "resource_kind": "manual",
+   "title": "Wilson Trailer self-unloader trailer owner's manual",
+   "source_url": "https://www.wilsontrailer.com/wp-content/uploads/pdfs/manuals/grain-om-belt.pdf",
+   "source_date": "Revisions to 04-24",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Wilson owner's manual for the Patriot belt self-unloader trailer. Covers the identification plate, conveyor and door operation and unloading safety."
+  },
+  {
+   "slug": "paratech-rescue-air-cushions-manual",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "Paratech",
+   "models": "A/K to D/K medium pressure rescue air cushions",
+   "resource_kind": "manual",
+   "title": "Paratech operation manual for rescue air cushions, series A/K to D/K (P/N 22-887071)",
+   "source_url": "https://cdn.shopify.com/s/files/1/0549/1798/8583/files/Operation-Manual-for-Rescue-Air-Cushions.pdf",
+   "source_date": "08 February 2016",
+   "checked_on": "2026-12-25",
+   "source_status": "read",
+   "note": "Paratech operation manual for medium pressure (14.5 psi) rescue lifting cushions, from a copy on a Shopify file host. Lists cushion part numbers, diameters and lift capacities, and the controller and cribbing rules."
   }
  ]
 }
