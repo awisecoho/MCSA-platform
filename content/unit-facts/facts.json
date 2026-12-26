@@ -24581,6 +24581,66 @@
    "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2968",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "utility-trailer-vin-positions-1-5",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility Trailer Manufacturing",
+   "model": "Utility trailers: vans, flats, chassis, dollies, lowbeds and Tautliners (semi and full trailers)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Utility Trailer's VIN breakdown (SB-01-003, rev. 2017) starts with 1 for USA or 3 for Mexico, then UY (UTM Trailer) or UT (UTM Mexico), then a body type letter (V van, F flat, C chassis, D dolly, L lowbed, T Tautliner), then the line (S semi trailer, F full trailer, D dolly). Plant letters include C California, U Utah, A Alabama, M Marion Va, P Paragould Ar, G Gladespring Va, and 8 for Mexico.",
+   "source_label": "Utility Trailer bulletin SB-01-003",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10117900-9999.pdf",
+   "source_date": "08/18/2017",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "great-dane-23v852-champion-decal-vin",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Great Dane",
+   "model": "2023 Great Dane Champion trailers",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "On 2023 Great Dane Champion trailers in recall 23V-852, the certification decal listed a VIN with the wrong length indicator and check digit. The fix is a replacement decal placed over the original and covering it completely.",
+   "source_label": "Great Dane recall 23V-852 notice",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCMN-23V852-6246.pdf",
+   "source_date": "01/12/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "great-dane-support-gear-lube",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Great Dane",
+   "model": "Great Dane van and platform trailers",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Great Dane's van and platform trailer maintenance manual says to lubricate the support gear (landing gear) once in the first six months of use and every twelve months after that.",
+   "source_label": "Great Dane maintenance manual 42101401",
+   "source_url": "https://greatdane.com/great-dane-maintenance-manual",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "great-dane-suspension-bolt-retorque",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Great Dane",
+   "model": "Great Dane van and platform trailers",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Great Dane's van and platform trailer maintenance manual says to re-torque suspension bolts at regular intervals not to exceed 25,000 miles, and to check brake adjustment every 15,000 miles or at least twice a year.",
+   "source_label": "Great Dane maintenance manual 42101401",
+   "source_url": "https://greatdane.com/great-dane-maintenance-manual",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

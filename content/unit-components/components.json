@@ -24398,6 +24398,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Vehicle specification page hosted by the Washington State Department of Enterprise Services for the 2025 Chevrolet Express Commercial Cutaway (CG33503) on a 139 in wheelbase. Lists standard GVWR and engine and notes the YF2 Ambulance Package restriction; it does not list what the package includes."
+  },
+  {
+   "slug": "utility-sb-01-003-trailer-vin-breakdown",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Utility Trailer Manufacturing",
+   "models": "Utility trailers: vans, flats, chassis, dollies, lowbeds and Tautliners (semi and full trailers)",
+   "resource_kind": "service_bulletin",
+   "title": "Utility Trailer service bulletin SB-01-003: Trailer Vehicle Identification Number (VIN) and New Serial (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10117900-9999.pdf",
+   "source_date": "08/18/2017",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Utility Trailer bulletin SB-01-003, issued March 30, 2009 and revised August 18, 2017, filed with NHTSA. Breaks down the trailer VIN after Utility added its Mexico plant: country, maker and product code, body type, line, axle count, length, check digit, model year, plant and unit number. The layout of the later positions is hard to read, so this entry keeps to the parts stated plainly."
+  },
+  {
+   "slug": "great-dane-23v852-champion-cert-decal",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "2023 Great Dane Champion trailers",
+   "resource_kind": "service_bulletin",
+   "title": "Great Dane owner notice, NHTSA recall 23V-852: Champion trailer certification decal VIN error",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2023/RCMN-23V852-6246.pdf",
+   "source_date": "01/12/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Great Dane owner notice for NHTSA recall 23V-852 on 2023 Champion trailers. The certification decals show the wrong VIN, so the trailers do not meet 49 CFR Part 567; Great Dane ships replacement decals to install over the originals."
+  },
+  {
+   "slug": "great-dane-maintenance-manual-42101401-support-gear",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "Great Dane",
+   "models": "Great Dane van and platform trailers",
+   "resource_kind": "manual",
+   "title": "Great Dane Maintenance Manual for Van and Platform Trailers (part no. 42101401)",
+   "source_url": "https://greatdane.com/great-dane-maintenance-manual",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Great Dane maintenance manual for van and platform trailers, part no. 42101401, with a preventive maintenance schedule and sections on brakes, wheel ends, suspensions, axle alignment, upper coupler and kingpin, support gear, rear impact guard, doors, floors and insulated trailers. No publication date is given."
+  },
+  {
+   "slug": "great-dane-maintenance-manual-42101401-suspension",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Great Dane",
+   "models": "Great Dane van and platform trailers",
+   "resource_kind": "manual",
+   "title": "Great Dane Maintenance Manual for Van and Platform Trailers (part no. 42101401): suspensions and running gear",
+   "source_url": "https://greatdane.com/great-dane-maintenance-manual",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Suspensions and running gear section of Great Dane's van and platform trailer maintenance manual, part no. 42101401, with the preventive maintenance schedule that sets brake checks every 15,000 miles or twice a year. No publication date is given."
   }
  ]
 }
