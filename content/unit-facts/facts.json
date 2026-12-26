@@ -22811,6 +22811,81 @@
    "source_url": "https://www.mass.gov/doc/2021-model-s-emergency-response-guide/download",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "paccar-25v569-display-blue-screen",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Kenworth (PACCAR)",
+   "model": "T680, T880 and W990 with EMUX and no factory-enabled custom gauge, 2024 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "PACCAR recall 25V569 (October 2025) covers 2024 to 2026 Kenworth T680, T880 and W990 tractors with EMUX and no custom gauge set, whose 15-inch display can go to a blue recovery screen and lose the speedometer and warnings; the fix is display software 16.17-2 or later.",
+   "source_label": "NHTSA recall report 25V569",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V569-4457.pdf",
+   "source_date": "10/27/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "international-25v817-ec80-abs",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "International Motors",
+   "model": "RH (2022 to 2023), LoneStar (2016 to 2023), LT (2018 to 2023) and HX (2023 to 2026) tractors with the Bendix EC80 ABS controller",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "International recall 25V817 (November 2025) covers RH, LoneStar, LT and HX tractors with the Bendix EC80 ABS controller, which can mishandle trailer signals on a noisy power line, most likely when towing more than one trailer, and make ABS, traction or stability control fault; the fix reprograms the EC80.",
+   "source_label": "NHTSA recall report 25V817",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V817-0909.pdf",
+   "source_date": "11/25/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "international-25v781-hsa-valve",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "International Motors",
+   "model": "RH (2024 to 2025) and LT (2023 to 2026) tractors with Hill Start Assist valve 4223451C1",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "International recall 25V781 (November 2025) covers 2024 to 2025 RH and 2023 to 2026 LT tractors whose Hill Start Assist valve exhaust port, outside the frame, can clog with ice and debris and keep the service brakes applied; the fix reroutes the valve exhaust to another spot.",
+   "source_label": "NHTSA recall report 25V781",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V781-8766.pdf",
+   "source_date": "11/13/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "international-26v294-hv-air-line",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "International Motors",
+   "model": "HV with walking beam multi-leaf suspension and 4-channel ABS, 2026 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "International recall 26V294 (May 2026) covers 2026 and 2027 HV trucks with walking beam multi-leaf suspension and 4-channel ABS whose brakes can release slower than FMVSS 121 allows, with no warning; the fix replaces the 5/8 inch air line with a 3/4 inch line.",
+   "source_label": "NHTSA recall report 26V294",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V294-7280.pdf",
+   "source_date": "05/14/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ic-bus-26v111-brake-line",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus (International Motors)",
+   "model": "IC Bus CESB, 2023 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "International recall 26V111 (February 2026) covers 2023 to 2027 IC Bus CESB school buses whose secondary master cylinder brake line retainer may deform and let the line touch the steering shaft, causing a leak and a soft pedal; the fix inspects and replaces the line if damaged and replaces all retainers.",
+   "source_label": "NHTSA recall report 26V111",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V111-4068.pdf",
+   "source_date": "02/26/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }

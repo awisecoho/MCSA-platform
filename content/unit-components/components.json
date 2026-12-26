@@ -22478,6 +22478,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Tesla emergency response guide (TESLA-202101-001, version 01) for the 2021 and later Model S, with the 400 V floor battery, First Responder Loop, no-cut zones, fire water needs and towing rules. No publication date is printed."
+  },
+  {
+   "slug": "paccar-25v569-kenworth-15in-display",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth (PACCAR)",
+   "models": "T680, T880 and W990 with EMUX and no factory-enabled custom gauge, 2024 to 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V569 (PACCAR): Kenworth 15-inch digital display recovery mode",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V569-4457.pdf",
+   "source_date": "10/27/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "PACCAR defect report to NHTSA for 2024 to 2026 Kenworth tractors whose 15-inch digital display can go to a blue recovery screen and lose the speedometer and warnings. The report ties it to the same software fix as recall 25V436."
+  },
+  {
+   "slug": "international-25v817-bendix-ec80-plc",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "International Motors",
+   "models": "RH (2022 to 2023), LoneStar (2016 to 2023), LT (2018 to 2023) and HX (2023 to 2026) tractors with the Bendix EC80 ABS controller",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V817 (International Motors): Bendix EC80 ABS controller trailer signal handling",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V817-0909.pdf",
+   "source_date": "11/25/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "International defect report to NHTSA for tractors and trucks with the Bendix EC80 ABS controller, whose power line carrier function can mishandle trailer ABS signals. The report also lists MV, 8600 and 7600 trucks and the HV, which are not tractors."
+  },
+  {
+   "slug": "international-25v781-hsa-valve-exhaust",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Brakes",
+   "maker": "International Motors",
+   "models": "RH (2024 to 2025) and LT (2023 to 2026) tractors with Hill Start Assist valve 4223451C1",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V781 (International Motors): Hill Start Assist valve exhaust port",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V781-8766.pdf",
+   "source_date": "11/13/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "International defect report to NHTSA for RH and LT tractors whose Hill Start Assist valve, mounted outside the frame, can clog with ice and debris. It notes that recall 25V501 adds an inspection to decide whether the valve needs moving."
+  },
+  {
+   "slug": "international-26v294-hv-brake-release-timing",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "International Motors",
+   "models": "HV with walking beam multi-leaf suspension and 4-channel ABS, 2026 to 2027",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V294 (International Motors): HV brake release timing",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V294-7280.pdf",
+   "source_date": "05/14/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "International defect report to NHTSA for 2026 and 2027 HV trucks with walking beam suspension and 4-channel ABS that do not meet the FMVSS 121 brake release timing rule."
+  },
+  {
+   "slug": "ic-bus-26v111-cesb-brake-line-retainer",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Bus",
+   "maker": "IC Bus (International Motors)",
+   "models": "IC Bus CESB, 2023 to 2027",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V111 (International Motors): IC Bus CESB brake line retainer",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V111-4068.pdf",
+   "source_date": "02/26/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "International defect report to NHTSA for 2023 to 2027 IC Bus CESB school buses that may have the wrong mounting hardware on a brake line retainer, letting the line rub the steering shaft."
   }
  ]
 }
