@@ -23936,6 +23936,66 @@
    "source_url": "https://www.rdoequipment.com/resources/blogs/what-you-need-to-know-about-undercarriage-inspections-for-heavy-equipment",
    "source_date": "09/30/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "geneva-ascendant-110-body-compartments",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Ascendant 110 ft single-axle aerial platform quint on Enforcer, aluminum body (Geneva IL, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Geneva's 2021 Pierce proposal lists an aluminum body with lap-door side compartments and D handles, a Gortite roll-up rear compartment door, and ground ladders stored at the rear, run through the right-side front body on slide-out ladder slides.",
+   "source_label": "City of Geneva agenda copy",
+   "source_url": "https://www.geneva.il.us/Archive.aspx?ADID=2468",
+   "source_date": "02/16/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "jefferson-county-sign-truck-axles",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Jefferson County (chassis make not named)",
+   "model": "Cab chassis for sign truck, stake flat application, 232 in. wheelbase, Cummins L9 (Jefferson County spec, 2026; chassis make not named)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Jefferson County's 2026 sign truck spec lists a Meritor MFS-12-122A 12,000 lb set-back front axle and a Dana Spicer S140 21,000 lb single reduction rear axle with 4.56 gearing on 21,000 lb rear air ride, with 29,000 lb GVWR requested.",
+   "source_label": "Jefferson County spec copy",
+   "source_url": "https://apps.jeffersoncountywi.gov/jc/rfp/pdf/UserFiles/RFP/2025/Crew%20Cab%20Chassis%20Truck/2026%20Sign%20Truck%20Cab%20Chassis%20Spec.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "develon-excavator-hydraulic-intervals",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "DEVELON",
+   "model": "DEVELON mid-size crawler excavators (general guidance, no model named)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "DEVELON says most mid-size crawler excavator makers call for hydraulic oil changes every 2,000 hours and filters every 500 to 1,000 hours, that filters are replaced and never cleaned and reused, and that oil above 180 F can signal overheating.",
+   "source_label": "DEVELON article",
+   "source_url": "https://na.develon-ce.com/en/news-stories/the-cutting-edge/how-to-maintain-an-excavators-hydraulic-system",
+   "source_date": "11/25/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cat-938-hydraulic-inspection-steps",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "938 wheel loader (shown; Cat says similar parts apply to any Cat machine)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Cat says to park on dry level ground, lower implements, lock out hydraulics, listen at startup for whining or grinding that can mean pump cavitation or a failed bearing, then cycle the levers with the key on to release pressure and let parts cool before checking hoses.",
+   "source_label": "Caterpillar article",
+   "source_url": "https://cat.com/en_US/blog/hydraulic-system-inspection-steps.html",
+   "source_date": "10/25/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }

@@ -23710,6 +23710,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "RDO Equipment dealer article by a customer service advisor (September 30, 2024) on undercarriage inspections for dozers and excavators. It points to the John Deere Expert App for specs and gives no wear limits."
+  },
+  {
+   "slug": "geneva-il-pierce-ascendant-110-quint-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Body",
+   "maker": "Pierce Manufacturing",
+   "models": "Ascendant 110 ft single-axle aerial platform quint on Enforcer, aluminum body (Geneva IL, 2021)",
+   "resource_kind": "spec_guide",
+   "title": "City of Geneva IL: agenda item and Pierce proposal for a 110 ft Ascendant quint (February 2021)",
+   "source_url": "https://www.geneva.il.us/Archive.aspx?ADID=2468",
+   "source_date": "02/16/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Geneva, Illinois fire department agenda item (February 16, 2021) with the dealer's Pierce proposal (December 31, 2020) for a 110 ft Ascendant single-axle platform quint on an Enforcer chassis, bought through HGAC. The body alloy and panel thickness are not given. Prices are left out."
+  },
+  {
+   "slug": "jefferson-county-2026-sign-truck-cab-chassis",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Axles",
+   "maker": "Jefferson County (chassis make not named)",
+   "models": "Cab chassis for sign truck, stake flat application, 232 in. wheelbase, Cummins L9 (Jefferson County spec, 2026; chassis make not named)",
+   "resource_kind": "spec_guide",
+   "title": "Jefferson County: 2026 cab chassis for sign truck specification",
+   "source_url": "https://apps.jeffersoncountywi.gov/jc/rfp/pdf/UserFiles/RFP/2025/Crew%20Cab%20Chassis%20Truck/2026%20Sign%20Truck%20Cab%20Chassis%20Spec.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Jefferson County specification for a cab chassis for a sign truck, posted on the Jefferson County WI site with a 2026 header and no issue date. The title says sign truck while the application line says stake flat, and the doc does not explain the difference. No chassis maker is named."
+  },
+  {
+   "slug": "develon-excavator-hydraulic-maintenance-2025",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Hydraulics",
+   "maker": "DEVELON",
+   "models": "DEVELON mid-size crawler excavators (general guidance, no model named)",
+   "resource_kind": "service_bulletin",
+   "title": "DEVELON: How to maintain an excavator's hydraulic system (November 2025)",
+   "source_url": "https://na.develon-ce.com/en/news-stories/the-cutting-edge/how-to-maintain-an-excavators-hydraulic-system",
+   "source_date": "11/25/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "DEVELON article by its heavy excavator product manager (November 25, 2025) on hydraulic care for mid-size crawler excavators. It names no model and sends readers to the owner's manual for pressure specs."
+  },
+  {
+   "slug": "cat-hydraulic-system-inspection-steps-2024",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Hydraulics",
+   "maker": "Caterpillar",
+   "models": "938 wheel loader (shown; Cat says similar parts apply to any Cat machine)",
+   "resource_kind": "service_bulletin",
+   "title": "Caterpillar: How to inspect your Cat equipment hydraulics (October 2024)",
+   "source_url": "https://cat.com/en_US/blog/hydraulic-system-inspection-steps.html",
+   "source_date": "10/25/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Caterpillar blog article (October 25, 2024) with a video on a 938 wheel loader showing a hydraulic walk-around. It sends readers to the Operation and Maintenance Manual for safety steps."
   }
  ]
 }
