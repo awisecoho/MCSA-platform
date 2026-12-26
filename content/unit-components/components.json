@@ -25044,6 +25044,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Cummins operator manual 0983-0103 Issue 15 (December 2018) for the HDZAA diesel Onan generator set for RVs, hosted by Forest River: nameplate, oil type and capacity, change intervals, diesel fuel grades and carbon monoxide warnings. The manual gives two different first oil change times (20 hours and 50 hours), so that detail is left out here."
+  },
+  {
+   "slug": "wa-des-2026-ford-f650-diesel-cab-chassis",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Axles",
+   "maker": "Ford",
+   "models": "2026 F650 diesel 2WD cab and chassis, 26,000 lb GVWR, 158 in. wheelbase, 84 in. CA",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES contract 28423 vehicle spec 2026-10002-0001: 2026 Ford F650 diesel 2WD cab and chassis",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2852",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Washington State Department of Enterprise Services contract 28423 (Trucks-Heavy Duty, Class 7) vehicle specification 2026-10002-0001 for a 2026 Ford F650 diesel 2WD cab and chassis at 26,000 lb GVWR: wheelbase and CA, front and rear axle makes and ratings, axle ratio, suspension, engine and transmission."
+  },
+  {
+   "slug": "la-170-000h-van-body-box-truck-2023",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Louisiana bid spec (Freightliner M2-106 representative)",
+   "models": "Class 6 single axle cab and chassis, 25,500 lb GVWR, with 20 ft dry van body and liftgate",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana Equipment Specification 170-000H: truck, cab and chassis, 25,500 lb GVWR, with van body and liftgate (RFx 3000022416)",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8357300-02.pdf",
+   "source_date": "10/24/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "State of Louisiana Equipment Specification 170-000H, revised 10/24/2023 (RFx 3000022416), for a Class 6 single axle box truck at 25,500 lb GVWR with a dry van body and liftgate, using a Freightliner M2-106 and a Lyncoach body as representative models: axle ratings, air ride rear suspension, van body size and liftgate."
   }
  ]
 }

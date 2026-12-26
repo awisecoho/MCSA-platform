@@ -25172,6 +25172,36 @@
    "source_url": "https://forestriverinc.com/files/Component-Manuals/Generator/Onan%20-%20Generator%20Model%20HDZAA%20(A-E)%20Operator%20Manual.pdf",
    "source_date": "12/2018",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "wa-des-2026-f650-axles",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Ford",
+   "model": "2026 F650 diesel 2WD cab and chassis, 26,000 lb GVWR, 158 in. wheelbase, 84 in. CA",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington DES lists the 2026 Ford F650 diesel cab and chassis at 26,000 lb GVWR with a Dana D-850F 8,500 lb front axle, a Dana S14-140 17,500 lb rear axle with a 6.14 ratio, a 158 in. wheelbase and 84 in. CA, and a 19,000 lb rear multi-leaf spring with 4,500 lb auxiliary springs.",
+   "source_label": "Washington DES vehicle spec 2026-10002-0001",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2852",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "la-170-000h-van-body-dims",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Louisiana bid spec (Freightliner M2-106 representative)",
+   "model": "Class 6 single axle cab and chassis, 25,500 lb GVWR, with 20 ft dry van body and liftgate",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana spec 170-000H calls for a 20 ft 0 in. long, 96 in. wide and 96 in. high dry van body on a 25,500 lb GVWR chassis with an 8,000 lb front axle and a 17,500 lb single speed air ride rear axle, plus a Thieman TVLR 30A-AL or equal 3,000 lb liftgate with a 90 in. by 72 in. platform.",
+   "source_label": "Louisiana spec 170-000H (box truck)",
+   "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8357300-02.pdf",
+   "source_date": "10/24/2023",
+   "checked_on": "2026-12-26"
   }
  ]
 }
