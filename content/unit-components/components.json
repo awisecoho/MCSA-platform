@@ -24094,6 +24094,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "FDA medical device recall record Z-1990-2016, Class 2, initiated by Stryker May 5, 2016 and posted June 14, 2016, for Power-PRO XT, IT and TL powered ambulance cots distributed nationwide. The record text is cut off in the source. Contact details are left out. Quantities, serial and lot details are left out."
+  },
+  {
+   "slug": "mack-bbi-section-6-axle-suspension-2023",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Mack Trucks",
+   "models": "PI/CHU, AN/CXU, GR/GU, TD, LR and TE/MRU chassis; Mack air, m-Ride, Maxlite, Camelback, Hendrickson, Neway, Chalmers, Ridewell",
+   "resource_kind": "body_builder",
+   "title": "Mack body builder instructions, Section 6: Axle and Suspension (8.2023)",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2023/mack-section-6-axle-and-suspension-new.pdf",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Mack Trucks body builder instructions Section 6, Axle and Suspension, dated August 2023 (USA173816842). Covers Mack and supplier rear suspensions for trucks and tractors, ride heights by frame, tandem and Tridrive capacities and axle ratings. Part of the suspension table is garbled in the source, so axle rating details are left out."
+  },
+  {
+   "slug": "freightliner-sb-32-24-airliner-height",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Freightliner",
+   "models": "AirLiner rear suspension on Cascadia, Columbia, Century Class, Coronado, Argosy, FLD, Business Class M2 and other models",
+   "resource_kind": "service_bulletin",
+   "title": "Freightliner service bulletin 32-24: AirLiner suspension height measurement (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10140648-9999.pdf",
+   "source_date": "04/26/2017",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Freightliner service bulletin 32-24, AirLiner Suspension Height Measurement, dated April 26, 2017 and marked canceled, filed with NHTSA. Covers measuring and setting AirLiner ride height, including the 1997 height-control valve change and the 2001 axle stop change."
+  },
+  {
+   "slug": "holland-fifth-wheel-cold-weather-sb",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "Holland FW35 and FW33 series fifth wheels",
+   "resource_kind": "service_bulletin",
+   "title": "SAF-Holland service bulletin XL-FW20230SB Rev A: cold weather fifth wheel inspection and maintenance",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW20230SB-en-US%20Rev%20A_Service%20Bulletin_Holland%20Fifth%20Wheel_Winterization.pdf",
+   "source_date": "11/05/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland service bulletin XL-FW20230SB-en-US Rev A, dated November 5, 2024, with cold weather inspection and maintenance tips for Holland fifth wheels on tractors, naming the FW35 and FW33 series."
   }
  ]
 }

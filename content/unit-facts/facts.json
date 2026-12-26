@@ -24296,6 +24296,51 @@
    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=146747",
    "source_date": "06/14/2016",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mack-bbi-air-ride-height",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Mack Trucks",
+   "model": "PI/CHU, AN/CXU, GR/GU, TD, LR and TE/MRU chassis; Mack air, m-Ride, Maxlite, Camelback, Hendrickson, Neway, Chalmers, Ridewell",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mack's 2023 body builder Section 6 gives a Mack air suspension ride height of 210 mm (8.27 in) plus or minus 5 mm on RRH-200 frames and 193 mm (7.6 in) on RRH-180 frames, and rates the 6x4 tandem at 46,000 lb and the 8x6 Tridrive at 76,000 lb.",
+   "source_label": "Mack body builder Section 6",
+   "source_url": "https://www.macktrucks.com/media/files/body-builder/2023/mack-section-6-axle-and-suspension-new.pdf",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "freightliner-airliner-height-tractor",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Freightliner",
+   "model": "AirLiner rear suspension on Cascadia, Columbia, Century Class, Coronado, Argosy, FLD, Business Class M2 and other models",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Freightliner bulletin 32-24 says to unhitch the trailer before checking AirLiner ride height on a tractor, and warns that height out of spec changes driveline angles, which can wear the driveline, damage transmission synchronizers and make it hard to back under a trailer.",
+   "source_label": "Freightliner bulletin 32-24, NHTSA copy",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10140648-9999.pdf",
+   "source_date": "04/26/2017",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "holland-fifth-wheel-winter-throat",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Holland FW35 and FW33 series fifth wheels",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "SAF-Holland's 2024 cold weather bulletin says not to couple a fifth wheel with snow, ice or debris in the throat, notes that below 0 F lubricants can thicken and bind the lock, and calls for lubricating the lock every 3 months or 30,000 miles and cleaning it every 6 months or 60,000 miles.",
+   "source_label": "SAF-Holland bulletin XL-FW20230SB",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW20230SB-en-US%20Rev%20A_Service%20Bulletin_Holland%20Fifth%20Wheel_Winterization.pdf",
+   "source_date": "11/05/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }
