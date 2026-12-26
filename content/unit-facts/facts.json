@@ -23096,6 +23096,51 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V145-9802.pdf",
    "source_date": "03/13/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-26v012-block-heater-short",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "Focus RS, 2016 to 2018 (passenger cars in this report)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Ford recall 26V012 (May 2026) covers 2016 to 2018 Focus RS passenger cars whose engine block heater can leak coolant at cracked solder joints and short, with an underhood fire risk; signs include coolant spots, lost cabin heat, overheating and smoke. Dealers replace the heater or plug the port and remove the cord.",
+   "source_label": "NHTSA recall report 26V012",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V012-0381.pdf",
+   "source_date": "05/12/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-26v205-mustang-circlips",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Ford",
+   "model": "Mustang with the 2.3L engine, 2026 (passenger car in this report)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Ford recall 26V205 (March 2026) covers 2026 Mustang passenger cars with the 2.3L engine whose piston pin circlips may be missing or misinstalled, which can wreck the engine and cause loss of power; a knock that grows louder can be a sign. Dealers inspect and replace the long block if needed.",
+   "source_label": "NHTSA recall report 26V205",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V205-4042.pdf",
+   "source_date": "03/31/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-25v863-park-module",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "Mustang Mach-E (2024 to 2026) and F-150 Lightning (2022 to 2026), battery-electric",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Ford recall 25V863 covers battery-electric Mustang Mach-E (2024 to 2026) and F-150 Lightning (2022 to 2026) whose Gen 2 Integrated Park Module pawl can bind, so the vehicle may not lock in Park and could roll if the electric park brake does not set; signs are no lit P and a wrench light. The fix is a software update, by dealer or over the air.",
+   "source_label": "NHTSA recall report 25V863",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V863-5550.pdf",
+   "source_date": "02/17/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }

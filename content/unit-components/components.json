@@ -22798,6 +22798,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Nissan defect report to NHTSA for 2026 Kicks and Sentra front seats with a weak laser weld on the recliner hook bracket, which may not meet the FMVSS rules on seat adjustment, belt anchorages and head restraints."
+  },
+  {
+   "slug": "ford-26v012-block-heater",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Ford",
+   "models": "Focus RS, 2016 to 2018 (passenger cars in this report)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V012 (Ford): engine block heater coolant leak and short circuit",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V012-0381.pdf",
+   "source_date": "05/12/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford defect report to NHTSA for engine block heaters whose solder joints can crack and leak coolant into the power cord joint. It lists the 2016 to 2018 Focus RS as a passenger car and also covers 2019 and 2024 Explorer, which it types as a multipurpose passenger vehicle."
+  },
+  {
+   "slug": "ford-26v205-mustang-piston-circlips",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Ford",
+   "models": "Mustang with the 2.3L engine, 2026 (passenger car in this report)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V205 (Ford): 2.3L engine piston pin circlips",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V205-4042.pdf",
+   "source_date": "03/31/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford defect report to NHTSA for 2.3L engines that may have missing or misinstalled piston pin circlips. It lists the 2026 Mustang as a passenger car and also covers the 2026 Explorer, which it types as a multipurpose passenger vehicle."
+  },
+  {
+   "slug": "ford-25v863-integrated-park-module",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Vehicle",
+   "maker": "Ford",
+   "models": "Mustang Mach-E (2024 to 2026) and F-150 Lightning (2022 to 2026), battery-electric",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 25V863 (Ford): Gen 2 Integrated Park Module may not lock in Park",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V863-5550.pdf",
+   "source_date": "02/17/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford defect report to NHTSA for battery-electric Mustang Mach-E and F-150 Lightning, plus the 2025 to 2026 Maverick hybrid, whose Gen 2 Integrated Park Module can bind and fail to lock in Park, which may not meet FMVSS 114."
   }
  ]
 }
