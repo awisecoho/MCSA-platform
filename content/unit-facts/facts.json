@@ -22053,6 +22053,81 @@
    "source_url": "https://bmw.ca/content/dam/bmw/marketCA/bmw_ca/FirstresponderPDFS/VUL-REK-P-G70_BEVE_en-GB.pdf.asset.1729866885943.pdf",
    "source_date": "From 06/2022",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-mach-e-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "Mustang Mach-E, 2021 and later",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Ford's Mustang Mach-E guide (04/2025) says the 8th VIN character marks the vehicle as electric and the high-voltage battery is 400 V; to shut it down, crews remove the under-hood center cover and left trim panel to reach the low voltage service disconnect, then cut it when time is short or unplug it otherwise, and cut or move aside the 12 V negative cable, which also disables the airbags.",
+   "source_label": "Ford Mach-E guide (04/2025)",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_Mustang_Mach-E_Rescue_Card_v0725.pdf",
+   "source_date": "04/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "audi-q4-e-tron-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Audi",
+   "model": "Q4 e-tron and Q4 Sportback e-tron, from 2021",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Audi's Q4 e-tron rescue sheet (10/2021) gives a 400 V battery and three ways to shut off high voltage: pull the red tab and black connector under the hood, pull the fuse behind the cover next to the steering column, or separate the cable at the yellow label under the cargo floor; after an airbag deployment the system shuts off by itself and is de-energized about 20 seconds later.",
+   "source_label": "Audi rescue sheet (10/2021), Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/2022-audiq4e-tron/download",
+   "source_date": "10/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "audi-e-tron-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Audi",
+   "model": "e-tron electric SUV, from 2019",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Audi's e-tron rescue sheet (steps marked from 2019) puts the high-voltage emergency disconnect under the hood on the left next to the plenum panel, with a second disconnect tab in the fuse box under the trunk cargo floor; the 12 V battery is under a cover next to the plenum panel, and pressing START-STOP with the brake pedal down can make the car ready to drive.",
+   "source_label": "Audi rescue sheet (2019 on), Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/audietronsuvev2019/download",
+   "source_date": "Undated (steps marked from 2019)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "chevrolet-volt-2016-12v-cut",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Volt extended range electric, 2016 (host lists 2016 to 2019)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The 2016 Chevrolet Volt rescue sheet (RSN 1G1-201601) says to turn the ignition off, remove the key and double-cut all positive 12 V cables at the yellow tape behind the storage cover on the left side of the rear compartment, then wait at least 10 seconds for airbag reserve energy to drain; the 360 V battery is sealed and isolated from the chassis.",
+   "source_label": "Chevrolet Volt rescue sheet, Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/chevrolet-volt-erev-2016-2019/download",
+   "source_date": "Undated (version 03)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hyundai-tucson-phev-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "Tucson Plug-in Hybrid (host lists 2022 model year)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Hyundai's Tucson Plug-in Hybrid guide says to treat every Tucson as a hybrid; the 360 V, 13.8 kWh battery is under the floor, and if a normal power down fails crews pull the IG1 and IG2 fuses or relays in the engine room fuse box, then unplug the service interlock on the right side of the engine room or cut its wire at the yellow label, and wait over 5 minutes.",
+   "source_label": "Hyundai Tucson PHEV guide, Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-tucson-plug-in-hybrid-2022my/download",
+   "source_date": "Undated (host lists 2022 model year)",
+   "checked_on": "2026-12-26"
   }
  ]
 }

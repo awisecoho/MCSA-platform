@@ -21670,6 +21670,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "BMW rescue sheet for the i7 electric sedan: high-voltage shutoff, 12 V battery locations and firefighting distances. This copy is posted by BMW Canada."
+  },
+  {
+   "slug": "ford-mustang-mach-e-rescue-card-2021-2025",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "Mustang Mach-E, 2021 and later",
+   "resource_kind": "manual",
+   "title": "Ford Mustang Mach-E emergency response guide (rescue card v0725)",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2021-2025_Mustang_Mach-E_Rescue_Card_v0725.pdf",
+   "source_date": "04/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford emergency response guide for the Mustang Mach-E electric SUV: identifying it, high-voltage shutdown steps for 2021 to 2024 and 2025 models, 12 V disconnect, airbags and firefighting."
+  },
+  {
+   "slug": "audi-q4-e-tron-rescue-sheet-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Audi",
+   "models": "Q4 e-tron and Q4 Sportback e-tron, from 2021",
+   "resource_kind": "manual",
+   "title": "Audi Q4 e-tron rescue sheet (rds_au_316_001_nar), copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/2022-audiq4e-tron/download",
+   "source_date": "10/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Audi rescue sheet for the Q4 e-tron electric SUV: three ways to shut off the high-voltage system, charging cable release, firefighting and towing. This copy is posted by Massachusetts for fire academy training."
+  },
+  {
+   "slug": "audi-e-tron-suv-rescue-sheet-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Audi",
+   "models": "e-tron electric SUV, from 2019",
+   "resource_kind": "manual",
+   "title": "Audi e-tron SUV rescue sheet, copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/audietronsuvev2019/download",
+   "source_date": "Undated (steps marked from 2019)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Audi rescue sheet for the e-tron electric SUV: immobilizing the car, front and trunk high-voltage disconnects, the 12 V battery and the charging cable. This copy is posted by Massachusetts for fire academy training."
+  },
+  {
+   "slug": "chevrolet-volt-2016-rescue-sheet-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Chevrolet",
+   "models": "Volt extended range electric, 2016 (host lists 2016 to 2019)",
+   "resource_kind": "manual",
+   "title": "Chevrolet Volt first responder rescue sheet (RSN 1G1-201601, version 03), copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/chevrolet-volt-erev-2016-2019/download",
+   "source_date": "Undated (version 03)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Rescue sheet for the second generation Chevrolet Volt: disabling 12 V power, airbag reserve energy, the 360 V battery, firefighting and water immersion. This copy is posted by Massachusetts, which lists it for 2016 to 2019; the sheet itself names 2016."
+  },
+  {
+   "slug": "hyundai-tucson-phev-erg-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Hyundai",
+   "models": "Tucson Plug-in Hybrid (host lists 2022 model year)",
+   "resource_kind": "manual",
+   "title": "Hyundai Tucson Plug-in Hybrid emergency response guide, copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-tucson-plug-in-hybrid-2022my/download",
+   "source_date": "Undated (host lists 2022 model year)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hyundai emergency response guide for the Tucson plug-in hybrid: identification, the underfloor 360 V battery, shutdown steps, fire, electrolyte, storage and towing. This copy is posted by Massachusetts. The guide gives two different places for the 12 V battery, so that place is left out here."
   }
  ]
 }
