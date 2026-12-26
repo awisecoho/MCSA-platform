@@ -24670,6 +24670,60 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Maryland Department of Transportation MTA first responder page for its 2023 New Flyer 60 ft battery electric bus with a Siemens/XALT 520 kWh system. Gives high-voltage locations, the shutdown sequence, charger shutdown, and access through doors, windows and roof hatches."
+  },
+  {
+   "slug": "fire-logistics-bulletin-25-31-nfpa-1851-expired-turnouts",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Fire department logistics bulletin (San Diego training library copy)",
+   "models": "Structural turnout jackets and pants (no maker named)",
+   "resource_kind": "service_bulletin",
+   "title": "Bulletin 25-31: NFPA 1851, Expired and Damaged Turnouts (fire department Logistics Division, hosted in the San Diego fire training library)",
+   "source_url": "https://webdocs.sandiego.gov/sdfd-training/study-guides/captain/bulletins/2025/25-031.pdf",
+   "source_date": "02/19/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Fire department Logistics Division bulletin 25-31, dated February 19, 2025 and hosted in the San Diego fire training study guide library, on expired and damaged turnout gear found during NFPA 1851 maintenance: service life, finding the manufacture year, crew checks, replacement and common damage such as torn reflective trim."
+  },
+  {
+   "slug": "iaff-what-to-know-pfas-free-gear",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "IAFF",
+   "models": "Structural turnout gear under NFPA 1970 (no maker named)",
+   "resource_kind": "spec_guide",
+   "title": "IAFF: What to Know Before Purchasing PFAS-Free Gear",
+   "source_url": "https://www.iaff.org/wp-content/uploads/2025/08/2025-08-PurchasingPPE.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "International Association of Fire Fighters guidance for departments buying turnout gear sold as PFAS-free under NFPA 1970 (issued October 2024): the restricted substances list, lab proof of compliance, its limits, and what testing has found in moisture barriers and outer shells of the three-layer ensemble."
+  },
+  {
+   "slug": "innotex-gray-hood-25-nano-notice-dec-2025",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Innotex",
+   "models": "Gray Hood 25 Nano firefighting hood, made November 1, 2023 to May 21, 2024",
+   "resource_kind": "service_bulletin",
+   "title": "Innotex product notice: Gray Hood 25 Nano (December 2025, L.N. Curtis dealer copy)",
+   "source_url": "https://lncurtis.com/content/Innotex%20Gray%20Hood%2025%20Nano%20-%20December%202025.pdf",
+   "source_date": "12/19/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Innotex notice dated December 19, 2025, posted by dealer L.N. Curtis, on its Gray Hood 25 Nano firefighting hood. One material in two lots failed the Thermal Protective Performance requirement, so hoods from those lots no longer comply with NFPA 1971; the notice tells users to check the lot number and stop using affected hoods."
   }
  ]
 }

@@ -24836,6 +24836,57 @@
    "source_url": "https://zeb.mta.maryland.gov/first-responders/SR2726.html",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "turnout-10yr-life-button-backing-year",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Fire department logistics bulletin (San Diego training library copy)",
+   "model": "Structural turnout jackets and pants (no maker named)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Bulletin 25-31 says turnout jackets and pants expire exactly 10 years after the garment's manufacturing date, and if the label can't be read, the manufacture year is on the inside backing of the garment's buttons.",
+   "source_label": "Fire logistics bulletin 25-31",
+   "source_url": "https://webdocs.sandiego.gov/sdfd-training/study-guides/captain/bulletins/2025/25-031.pdf",
+   "source_date": "02/19/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "iaff-nfpa-1970-rsl-dates",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "IAFF",
+   "model": "Structural turnout gear under NFPA 1970 (no maker named)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The IAFF says NFPA 1970 adds a restricted substances list for PFAS and other hazardous chemicals in turnout gear, taking effect September 18, 2025, with makers allowed to sell existing gear until March 18, 2026, and requiring independent accredited lab proof of compliance.",
+   "source_label": "IAFF PFAS-free gear guidance",
+   "source_url": "https://www.iaff.org/wp-content/uploads/2025/08/2025-08-PurchasingPPE.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "innotex-gray-hood-25-nano-lots",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Innotex",
+   "model": "Gray Hood 25 Nano firefighting hood, made November 1, 2023 to May 21, 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Innotex says Gray Hood 25 Nano hoods made November 1, 2023 to May 21, 2024 in two lots no longer meet NFPA 1971 because one material failed Thermal Protective Performance; check the lot number on the back of the product information label and stop using affected hoods.",
+   "source_label": "Innotex Gray Hood 25 Nano notice",
+   "source_url": "https://lncurtis.com/content/Innotex%20Gray%20Hood%2025%20Nano%20-%20December%202025.pdf",
+   "source_date": "12/19/2025",
+   "checked_on": "2026-12-26"
   }
  ]
 }
