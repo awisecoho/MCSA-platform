@@ -21022,6 +21022,135 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Stryker manual for the earlier Power-PRO XT powered ambulance cot, Model 6500, designed to conform to KKK-A-1822: load ratings, weight, heights, fasteners and serial label location."
+  },
+  {
+   "slug": "peterbilt-hd-body-builder-manual-2021",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Models 579, 567, 389, 367 and 365",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt Heavy Duty Body Builder Manual (released 3/15/21)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2021_hd_body_builder_manual_v4.pdf",
+   "source_date": "3/15/21",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Peterbilt 2021 heavy duty body builder manual: frame rail tables, drilling and clearance rules, suspension heights, fuel and DEF tank tables and certification label locations."
+  },
+  {
+   "slug": "saf-holland-fw35-fifth-wheel-xl-fw10024sl",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "Holland FW35 series fifth wheels (TwinLock, ELI-te, Severe-Duty, No-Tilt, Kompensator) and FW33 LowLube",
+   "resource_kind": "product_page",
+   "title": "SAF-Holland FW35 Series fifth wheel literature XL-FW10024SL Rev L",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10024SL-en-US%20Rev%20L.pdf",
+   "source_date": "Rev L, 12/22",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland literature for the Holland FW35 fifth wheel family: mount types, lock design, options and load ratings."
+  },
+  {
+   "slug": "holland-eli-te-rebuild-kit-xl-fw20124bm",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "Holland FW35 (XA-351), FW33 Low Lube (XA-331) and FW31 NoLube (XA-311) top plates with ELI-te",
+   "resource_kind": "service_bulletin",
+   "title": "Holland ELI-te electronic lock indicator rebuild kit instructions XL-FW20124BM Rev A",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/HOLLAND%20ELI-te%20Rebuild%20Kit%20Instructions%20XL-FW20124BM-en-US%20Rev%20A.PDF",
+   "source_date": "2019-10-17",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland instructions for fitting the ELI-te coupling monitor kit to Holland fifth wheel top plates, with kit part numbers, torque values and wear limits for brackets, cushions and pocket inserts."
+  },
+  {
+   "slug": "hendrickson-primaax-ex-kenworth-17730-263",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Hendrickson",
+   "models": "PRIMAAX EX and PRIMAAX rear air suspension on Kenworth vehicles",
+   "resource_kind": "manual",
+   "title": "Hendrickson PRIMAAX EX and PRIMAAX rear air suspension for Kenworth vehicles, service instructions 17730-263 Rev G",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/95194e60-e0c4-441d-86db-a636cc862760/17730-263g.pdf",
+   "source_date": "November 2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hendrickson service instructions for the PRIMAAX EX and PRIMAAX rear air suspensions as fitted to Kenworth trucks and tractors: ratings, ride heights, inspection and torque intervals."
+  },
+  {
+   "slug": "hendrickson-primaax-ex-kenworth-peterbilt-parts-sp-225",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Hendrickson",
+   "models": "PRIMAAX EX and PRIMAAX rear air suspension on Kenworth and Peterbilt vehicles (23K to 78K, S and T variants)",
+   "resource_kind": "parts_catalog",
+   "title": "Hendrickson PRIMAAX EX rear air suspension for Kenworth and Peterbilt vehicles, parts list SP-225 Rev G",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/cfba5644-ccf4-46c9-b1ec-bfc8ec576e52/Sp225g.pdf",
+   "source_date": "February 2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hendrickson parts list for PRIMAAX EX and PRIMAAX rear air suspensions on Kenworth and Peterbilt vehicles, covering 23K to 78K models and ride heights of 8.5 to 15.5 in."
+  },
+  {
+   "slug": "hendrickson-primaax-ex-gillig-bus-17730-323",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "Hendrickson",
+   "models": "PRIMAAX EX 23.5K rear air suspension on GILLIG buses",
+   "resource_kind": "manual",
+   "title": "Hendrickson PRIMAAX EX rear air suspension for GILLIG buses, service instructions 17730-323 Rev B",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/4958cbdb-a887-40b5-9943-6ff47afb9d0a/17730-323b.pdf",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hendrickson service instructions for the PRIMAAX EX rear air suspension on GILLIG buses: rating, ride height, inspection and torque intervals."
+  },
+  {
+   "slug": "kenworth-t680e-bev-body-builder-supplement",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Kenworth",
+   "models": "T680E battery electric",
+   "resource_kind": "body_builder",
+   "title": "Kenworth T680E BEV body builder manual supplement",
+   "source_url": "https://kenworth.com/media/1pefmd2i/t680e-bev-body-builder-supplement-053024.pdf",
+   "source_date": "June 2023 (cover)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Kenworth supplement to its heavy duty body builder manual for the T680E battery electric truck: wheelbases, ePTO and high-voltage rules. The cover says June 2023 while page headers say August 2022, so the cover date is used."
+  },
+  {
+   "slug": "honda-25v785-accord-hybrid-icm",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Honda",
+   "models": "Accord Hybrid, 2023 to 2025 (integrated control module)",
+   "resource_kind": "service_bulletin",
+   "title": "Honda Part 573 safety recall report 25V-785, Accord Hybrid integrated control module",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V785-7898.pdf",
+   "source_date": "2025-11-13",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Honda Part 573 report for recall 25V-785 on 2023 to 2025 Accord Hybrid passenger cars: integrated control module software can reset while driving."
   }
  ]
 }

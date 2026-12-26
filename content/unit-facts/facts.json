@@ -21475,6 +21475,112 @@
    "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0903/6500-309-001A.pdf",
    "source_date": "2008/11",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "peterbilt-2021-hd-frame-rail-specs",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "Models 579, 567, 389, 367 and 365",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Peterbilt's 2021 HD body builder manual (Mar 15, 2021) lists single frame rails from 10 5/8 in by 0.313 in web (14.8 cu in section modulus, 1,776,000 in-lb RBM) up to 11 5/8 in by 0.375 in (21.4 cu in, 2,568,000 in-lb); never drill the rail flanges, keep holes at least twice the largest hole diameter apart, leave at least 8 in between the top of the rear tires and the empty body, and the incomplete vehicle certification label is on the driver door frame or edge.",
+   "source_label": "Peterbilt body builder manual (3/15/2021)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/2021_hd_body_builder_manual_v4.pdf",
+   "source_date": "3/15/21",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "saf-holland-fw35-capacity",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Holland FW35 series fifth wheels (TwinLock, ELI-te, Severe-Duty, No-Tilt, Kompensator) and FW33 LowLube",
+   "model_years": null,
+   "kind": "component",
+   "fact": "SAF-Holland's FW35 fifth wheel literature (XL-FW10024SL Rev L, 12/22) rates the FW35 family at 55,000 lb maximum vertical load and 150,000 lb maximum drawbar pull, with a TwinLock lock mechanism and options for the ELI-te electronic lock indicator, No-Tilt base and Kompensator mount.",
+   "source_label": "SAF-Holland literature (Rev L, 12/22)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10024SL-en-US%20Rev%20L.pdf",
+   "source_date": "Rev L, 12/22",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "holland-fifth-wheel-wear-limits",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Holland FW35 (XA-351), FW33 Low Lube (XA-331) and FW31 NoLube (XA-311) top plates with ELI-te",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "SAF-Holland's ELI-te rebuild instructions (XL-FW20124BM Rev A, Oct 17, 2019) say to remove the Holland fifth wheel top plate for inspection if free vertical movement at the pivot ear passes 1/4 in, replace pocket inserts at 1/16 in thick or less, replace standard upshock cushions whose hole passes 1-3/8 in (1-1/2 in for ILS style), and replace brackets whose cap is 3/8 in thick or less measured 1/4 in in from the edge.",
+   "source_label": "SAF-Holland instructions (10/17/2019)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/HOLLAND%20ELI-te%20Rebuild%20Kit%20Instructions%20XL-FW20124BM-en-US%20Rev%20A.PDF",
+   "source_date": "2019-10-17",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hendrickson-primaax-kenworth-ratings",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Hendrickson",
+   "model": "PRIMAAX EX and PRIMAAX rear air suspension on Kenworth vehicles",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Hendrickson's PRIMAAX EX and PRIMAAX for Kenworth service instructions (17730-263 Rev G, Nov 2021) list ratings of 23K or 26K single, 46K or 52K tandem and 69K or 78K tridem with ride heights of 8.5, 10, 12 and 15.5 in and 8 in of axle travel; preventive maintenance is every 12 months or 50,000 miles on-highway (6 months, 1,200 hours or 25,000 miles off-highway), with U-bolt locknuts re-torqued at 1,000 miles.",
+   "source_label": "Hendrickson service instructions (11/2021)",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/95194e60-e0c4-441d-86db-a636cc862760/17730-263g.pdf",
+   "source_date": "November 2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hendrickson-primaax-ex-gillig-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Hendrickson",
+   "model": "PRIMAAX EX 23.5K rear air suspension on GILLIG buses",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Hendrickson's PRIMAAX EX for GILLIG buses (17730-323 Rev B, July 2023) is rated 23,500 lb on a single axle, weighs 564 lb installed, has 6.4 in of axle travel and a 9.0 in ride height; preventive maintenance is every 20,000 miles or 6 months, with clamp group locknuts re-torqued at 1,000 miles.",
+   "source_label": "Hendrickson service instructions (07/2023)",
+   "source_url": "https://www.hendrickson-intl.com/getattachment/4958cbdb-a887-40b5-9943-6ff47afb9d0a/17730-323b.pdf",
+   "source_date": "July 2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "kenworth-t680e-body-builder-rules",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Kenworth",
+   "model": "T680E battery electric",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Kenworth's T680E BEV body builder supplement (cover dated June 2023) offers 190 in and 216 in wheelbases, with the optional left-hand frame-mounted Meritor ePTO only on the 216 in; wheelbase changes are not allowed, orange high-voltage wiring must not be modified, the rail flanges must never be drilled, and the empty body needs at least 8 in above the rear tires.",
+   "source_label": "Kenworth body builder supplement (06/2023)",
+   "source_url": "https://kenworth.com/media/1pefmd2i/t680e-bev-body-builder-supplement-053024.pdf",
+   "source_date": "June 2023 (cover)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "honda-25v785-accord-hybrid-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Honda",
+   "model": "Accord Hybrid, 2023 to 2025 (integrated control module)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Honda recall 25V-785 (Nov 13, 2025) covers 2023 to 2025 Accord Hybrid passenger cars whose integrated control module (ICM) CPU can reset while driving because of faulty software, causing a loss of drive power; dealers reprogram the ICM with improved software.",
+   "source_label": "NHTSA Part 573 report 25V-785 (11/13/2025)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V785-7898.pdf",
+   "source_date": "2025-11-13",
+   "checked_on": "2026-12-26"
   }
  ]
 }
