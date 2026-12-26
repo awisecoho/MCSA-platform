@@ -23246,6 +23246,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "FORCE America brochure (FA604-1019-02, 2019) for medium and heavy duty truck central hydraulics, covering variable piston pumps, stackable valves, CommandAll spreader controllers, auger and spinner motors and tailgate pre-wet tanks."
+  },
+  {
+   "slug": "muncie-mi17-16-refuse-product-guide",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Hydraulic pump and drive",
+   "maker": "Muncie Power Products",
+   "models": "Refuse PTOs (MC1, CS10/11, CS6/8, TG, F20, CD40), pumps (MLSM Live Pak, L, Optimum X and W, Z, T, K) and valves",
+   "resource_kind": "product_page",
+   "title": "Muncie Power Products refuse product guide MI17-16",
+   "source_url": "https://www.munciepower.com/cms/files/Products/Literature/Documents/Marketing/MI17-16_Refuse_Product_Guide.pdf",
+   "source_date": "11/2020",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Muncie refuse product guide (MI17-16, Rev. 11-20) listing PTOs, hydraulic pumps, valves, reservoirs and hoses for front, rear and side loader refuse vehicles, roll-offs and hook lifts, with transmission fitment."
+  },
+  {
+   "slug": "mcneilus-misc-tsib-073-vane-pump",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Hydraulic pump and drive",
+   "maker": "McNeilus",
+   "models": "Rear loader and front loader refuse trucks with Allison 4000 series and single vane pump, 2009 to 2017",
+   "resource_kind": "service_bulletin",
+   "title": "McNeilus MISC-TSIB-073: single vane long life pump on a 4000 series Allison transmission (NHTSA-filed)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10119138-9999.pdf",
+   "source_date": "09/27/2017",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "McNeilus technical service bulletin MISC-TSIB-073 (September 27, 2017), filed with NHTSA, giving a long life pump manifold, EOC valve and spacer kit for rear and front loader refuse trucks with an Allison 4000 series transmission."
+  },
+  {
+   "slug": "darley-embc-autocafs-ii-manual",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Foam system",
+   "maker": "W.S. Darley",
+   "models": "EMBC AutoCAFS II midship fire pump with rotary screw compressor and AutoCAFS Commander control",
+   "resource_kind": "manual",
+   "title": "Darley EMBC AutoCAFS II compressed air foam system operation instructions 1200638",
+   "source_url": "https://www.darley.com/wp-content/uploads/2022/10/1200638.pdf",
+   "source_date": "11/10/2011",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Darley operation manual (1200638 Rev. 0, approved November 10, 2011) for the EMBC midship fire pump with integral rotary screw air compressor for compressed air foam. The manual gives two different compressor pressure figures, so neither is listed here."
   }
  ]
 }

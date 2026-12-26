@@ -23501,6 +23501,51 @@
    "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Corporate%20Brochures/FA604%20Medium%20to%20Heavy%20Duty%20Truck_%20.pdf",
    "source_date": "2019",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "muncie-refuse-pto-pump-ratings",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Muncie Power Products",
+   "model": "Refuse PTOs (MC1, CS10/11, CS6/8, TG, F20, CD40), pumps (MLSM Live Pak, L, Optimum X and W, Z, T, K) and valves",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Muncie's refuse guide (MI17-16, Rev. 11-20) rates the CS10/11 PTO at 500 lb-ft and 95 HP for Allison, the MC1 at 415 lb-ft and 79 HP, the CD40 extension at 600 lb-ft for Allison 3000/4000, and the MLSM Live Pak pump at about 26.4 to 44.4 GPM at 1,000 RPM up to 3,000 PSI.",
+   "source_label": "Muncie MI17-16 refuse guide",
+   "source_url": "https://www.munciepower.com/cms/files/Products/Literature/Documents/Marketing/MI17-16_Refuse_Product_Guide.pdf",
+   "source_date": "11/2020",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcneilus-tsib-073-long-life-pump",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "Rear loader and front loader refuse trucks with Allison 4000 series and single vane pump, 2009 to 2017",
+   "model_years": null,
+   "kind": "component",
+   "fact": "McNeilus bulletin MISC-TSIB-073 (Sept 2017) refits 2009 to 2017 rear and front loaders with an Allison 4000 and single vane pump with a long life manifold and EOC valve; close the reservoir gate valve first, and if the pump suction and pressure ports sit 180 degrees apart, rotate the suction port in line.",
+   "source_label": "McNeilus MISC-TSIB-073 (NHTSA copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10119138-9999.pdf",
+   "source_date": "09/27/2017",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "darley-embc-cafs-compressor-limits",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "W.S. Darley",
+   "model": "EMBC AutoCAFS II midship fire pump with rotary screw compressor and AutoCAFS Commander control",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Darley's EMBC AutoCAFS II manual (1200638, Nov 2011) rates the belt-driven compressor at up to 220 CFM, lets it engage only below 900 rpm, warns at 212 F and disengages at 240 F; check pump gear case oil every 25 hours or three months and change it every 50 hours or six months.",
+   "source_label": "Darley 1200638 Rev. 0",
+   "source_url": "https://www.darley.com/wp-content/uploads/2022/10/1200638.pdf",
+   "source_date": "11/10/2011",
+   "checked_on": "2026-12-26"
   }
  ]
 }
