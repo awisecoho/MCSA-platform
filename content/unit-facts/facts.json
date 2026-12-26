@@ -23996,6 +23996,81 @@
    "source_url": "https://cat.com/en_US/blog/hydraulic-system-inspection-steps.html",
    "source_date": "10/25/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "crysteel-high-n-slide-modes",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Crysteel Manufacturing",
+   "model": "High 'N Slide multi-function tailgate (Crysteel Select dump body program)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Fleet Equipment says Crysteel's High 'N Slide tailgate works three ways, dump-through, sliding and high-lift, and a mechanical adjustment switches it from high-lift with 21 in. of clearance to sliding mode for metering salt, sand or pea gravel.",
+   "source_label": "Fleet Equipment (trade press)",
+   "source_url": "https://www.fleetequipmentmag.com/crysteel-manufacturing-multi-function-tailgate/",
+   "source_date": "03/18/2015",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "femp-evse-level2-overnight-36in",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "U.S. DOE Federal Energy Management Program",
+   "model": "Fleet charging equipment for federal fleet battery electric and plug-in hybrid vehicles (general guidance)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "DOE's FEMP page says Level 2 charging is typically enough to fully recharge most fleet BEVs overnight, DC fast charging suits short dwell or 24/7 use, a charger or cord may not narrow a pathway below 36 in., and networked units can stagger charging to cut peaks.",
+   "source_label": "DOE FEMP page",
+   "source_url": "https://www.energy.gov/femp/zev-ready-step-10-complete-site-assessment-and-design-evse",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "volvo-26v001-ex30-lithium-plating",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Volvo Car USA",
+   "model": "EX30, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Volvo recall 26V001 says 2025 EX30 high-voltage battery cells from Shandong Geely Sunwoda may grow lithium plating that can cause an internal short and thermal event; Volvo will inspect and replace affected modules and advises a 70% charge limit until then.",
+   "source_label": "NHTSA recall report 26V001",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V001-4623.pdf",
+   "source_date": "03/16/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "vw-25v836-id4-electrode-misalignment",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Volkswagen Group of America",
+   "model": "ID.4, 2023 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "VW recall 25V836 says SK Battery America cells in some 2023 to 2024 ID.4 high-voltage battery modules may have misaligned electrodes that can lead to fire; VW will replace affected modules and advises an 80% charge limit and no Level 3 DC charging until then.",
+   "source_label": "NHTSA recall report 25V836",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V836-4853.pdf",
+   "source_date": "12/03/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-25v789-phev-separator-short",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford Motor Company",
+   "model": "Escape PHEV 2020 to 2024; Lincoln Corsair PHEV 2021 to 2024",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Ford recall 25V789 says Escape and Corsair PHEV battery cells may short internally from separator damage, which can shut down propulsion and vent; until a software fix is ready, owners are to limit maximum charge through SYNC or the app and use Auto EV mode.",
+   "source_label": "NHTSA recall report 25V789",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V789-2536.pdf",
+   "source_date": "11/14/2025",
+   "checked_on": "2026-12-26"
   }
  ]
 }
