@@ -24030,6 +24030,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "FDA medical device recall record Z-1389-2018, Class 2, initiated by Stryker March 12, 2018 and posted May 1, 2018, for the Power-LOAD 6390 cot fastening system. A later record, Z-1350-2019, names the same floor plate concern. Quantities and lot details are left out."
+  },
+  {
+   "slug": "stryker-power-pro-2-fda-z-2130-2023",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO 2 powered ambulance cot, model 6507",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-2130-2023: Stryker Power-PRO 2 base leg assembly",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=201164",
+   "source_date": "07/12/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record Z-2130-2023, Class 2, initiated by Stryker May 24, 2023 and posted July 12, 2023, for the Power-PRO 2 powered ambulance cot. Quantities, serial and lot details are left out."
+  },
+  {
+   "slug": "stryker-power-pro-2-fda-z-1256-2023",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO 2 powered ambulance cot, item 650705550001",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-1256-2023: Stryker Power-PRO 2 head and foot sectioning assemblies",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=198704",
+   "source_date": "03/15/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record Z-1256-2023, Class 2, initiated by Stryker February 1, 2023 and posted March 15, 2023, for the Power-PRO 2 ambulance cot. Quantities, serial and lot details are left out."
+  },
+  {
+   "slug": "stryker-performance-load-fda-z-0739-2017",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Performance-LOAD ambulance cot fastener, 6392 and 6393 models",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-0739-2017: Stryker Performance-LOAD cot fastener",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=151405",
+   "source_date": "12/12/2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record Z-0739-2017, Class 2, initiated by Stryker November 8, 2016 and posted December 12, 2016, for the Performance-LOAD ambulance cot fastener. Quantities, serial and lot details are left out."
+  },
+  {
+   "slug": "stryker-power-pro-xt-fda-z-1990-2016",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO XT 6506, IT 6516 and TL 6550 powered ambulance cots",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-1990-2016: Stryker Power-PRO XT, IT and TL cots",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=146747",
+   "source_date": "06/14/2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record Z-1990-2016, Class 2, initiated by Stryker May 5, 2016 and posted June 14, 2016, for Power-PRO XT, IT and TL powered ambulance cots distributed nationwide. The record text is cut off in the source. Contact details are left out. Quantities, serial and lot details are left out."
   }
  ]
 }

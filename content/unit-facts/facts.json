@@ -24236,6 +24236,66 @@
    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=162855",
    "source_date": "05/01/2018",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-pro-2-base-leg-bend",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO 2 powered ambulance cot, model 6507",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-2130-2023 says the Power-PRO 2 base leg assembly may bend, making it hard to engage or release the fastener, load or unload from the ambulance, or raise and lower the cot, and can lead to a tip or unintended motion; Stryker schedules a correction.",
+   "source_label": "FDA recall Z-2130-2023",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=201164",
+   "source_date": "07/12/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-pro-2-sectioning-epoxy",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO 2 powered ambulance cot, item 650705550001",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-1256-2023 says insufficient epoxy in Power-PRO 2 head and foot sectioning assemblies may let them separate and disengage while loading, unloading or in transport; Stryker told owners to remove affected cots from service until modified.",
+   "source_label": "FDA recall Z-1256-2023",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=198704",
+   "source_date": "03/15/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-performance-load-bounce-back",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Performance-LOAD ambulance cot fastener, 6392 and 6393 models",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-0739-2017 says the Performance-LOAD fastener may not fasten the cot securely and the cot can bounce back during loading; until serviced, users were told to follow the operations manual steps that confirm the cot is fastened in the ambulance.",
+   "source_label": "FDA recall Z-0739-2017",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=151405",
+   "source_date": "12/12/2016",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-pro-battery-smoke",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO XT 6506, IT 6516 and TL 6550 powered ambulance cots",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-1990-2016 on Power-PRO XT, IT and TL powered ambulance cots cites complaints of smoke from the foot end when the battery was put in or shortly after, and one report of the cot going into high-speed retract when lowered.",
+   "source_label": "FDA recall Z-1990-2016",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=146747",
+   "source_date": "06/14/2016",
+   "checked_on": "2026-12-26"
   }
  ]
 }
