@@ -21151,6 +21151,104 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Honda Part 573 report for recall 25V-785 on 2023 to 2025 Accord Hybrid passenger cars: integrated control module software can reset while driving."
+  },
+  {
+   "slug": "meritor-mm14-trailer-axles-maintenance-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Axles",
+   "maker": "Meritor",
+   "models": "Trailer axles TN, TP, TQ, TR and TQD (plus out-of-production TK, TKN, RN, RQ, TQC, TRD)",
+   "resource_kind": "manual",
+   "title": "Meritor Maintenance Manual 14, trailer axles (MM-14, rev 03-19), copy hosted by the Intermodal Association of North America",
+   "source_url": "https://www.intermodal.org/documents/Meritor-TrailerAxelsMaintenanceManual14.pdf",
+   "source_date": "03-19",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Meritor maintenance manual for its trailer axles, current and out of production, with model nomenclature, beam ratings and identification. This copy is posted by the Intermodal Association of North America."
+  },
+  {
+   "slug": "conmet-hub-service-manual-steer-drive-trailer",
+   "unit_types": [
+    "tractor-trailer",
+    "trailer",
+    "straight-truck"
+   ],
+   "component": "Axles",
+   "maker": "ConMet",
+   "models": "Conventional, PreSet and PreSet Plus steer, drive and trailer hubs and hub-rotor assemblies",
+   "resource_kind": "manual",
+   "title": "ConMet service manual for steer, drive and trailer hub assemblies",
+   "source_url": "https://cdn.intelligencebank.com/us/share/ONnl/L8B8/PjAnp/original/SERV_ConMet_ServiceManual_10084476",
+   "source_date": "Copyright 2017",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "ConMet service manual for its conventional, PreSet and PreSet Plus wheel hubs on steer, drive and trailer axles: identification, spindle nut torque, end play and inspection."
+  },
+  {
+   "slug": "wabash-duraplate-hd-dry-van-spec-sheet",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Wabash",
+   "models": "Heavy-duty DuraPlate HD dry van, model VT-02-5.25 (53 ft)",
+   "resource_kind": "spec_guide",
+   "title": "Wabash heavy-duty dry van with DuraPlate HD technology, product sheet",
+   "source_url": "https://onewabash.com/docs/default-source/wabash-trailer-downloads/van-trailers-product-sheets/Dry-van-duraplate-hd-cell-core-tech.pdf",
+   "source_date": "Copyright 2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Wabash product sheet for its 53 ft heavy-duty DuraPlate HD composite dry van: exterior and interior dimensions, floor, crossmembers, ratings and standard parts."
+  },
+  {
+   "slug": "great-dane-champion-dry-van-brochure",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Champion dry freight van, sheet-and-post and composite",
+   "resource_kind": "product_page",
+   "title": "Great Dane Champion dry freight van brochure",
+   "source_url": "https://greatdane.com/wp-content/uploads/2019/02/Champion-2017w_reduced.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Great Dane brochure for the Champion dry van in sheet-and-post and composite builds: walls, floor, roof, rear frame, linings and options."
+  },
+  {
+   "slug": "ferno-powerflexx-hydraulic-cot-users-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "POWERFlexx hydraulic cot",
+   "resource_kind": "manual",
+   "title": "Ferno POWERFlexx users' manual (Pub. No. 234-3310-01), copy posted by Montgomery County MD Fire and Rescue",
+   "source_url": "https://montgomerycountymd.gov/frs-ql/Resources/Files/ems/ql/stryker_ferno/POWERFlexx-User-3310-01.pdf",
+   "source_date": "May 2005",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ferno users' manual for the POWERFlexx battery-powered hydraulic cot for ground ambulances: ratings, heights, power pack, fasteners, maintenance and serial location. This copy is posted by Montgomery County MD Fire and Rescue."
+  },
+  {
+   "slug": "ferno-pedi-mate-plus-678-users-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "Pedi-Mate PLUS Model 678 child restraint for cots",
+   "resource_kind": "manual",
+   "title": "Ferno Pedi-Mate PLUS Model 678 users' manual (00106 v02), copy posted by Maine EMS",
+   "source_url": "https://www.maine.gov/ems/sites/maine.gov.ems/files/inline-files/ERS-PediMate-PLUS-Users-00106-v02-201702.pdf",
+   "source_date": "v02 (footer 2017022)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ferno users' manual for the Pedi-Mate PLUS child restraint that straps to an ambulance cot: weight range, cot compatibility, attachment, inspection and cleaning. This copy is posted by Maine EMS."
   }
  ]
 }
