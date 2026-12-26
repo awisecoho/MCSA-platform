@@ -22263,6 +22263,81 @@
    "source_url": "https://www.anthonyliftgates.com/Portals/0/documents/SM_Maintenance.pdf",
    "source_date": "03/2020",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "braun-express-plus-i-4500hd-dims",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Express Plus Type I, 150 in. module, 72 in. headroom, on 2019 Chevrolet Silverado 4500HD 4x2",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Express Plus Type I bid spec on a 2019 Chevrolet Silverado 4500HD (165 in. wheelbase) lists a 150 in. module with at least 72 in. of headroom, 280.5 in. overall length, 95 in. width, 112 in. maximum height and a 16,500 lb GVWR, and puts the KKK-A-1822F compliance, electrical load and payload stickers in the oxygen compartment.",
+   "source_label": "Braun bid spec (PennCare dealer copy)",
+   "source_url": "https://www.penncare.net/download/156376",
+   "source_date": "Undated (Rev 0)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "braun-super-chief-i-m2-dims",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Super Chief Type I, 170 in. module, 73 in. headroom, on 2020 Freightliner M2 106 4x2",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Braun's Super Chief Type I bid spec on a 2020 Freightliner M2 106 (174 in. wheelbase, Cummins B6.7) lists a fully seam welded 170 in. module with at least 73.5 in. of headroom, 292.5 in. overall length, 98 in. width, 112 in. maximum height and a 20,000 lb GVW, with the compliance, electrical load and payload stickers in the oxygen compartment.",
+   "source_label": "Braun bid spec (PennCare dealer copy)",
+   "source_url": "https://www.penncare.net/download/13301",
+   "source_date": "Undated (Rev 0)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "volvo-26v208-turn-signal",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo Trucks North America",
+   "model": "VNL (2025 to 2027) and VNR (2026 to 2027) tractors",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Volvo recall 26V208 (April 2026) covers 2025 to 2027 VNL and 2026 to 2027 VNR tractors whose software may not supply enough current for incandescent trailer turn signals, so they fail FMVSS 108; the fix is a software update.",
+   "source_label": "NHTSA recall report 26V208",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V208-7937.pdf",
+   "source_date": "04/01/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "volvo-26v758-steering-knuckle",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo Trucks North America",
+   "model": "VN, VNR and VNL tractors, 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Volvo recall 26V758 (November 2026) covers 2027 VN, VNR and VNL tractors whose front steering knuckles from supplier Mancor may have been machined wrong and can develop fatigue cracks; dealers inspect and replace affected knuckles.",
+   "source_label": "NHTSA recall report 26V758",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V758-0386.pdf",
+   "source_date": "11/23/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "volvo-26v746-driveline",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo Trucks North America",
+   "model": "VNL, VNR and VN tractors, 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Volvo recall 26V746 (November 2026) covers 2027 VNL, VNR and VN tractors whose Cummins RPL20, RPL25 or RPL35 driveline may be missing the slip yoke snap ring, which can let the driveline separate; dealers inspect and replace drivelines missing the ring.",
+   "source_label": "NHTSA recall report 26V746",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V746-1563.pdf",
+   "source_date": "11/12/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }

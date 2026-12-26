@@ -21894,6 +21894,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Anthony maintenance manual for its SM side mount tuckunder truck liftgates: monthly and semi-annual checks, fluid level, pressure chart, fuses and decals. Its decal list names different fluids than its text, so the fluid is left out here."
+  },
+  {
+   "slug": "braun-express-plus-i-chevy-4500hd-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Express Plus Type I, 150 in. module, 72 in. headroom, on 2019 Chevrolet Silverado 4500HD 4x2",
+   "resource_kind": "spec_guide",
+   "title": "Braun Express Plus I Chevy 4500 HD 4x2 bid specification (BPES-P-896-200A, Rev 0), PennCare dealer copy",
+   "source_url": "https://www.penncare.net/download/156376",
+   "source_date": "Undated (Rev 0)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Braun bid specification, posted by dealer PennCare, for an Express Plus Type I ambulance with a 150 inch module on a Chevrolet Silverado 4500HD regular cab chassis: chassis, module construction, dimensions, doors, electrical and labels."
+  },
+  {
+   "slug": "braun-super-chief-i-freightliner-m2-bid-spec",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Braun Industries",
+   "models": "Super Chief Type I, 170 in. module, 73 in. headroom, on 2020 Freightliner M2 106 4x2",
+   "resource_kind": "spec_guide",
+   "title": "Braun Super Chief I Freightliner M2 4x2 bid specification (BPES-P-896-200A, Rev 0), PennCare dealer copy",
+   "source_url": "https://www.penncare.net/download/13301",
+   "source_date": "Undated (Rev 0)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Braun bid specification, posted by dealer PennCare, for a medium duty Super Chief Type I ambulance with a 170 inch seam welded module on a Freightliner M2 106 chassis: chassis, module construction, dimensions, electrical and labels."
+  },
+  {
+   "slug": "volvo-26v208-trailer-turn-signal-software",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Volvo Trucks North America",
+   "models": "VNL (2025 to 2027) and VNR (2026 to 2027) tractors",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V208 (Volvo RVXX2604): trailer turn signal current software",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V208-7937.pdf",
+   "source_date": "04/01/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Volvo defect report to NHTSA for VNL and VNR tractors whose software may not power incandescent trailer turn signals, failing FMVSS 108."
+  },
+  {
+   "slug": "volvo-26v758-front-steering-knuckle",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Axles",
+   "maker": "Volvo Trucks North America",
+   "models": "VN, VNR and VNL tractors, 2027",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V758 (Volvo RVXX2617): front steering knuckles",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V758-0386.pdf",
+   "source_date": "11/23/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Volvo defect report to NHTSA for 2027 VN, VNR and VNL tractors whose supplier-machined front steering knuckles may crack."
+  },
+  {
+   "slug": "volvo-26v746-driveline-snap-ring",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Chassis",
+   "maker": "Volvo Trucks North America",
+   "models": "VNL, VNR and VN tractors, 2027",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V746 (Volvo RVXX2614): driveline slip yoke snap ring",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V746-1563.pdf",
+   "source_date": "11/12/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Volvo defect report to NHTSA for 2027 VNL, VNR and VN tractors whose Cummins-supplied RPL driveline may be missing a slip yoke snap ring."
   }
  ]
 }
