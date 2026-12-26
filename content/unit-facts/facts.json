@@ -21978,6 +21978,81 @@
    "source_url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10166737-9999.pdf",
    "source_date": "Revision 12/2013",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-2024-e-series-ambulance-prep-47h",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ford",
+   "model": "2024 E-350/E-450 Super Duty cutaway and stripped chassis, ambulance prep package 47H",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ford's 2024 E-Series cutaway guide lists ambulance prep package 47H with a 240 amp alternator (dual alternator upgrade available), dual 78 amp hour heavy duty batteries, the front max GAWR option up to 5,000 lb, the auxiliary heater and air conditioning connector package and an auxiliary fuel port; the 7.3L V8 is standard, and some E-350 wheelbases are excluded.",
+   "source_label": "Ford guide (2024 MY), dealer host copy",
+   "source_url": "https://dealerimages.dealereprocess.com/image/upload/v1700239931/2024_Cutaway_qmyycr.pdf",
+   "source_date": "2024 model year (pages dated 10/25/22 and 05/02/23)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "palfinger-ilm-plus-serial-tag",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Palfinger Liftgates",
+   "model": "ILM Plus 16, 20, 25 and 30 rail liftgates",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Palfinger's ILM Plus owner's manual (rev 1.7, 07/2016) says the serial number tag is on the driver (street) side column; the ILM Plus 16, 20, 25 and 30 are rated 1,600 to 3,000 lb with the load centered 24 in from the front of the platform, oil is changed after the first 500 cycles and then yearly, and the columns and slider bearings are never greased.",
+   "source_label": "Palfinger manual rev 1.7 (07/2016)",
+   "source_url": "https://assets.palfinger.com/importdata/product-data/pna/liftgates/technical-manuals/ilm-plus/ILMplus%20Owners%20Manual_07-2016.pdf",
+   "source_date": "07-18-2016 (rev 1.7)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "tommy-gate-railgate-serial-decal",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Tommy Gate",
+   "model": "Railgate Series 2500 and 3000",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Tommy Gate's Railgate 2500/3000 manual (DPN 014145 rev 12, 6-14-24) puts the serial and part number decal on the control shield and the safety compliance certification label on the driver's door pillar; it calls for service every 120 days or 4,000 cycles and new lift chains after 4 years or 10,000 cycles, whichever comes first.",
+   "source_label": "Tommy Gate manual 014145 rev 12 (06/2024)",
+   "source_url": "https://www.tommygate.com/media/imcnbj23/014145-12-25-30-rail-series-owners-manual.pdf",
+   "source_date": "6-14-24 (rev 12)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bmw-i5-g60-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "BMW",
+   "model": "i5 (G60) electric sedan, from 07/2023",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "BMW's i5 (G60) rescue sheet (from 07/2023) says to switch the car off and set the parking brake, then shut off the high-voltage system by cutting the labeled low-voltage cable under the hood or, as an alternative, behind the right-hand cover at the tailgate; the 12 V negative terminal is on the passenger side of the front area, and crews keep 1 m for a spray jet and 5 m for a direct jet.",
+   "source_label": "BMW rescue sheet G60 (07/2023), BMW Canada copy",
+   "source_url": "https://bmw.ca/content/dam/bmw/marketCA/bmw_ca/FirstresponderPDFS/VUL-REK-P-G60_BEV_en-GB.pdf.asset.1729866745803.pdf",
+   "source_date": "From 07/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bmw-i7-g70-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "BMW",
+   "model": "i7 (G70) electric sedan, from 06/2022",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "BMW's i7 (G70) rescue sheet (from 06/2022) says to shut off the high-voltage system by removing a cover under the hood and cutting the labeled low-voltage cable, or behind the right-side cover at the tailgate and then disconnecting the 12 V battery; 12 V batteries sit on the passenger side of the front section and at the left and right of the luggage compartment.",
+   "source_label": "BMW rescue sheet G70 (06/2022), BMW Canada copy",
+   "source_url": "https://bmw.ca/content/dam/bmw/marketCA/bmw_ca/FirstresponderPDFS/VUL-REK-P-G70_BEVE_en-GB.pdf.asset.1729866885943.pdf",
+   "source_date": "From 06/2022",
+   "checked_on": "2026-12-26"
   }
  ]
 }

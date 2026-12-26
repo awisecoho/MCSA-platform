@@ -21574,6 +21574,102 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Heil owner's and operator's manual for its Super Jet pneumatic dry bulk trailer built as a sand transport: valves, loading and unloading, over-pressure hazards, maintenance and warranty. This copy was filed with NHTSA. The manual shows the identification plate only in a figure, so its place is not given here."
+  },
+  {
+   "slug": "ford-2024-e-series-cutaway-guide-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Ford",
+   "models": "2024 E-350/E-450 Super Duty cutaway and stripped chassis, ambulance prep package 47H",
+   "resource_kind": "spec_guide",
+   "title": "Ford 2024 E-Series Cutaway/Stripped Chassis product guide, copy on a dealer image host",
+   "source_url": "https://dealerimages.dealereprocess.com/image/upload/v1700239931/2024_Cutaway_qmyycr.pdf",
+   "source_date": "2024 model year (pages dated 10/25/22 and 05/02/23)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford product guide for the 2024 E-Series cutaway and stripped chassis: equipment, packages including the ambulance prep package, axles, tires, GVWR and GAWR charts. This copy is on a dealer image host."
+  },
+  {
+   "slug": "demers-mystere-mxp150e-ram-4500-drawings",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "Mystere MXP150E Type I on Dodge Ram 3500/4500 (2014)",
+   "resource_kind": "spec_guide",
+   "title": "Demers Mystere MXP150E Type I ambulance module drawings on Dodge Ram 4500, PennCare dealer copy",
+   "source_url": "https://www.penncare.net/download/69155",
+   "source_date": "2014-05-16 (rev 0)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Demers module drawing set for the Mystere MXP150E Type I ambulance on the Dodge Ram 4500: exterior views, wall and cabinet layouts, compartment sizes and electrical outlets. This copy is posted by a dealer. The drawing text gives dimensions without labels, so no measurements are given here."
+  },
+  {
+   "slug": "palfinger-ilm-plus-owners-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Palfinger Liftgates",
+   "models": "ILM Plus 16, 20, 25 and 30 rail liftgates",
+   "resource_kind": "manual",
+   "title": "Palfinger ILM 16/20/25/30 (ILM Plus) owner's manual, rev 1.7",
+   "source_url": "https://assets.palfinger.com/importdata/product-data/pna/liftgates/technical-manuals/ilm-plus/ILMplus%20Owners%20Manual_07-2016.pdf",
+   "source_date": "07-18-2016 (rev 1.7)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Palfinger owner's manual for its ILM Plus rail style liftgates on truck and trailer bodies: capacities, operation, warnings, inspection and lubrication schedule, fluids and warranty. The manual gives three different oil level figures, so the level is left out here."
+  },
+  {
+   "slug": "tommy-gate-railgate-2500-3000-owners-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Tommy Gate",
+   "models": "Railgate Series 2500 and 3000",
+   "resource_kind": "manual",
+   "title": "Tommy Gate Railgate Series 2500 and 3000 owner's and operator's manual (DPN 014145 rev 12)",
+   "source_url": "https://www.tommygate.com/media/imcnbj23/014145-12-25-30-rail-series-owners-manual.pdf",
+   "source_date": "6-14-24 (rev 12)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Tommy Gate owner's manual for its 2500 and 3000 lb railgates on trucks: operation, decals, maintenance, fluids, wiring and parts."
+  },
+  {
+   "slug": "bmw-i5-g60-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "BMW",
+   "models": "i5 (G60) electric sedan, from 07/2023",
+   "resource_kind": "manual",
+   "title": "BMW i5 G60 BEV emergency response sheet (WBA_G60BEV_LL_01), BMW Canada copy",
+   "source_url": "https://bmw.ca/content/dam/bmw/marketCA/bmw_ca/FirstresponderPDFS/VUL-REK-P-G60_BEV_en-GB.pdf.asset.1729866745803.pdf",
+   "source_date": "From 07/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "BMW rescue sheet for the i5 electric sedan: airbag and inflator locations, how to shut off the high-voltage system, the 12 V battery, firefighting, submersion and towing. This copy is posted by BMW Canada."
+  },
+  {
+   "slug": "bmw-i7-g70-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "BMW",
+   "models": "i7 (G70) electric sedan, from 06/2022",
+   "resource_kind": "manual",
+   "title": "BMW i7 G70 BEV emergency response sheet (WBA_G70BEV_LL_01), BMW Canada copy",
+   "source_url": "https://bmw.ca/content/dam/bmw/marketCA/bmw_ca/FirstresponderPDFS/VUL-REK-P-G70_BEVE_en-GB.pdf.asset.1729866885943.pdf",
+   "source_date": "From 06/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "BMW rescue sheet for the i7 electric sedan: high-voltage shutoff, 12 V battery locations and firefighting distances. This copy is posted by BMW Canada."
   }
  ]
 }
