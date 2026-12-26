@@ -19189,6 +19189,278 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Kubota USA spec sheet for the SVL97-2 compact track loader: engine, power, weights, rated capacity, tipping load, hinge pin height and fuel tank."
+  },
+  {
+   "slug": "eone-monroeville-pa-3000-tanker-firehouse-2017",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "E-ONE",
+   "models": "Cyclone long cab 3,000 gal tanker, Monroeville PA VFC",
+   "resource_kind": "product_page",
+   "title": "Monroeville PA 3,000 gal E-ONE tanker (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/article/12348210/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-monroeville-pa-puts-3000-gallon-tanker-built-by-e-one-in-service",
+   "source_date": "2017-06-29",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery story on an E-ONE Cyclone 3,000 gal tanker for Monroeville PA: chassis, engine, pump, tank and dumps."
+  },
+  {
+   "slug": "toyne-howard-county-tx-3000-tanker-firehouse-2024",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Portable tank rack",
+   "maker": "Toyne",
+   "models": "Freightliner 114SD 3,000 gal tanker, Howard County TX VFD",
+   "resource_kind": "product_page",
+   "title": "Howard County TX 3,000 gal Toyne tanker (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/apparatus/53082765/toyne-inc-howard-county-tx-fire-department-toyne-3000-gallon-tanker",
+   "source_date": "2024-01-17",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery story on a Toyne 3,000 gal tanker for Howard County TX: chassis, engine, pump, tank and portable tank rack."
+  },
+  {
+   "slug": "kme-alpha-vfc-littletown-pa-tender-firehouse-2024",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Dump valve",
+   "maker": "KME",
+   "models": "Freightliner 114SD 3,000 gal water tender, Alpha VFC Littletown PA",
+   "resource_kind": "product_page",
+   "title": "Alpha Fire Company Littletown PA KME water tender (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/news/55055574/fire-apparatus-manufacturer-kme-kovtach-pumpers-aerials-heavy-rescue-fire-apparatus-builder-alpha-fire-company-water-tender-by-kme",
+   "source_date": "2024-06-03",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery story on a KME 3,000 gal water tender for Alpha Fire Company in Littletown PA: chassis, engine, pump, tank, dumps and portable tank brackets."
+  },
+  {
+   "slug": "midwest-fire-oberlin-oh-3000-tanker-firehouse-2018",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Dump valve",
+   "maker": "Midwest Fire",
+   "models": "Freightliner 114SD 3,000 gal tanker, Oberlin OH FD",
+   "resource_kind": "product_page",
+   "title": "Oberlin OH 3,000 gal Midwest Fire tanker (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/apparatus/21025944/midwest-fire-equipment-repair-fire-truck-manufacturer-firefighters-oberlin-oh-fire-department-gets-3000-gallon-tanker-built-by-midwest-fire",
+   "source_date": "2018-11-26",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery story on a Midwest Fire 3,000 gal tanker for Oberlin OH: chassis, pump, tank, dumps and portable tank carrier."
+  },
+  {
+   "slug": "toyne-blendon-twp-mi-tanker-firehouse-2021",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Toyne",
+   "models": "Freightliner 114SD 6x4 3,000 gal tanker, Blendon Township MI FD",
+   "resource_kind": "product_page",
+   "title": "Blendon Township MI Toyne custom tanker (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/press-release/21240604/toyne-inc-delivery-blendon-township-mi-custom-tanker",
+   "source_date": "2021-10-01",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note on a Toyne 3,000 gal tanker for Blendon Township MI: chassis, engine, pump, tank, dumps and portable tank rack."
+  },
+  {
+   "slug": "sutphen-delta-oh-commercial-wetside-tanker",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Sutphen",
+   "models": "Commercial wetside tanker, Delta Community FD OH",
+   "resource_kind": "product_page",
+   "title": "Sutphen commercial wetside tanker for Delta Community Fire Department OH",
+   "source_url": "https://www.sutphen.com/delivery/commercial-wetside-tanker-delta-community-fire-department-oh/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Sutphen delivery page for a commercial wetside tanker for Delta OH: cab, axles, engine, pump and tank."
+  },
+  {
+   "slug": "pierce-shepherdstown-tanker-41353",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Fire pump",
+   "maker": "Pierce",
+   "models": "Kenworth commercial dry side tanker, Shepherdstown FD (job 41353)",
+   "resource_kind": "product_page",
+   "title": "Pierce commercial dry side tanker for Shepherdstown Fire Department",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/shepherdstown-fire-department-tanker-41353",
+   "source_date": "2026-05-07",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce new-delivery page for a commercial dry side tanker for Shepherdstown FD: chassis, engine, pump and tank."
+  },
+  {
+   "slug": "pierce-broward-sheriff-tanker",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce",
+   "models": "Freightliner commercial dry side tanker, Broward County Sheriff Fire Rescue",
+   "resource_kind": "product_page",
+   "title": "Pierce commercial dry side tanker for Broward County Sheriff Fire Rescue",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/broward-county-sheriff-s-department-of-fire-rescue-tanker-43088",
+   "source_date": "2026-04-08",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce new-delivery page for a commercial dry side tanker for Broward County Sheriff Fire Rescue: chassis, engine, pump and tank."
+  },
+  {
+   "slug": "eone-typhoon-newark-heavy-rescue-firehouse-2024",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "E-ONE",
+   "models": "Typhoon walk-in heavy rescue, Newark NJ FD",
+   "resource_kind": "product_page",
+   "title": "Newark NJ E-ONE Typhoon heavy rescue (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/heavy-rescue/apparatus/55055934/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-e-one-typhoon-heavy-rescue-for-newark-fire-department",
+   "source_date": "2024-06-17",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery story on an E-ONE Typhoon walk-in heavy rescue for Newark NJ: cab, engine, body and generator."
+  },
+  {
+   "slug": "eone-typhoon-boston-heavy-rescue-firehouse-2021",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Generator and lighting",
+   "maker": "E-ONE",
+   "models": "Typhoon walk-in heavy rescue, Boston FD",
+   "resource_kind": "product_page",
+   "title": "Boston E-ONE Typhoon heavy rescue (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/heavy-rescue/apparatus/21251267/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-boston-heavy-rescue",
+   "source_date": "2021-12-27",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note on an E-ONE Typhoon walk-in heavy rescue for Boston: chassis, engine, body headroom and generator."
+  },
+  {
+   "slug": "eone-cyclone-lexington-ky-walkin-rescue-firehouse-2017",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "E-ONE",
+   "models": "Cyclone stainless walk-in rescue, Lexington KY FD",
+   "resource_kind": "product_page",
+   "title": "Lexington KY E-ONE stainless walk-in rescue (Firehouse, trade press)",
+   "source_url": "https://firehouse.com/apparatus/type/heavy-rescue/apparatus/12376340/lexington-ky-fire-dept-gets-stainless-steel-walkin-rescue-built-by-eone",
+   "source_date": "2017-10-24",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery story on an E-ONE Cyclone stainless steel walk-in rescue for Lexington KY: engine, transmission, body size, generator and light tower."
+  },
+  {
+   "slug": "rosenbauer-commander-ruscombmanor-pa-rescue-firehouse-2018",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Air system",
+   "maker": "Rosenbauer",
+   "models": "Commander heavy rescue, Ruscombmanor Township PA VFD",
+   "resource_kind": "product_page",
+   "title": "Ruscombmanor Township PA Rosenbauer heavy rescue (Firehouse, trade press)",
+   "source_url": "https://firehouse.com/rescue/apparatus/21007544/ruscombmanor-township-pa-vol-fire-dept-gets-heavy-rescue-built-by-rosenbauer-firefighter-news",
+   "source_date": "2018-06-01",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery story on a Rosenbauer Commander heavy rescue for Ruscombmanor Township PA: cab, engine, drive, generator, light tower and breathing air system."
+  },
+  {
+   "slug": "ferrara-cinder-gary-in-rescue-firehouse-2022",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Ferrara",
+   "models": "Cinder chassis rescue, Gary IN FD",
+   "resource_kind": "product_page",
+   "title": "Gary IN Ferrara rescue (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/apparatus/21267109/fire-apparatus-manufacturer-ferrara-fire-apparatus-pumpers-aerials-heavy-rescue-fire-apparatus-builder-delivery-gary-in-rescue",
+   "source_date": "2022-05-17",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note on a Ferrara rescue on a Cinder chassis for Gary IN: body width and material, bumper and light tower."
+  },
+  {
+   "slug": "la-dotd-144-000c-dump-truck-spec-2023",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hoist",
+   "maker": "Warren",
+   "models": "F-series dump body on Freightliner M2-106 (state spec representative build)",
+   "resource_kind": "spec_guide",
+   "title": "Louisiana DOTD Equipment Specification 144-000C: 35,000 lb GVWR single-axle dump truck",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8409900-02.pdf",
+   "source_date": "2023-10-04",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Louisiana DOTD minimum spec for a 35,000 lb GVWR single-axle dump truck; names a Freightliner M2-106 with a Warren F-series dump body as its representative build, with body size and hoist class."
+  },
+  {
+   "slug": "downeaster-one-size-dump-body-ccj-2016",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "DownEaster",
+   "models": "One-size-fits-all light and medium duty dump body",
+   "resource_kind": "product_page",
+   "title": "DownEaster one-size-fits-all dump body (CCJ, trade press)",
+   "source_url": "https://www.ccjdigital.com/trucks/vocational/product/15048404/downeaster-launches-one-size-fits-all-dump-body",
+   "source_date": "2016-01-16",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press product note on the DownEaster dump body built to fit all makers chassis: lengths, width, sidewalls, corner posts and hoist geometry."
+  },
+  {
+   "slug": "cat-308-cr-mini-excavator-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Caterpillar",
+   "models": "308 CR mini excavator",
+   "resource_kind": "product_page",
+   "title": "Cat 308 CR mini excavator page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/excavators/mini-excavators/128360.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Cat page for the 308 CR mini excavator: engine, power, operating weight, dig depth and bucket dig force."
+  },
+  {
+   "slug": "deere-50-p-tier-compact-excavator-sheet",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "John Deere",
+   "models": "50 P-Tier compact excavator",
+   "resource_kind": "spec_guide",
+   "title": "John Deere 50 P-Tier compact excavator spec sheet (ME50PAU)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/ME50PAU-50-p-tier-compact-excavator.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "John Deere spec sheet for the 50 P-Tier compact excavator: engine, power, operating weights, dig depth and bucket digging force."
   }
  ]
 }

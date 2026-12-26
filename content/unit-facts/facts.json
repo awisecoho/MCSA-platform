@@ -19756,6 +19756,261 @@
    "source_url": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf",
    "source_date": "2021-01",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-monroeville-pa-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "E-ONE",
+   "model": "Cyclone long cab 3,000 gal tanker, Monroeville PA VFC",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Monroeville PA E-ONE tanker is on an E-ONE Cyclone long cab (252 in wheelbase) with a 600 hp Cummins ISX15, Allison 4000EVS, Hale Qmax 1,500 gpm pump, 3,000 gal water tank with a 180 gal Class B foam cell, and three stainless electric quick dump valves.",
+   "source_label": "Firehouse, trade press (06/29/2017)",
+   "source_url": "https://www.firehouse.com/apparatus/article/12348210/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-monroeville-pa-puts-3000-gallon-tanker-built-by-e-one-in-service",
+   "source_date": "2017-06-29",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "toyne-howard-county-tx-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Toyne",
+   "model": "Freightliner 114SD 3,000 gal tanker, Howard County TX VFD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Howard County TX Toyne tanker is on a Freightliner 114SD two-door with a 450 hp Cummins ISL9 and Allison 3000 EVS, a Waterous 1,500 gpm CSU pump, a 3,000 gal UPF tank and a Zico hydraulic Porta-Tank rack carrying a 3,000 gal Syntex portable tank.",
+   "source_label": "Firehouse, trade press (01/17/2024)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/apparatus/53082765/toyne-inc-howard-county-tx-fire-department-toyne-3000-gallon-tanker",
+   "source_date": "2024-01-17",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "kme-alpha-vfc-tender-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "KME",
+   "model": "Freightliner 114SD 3,000 gal water tender, Alpha VFC Littletown PA",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Alpha Fire Company (Littletown PA) KME water tender is on a 2023 Freightliner 114SD two-seat with a 500 hp DD13 and Allison 4500EVS, a Hale DSD 1,250 gpm pump with Trident primer, a 3,000 gal poly tank, Newton 10 in electric dump chutes on the sides and rear, and Zico Porta-tank brackets each side.",
+   "source_label": "Firehouse, trade press (06/03/2024)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/news/55055574/fire-apparatus-manufacturer-kme-kovtach-pumpers-aerials-heavy-rescue-fire-apparatus-builder-alpha-fire-company-water-tender-by-kme",
+   "source_date": "2024-06-03",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "midwest-fire-oberlin-oh-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Midwest Fire",
+   "model": "Freightliner 114SD 3,000 gal tanker, Oberlin OH FD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Oberlin OH Midwest Fire tanker is on a Freightliner 114SD with an Allison 3000EVS, a Waterous CSU 2,000 gpm split-shaft pump, a 3,000 gal polypropylene tank, two 10 in Newton dumps with 18 in telescoping chutes and a Zico electric carrier for a 3,500 gal portable tank.",
+   "source_label": "Firehouse, trade press (11/26/2018)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/apparatus/21025944/midwest-fire-equipment-repair-fire-truck-manufacturer-firefighters-oberlin-oh-fire-department-gets-3000-gallon-tanker-built-by-midwest-fire",
+   "source_date": "2018-11-26",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "toyne-blendon-twp-mi-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Toyne",
+   "model": "Freightliner 114SD 6x4 3,000 gal tanker, Blendon Township MI FD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Blendon Township MI Toyne tanker is on a Freightliner 114SD 2-door 6x4 with a 450 hp Cummins ISL9 and Allison 3000 EVS, a Hale Qmax 1,750 gpm pump, a 3,000 gal UPF tank, three electric dump chutes and a Zico hydraulic rack with a 3,000 gal Syntex portable tank.",
+   "source_label": "Firehouse, trade press (10/01/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/press-release/21240604/toyne-inc-delivery-blendon-township-mi-custom-tanker",
+   "source_date": "2021-10-01",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-delta-oh-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Sutphen",
+   "model": "Commercial wetside tanker, Delta Community FD OH",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Sutphen commercial wetside tanker for Delta Community FD (OH) has a two-door two-person cab, 20,000 lb front and 46,000 lb rear axles, a 450 hp Cummins L9, a QFLO-1250 single-stage pump and a 3,000 gal tank.",
+   "source_label": "Sutphen delivery page",
+   "source_url": "https://www.sutphen.com/delivery/commercial-wetside-tanker-delta-community-fire-department-oh/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-shepherdstown-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce",
+   "model": "Kenworth commercial dry side tanker, Shepherdstown FD (job 41353)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce job 41353, a commercial dry side tanker for Shepherdstown FD, is on a Kenworth chassis with a Cummins X15, a Waterous midship 1,250 gpm pump and a 3,000 gal tank; delivered May 7, 2026.",
+   "source_label": "Pierce new delivery page (05/07/2026)",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/shepherdstown-fire-department-tanker-41353",
+   "source_date": "2026-05-07",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-broward-sheriff-tanker-specs",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce",
+   "model": "Freightliner commercial dry side tanker, Broward County Sheriff Fire Rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Pierce commercial dry side tanker for Broward County Sheriff Fire Rescue is on a Freightliner chassis with a 375 hp Detroit Diesel, a Waterous midship 1,500 gpm pump and a 3,000 gal foam and water tank; delivered April 8, 2026.",
+   "source_label": "Pierce new delivery page (04/08/2026)",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/broward-county-sheriff-s-department-of-fire-rescue-tanker-43088",
+   "source_date": "2026-04-08",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-newark-heavy-rescue-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "Typhoon walk-in heavy rescue, Newark NJ FD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Newark NJ E-ONE heavy rescue is on an E-ONE Typhoon chassis with a long cab (front and rear facing seats), a 500 hp Cummins X12, a 12 gauge stainless steel walk-in body and a Harrison 8 kW MCR hydraulic generator.",
+   "source_label": "Firehouse, trade press (06/17/2024)",
+   "source_url": "https://www.firehouse.com/apparatus/type/heavy-rescue/apparatus/55055934/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-e-one-typhoon-heavy-rescue-for-newark-fire-department",
+   "source_date": "2024-06-17",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-boston-heavy-rescue-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "Typhoon walk-in heavy rescue, Boston FD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Boston E-ONE heavy rescue is on a stainless steel E-ONE Typhoon with a single rear axle, a 450 hp Cummins L-9, a custom walk-in body with 72 in interior headroom and an Onan 25 kW generator.",
+   "source_label": "Firehouse, trade press (12/27/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/heavy-rescue/apparatus/21251267/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-boston-heavy-rescue",
+   "source_date": "2021-12-27",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-lexington-ky-walkin-rescue-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "Cyclone stainless walk-in rescue, Lexington KY FD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Lexington KY E-ONE walk-in rescue is on an E-ONE Cyclone with a 550 hp Cummins ISX 15 and Allison 4500EVS, a 25 ft 6 in stainless walk-in body (seats seven, 76 in interior height, 40 in walkway), an Onan 30,000 W PTO generator and a Command Light tower.",
+   "source_label": "Firehouse, trade press (10/24/2017)",
+   "source_url": "https://firehouse.com/apparatus/type/heavy-rescue/apparatus/12376340/lexington-ky-fire-dept-gets-stainless-steel-walkin-rescue-built-by-eone",
+   "source_date": "2017-10-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "rosenbauer-ruscombmanor-rescue-air",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Rosenbauer",
+   "model": "Commander heavy rescue, Ruscombmanor Township PA VFD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Ruscombmanor Township PA Rosenbauer Commander heavy rescue has a six-seat four-door cab, a 450 hp Cummins L9, Allison 3000EVS with 4x4, a Harrison 20,000 W hydraulic generator, a Will-Burt Night Scan tower and a 6,000 psi Eagle Air cascade with Sierra Precision booster.",
+   "source_label": "Firehouse, trade press (06/01/2018)",
+   "source_url": "https://firehouse.com/rescue/apparatus/21007544/ruscombmanor-township-pa-vol-fire-dept-gets-heavy-rescue-built-by-rosenbauer-firefighter-news",
+   "source_date": "2018-06-01",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ferrara-gary-in-rescue-body",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Ferrara",
+   "model": "Cinder chassis rescue, Gary IN FD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Gary IN Ferrara rescue is built on a Cinder chassis with a 102 in wide extruded aluminum rescue body, a 24 in extended front bumper and a Command light tower.",
+   "source_label": "Firehouse, trade press (05/17/2022)",
+   "source_url": "https://www.firehouse.com/apparatus/apparatus/21267109/fire-apparatus-manufacturer-ferrara-fire-apparatus-pumpers-aerials-heavy-rescue-fire-apparatus-builder-delivery-gary-in-rescue",
+   "source_date": "2022-05-17",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "la-dotd-144-000c-dump-truck-config",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Warren",
+   "model": "F-series dump body on Freightliner M2-106 (state spec representative build)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Louisiana DOTD spec 144-000C (Rev. 10/4/2023) for a 35,000 lb GVWR single-axle dump truck uses a Freightliner M2-106 with a Warren F-series dump body as its representative build: 8 cu yd water-level body and a front-mount 3-stage single-ram telescopic hoist rated 29.4 ton (NTEA Class 70).",
+   "source_label": "Louisiana DOTD spec 144-000C (10/04/2023)",
+   "source_url": "https://wwwcfprd.doa.louisiana.gov/osp/lapac/agency/pdf/8409900-02.pdf",
+   "source_date": "2023-10-04",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "downeaster-one-size-dump-body-sizes",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "DownEaster",
+   "model": "One-size-fits-all light and medium duty dump body",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The DownEaster one-size-fits-all dump body comes 96 in wide in 9 ft 3 in, 10 ft and 11 ft 3 in lengths; the 9 and 11 ft versions have 13 in sidewalls, rear corner posts and apron are 3/16 in steel, and the scissor hoist lift-off angle was raised 4 degrees.",
+   "source_label": "CCJ, trade press (01/16/2016)",
+   "source_url": "https://www.ccjdigital.com/trucks/vocational/product/15048404/downeaster-launches-one-size-fits-all-dump-body",
+   "source_date": "2016-01-16",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cat-308-cr-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "308 CR mini excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Cat 308 CR mini excavator has a Cat C2.8 Turbo engine at 69 net hp, a 20,771 lb operating weight, 161.7 in max dig depth (182.8 in with long stick) and 13,946 lbf bucket dig force.",
+   "source_label": "Cat 308 CR page",
+   "source_url": "https://www.cat.com/en_US/products/new/equipment/excavators/mini-excavators/128360.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "deere-50-p-tier-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "John Deere",
+   "model": "50 P-Tier compact excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The John Deere 50 P-Tier has a Yanmar 4TNV88C at 35.9 net hp, operating weights of 10,560 lb (canopy) to 11,349 lb (cab, long arm), 11 ft 7 in max dig depth (12 ft 7 in long arm) and 8,267 lb ISO bucket digging force.",
+   "source_label": "John Deere 50 P-Tier spec sheet (ME50PAU)",
+   "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/ME50PAU-50-p-tier-compact-excavator.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }
