@@ -24462,6 +24462,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Suspensions and running gear section of Great Dane's van and platform trailer maintenance manual, part no. 42101401, with the preventive maintenance schedule that sets brake checks every 15,000 miles or twice a year. No publication date is given."
+  },
+  {
+   "slug": "maine-2025-ma-250328-094-plow-gear-hoist",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Hoist",
+   "maker": "Buyers Products",
+   "models": "Single-axle Class 6 plow gear: SUPER J plow, SUPERWING wing and MDS Series municipal dump spreader body",
+   "resource_kind": "spec_guide",
+   "title": "State of Maine Master Agreement MA 18P 250328-094: single-axle Class 6 plow gear (Buyers Products)",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/2025%20MA%20250328-094%20Plow%20Gear.pdf",
+   "source_date": "04/07/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "State of Maine master agreement for buying and installing single-axle Class 6 plow gear, term April 8, 2025 to February 28, 2026, with Buyers Products equipment: SUPER J trip-edge plow, SUPERWING hydraulic wing, MDS Series 304 stainless dump spreader body and a cab console with hoist and plow levers. The contract calls the hoist single-acting while the attached Buyers catalog page calls it double-acting, so the acting type is left out here."
+  },
+  {
+   "slug": "mndot-s-863-5-snow-plow-bodies-contract",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Hoist",
+   "maker": "Various",
+   "models": "Snow plow truck bodies and snow fighting components (MnDOT contract S-863(5))",
+   "resource_kind": "spec_guide",
+   "title": "Minnesota DOT equipment contract S-863(5): Snow Plow Truck Bodies and Snow Fighting Components",
+   "source_url": "https://dot.state.mn.us/equipment-contracts/s863-snow-plow-bodies.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Minnesota Department of Transportation contract page for snow plow truck bodies and snow fighting components, expiring February 29, 2026. Lists the vendors on contract for hoists, dump boxes, plows, hitches, sanders, hydraulics, anti-icing, tow plows and lubrication systems, and links the equipment specifications and contract release."
+  },
+  {
+   "slug": "newton-ma-ifb-26-16-forestry-bucket-outriggers",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Terex",
+   "models": "Terex XT PRO 60/70 (or equal) on 2026 Freightliner M2 Plus, forestry and rear-mount bucket trucks",
+   "resource_kind": "spec_guide",
+   "title": "City of Newton, MA Invitation for Bid 26-16: Supply and Deliver Forestry Bucket Trucks",
+   "source_url": "https://www.newtonma.gov/home/showpublisheddocument/132548/638955174461400000",
+   "source_date": "10/09/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Newton, Massachusetts bid for two Urban Forestry aerial bucket trucks on 2026 Freightliner M2 Plus chassis: a forestry truck with a chip dump body and a rear-mount truck with a flat deck. Both call for a Terex XT PRO 60/70 or equal insulated over-center aerial device, with outrigger, boom, platform and hydraulic specs."
+  },
+  {
+   "slug": "newton-ma-ifb-26-16-forestry-bucket-hydraulics",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Terex",
+   "models": "Terex XT PRO 60/70 (or equal) on 2026 Freightliner M2 Plus, forestry and rear-mount bucket trucks",
+   "resource_kind": "spec_guide",
+   "title": "City of Newton, MA Invitation for Bid 26-16: Supply and Deliver Forestry Bucket Trucks (hydraulic system)",
+   "source_url": "https://www.newtonma.gov/home/showpublisheddocument/132548/638955174461400000",
+   "source_date": "10/09/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hydraulic and body sections of City of Newton, Massachusetts bid 26-16 for two forestry and rear-mount aerial bucket trucks, including the aerial device hydraulics, the chip dump body hoist and two hydraulic long-reach pole chainsaws."
   }
  ]
 }

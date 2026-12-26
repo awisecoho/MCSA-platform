@@ -24641,6 +24641,66 @@
    "source_url": "https://greatdane.com/great-dane-maintenance-manual",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "maine-2025-class6-plow-hoist-spec",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Buyers Products",
+   "model": "Single-axle Class 6 plow gear: SUPER J plow, SUPERWING wing and MDS Series municipal dump spreader body",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Maine's 2025 Class 6 plow gear contract asks for an NTEA Class 50 three-stage hoist with 17.4 tons of lift-off capacity at 2,750 psi, the largest stage at the bottom, a 5 in. inside diameter base tube, at least 110 in. of stroke, and a trunnion-mount cylinder.",
+   "source_label": "State of Maine MA 250328-094",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/2025%20MA%20250328-094%20Plow%20Gear.pdf",
+   "source_date": "04/07/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mndot-s863-hoist-vendors",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Various",
+   "model": "Snow plow truck bodies and snow fighting components (MnDOT contract S-863(5))",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Minnesota DOT's snow plow body contract S-863(5) lists these vendors for hoists: Aspen Equipment, Bert's Truck Equipment, Crysteel, Iron Valley Equipment, J-Craft by TBEI, Koenig and Sons, Monroe Towmaster and Universal Truck Equipment.",
+   "source_label": "Minnesota DOT contract S-863(5)",
+   "source_url": "https://dot.state.mn.us/equipment-contracts/s863-snow-plow-bodies.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "newton-26-16-outrigger-spread",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex",
+   "model": "Terex XT PRO 60/70 (or equal) on 2026 Freightliner M2 Plus, forestry and rear-mount bucket trucks",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Newton, MA's 2025 forestry bucket truck bid (IFB 26-16) asks for a Terex XT PRO 60/70 or equal with 75 ft working height, 49 ft side reach, outrigger pin-to-pin spreads of 144.5 in. and 157.5 in., and a Category C insulated boom tested to 46,000 volts AC under ANSI/SIA A92.2-2009.",
+   "source_label": "City of Newton IFB 26-16",
+   "source_url": "https://www.newtonma.gov/home/showpublisheddocument/132548/638955174461400000",
+   "source_date": "10/09/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "newton-26-16-hydraulics",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex",
+   "model": "Terex XT PRO 60/70 (or equal) on 2026 Freightliner M2 Plus, forestry and rear-mount bucket trucks",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Newton, MA's forestry bucket truck bid asks for full-pressure open center hydraulics with a 40 gallon reservoir and a single-vane pump at 8 gpm, and a chip dump body about 11 ft 9 in. long with 3/16 in. aluminum sides and a 15-ton scissor hoist.",
+   "source_label": "City of Newton IFB 26-16",
+   "source_url": "https://www.newtonma.gov/home/showpublisheddocument/132548/638955174461400000",
+   "source_date": "10/09/2025",
+   "checked_on": "2026-12-26"
   }
  ]
 }
