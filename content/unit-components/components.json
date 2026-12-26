@@ -24222,6 +24222,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Braun operator's manual for the VL917 Vista Series wheelchair lift, filed in NHTSA investigation PE11-030. It states the lift conforms to the National Standards for School Buses in effect when built, and covers operation, the hand-pump manual backup, ID tags and preventive maintenance. The manual shows a month but no year."
+  },
+  {
+   "slug": "mcneilus-22v716-zr-ejector-welds",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "McNeilus Companies",
+   "models": "ZR side loader refuse body, 2021 to 2023 (built June 2020 to August 2022)",
+   "resource_kind": "service_bulletin",
+   "title": "McNeilus recall 22V716 owner notice: ZR side loader ejector panel welds",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V716-3513.pdf",
+   "source_date": "11/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "McNeilus owner notification for NHTSA recall 22V716, November 2022, on ZR side loader refuse bodies built June 1, 2020 through August 1, 2022. Covers the ejector weld defect, the free repair and the daily ejector check under McNeilus bulletin VSR-TSB-040."
+  },
+  {
+   "slug": "mcneilus-15v720-fel-test-port-tube",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Hydraulic pump and drive",
+   "maker": "McNeilus Truck and Manufacturing",
+   "models": "Front end loader refuse trucks with the optional hydraulic pressure test port tube, shipped March 2012 to October 2015",
+   "resource_kind": "service_bulletin",
+   "title": "McNeilus bulletin VSR-TSB-014 (NHTSA 15V720): front loader hydraulic test port tube",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCRIT-15V720-5662.pdf",
+   "source_date": "12/2015",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "McNeilus remedy bulletin VSR-TSB-014 for NHTSA campaign 15V720, December 2015, on front end loader refuse trucks shipped March 2, 2012 through October 14, 2015 with the optional hydraulic pressure test port tube. Covers the failure mode and the remove-and-cap repair."
   }
  ]
 }

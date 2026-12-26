@@ -24416,6 +24416,36 @@
    "source_url": "https://static.nhtsa.gov/odi/inv/2011/INOT-PE11030-53670P.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcneilus-22v716-zr-ejector",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus Companies",
+   "model": "ZR side loader refuse body, 2021 to 2023 (built June 2020 to August 2022)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "McNeilus recall 22V716 says some 2021 to 2023 ZR side loader ejector welds do not meet spec, so the ejector cylinder can move out of place and push through the body side; McNeilus repairs or replaces the ejector panels and asks for a daily ejector panel check after dumping.",
+   "source_label": "NHTSA recall 22V716 owner notice",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCONL-22V716-3513.pdf",
+   "source_date": "11/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcneilus-15v720-test-port-fire",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus Truck and Manufacturing",
+   "model": "Front end loader refuse trucks with the optional hydraulic pressure test port tube, shipped March 2012 to October 2015",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "McNeilus campaign 15V720 says the optional hydraulic test port tube on 2012 to 2015 front loaders can vibrate loose and spray hydraulic oil on the exhaust and turbo, which can start a fire; the fix removes the tube and caps the valve port with a #6 JIC cap.",
+   "source_label": "McNeilus VSR-TSB-014, NHTSA 15V720",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCRIT-15V720-5662.pdf",
+   "source_date": "12/2015",
+   "checked_on": "2026-12-26"
   }
  ]
 }
