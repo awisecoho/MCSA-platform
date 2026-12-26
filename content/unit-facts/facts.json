@@ -25067,6 +25067,36 @@
    "source_url": "https://amerex-fire.com/upl/downloads/library/transit-brochure-english.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "rivian-ran-charger-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Rivian",
+   "model": "Rivian Adventure Network DC charging sites (switchgear, power cabinet, dispenser)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Rivian says to cut power at an Adventure Network charging site from the switchgear cabinet, pressing Open on the main feeder breaker for the whole site or turning off a cabinet's branch breaker, and never to enter a power cabinet or reset breakers; charger fires are electrical fires for CO2.",
+   "source_label": "Rivian Adventure Network ERG",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/2iRNv8NQcSZYfKU67anlVq/5064e3751d578938cbd6616cbe168909/ran-charger-erg-en-us-20240314.pdf",
+   "source_date": "03/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-c-max-hv-battery-disconnect",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford",
+   "model": "C-MAX Hybrid 2015 to 2018 and C-MAX Energi plug-in hybrid 2015 to 2017",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Ford says the C-MAX Hybrid and Energi have a sealed lithium battery of about 300 V DC lying flat behind the rear seat backrest under the cargo cover, with the service disconnect behind the driver-side rear seat backrest; wait 5 minutes after pulling it, and the pack itself stays live.",
+   "source_label": "Ford C-MAX Hybrid/Energi ERG",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2015-2018-C-Max-Emergency-Response-Guide.pdf",
+   "source_date": "2017",
+   "checked_on": "2026-12-26"
   }
  ]
 }

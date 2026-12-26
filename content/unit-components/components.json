@@ -24932,6 +24932,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Amerex brochure for transit bus fire suppression: AVT Plus clean agent and dry chemical engine compartment systems, a combined fire suppression and gas detection system, small bus systems, and the SMVS, 17 Series and SafetyNet control panels, with linear heat cable, spot heat and optical flame detection."
+  },
+  {
+   "slug": "rivian-adventure-network-charger-erg-2024",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Charging equipment",
+   "maker": "Rivian",
+   "models": "Rivian Adventure Network DC charging sites (switchgear, power cabinet, dispenser)",
+   "resource_kind": "manual",
+   "title": "Rivian Adventure Network Emergency Response Guide (March 2024)",
+   "source_url": "https://assets.rivian.com/2md5qhoeajym/2iRNv8NQcSZYfKU67anlVq/5064e3751d578938cbd6616cbe168909/ran-charger-erg-en-us-20240314.pdf",
+   "source_date": "03/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Rivian emergency response guide of March 2024 for its Rivian Adventure Network DC fast charging sites, written for trained first responders: the switchgear cabinet, power cabinet and dispenser, electrical hazards, how to cut power to one cabinet or the whole site, warning labels and charger fire guidance, with EV battery fires referred to the vehicle guides."
+  },
+  {
+   "slug": "ford-c-max-hybrid-energi-erg-2015-2018",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Ford",
+   "models": "C-MAX Hybrid 2015 to 2018 and C-MAX Energi plug-in hybrid 2015 to 2017",
+   "resource_kind": "manual",
+   "title": "Ford Emergency Response Guide: 2015-2018 C-MAX Hybrid/Energi (FCS-21200-17)",
+   "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2015-2018-C-Max-Emergency-Response-Guide.pdf",
+   "source_date": "2017",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford emergency response guide FCS-21200-17 (2017) for the C-MAX Hybrid and C-MAX Energi plug-in hybrid: telling the two apart by badges, the 300 V lithium battery behind the rear seat, the high-voltage service disconnect, orange cable no-cut areas, firefighting and storage of a damaged vehicle."
   }
  ]
 }
