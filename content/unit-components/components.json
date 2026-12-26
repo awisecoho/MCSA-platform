@@ -24788,6 +24788,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "SAF-Holland service bulletin, Rev F of March 5, 2025, on repairing cracks in the G-rail radius of trailer mechanical suspension sliders: trailer support and bogie removal, crack length limit, weld filler and shielding gas, and the details needed for a warranty claim (trailer maker, VIN, dates, and model, serial and part numbers from the serial tag)."
+  },
+  {
+   "slug": "goshen-in-2025-sewer-jetter-rodder-rfp",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner",
+   "models": "15-yard combination sewer jetter rodder on Freightliner 114SD Plus (City of Goshen IN spec)",
+   "resource_kind": "spec_guide",
+   "title": "City of Goshen IN RFP: 2025 Combination Sewer Jetter Rodder Truck",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "10/21/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Goshen, Indiana Water and Sewer Department request for proposals issued October 21, 2024 for a 15-yard combination sewer jetter rodder truck, with trade-in of a 2016 Vactor 2100 Plus: chassis, 100 GPM at 2500 PSI rodder pump, 1,500 gallon water tank, rotary lobe blower, 15-yard debris body and front hose reel. The hose reel section gives two different hose lengths, so that detail is left out here."
+  },
+  {
+   "slug": "grand-junction-co-cng-sweeper-rfp-4976-addendum",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Auxiliary engine",
+   "maker": "Schwarze",
+   "models": "M6SE CNG Avalanche broom sweeper (City of Grand Junction CO RFP-4976-22-KH)",
+   "resource_kind": "spec_guide",
+   "title": "City of Grand Junction CO RFP-4976-22-KH Addendum 1: CNG Street Sweeper Specification and Compliance Form",
+   "source_url": "https://trim22-web.gjcity.org/GJ_WebDrawer/Record/1085494/File/document",
+   "source_date": "12/09/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Grand Junction, Colorado Purchasing Division addendum of December 9, 2021 to its request for a new CNG-fueled four- or six-wheel broom street sweeper with belt conveyor, with a revised specification form describing a Schwarze M6SE CNG Avalanche: chassis, CNG auxiliary engine, side and main brooms, hopper, water tank and accepted alternates."
+  },
+  {
+   "slug": "grand-junction-co-cng-sweeper-rfp-4976-brooms",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Brooms",
+   "maker": "Schwarze",
+   "models": "M6SE CNG Avalanche broom sweeper (City of Grand Junction CO RFP-4976-22-KH)",
+   "resource_kind": "spec_guide",
+   "title": "City of Grand Junction CO RFP-4976-22-KH Addendum 1: CNG Street Sweeper Specification and Compliance Form (brooms)",
+   "source_url": "https://trim22-web.gjcity.org/GJ_WebDrawer/Record/1085494/File/document",
+   "source_date": "12/09/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Broom section of the City of Grand Junction, Colorado CNG street sweeper specification (December 9, 2021 addendum): hydraulically driven side brooms at least 42 inches in diameter with a 125 inch minimum sweeping path, a prefab disposable main broom at least 58 inches long and 32 inches in diameter, with ABS plastic main broom covers and a hydraulic in-cab broom tilt accepted as alternates."
+  },
+  {
+   "slug": "cleveland-oh-rfb-7016-sweeper-brooms-2026",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Brooms",
+   "maker": "Various",
+   "models": "Johnston 4000 Poly TB PM 10 broom and Elgin Pelican Poly Tube Broom (City of Cleveland OH parts bid)",
+   "resource_kind": "parts_catalog",
+   "title": "City of Cleveland OH RFB 7016: Street Sweeper Parts (2026)",
+   "source_url": "https://www.clevelandohio.gov/sites/clevelandohio/files/fin/dps/bid/2026/554RFB2026.pdf",
+   "source_date": "10/29/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Cleveland, Ohio Division of Purchases and Supplies request for bids for street sweeper parts for its Streets Division, closing October 29, 2026: replacement tube brooms for Johnston and Elgin sweepers, listed by item number."
   }
  ]
 }

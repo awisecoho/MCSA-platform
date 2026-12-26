@@ -24947,6 +24947,51 @@
    "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-SB072-en-US%20Rev%20F_TrailerSuspension_2025-03-05.pdf",
    "source_date": "03/05/2025",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "goshen-sewer-jetter-114sd-chassis",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Freightliner",
+   "model": "15-yard combination sewer jetter rodder on Freightliner 114SD Plus (City of Goshen IN spec)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Goshen's 2024 sewer jetter rodder spec calls for a Freightliner 114SD Plus chassis on a 277 inch wheelbase with a Cummins ISL-370, Meritor MFS-20 front and RT-46-160P tandem rear axles, and a mechanical Hendrickson RT463 rear suspension (air suspension not acceptable).",
+   "source_label": "City of Goshen IN sewer jetter rodder RFP",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "10/21/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "grand-junction-cng-sweeper-aux-brooms",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Schwarze",
+   "model": "M6SE CNG Avalanche broom sweeper (City of Grand Junction CO RFP-4976-22-KH)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Grand Junction's CNG sweeper spec calls for a turbocharged CNG auxiliary engine of at least 4 cylinders and 49 HP at 2800 RPM, side brooms at least 42 inches in diameter, and a main broom at least 58 inches long and 32 inches in diameter.",
+   "source_label": "City of Grand Junction CO sweeper RFP addendum",
+   "source_url": "https://trim22-web.gjcity.org/GJ_WebDrawer/Record/1085494/File/document",
+   "source_date": "12/09/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cleveland-sweeper-broom-part-numbers",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Various",
+   "model": "Johnston 4000 Poly TB PM 10 broom and Elgin Pelican Poly Tube Broom (City of Cleveland OH parts bid)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Cleveland's 2026 street sweeper parts bid lists the Johnston 4000 Poly TB PM 10 broom as item LB34437511 and the Elgin Pelican Poly Tube Broom as item LB135.",
+   "source_label": "City of Cleveland OH sweeper parts RFB",
+   "source_url": "https://www.clevelandohio.gov/sites/clevelandohio/files/fin/dps/bid/2026/554RFB2026.pdf",
+   "source_date": "10/29/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }
