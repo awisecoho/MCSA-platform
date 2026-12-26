@@ -22338,6 +22338,83 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V746-1563.pdf",
    "source_date": "11/12/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "volvo-26v350-wheel-nuts",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Volvo Trucks North America",
+   "model": "VN and VNL (2026 to 2027), VNR (2027), VHD (2026 to 2027) and VAH (2026) tractors",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Volvo recall 26V350 (June 2026) covers 2026 to 2027 VN, VNL, VNR, VHD and VAH tractors where paint masking material was left between the wheels and hubs; as it compresses the wheel nuts can loosen and a wheel can come off, so dealers inspect the mating surfaces and remove any masking.",
+   "source_label": "NHTSA recall report 26V350",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V350-8207.pdf",
+   "source_date": "06/15/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "wabash-26v323-conspicuity",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Wabash National",
+   "model": "Wabash Platform Trailer (2024 to 2027) and Transcraft Platform Trailer (2019 to 2023) flatbeds",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Wabash recall 26V323 (May 2026) covers 2024 to 2027 Wabash and 2019 to 2023 Transcraft platform flatbed trailers that may be missing the conspicuity tape marking the rear deck height, as FMVSS 108 requires; Wabash mails owners the tape and instructions.",
+   "source_label": "NHTSA recall report 26V323",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V323-5712.pdf",
+   "source_date": "05/20/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "great-dane-26v656-upper-coupler",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Great Dane",
+   "model": "Champion van trailer, 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Great Dane recall 26V656 (October 2026) covers 2027 Champion van trailers whose galvanized upper coupler bottom plate may be 1/4 in. thick instead of the required 5/16 in., causing a mismatch with the kingpin; couplers are inspected and wrong ones replaced.",
+   "source_label": "NHTSA recall report 26V656",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V656-2474.pdf",
+   "source_date": "10/06/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hurst-sp333-e3-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "HURST Jaws of Life",
+   "model": "SP 333 E3 and SP 333 E3 CONNECT battery spreader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "HURST's SP 333 E3 rescue spreader sheet (7.22) gives a maximum spreading force of 187,940 lb (836 kN) and a 23.6 in. (600 mm) opening, running on the E3/EWXT 9 Ah battery (part 90-53-43) or the 9 Ah saltwater battery (part 90-53-44), both rated IP68.",
+   "source_label": "HURST SP 333 E3 product sheet",
+   "source_url": "https://media.idexcorp.com/asset/ea17ea61-02c6-4c45-816f-36ee40cf03fc/E3-Connect_SP333_New_V4_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "haix-nfpa-boot-label",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "HAIX",
+   "model": "NFPA compliant fire boots including Fire Hunter XTREME, Fire Flash XTREME, Fire Eagle AIR, Airpower XR1 and XR2, Missoula 2.1",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "HAIX's NFPA footwear guide (09/2020) says the boot label, with compliance, date of manufacture, serial number and maker, is on the inside of the lining; boots are inspected at least monthly and retired under NFPA 1851 once 10 years past manufacture or damaged beyond repair.",
+   "source_label": "HAIX footwear user guide (09/2020)",
+   "source_url": "https://www.haix.com/us/wp-content/uploads/sites/11/2020/10/00676_userguide_general_eng_102020.pdf",
+   "source_date": "09/2020",
+   "checked_on": "2026-12-26"
   }
  ]
 }

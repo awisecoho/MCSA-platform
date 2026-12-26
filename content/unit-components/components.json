@@ -21974,6 +21974,88 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Volvo defect report to NHTSA for 2027 VNL, VNR and VN tractors whose Cummins-supplied RPL driveline may be missing a slip yoke snap ring."
+  },
+  {
+   "slug": "volvo-26v350-wheel-hub-masking",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Axles",
+   "maker": "Volvo Trucks North America",
+   "models": "VN and VNL (2026 to 2027), VNR (2027), VHD (2026 to 2027) and VAH (2026) tractors",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V350 (Volvo RVXX2606): paint masking left between wheels and hubs",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V350-8207.pdf",
+   "source_date": "06/15/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Volvo defect report to NHTSA for 2026 and 2027 tractors where paint masking left between the wheels and hubs can let the wheel nuts loosen."
+  },
+  {
+   "slug": "wabash-26v323-platform-conspicuity-tape",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Wabash National",
+   "models": "Wabash Platform Trailer (2024 to 2027) and Transcraft Platform Trailer (2019 to 2023) flatbeds",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V323 (Wabash National): flatbed trailer rear deck conspicuity tape",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V323-5712.pdf",
+   "source_date": "05/20/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Wabash defect report to NHTSA for Wabash and Transcraft platform (flatbed) trailers built without the conspicuity tape that marks the rear deck height."
+  },
+  {
+   "slug": "great-dane-26v656-champion-upper-coupler",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Great Dane",
+   "models": "Champion van trailer, 2027",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V656 (Great Dane): Champion van trailer upper coupler plate",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V656-2474.pdf",
+   "source_date": "10/06/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Great Dane defect report to NHTSA for 2027 Champion van trailers whose upper coupler bottom plate may be too thin for the kingpin."
+  },
+  {
+   "slug": "hurst-sp333-e3-spreader-sheet",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST Jaws of Life",
+   "models": "SP 333 E3 and SP 333 E3 CONNECT battery spreader",
+   "resource_kind": "spec_guide",
+   "title": "HURST Jaws of Life SP 333 E3 spreader product sheet (SP333E3C, 7.22)",
+   "source_url": "https://media.idexcorp.com/asset/ea17ea61-02c6-4c45-816f-36ee40cf03fc/E3-Connect_SP333_New_V4_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "HURST product sheet for the SP 333 E3 battery rescue spreader, including the CONNECT version: force, opening, battery options and features."
+  },
+  {
+   "slug": "haix-nfpa-footwear-user-guide-2020",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "HAIX",
+   "models": "NFPA compliant fire boots including Fire Hunter XTREME, Fire Flash XTREME, Fire Eagle AIR, Airpower XR1 and XR2, Missoula 2.1",
+   "resource_kind": "manual",
+   "title": "HAIX NFPA compliant footwear user instruction, safety and training guide (09/2020)",
+   "source_url": "https://www.haix.com/us/wp-content/uploads/sites/11/2020/10/00676_userguide_general_eng_102020.pdf",
+   "source_date": "09/2020",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "HAIX user guide for its NFPA compliant firefighting boots: which models meet which standards, limits of protection, label, inspection, cleaning, storage and retirement."
   }
  ]
 }
