@@ -24116,6 +24116,66 @@
    "source_url": "https://stjohnsclerk.com/minrec/Resolutions/2024/RES2024-530.pdf",
    "source_date": "12/03/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "equalizer-eq021r1-manual-override",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Equalizer Systems",
+   "model": "EQ Smart-Level (Level-Lite) four-jack hydraulic auto level, manual EQ021R1",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Equalizer's EQ021R1 manual says jacks can be retracted after a power or control failure by turning the pump motor override shaft with a drill at about 2000 rpm, and all valves must be returned to normal afterward or the jacks may drift down; it calls for Dexron transmission fluid.",
+   "source_label": "Equalizer Systems manual EQ021R1",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Leveling%20-%20Stabilizing/Equalizer%20Systems%20-%20Auto%20Level%20Model%20EQ021R1%20Operation%20Manual.pdf",
+   "source_date": "05/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "equalizer-newmar-anti-twist",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Equalizer Systems",
+   "model": "Auto-Level with pump 3043 and controller 3055, standard on 2013 Newmar Canyon Star",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Equalizer Auto-Level guide for Newmar says the system refuses to extend a jack when that corner is about 3 degrees higher than the rest, warns not to use the jacks to lift the coach or change tires, and calls for keeping the reservoir at least 3/4 full of Dexron III with jacks retracted.",
+   "source_label": "Equalizer Systems Newmar Auto-Level guide",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/120073.pdf",
+   "source_date": "2011",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "thermo-king-amii-960-1000-capacity",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Thermo King",
+   "model": "AMII 960 and AMII 1000 rooftop transit HVAC for CNG and diesel buses",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Thermo King's 2025 spec sheet rates the AMII 960 at 92,000 BTU/hr on R-134a and the AMII 1000 at 113,000 BTU/hr on R-407C; both are 470 lb rooftop units measuring 108.2 x 79.3 x 12.2 in. with the IntelligAIRE III control.",
+   "source_label": "Thermo King spec sheet 57605-3-PL",
+   "source_url": "https://www.thermoking.com/content/dam/thermoking/documents/products/tk-spec-sheet-amii-960-1000-2025.pdf",
+   "source_date": "10/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cta-thermo-king-hvac-models",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Thermo King",
+   "model": "R6-M2, T11-M126, T11-M114, AT15-M8, AT18-M4, AT18-M3, TE15-M1 and AM11 960 M2 units on Chicago Transit Authority buses",
+   "model_years": null,
+   "kind": "component",
+   "fact": "CTA's Thermo King HVAC repair scope says its revenue buses carry Thermo King units R6-M2, T11-M126, T11-M114, AT15-M8, AT18-M4, AT18-M3, TE15-M1 and AM11 960 M2, and requires a Thermo King authorized vendor for warranty repairs.",
+   "source_label": "CTA scope of work SC-1",
+   "source_url": "https://lapi.transitchicago.com/assets/1/6/Thermo-King_SOW-R.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

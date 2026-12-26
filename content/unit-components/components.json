@@ -23902,6 +23902,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "St. Johns County, Florida Board of County Commissioners resolution adopted December 3, 2024 for two Braun Chief XL Type I ambulances on Ford F-550 for county fire rescue, with the Braun spec sheet attached. The spec sheet says diesel while the resolution says gas, so the engine is left out. Prices are left out."
+  },
+  {
+   "slug": "equalizer-eq021r1-smart-level-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Leveling system",
+   "maker": "Equalizer Systems",
+   "models": "EQ Smart-Level (Level-Lite) four-jack hydraulic auto level, manual EQ021R1",
+   "resource_kind": "manual",
+   "title": "Equalizer Systems EQ Smart-Level operation manual EQ021R1 (Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Leveling%20-%20Stabilizing/Equalizer%20Systems%20-%20Auto%20Level%20Model%20EQ021R1%20Operation%20Manual.pdf",
+   "source_date": "05/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Equalizer Systems operation manual EQ021R1, effective May 2018, hosted in Forest River's component manual library. Covers the four-jack hydraulic leveling, orientation and null setup, auto-level, purging, manual override by pump type and maintenance. Contact details are left out."
+  },
+  {
+   "slug": "equalizer-newmar-auto-level-3043",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Leveling system",
+   "maker": "Equalizer Systems",
+   "models": "Auto-Level with pump 3043 and controller 3055, standard on 2013 Newmar Canyon Star",
+   "resource_kind": "manual",
+   "title": "Equalizer Systems Auto-Level Newmar operation and warranty guide (pump 3043, controller 3055)",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/120073.pdf",
+   "source_date": "2011",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Equalizer Systems Auto-Level operation and warranty guide for Newmar, marked effective 2011, hosted on Newmar's parts site, with a 2013 Newmar model chart listing it on Canyon Star floor plans. Covers keypad operation, anti-twist, all retract, manual override, purging and maintenance. Contact details are left out."
+  },
+  {
+   "slug": "thermo-king-amii-960-1000-spec",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "HVAC",
+   "maker": "Thermo King",
+   "models": "AMII 960 and AMII 1000 rooftop transit HVAC for CNG and diesel buses",
+   "resource_kind": "spec_guide",
+   "title": "Thermo King AMII 960 and 1000 rooftop HVAC system for transit spec sheet (57605-3-PL)",
+   "source_url": "https://www.thermoking.com/content/dam/thermoking/documents/products/tk-spec-sheet-amii-960-1000-2025.pdf",
+   "source_date": "10/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Thermo King spec sheet 57605-3-PL dated October 2025 for the AMII 960 and AMII 1000 one-piece rooftop HVAC units for CNG and diesel transit buses. Covers capacity, refrigerant, weight, dimensions, compressor options and the IntelligAIRE III controller."
+  },
+  {
+   "slug": "cta-thermo-king-hvac-repair-sow",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "HVAC",
+   "maker": "Thermo King",
+   "models": "R6-M2, T11-M126, T11-M114, AT15-M8, AT18-M4, AT18-M3, TE15-M1 and AM11 960 M2 units on Chicago Transit Authority buses",
+   "resource_kind": "service_bulletin",
+   "title": "Chicago Transit Authority scope of work SC-1: Thermo King bus HVAC warranty and repair",
+   "source_url": "https://lapi.transitchicago.com/assets/1/6/Thermo-King_SOW-R.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Chicago Transit Authority scope of work SC-1 for Thermo King bus HVAC warranty and non-warranty repair, undated, with a 36-month term from award. It lists the Thermo King HVAC models on CTA revenue buses that the vendor must be certified to repair. Fleet counts and prices are left out."
   }
  ]
 }
