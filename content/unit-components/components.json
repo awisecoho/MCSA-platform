@@ -20581,6 +20581,204 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Tiffin specifications sheet for the Allegro Bus motorhome on the PowerGlide XC chassis: floorplans, engines, transmission, GVWR, lengths, tanks, generator and leveling. The sheet itself gives no model year."
+  },
+  {
+   "slug": "utility-4000d-x-composite-100-features",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Utility Trailer Manufacturing",
+   "models": "4000D-X Composite 100 dry van",
+   "resource_kind": "spec_guide",
+   "title": "Utility 4000D-X Composite 100 features sheet",
+   "source_url": "https://www.utilitytrailer.com/wp-content/uploads/Utility-4000D-X-Composite-100-Features.pdf",
+   "source_date": "Copyright 2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Utility features sheet for the 4000D-X Composite 100 dry van: 100 in inside width, composite foam-core walls, steel lining, floor rating, rear door and Hendrickson slider suspension."
+  },
+  {
+   "slug": "utility-4000d-x-composite-tbr-features",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Utility Trailer Manufacturing",
+   "models": "4000D-X Composite TBR (tall bottom rail)",
+   "resource_kind": "spec_guide",
+   "title": "Utility 4000D-X Composite TBR features sheet",
+   "source_url": "https://www.utilitytrailer.com/wp-content/uploads/Utility-4000D-X-Composite-TBR-Features.pdf",
+   "source_date": "Copyright 2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Utility features sheet for the 4000D-X Composite TBR trailer, whose tall bottom rail is taller and thicker than the standard 4000D-X; walls, floor and suspension."
+  },
+  {
+   "slug": "utility-4000d-x-composite-dry-van-brochure-2013",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Suspension",
+   "maker": "Utility Trailer Manufacturing",
+   "models": "4000D-X Composite dry freight van (2013 brochure)",
+   "resource_kind": "product_page",
+   "title": "Utility dry van brochure, 4000D-X Composite (dealer copy)",
+   "source_url": "https://www.utilityne.com/images/pdf/Dryvan_brochure.pdf",
+   "source_date": "Copyright 2013",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Dealer copy of Utility's 2013 dry van brochure for the 4000D-X Composite: foam-core walls, steel lining, stainless rear frame and the Hendrickson HKANT slider of that era."
+  },
+  {
+   "slug": "forest-river-26v014-trans-tech-school-bus-rear-axle",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Seating",
+   "maker": "Forest River Bus",
+   "models": "Trans Tech school bus, 2025 to 2026",
+   "resource_kind": "service_bulletin",
+   "title": "Forest River Bus Part 573 safety recall report 26V-014, rear axle overload from seating",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V014-3284.pdf",
+   "source_date": "2026-01-16",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Forest River Bus Part 573 report for recall 26V-014 on Trans Tech school buses: seating plans that overload the rear axle rating; dealers change the seating to a revised floor plan."
+  },
+  {
+   "slug": "lion-nfpa-1970-proximity-garment-user-guide-2026",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "LION",
+   "models": "Proximity firefighter garments (NFPA 1970, 1971)",
+   "resource_kind": "manual",
+   "title": "LION NFPA 1970 (1971) proximity firefighter garment user instruction, safety and training guide",
+   "source_url": "https://www.lionprotects.com/hubfs/NFPA%201970(1971)%20Proximity%20Turnout%20User%20Guide-02-26.pdf",
+   "source_date": "02/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "LION user guide for proximity firefighter coats and pants: intended use, label placement, inspection, cleaning, retirement and storage."
+  },
+  {
+   "slug": "lion-structural-glove-user-guide-2023",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "LION",
+   "models": "Structural firefighter gloves (NFPA 1971)",
+   "resource_kind": "manual",
+   "title": "LION user guide for NFPA 1971 structural fire fighter gloves (FI 6500-054)",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3699_StructuralGlove_UG_R1-8-21-23.pdf?hsLang=en",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "LION user guide for structural fire fighter gloves: sizing, inspection, cleaning, useful life and storage."
+  },
+  {
+   "slug": "maxon-te-25-te-25l-liftgate-install-m-11-18",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Maxon Lift Corp.",
+   "models": "TE-25 and TE-25L tuckunder liftgates",
+   "resource_kind": "manual",
+   "title": "Maxon TE-25 and TE-25L installation manual M-11-18 Rev E",
+   "source_url": "https://maxonlift.com/sites/default/files/2017-04/te-25-25l-install-rev-e-m-11-18e-eo17036.pdf",
+   "source_date": "09/2015",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Maxon install manual for the TE-25 and TE-25L liftgates on trucks or trailers: capacity, bed height ranges, gravity or power down units, and decal placement."
+  },
+  {
+   "slug": "mcfrs-genesis-battery-hydraulic-rescue-tools-2019",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "Genesis Rescue Tools",
+   "models": "C165 and C236 cutters, 17C combi tool, S53 spreader, 22-54 telescopic ram (battery powered)",
+   "resource_kind": "manual",
+   "title": "Montgomery County Fire and Rescue: battery powered hydraulic tools (Genesis)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/support_services/Logistics/GenesisBatteryPoweredRescueTools_120619.pdf",
+   "source_date": "11/2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Montgomery County MD Fire and Rescue sheet on the Genesis battery hydraulic rescue tools bought for its rescue trucks and rescue squads: batteries, force ratings and daily, weekly and monthly care."
+  },
+  {
+   "slug": "3m-scott-fire-services-catalog-2026",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "3M Scott",
+   "models": "Air-Pak XD, Air-Pak X3 Pro and X3-21 Pro SCBA; Vision C5 and AV-3000 HT facepieces",
+   "resource_kind": "parts_catalog",
+   "title": "3M Scott fire services catalog",
+   "source_url": "https://multimedia.3m.com/mws/media/2208724O/fire-services-catalog.pdf",
+   "source_date": "Copyright 2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "3M Scott fire services catalog: SCBA models, facepieces, cylinders, RIT and egress packs, and thermal imagers, with NFPA 1970 2025 edition references."
+  },
+  {
+   "slug": "jost-a440-magnum-landing-gear-operating-maintenance",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "Jost International",
+   "models": "A440 Magnum landing gear",
+   "resource_kind": "manual",
+   "title": "Jost A440 Magnum landing gear operating and maintenance (LT LG440-05 Rev B)",
+   "source_url": "https://jostinternational.com/hubfs/LT-LG440-05%20-%205%20YEAR%20MAGNUM%20OPERATING%20%26%20MAINTENANCE.pdf?hsLang=en",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Jost operating and maintenance sheet for A440 Magnum two-speed trailer landing gear: crank operation, inspection and grease schedule."
+  },
+  {
+   "slug": "saf-holland-atlas-55-65-im-landing-gear-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "SAF-Holland",
+   "models": "Atlas 55, Atlas 65 and Atlas iM landing gear",
+   "resource_kind": "manual",
+   "title": "SAF-Holland Atlas landing gear installation, operation and service manual XL-LG20004UM (Intermodal Association copy)",
+   "source_url": "https://intermodal.org/documents/SAFHolland-Atlas.pdf",
+   "source_date": "2018-09-17",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland manual for Atlas 55, 65 and iM trailer landing gear, hosted by the Intermodal Association of North America: mounting, travel, maintenance and ID tag location."
+  },
+  {
+   "slug": "akron-brass-4445-4447-mercury-nozzle-instructions",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Akron Brass Company",
+   "models": "Style 4445 and 4447 Mercury nozzles",
+   "resource_kind": "manual",
+   "title": "Akron Brass Style 4445 and 4447 Mercury nozzle operating and maintenance instructions",
+   "source_url": "https://media.idexcorp.com/m/9c1134c0d85dac97/original/Style-4445-4447-Mercury-Nozzle-Operating-and-Maintenance-Instructions.pdf",
+   "source_date": "08/2011",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Akron Brass operating and maintenance instructions for the Mercury fire fighting nozzles: pressure limit, pattern and flow setting, and inspection."
   }
  ]
 }

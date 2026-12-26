@@ -21061,6 +21061,192 @@
    "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2026/02/MY27-BUS-Specifications-5.15.26.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "utility-4000d-x-composite-100-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility Trailer Manufacturing",
+   "model": "4000D-X Composite 100 dry van",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Utility 4000D-X Composite 100 dry van has a 100 in inside width, injected polyurethane foam core composite side walls with .040 in side panels standard (up to .063 in optional), galvanized interior lining, 80K flush steel logistic posts, a high payload floor rated for a 20,000 lb fork truck front axle, a stainless rear door frame with a 110.5 in door opening, and a Hendrickson ULTRAA-K 40K air ride and slider system.",
+   "source_label": "Utility features sheet (copyright 2023)",
+   "source_url": "https://www.utilitytrailer.com/wp-content/uploads/Utility-4000D-X-Composite-100-Features.pdf",
+   "source_date": "Copyright 2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "utility-4000d-x-composite-tbr-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility Trailer Manufacturing",
+   "model": "4000D-X Composite TBR (tall bottom rail)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Utility's 4000D-X Composite TBR (tall bottom rail) trailer has a bottom rail 10 in taller and 50% thicker than the standard 4000D-X, composite foam-core side walls, a high payload floor rated for a 20,000 lb fork truck front axle and a Hendrickson ULTRAA-K 40K air ride slider.",
+   "source_label": "Utility features sheet (copyright 2022)",
+   "source_url": "https://www.utilitytrailer.com/wp-content/uploads/Utility-4000D-X-Composite-TBR-Features.pdf",
+   "source_date": "Copyright 2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "utility-4000d-x-composite-2013-specs",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Utility Trailer Manufacturing",
+   "model": "4000D-X Composite dry freight van (2013 brochure)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Utility's 2013 dry van brochure (4000D-X Composite dry freight van) describes injected polyurethane foam-core walls, 80,000 psi galvanized steel interior panels, a stainless rear door frame with a 110.5 in opening and 3/8 in lower bang bar, and a Hendrickson HKANT 40K air ride slider with an 80K slider box, air-operated Quik-Draw pin pull and 96 in of slider travel.",
+   "source_label": "Utility brochure, dealer copy (copyright 2013)",
+   "source_url": "https://www.utilityne.com/images/pdf/Dryvan_brochure.pdf",
+   "source_date": "Copyright 2013",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "forest-river-26v014-trans-tech-seating-recall",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Forest River Bus",
+   "model": "Trans Tech school bus, 2025 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Forest River recall 26V-014 (Jan 16, 2026) covers 2025 to 2026 Trans Tech school buses built with seating that can overload the rear axle past its GAWR, which Forest River says may cause handling issues and affect rear tire integrity; dealers modify the seating to Forest River's revised floor plan.",
+   "source_label": "NHTSA Part 573 report 26V-014 (01/16/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V014-3284.pdf",
+   "source_date": "2026-01-16",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "lion-proximity-garment-care",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Proximity firefighter garments (NFPA 1970, 1971)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "LION's Feb 2026 proximity garment guide says the coat carries 6 labels and the pants 5, inside the garment on the liner and shell; do routine inspection after each use or monthly and advanced inspection yearly; hand wash shells and machine wash liners at 105 F or less with no chlorine bleach; retire outer shells within 5 years and the whole garment within 10 years of manufacture.",
+   "source_label": "LION user guide (02/2026)",
+   "source_url": "https://www.lionprotects.com/hubfs/NFPA%201970(1971)%20Proximity%20Turnout%20User%20Guide-02-26.pdf",
+   "source_date": "02/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "lion-structural-glove-care",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Structural firefighter gloves (NFPA 1971)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "LION's Aug 2023 structural glove guide says to inspect gloves after each use or monthly, with expert inspection yearly; clean with pH 6.0 to 10.5 detergent and no chlorine bleach; normal useful life is about 1 year (3 to 5 with light wear), and NFPA 1851 requires retirement within 10 years of manufacture.",
+   "source_label": "LION user guide (08/2023)",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3699_StructuralGlove_UG_R1-8-21-23.pdf?hsLang=en",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "maxon-te-25-liftgate-install",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Maxon Lift Corp.",
+   "model": "TE-25 and TE-25L tuckunder liftgates",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Maxon's TE-25 and TE-25L install manual (M-11-18 Rev E, Sept 2015) rates both liftgates at 2,500 lb, fits truck bodies 54 to 44 in bed height (TE-25) or 44 to 38 in (TE-25L), offers gravity down or power down pumps, and lists kits for 96 and 102 in wide vehicles.",
+   "source_label": "Maxon installation manual (09/2015)",
+   "source_url": "https://maxonlift.com/sites/default/files/2017-04/te-25-25l-install-rev-e-m-11-18e-eo17036.pdf",
+   "source_date": "09/2015",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcfrs-genesis-battery-tool-care",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Genesis Rescue Tools",
+   "model": "C165 and C236 cutters, 17C combi tool, S53 spreader, 22-54 telescopic ram (battery powered)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Montgomery County MD Fire and Rescue's Nov 2019 sheet on Genesis battery tools lists 10,000 psi operating pressure, cutting force of 236,000 lbf (C236), 144,450 lbf (C165) and 115,965 lbf (17C combi), a 5 Ah battery good for about 20 to 25 minutes of use, monthly center nut torque of 100 ft-lb (C165, 17C) or 140 ft-lb (C236), and no submersion in water.",
+   "source_label": "Montgomery County Fire and Rescue sheet (11/2019)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/support_services/Logistics/GenesisBatteryPoweredRescueTools_120619.pdf",
+   "source_date": "11/2019",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "3m-scott-fire-services-catalog-lines",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "3M Scott",
+   "model": "Air-Pak XD, Air-Pak X3 Pro and X3-21 Pro SCBA; Vision C5 and AV-3000 HT facepieces",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The 3M Scott fire services catalog (copyright 2026) lists the Air-Pak XD and Air-Pak X3 Pro firefighting SCBA (X3-21 Pro is a non-firefighting CBRN model), Vision C5 and AV-3000 HT facepieces, carbon fiber and aluminum cylinders at 2216, 4500 and 5500 psig, Ska-Pak AT egress cylinders of 3 to 15 minutes and the V320 thermal imager.",
+   "source_label": "3M Scott catalog (copyright 2026)",
+   "source_url": "https://multimedia.3m.com/mws/media/2208724O/fire-services-catalog.pdf",
+   "source_date": "Copyright 2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "jost-a440-magnum-landing-gear-care",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Jost International",
+   "model": "A440 Magnum landing gear",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Jost's A440 Magnum trailer landing gear sheet (LT LG440-05 Rev B) says to push the crank in for high gear and pull it out for low, lift and lower the trailer only in low gear, never shift under load, inspect every 3 to 6 months, and grease 4 oz each into the bevel gears and lift screw at 5 years and every 90 days after, with no Teflon lubricants.",
+   "source_label": "Jost operating sheet (undated)",
+   "source_url": "https://jostinternational.com/hubfs/LT-LG440-05%20-%205%20YEAR%20MAGNUM%20OPERATING%20%26%20MAINTENANCE.pdf?hsLang=en",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "saf-holland-atlas-landing-gear-id-tag",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Atlas 55, Atlas 65 and Atlas iM landing gear",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SAF-Holland's Atlas landing gear manual (XL-LG20004UM Rev B, 9/17/2018) puts the ID tag on the top cover or side of each leg behind the grease fittings (part and serial on Atlas 55, plus a type code on Atlas 65 and iM), and calls for lube, hardware and alignment checks every 6 months unless the gear is a No Lube model.",
+   "source_label": "SAF-Holland manual, Intermodal Association copy (09/17/2018)",
+   "source_url": "https://intermodal.org/documents/SAFHolland-Atlas.pdf",
+   "source_date": "2018-09-17",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "akron-brass-mercury-nozzle-care",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Akron Brass Company",
+   "model": "Style 4445 and 4447 Mercury nozzles",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Akron Brass Mercury nozzles (Style 4445 fixed flow, 4447 adjustable flow; rev 8/11) are for fire fighting use only, rated to 200 psi, set for 100 psi at the inlet on the 4447; inspect before and after each use, flush grit out, and lubricate the pattern sleeve at least yearly.",
+   "source_label": "Akron Brass instructions (08/2011)",
+   "source_url": "https://media.idexcorp.com/m/9c1134c0d85dac97/original/Style-4445-4447-Mercury-Nozzle-Operating-and-Maintenance-Instructions.pdf",
+   "source_date": "08/2011",
+   "checked_on": "2026-12-26"
   }
  ]
 }
