@@ -20836,6 +20836,231 @@
    "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21110210/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-cherokee-nc-fire-rescue-put-107-foot-aerial-built-by-pierce-mfg-in-service",
    "source_date": "2019-10-15",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "paccar-25v795-peterbilt-air-tank-recall",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "PACCAR (Peterbilt)",
+   "model": "2026 Peterbilt 567 and 589 tractors with 20K steerable pusher axles",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "PACCAR recall 25V-795 (Nov 17, 2025) covers 2026 Peterbilt 567 and 589 tractors with 20K steerable pusher axles whose total air tank capacity falls short of FMVSS 121 because a build calculator misidentified the brake chamber; dealers replace the air tanks with larger ones or add tanks.",
+   "source_label": "NHTSA Part 573 report 25V-795 (11/17/2025)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V795-7165.pdf",
+   "source_date": "2025-11-17",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "peterbilt-589-accessory-catalog-options",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Peterbilt",
+   "model": "Model 589 (short hood 589-121 and long hood 589-131)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Peterbilt's Model 589 accessory guide lists the truck as 589-121 (short hood) and 589-131 (long hood) under its Model-BBC heading, with accessory kits for 44, 58, 72 and 80 in sleepers, day cabs, and X15 or MX-13 engines.",
+   "source_label": "Peterbilt parts and service accessory guide (undated)",
+   "source_url": "https://partsandservice.peterbilt.com/img/pb/guides/Peterbilt-589-Brochure.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "elgin-road-wizard-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Road Wizard four wheel mechanical sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Elgin Road Wizard four wheel mechanical sweeper mounts on a Class 7 Autocar Xpert, Freightliner M2 or International 4300 with a Cummins QSF 2.8L sweeper engine (74 hp), 5.45 cu yd volumetric hopper (3.8 cu yd material) with right side dump to 11 ft 2 in, 360 gal water tank, 34 x 60 in main broom, 46 in side brooms and a 60 to 120 in sweep path.",
+   "source_label": "Elgin spec sheet, Haaker Equipment dealer copy (06/2019)",
+   "source_url": "https://haaker.com/wp-content/uploads/2022/12/RoadWizardSpecSheet.pdf",
+   "source_date": "06/2019",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "elgin-megawind-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Megawind leaf and debris vacuum, catch basin cleaner and street sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Elgin Megawind (combination leaf and debris vacuum, catch basin cleaner and street sweeper) has a John Deere 4045T Tier 4F auxiliary engine, a 30,000 cfm fan with up to 44 in water column, a 10 or 13 cu yd hopper, 335 gal of water in two tanks, a 290 psi 23 gpm jetter pump and a 180 degree articulating boom with a 12 in hose.",
+   "source_label": "Elgin brochure (02/2021)",
+   "source_url": "https://www.vactor.com/hubfs/Elgin_August2020/Docs/MegawindBrochure.pdf",
+   "source_date": "02/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "western-star-6900xd-jj-dynahauler-specs",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Western Star and J&J Truck Bodies",
+   "model": "6900 XD40 Offroad with J&J 6x4 DynaHauler 40-ton dump body",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Western Star 6900 XD40 Offroad 40-ton dump truck carries a J&J 6x4 DynaHauler dump body of 26.2 cu yd struck and 32.7 cu yd heaped, with Hardox 450 sides and tailgate (3/8 in) and floor (1/2 in), a front-mount single-acting cylinder giving 60 degree tip in about 10 seconds, and a Detroit Series 60 Tier III engine (DD15 or DD16 up to 600 hp optional).",
+   "source_label": "Western Star brochure (copyright 2016)",
+   "source_url": "https://westernstar.blob.core.windows.net/assets/brochures/XD_Offroad_J%26JDumpBrochure.pdf",
+   "source_date": "Copyright 2016",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "aero-easy-cover-tarp-install",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Aero Industries",
+   "model": "Easy Cover spring-arm roll tarp (manual and electric)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Aero's Easy Cover install manual (0930-861584 Rev O, 5/10/23) covers a spring-assisted roll tarp for dump bodies with upper and lower swing arms, undermount, flange, underbody or PowerPack spring kits (1/2 or 5/8 in), roll-under winding standard and roll-over optional, and manual crank or electric motor drive.",
+   "source_label": "Aero Industries install manual (05/10/2023)",
+   "source_url": "https://www.aeroindustries.com/wp-content/uploads/EC-Install-0930-861584.pdf",
+   "source_date": "2023-05-10",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "viking-cives-proline-hw3-manual",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Viking-Cives Group",
+   "model": "Proline Heavyweight-III (PLHW-III) combination spreader dump body",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Viking-Cives Proline Heavyweight-III manual lists dump body water-level capacity of 7.8 cu yd (10 ft) to 17.9 cu yd (20 ft), 10.1 to 22.2 cu yd with 10 in sideboards, 2,000 psi for the body hoist and 1,800 psi for the spreader, and says to support the raised body on prop pins at 30 to 40 degrees before working under it.",
+   "source_label": "Viking-Cives owners manual (undated)",
+   "source_url": "https://cives.com/wp-content/uploads/2024/05/M00041.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "supreme-16v296-marker-light-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Supreme Corporation",
+   "model": "2011 to 2014 Signature Van, Iner-City and Kold King box truck bodies",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Supreme recall 16V-296 (June 21, 2016) covers 2011 to 2014 Signature Van, Iner-City and Kold King box truck bodies whose Truck-Lite Model 21 marker lights on composite corner caps can short from moisture, overheat and ignite the cap; an approved service center adds an in-line fuse in the marker light circuit.",
+   "source_label": "NHTSA Part 573 report 16V-296 (06/21/2016)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V296-2159.PDF",
+   "source_date": "2016-06-21",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "supreme-17v369-reflector-height-recall",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Supreme Corporation",
+   "model": "2007 to 2017 Signature Van and Kold King box truck bodies (oval taillights in rear corner posts)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Supreme recall 17V-369 (June 8, 2017) covers 2007 to 2017 Signature Van and Kold King box truck bodies with oval taillights in the rear corner posts whose rear reflex reflectors may be mounted above the 60 in FMVSS 108 limit; owners or dealers measure the height and Supreme sends reflectors for a compliant spot.",
+   "source_label": "NHTSA Part 573 report 17V-369 (06/08/2017)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V369-5327.PDF",
+   "source_date": "2017-06-08",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "iaff-ev-fire-rescue-response-guidance",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "IAFF with NHTSA and USFA",
+   "model": "Electric vehicles (general, all makes)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The IAFF EV response guide (July 2025, NHTSA funded, with USFA) says to assume high voltage is live even when the car looks off, that depowering does not drain the pack, that stranded energy can last hours to months, to move EVs on dollies, flatbeds or rollbacks without rolling drive wheels, and to keep a damaged EV at least 50 ft from other vehicles and buildings.",
+   "source_label": "IAFF, NHTSA and USFA guide (07/2025)",
+   "source_url": "https://www.usfa.fema.gov/downloads/pdf/publications/electric-vehicle-fire-rescue-response-operations.pdf",
+   "source_date": "07/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "winnebago-26v450-maxxair-fan-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago Industries",
+   "model": "2027 View and Navion (Airxcel MaxxAir fan assembly 00-08900N)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Winnebago recall 26V-450 (July 14, 2026) covers 2027 View and Navion recreational vehicles whose Airxcel MaxxAir fan assembly (part 00-08900N) circuit board can overheat and start a fire; the board is inspected and replaced with an updated version if it is the suspect one.",
+   "source_label": "NHTSA Part 573 report 26V-450 (07/14/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V450-1066.pdf",
+   "source_date": "2026-07-14",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "winnebago-26v257-ekko-generator-start-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago Industries",
+   "model": "Ekko, 2022 to 2027 (PCI touchscreen firmware 101.000067 or earlier)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Winnebago recall 26V-257 (Apr 24, 2026) covers 2022 to 2027 Ekko recreational vehicles whose touchscreen firmware (101.000067 or earlier) can read stray touches and start the generator unasked, a carbon monoxide risk; an over-the-air update to 101.000069 fixes it.",
+   "source_label": "NHTSA Part 573 report 26V-257 (04/24/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V257-6556.pdf",
+   "source_date": "2026-04-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "winnebago-26v385-revel-tire-label-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago Industries",
+   "model": "2026 to 2027 Revel and Revel Sport (tire and loading label 147777-01-01A)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Winnebago recall 26V-385 (June 12, 2026) covers 2026 to 2027 Revel and Revel Sport recreational vehicles whose tire and loading information label (part 147777-01-01A) lists an R16 tire size though the vehicles run R17; Winnebago mails a corrected label.",
+   "source_label": "NHTSA Part 573 report 26V-385 (06/12/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V385-2629.pdf",
+   "source_date": "2026-06-12",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "winnebago-26v285-solis-lp-hose-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Winnebago Industries",
+   "model": "Solis, 2026 to 2027 (LP hose routing)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Winnebago recall 26V-285 (May 5, 2026) covers 2026 to 2027 Solis recreational vehicles whose LP (propane) hose may run over the exhaust heat shield instead of behind it, where heat can crack it and leak propane; dealers inspect and reroute the hose behind the shield.",
+   "source_label": "NHTSA Part 573 report 26V-285 (05/05/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V285-0897.pdf",
+   "source_date": "2026-05-05",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "tiffin-allegro-bus-powerglide-specs",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Tiffin Motorhomes",
+   "model": "Allegro Bus on PowerGlide XC raised rail rear engine diesel chassis (36 AP, 40 IP, 45 BP, 45 OPP)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tiffin's Allegro Bus spec sheet lists the 36 AP, 40 IP, 45 BP and 45 OPP on the PowerGlide XC raised rail rear engine diesel chassis with a Cummins L9 (450 hp, 1,250 lb-ft) or optional X15 (605 hp, 1,950 lb-ft) on the 45s, Allison 3000 MH 6-speed, 42,000 or 52,000 lb GVWR, 150 gal fuel, 10 kW Onan diesel generator and Valid air leveling with hydraulic jacks.",
+   "source_label": "Tiffin specifications sheet (undated)",
+   "source_url": "https://tiffinmotorhomes.com/wp-content/uploads/2026/02/MY27-BUS-Specifications-5.15.26.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }
