@@ -24887,6 +24887,66 @@
    "source_url": "https://lncurtis.com/content/Innotex%20Gray%20Hood%2025%20Nano%20-%20December%202025.pdf",
    "source_date": "12/19/2025",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "holland-fifth-wheel-series-ratings",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Holland FW17, FW70, FW0100, FW0165, FW2080, FW35TT, FW2870, FW2800 and FW2900 fifth wheels",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SAF-Holland rates the Holland FW17 at 50,000 lb vertical load, the FW70 and FW2080 at 70,000 lb, the FW0100 at 100,000 lb and the FW0165 at 165,000 lb, with 150,000 lb drawbar pull for the FW17 and 200,000 lb for the severe-duty series; the FW35TT terminal tractor model is rated 80,000 lb vertical.",
+   "source_label": "SAF-Holland fifth wheel catalog Rev S",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10066SG-en-US%20Rev%20S.pdf",
+   "source_date": "01/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "holland-fws-tag-and-lock-check",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Holland FWS1 and FWS2 series fifth wheels (XA-S1 and XA-S2 top plates)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SAF-Holland says the FWS1 and FWS2 ID tag, with part and serial number, is on the left side of the top plate above the bracket pin or on the pickup ramps, and the lock adjustment should be checked at least every 60,000 miles.",
+   "source_label": "SAF-Holland FWS1/FWS2 owner's manual",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10054UM-en-US%20Rev%20D.pdf",
+   "source_date": "05/30/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "holland-fw35tt-oct-2024-upgrade",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "Holland FW35TT terminal tractor fifth wheel (XA-351-TT top plate)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "SAF-Holland says FW35TT terminal tractor fifth wheels, XA-351-TT top plates and their rebuild kits get a longer secondary lock roll pin, a washer under the spring block bolts and an extended cam pivot bolt from October 1, 2024, with field service kit RK351-TT-FS for older units.",
+   "source_label": "SAF-Holland FW35TT enhancement notice",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XLFW20228WI-en_US%20Rev%20A%20FW35TT%20Product%20Bulletin.pdf",
+   "source_date": "09/18/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "saf-holland-trailer-susp-tag-crack-limit",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "SAF-Holland",
+   "model": "SAF-Holland trailer mechanical suspensions (slider G-rail)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SAF-Holland says its trailer mechanical suspension serial tag is on the front crossmember, and a G-rail radius crack under 6.0 inches long can be weld-repaired, while a longer one means replacing the box.",
+   "source_label": "SAF-Holland SB072 Rev F",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-SB072-en-US%20Rev%20F_TrailerSuspension_2025-03-05.pdf",
+   "source_date": "03/05/2025",
+   "checked_on": "2026-12-26"
   }
  ]
 }

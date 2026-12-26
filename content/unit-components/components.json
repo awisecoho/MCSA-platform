@@ -24724,6 +24724,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Innotex notice dated December 19, 2025, posted by dealer L.N. Curtis, on its Gray Hood 25 Nano firefighting hood. One material in two lots failed the Thermal Protective Performance requirement, so hoods from those lots no longer comply with NFPA 1971; the notice tells users to check the lot number and stop using affected hoods."
+  },
+  {
+   "slug": "saf-holland-fifth-wheel-catalog-xl-fw10066sg-rev-s",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "Holland FW17, FW70, FW0100, FW0165, FW2080, FW35TT, FW2870, FW2800 and FW2900 fifth wheels",
+   "resource_kind": "spec_guide",
+   "title": "SAF-Holland Fifth Wheels catalog and specification guide (XL-FW10066SG Rev S)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10066SG-en-US%20Rev%20S.pdf",
+   "source_date": "01/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland fifth wheel catalog and specification guide, Rev S of January 2023, for tractors: standard duty, severe duty, fully oscillating, terminal tractor and elevating series, with top plate part number patterns (XA- prefix, option codes after the sixth digit), vertical load and drawbar ratings, and mounting heights."
+  },
+  {
+   "slug": "saf-holland-fws1-fws2-owners-manual-xl-fw10054um",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "Holland FWS1 and FWS2 series fifth wheels (XA-S1 and XA-S2 top plates)",
+   "resource_kind": "manual",
+   "title": "SAF-Holland owner's manual, FWS1 and FWS2 Series Fifth Wheels (XL-FW10054UM Rev D)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW10054UM-en-US%20Rev%20D.pdf",
+   "source_date": "05/30/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland owner's manual for FWS1 and FWS2 fifth wheels, May 30, 2018: coupling and uncoupling a tractor and trailer, ID tag location, lock adjustment with a lock tester, pocket insert replacement, lubrication intervals and ratings (FWS1 50,000 lb and FWS2 55,000 lb vertical load, 150,000 lb drawbar pull)."
+  },
+  {
+   "slug": "saf-holland-fw35tt-product-enhancement-2024",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Fifth wheel",
+   "maker": "SAF-Holland",
+   "models": "Holland FW35TT terminal tractor fifth wheel (XA-351-TT top plate)",
+   "resource_kind": "service_bulletin",
+   "title": "SAF-Holland FW35TT Terminal Tractor Fifth Wheel Product Enhancement Notification (XL-FW20228WI Rev A)",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XLFW20228WI-en_US%20Rev%20A%20FW35TT%20Product%20Bulletin.pdf",
+   "source_date": "09/18/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland notice dated September 18, 2024 on upgrades to the Holland FW35TT terminal tractor fifth wheel, effective October 1, 2024: a longer secondary lock roll pin, a washer under the spring block bolts and an extended cam pivot bolt, carried into assemblies, XA-351-TT top plates, rebuild kits and a field service kit."
+  },
+  {
+   "slug": "saf-holland-sb072-g-rail-radius-repair",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Suspension",
+   "maker": "SAF-Holland",
+   "models": "SAF-Holland trailer mechanical suspensions (slider G-rail)",
+   "resource_kind": "service_bulletin",
+   "title": "SAF-Holland Service Bulletin XL-SB072 Rev F: G-Rail Radius Repair Procedure, Trailer Mechanical Suspensions",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-SB072-en-US%20Rev%20F_TrailerSuspension_2025-03-05.pdf",
+   "source_date": "03/05/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-Holland service bulletin, Rev F of March 5, 2025, on repairing cracks in the G-rail radius of trailer mechanical suspension sliders: trailer support and bogie removal, crack length limit, weld filler and shielding gas, and the details needed for a warranty claim (trailer maker, VIN, dates, and model, serial and part numbers from the serial tag)."
   }
  ]
 }
