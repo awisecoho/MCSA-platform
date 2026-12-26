@@ -21494,6 +21494,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "MSA safety notice telling users of its Fire Service G1 SCBA to inspect the second stage regulator hose and remove units with bulging hoses. This copy is posted by the Safety Equipment Institute."
+  },
+  {
+   "slug": "anthony-magnum-tuckunder-mtu-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Anthony Liftgates",
+   "models": "Magnum Tuckunder MTU series (MTU-GLR, MTU-2500 to MTU-6000)",
+   "resource_kind": "manual",
+   "title": "Anthony Liftgates Magnum Tuckunder (MTU) installation, operation and maintenance manual",
+   "source_url": "https://www.anthonyliftgates.com/Portals/_default/Documents/Products/mtu-glr/MTU-GLR_Installation_Operation_Maintenance_Manual.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Anthony manual for its MTU tuckunder liftgates on trucks and trailers: mounting, decals and their places on the truck body, operation, monthly and semi-annual maintenance, and fluids."
+  },
+  {
+   "slug": "thieman-tvlr-20-owners-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Thieman Tailgates",
+   "models": "TVLR 20 and TVLR 20A",
+   "resource_kind": "manual",
+   "title": "Thieman TVLR series owner's manual and parts list (MP94019 rev 3C), dealer copy from ITE Parts",
+   "source_url": "https://iteparts.com/wp-content/uploads/2025/05/TVLR-20-TVLR-20A.pdf",
+   "source_date": "10/17 (rev 3C)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Thieman owner's manual and parts list for its TVLR 20 and 20A truck liftgates: operation, warnings, monthly and semi-annual maintenance, lubrication, fluids and parts. This copy is posted by a parts dealer."
+  },
+  {
+   "slug": "imt-refuse-container-loader-g4-manual",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Iowa Mold Tooling (IMT)",
+   "models": "Refuse Container with Loader, Generation 2 to 4 (1610 RCS K3 crane)",
+   "resource_kind": "manual",
+   "title": "IMT Refuse Container with Loader operation and safety manual (99906557)",
+   "source_url": "https://www.imt.com/wp-content/uploads/2023/01/REFUSE-LOADER-OPERATORS-MANUAL-G4.pdf",
+   "source_date": "Revised 01-28-2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "IMT manual for its truck-mounted roll-off refuse container with a hydraulic loading crane, stabilizers, tarper and rig release hook: daily inspection, capacity chart and safety rules. The loader here is a crane rather than a cart tipper."
+  },
+  {
+   "slug": "ford-chassis-for-applications-2014-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Ford",
+   "models": "2014 E-350/E-450 Super Duty cutaway, E-350 Super Duty extended van and F-350/450/550 Super Duty chassis cab ambulance prep packages",
+   "resource_kind": "spec_guide",
+   "title": "Ford Chassis for Applications 2014, dealer copy",
+   "source_url": "https://pictures.dealer.com/borgmanfordfd/52ef33a10a0d028a0031c43fa452642f.pdf",
+   "source_date": "2014",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford commercial guide for ambulance and fire rescue builders: Type I, II and III ambulance chassis, the 47A ambulance prep package contents, GVWRs, alternators and batteries. This copy is posted by a Ford dealer."
+  },
+  {
+   "slug": "heil-trailer-super-jet-dry-bulk-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Trailer",
+   "maker": "Heil Trailer International",
+   "models": "Super Jet dry bulk transport (sold as the Schlumberger 1240 Sand Transport)",
+   "resource_kind": "manual",
+   "title": "Heil Trailer International owner's and operator's manual for the 1240 sand transport, copy filed with NHTSA (MC-10166737)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10166737-9999.pdf",
+   "source_date": "Revision 12/2013",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Heil owner's and operator's manual for its Super Jet pneumatic dry bulk trailer built as a sand transport: valves, loading and unloading, over-pressure hazards, maintenance and warranty. This copy was filed with NHTSA. The manual shows the identification plate only in a figure, so its place is not given here."
   }
  ]
 }

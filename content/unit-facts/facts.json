@@ -21903,6 +21903,81 @@
    "source_url": "https://www.seinet.org/sites/default/files/2022-02/MSA_G1%20Regulator%20Hose%20Inspection_User%20Notice_20220203_English%20.pdf",
    "source_date": "February 3, 2022",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "anthony-mtu-id-plate-location",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Anthony Liftgates",
+   "model": "Magnum Tuckunder MTU series (MTU-GLR, MTU-2500 to MTU-6000)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Anthony Liftgates' MTU tuckunder manual says the identification plate, stamped with the serial number, model number and lift capacity, is on the back of the power unit box facing the rear of the truck; MTU models are rated 2,500 to 6,000 lb, with monthly checks, a semi-annual fluid check, and Dexron VI, Dexron III or Hyken Glacial Blue fluid (never brake fluid).",
+   "source_label": "Anthony MTU manual (undated)",
+   "source_url": "https://www.anthonyliftgates.com/Portals/_default/Documents/Products/mtu-glr/MTU-GLR_Installation_Operation_Maintenance_Manual.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "thieman-tvlr-serial-tag",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Thieman Tailgates",
+   "model": "TVLR 20 and TVLR 20A",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Thieman's TVLR owner's manual (MP94019 rev 3C, 10/17) says the serial number is on a tag on the inner or outer side of the curb side frame rail; the TVLR 20 is rated 2,000 lb maximum load, with 3,000 psi relief pressure, and gets monthly and semi-annual inspections.",
+   "source_label": "Thieman manual MP94019 (10/17), dealer copy",
+   "source_url": "https://iteparts.com/wp-content/uploads/2025/05/TVLR-20-TVLR-20A.pdf",
+   "source_date": "10/17 (rev 3C)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "imt-refuse-loader-hook-rating",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Iowa Mold Tooling (IMT)",
+   "model": "Refuse Container with Loader, Generation 2 to 4 (1610 RCS K3 crane)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "IMT's Refuse Container with Loader manual (99906557, rev 01-28-2021) rates the rig release hook at 9,900 lb even where the crane chart is higher, bases the capacity placard on 85% of tipping, says the swing-up stabilizers reach 7 ft out from each side, and calls for a 12-item daily inspection logged on the crane log.",
+   "source_label": "IMT manual 99906557 (01/2021)",
+   "source_url": "https://www.imt.com/wp-content/uploads/2023/01/REFUSE-LOADER-OPERATORS-MANUAL-G4.pdf",
+   "source_date": "Revised 01-28-2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-2014-ambulance-prep-47a",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ford",
+   "model": "2014 E-350/E-450 Super Duty cutaway, E-350 Super Duty extended van and F-350/450/550 Super Duty chassis cab ambulance prep packages",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ford's 2014 Chassis for Applications guide lists the 47A ambulance prep package with a 225 amp alternator and dual 78 amp hour, 750 CCA batteries on the E-350 Type II van (9,500 lb max GVWR) and E-350/E-450 Type III cutaways (E-450 at 14,000 lb with the 5.4L or 14,500 lb with the 6.8L), and dual 157 plus 200 amp alternators on the F-Series chassis cab.",
+   "source_label": "Ford guide (2014), dealer copy",
+   "source_url": "https://pictures.dealer.com/borgmanfordfd/52ef33a10a0d028a0031c43fa452642f.pdf",
+   "source_date": "2014",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "heil-dry-bulk-manhole-rule",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Heil Trailer International",
+   "model": "Super Jet dry bulk transport (sold as the Schlumberger 1240 Sand Transport)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Heil Trailer's Super Jet dry bulk transport manual (rev 12/2013) says never to open a manhole unless the tank is completely depressurized and never to run the transport without knowing where every control valve is; the model and serial number are on the identification plate, and tire pressures are on the VIN data plate.",
+   "source_label": "Heil manual (12/2013), NHTSA copy",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10166737-9999.pdf",
+   "source_date": "Revision 12/2013",
+   "checked_on": "2026-12-26"
   }
  ]
 }
