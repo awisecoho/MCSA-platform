@@ -21764,6 +21764,66 @@
    "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MXP170-T1-Brochure-8.5x11-web.pdf",
    "source_date": "Document code MXP170-T1-02-2023",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bmw-xm-g09-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "BMW",
+   "model": "XM (G09) plug-in hybrid SUV, from 06/2022",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "BMW's XM (G09) plug-in hybrid rescue sheet (07/2022) says to open the hood and cut the labeled low-voltage cable to shut down the high-voltage system, or open the tailgate, remove the right service cover and pull the connector apart until the drilled hole is fully visible; the HV charging socket is on the front left side panel, and the system shuts off on its own in a crash that fires the airbags.",
+   "source_label": "BMW rescue sheet (07/2022), BMW Canada copy",
+   "source_url": "https://www.bmw.ca/content/dam/bmw/marketCA/bmw_ca/2026-rescue-cards/XM_VUL-BMW_G09_en-US.pdf.coredownload.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bmw-i4-g26-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "BMW",
+   "model": "i4 (G26) electric coupe, from 11/2021",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "BMW's i4 (G26) rescue sheet (applies from 11/2021) says to open the hood and cut the labeled low-voltage cable to shut down the high-voltage system, or use the connector behind the right service cover in the tailgate area; the HV charging socket is on the rear right side panel, and the car may be moved only on a truck, with the screw-in towing eye used just to pull it a short way out of danger.",
+   "source_label": "BMW rescue sheet, BMW Canada copy",
+   "source_url": "https://www.bmw.ca/content/dam/bmw/marketCA/bmw_ca/2026-rescue-cards/i4_VUL-REK-P-BMW_G26BEV_en-GB-2.pdf.coredownload.pdf",
+   "source_date": "2021-6 (applies from 11/2021)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bmw-ix-i20-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "BMW",
+   "model": "iX (I20) electric SUV",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "BMW's iX (I20) rescue sheet (07/2021) shuts down the high-voltage system by unclipping the wire loop under the instrument panel, or by pulling the connector behind the right service cover in the tailgate area until the drilled hole is completely visible; the HV charging socket is on the rear right side panel.",
+   "source_label": "BMW rescue sheet (07/2021), BMW Canada copy",
+   "source_url": "https://bmw.ca/content/dam/bmw/marketCA/bmw_ca/FirstresponderPDFS/VUL-REK-P-BMW_I20_en-GB.pdf.asset.1729866966593.pdf",
+   "source_date": "07/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "chevrolet-2021-tahoe-9c1-spid-label",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Chevrolet",
+   "model": "2021 Tahoe 9C1 Police Pursuit Vehicle (CC10706 2WD, CK10706 4WD)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "GM's 2021 Tahoe 9C1 police guide (V012621) says the Service Parts Identification label listing the VIN and RPO codes is often in the trunk or glovebox, and from 2018 the Certification label carries a QR code with VIN, model, build date and paint code; the 9C1 has a 5.3L L84 V8, 10L80 10-speed, 120.9 in wheelbase, 24 gal tank, 250 amp alternator and 7,200 lb (2WD) or 7,400 lb (4WD) GVWR.",
+   "source_label": "GM Upfitter guide V012621",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2021/07/2021-Police-Tahoe-9C1-Municipal-Specification-Guide_v01272021.pdf",
+   "source_date": "V012621 (copyright 2020)",
+   "checked_on": "2026-12-26"
   }
  ]
 }

@@ -21346,6 +21346,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Demers brochure for the MXP 170 Type I ambulance with chassis choices and overall dimensions. This copy is posted by the dealer PennCare."
+  },
+  {
+   "slug": "bmw-xm-g09-phev-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "BMW",
+   "models": "XM (G09) plug-in hybrid SUV, from 06/2022",
+   "resource_kind": "manual",
+   "title": "BMW XM G09 PHEV rescue sheet for emergency services (US English), copy posted by BMW Canada",
+   "source_url": "https://www.bmw.ca/content/dam/bmw/marketCA/bmw_ca/2026-rescue-cards/XM_VUL-BMW_G09_en-US.pdf.coredownload.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "BMW four-page rescue sheet for the XM plug-in hybrid: identification, immobilizing, disabling the high-voltage system, access, fire, submersion and towing. This US English copy is posted by BMW Canada."
+  },
+  {
+   "slug": "bmw-i4-g26-bev-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "BMW",
+   "models": "i4 (G26) electric coupe, from 11/2021",
+   "resource_kind": "manual",
+   "title": "BMW i4 G26 BEV rescue sheet for emergency services, copy posted by BMW Canada",
+   "source_url": "https://www.bmw.ca/content/dam/bmw/marketCA/bmw_ca/2026-rescue-cards/i4_VUL-REK-P-BMW_G26BEV_en-GB-2.pdf.coredownload.pdf",
+   "source_date": "2021-6 (applies from 11/2021)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "BMW rescue sheet for the all-electric i4: identification, disabling the high-voltage system, airbag and pretensioner parts, access and towing. This copy is posted by BMW Canada."
+  },
+  {
+   "slug": "bmw-ix-i20-rescue-sheet",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "BMW",
+   "models": "iX (I20) electric SUV",
+   "resource_kind": "manual",
+   "title": "BMW iX I20 SUV rescue sheet for emergency services, copy posted by BMW Canada",
+   "source_url": "https://bmw.ca/content/dam/bmw/marketCA/bmw_ca/FirstresponderPDFS/VUL-REK-P-BMW_I20_en-GB.pdf.asset.1729866966593.pdf",
+   "source_date": "07/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "BMW rescue sheet for the all-electric iX SUV: identification, disabling the high-voltage system, high-voltage battery marking and charging socket. This copy is posted by BMW Canada."
+  },
+  {
+   "slug": "chevrolet-2021-tahoe-9c1-ppv-spec-guide",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Chevrolet",
+   "models": "2021 Tahoe 9C1 Police Pursuit Vehicle (CC10706 2WD, CK10706 4WD)",
+   "resource_kind": "spec_guide",
+   "title": "2021 Chevrolet Tahoe 9C1 police package specification guide, municipal edition (V012621), GM Upfitter",
+   "source_url": "https://www.gmupfitter.com/wp-content/uploads/2021/07/2021-Police-Tahoe-9C1-Municipal-Specification-Guide_v01272021.pdf",
+   "source_date": "V012621 (copyright 2020)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "GM specification guide for the 2021 Tahoe 9C1 police package: powertrain, ratings, police equipment options and identification labels."
   }
  ]
 }
