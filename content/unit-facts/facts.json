@@ -25097,6 +25097,36 @@
    "source_url": "https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/firstresponder/pdf/ford/2015-2018-C-Max-Emergency-Response-Guide.pdf",
    "source_date": "2017",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "grand-junction-bucket-truck-compartments-2019",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "City of Grand Junction CO bid spec (body builder not named)",
+   "model": "Utility bucket truck, 33,000 lb GVWR International chassis, over center aerial device with 60 to 70 ft working height",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Grand Junction's 2019 bucket truck spec calls for street side and curb side compartments each 40 in. wide with five fixed material hooks and barn type doors, a 12 gauge tread plate flatbed floor on 4 in. steel channel cross members at 12 in. centers, and the wheelbase set by the body builder.",
+   "source_label": "City of Grand Junction IFB-4645-19-SH",
+   "source_url": "https://trim22-web.gjcity.org/GJ_WebDrawer/Record/1014457/File/document",
+   "source_date": "05/2019",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "carolina-tarps-dump-tarp-wiring",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Carolina Tarps",
+   "model": "Aluminum or steel electric dump truck tarp system, 4-spring or 5-spring arms",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Carolina Tarps says to cut the tarp axle 1 in. shorter than the distance between the mounting bracket faces, leave about 2 ft of upper arm inside the lower arm, use 6 or 8 gauge wire, and have the roller turn counterclockwise from the driver side to wind the tarp.",
+   "source_label": "Carolina Tarps electric dump tarp instructions",
+   "source_url": "https://carolinatarps.com/docs/4Springsystem.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-26"
   }
  ]
 }

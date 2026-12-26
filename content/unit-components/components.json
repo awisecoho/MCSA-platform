@@ -24964,6 +24964,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Ford emergency response guide FCS-21200-17 (2017) for the C-MAX Hybrid and C-MAX Energi plug-in hybrid: telling the two apart by badges, the 300 V lithium battery behind the rear seat, the high-voltage service disconnect, orange cable no-cut areas, firefighting and storage of a damaged vehicle."
+  },
+  {
+   "slug": "grand-junction-ifb-4645-19-bucket-truck",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Utility body",
+   "maker": "City of Grand Junction CO bid spec (body builder not named)",
+   "models": "Utility bucket truck, 33,000 lb GVWR International chassis, over center aerial device with 60 to 70 ft working height",
+   "resource_kind": "spec_guide",
+   "title": "City of Grand Junction CO IFB-4645-19-SH: utility bucket truck with aerial device",
+   "source_url": "https://trim22-web.gjcity.org/GJ_WebDrawer/Record/1014457/File/document",
+   "source_date": "05/2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Grand Junction, Colorado invitation for bids IFB-4645-19-SH (May 2019) for one utility bucket truck with an over center aerial device of 60 to 70 ft working height on a 33,000 lb GVWR International chassis, with body, compartment, flatbed and tool box requirements."
+  },
+  {
+   "slug": "carolina-tarps-electric-dump-tarp-4-spring",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Tarp system",
+   "maker": "Carolina Tarps",
+   "models": "Aluminum or steel electric dump truck tarp system, 4-spring or 5-spring arms",
+   "resource_kind": "manual",
+   "title": "Carolina Tarps installation instructions: electric dump truck tarp system",
+   "source_url": "https://carolinatarps.com/docs/4Springsystem.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Carolina Tarps 2019 installation instructions for its electric dump truck tarp system in aluminum or steel with 4 or 5 spring arms: loading the torsion springs, cutting the upper arms and tarp axle, locating the pivot pins, wiring, and warnings against running it under power lines or while moving."
   }
  ]
 }
