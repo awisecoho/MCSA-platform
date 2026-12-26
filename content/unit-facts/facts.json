@@ -20311,6 +20311,201 @@
    "source_url": "https://www.fireengineering.com/industry-news/harrisburg-nc-fire-department-spartan-emergency-response/",
    "source_date": "2022-01-19",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "palfinger-etc-mh-40-ih-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Palfinger",
+   "model": "ETC MH 40 IH insulated material handling aerial",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Palfinger ETC MH 40 IH has a 45 ft working height (40 ft to the bottom of the bucket), 30 ft side reach, a 400 lb bucket rating, a 3 ft jib rated up to 1,000 lb and continuous rotation, and needs a chassis of at least 19,500 lb GVWR with 84 in cab-to-axle.",
+   "source_label": "Palfinger ETC MH 40 IH brochure (undated)",
+   "source_url": "https://assets.palfinger.com/importdata/product-data/pna/aerial-lift-trucks/brochures/aeriallift-etc-mh-40-ih.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "palfinger-pb-41-at-im-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Palfinger",
+   "model": "PB 41 AT IM insulated material handler bucket truck",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Palfinger PB 41 AT IM bucket truck has a 46 ft 5 in working height and 41 ft 5 in platform height, a 400 lb platform rating, a 3 ft side-mount jib rated to 1,000 lb, ANSI A92.2 Category C (46 kV and below) insulation, and calls for a 19,500 lb GVWR chassis (7,000 lb front, 13,500 lb rear GAWR) with at least 84 in cab-to-axle.",
+   "source_label": "Palfinger PB 41 AT IM brochure (09/2025)",
+   "source_url": "https://assets.palfinger.com/importdata/product-data/pna/aerial-lift-trucks/brochures/PB_41_AT_Bucket_truck_Final.pdf",
+   "source_date": "2025-09",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "altec-at37-41-48-mp-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AT37 M/P, AT41 M/P and AT48 M/P telescopic articulating aerial devices",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Altec lists working heights of 37.1 ft (AT37), 40.8 ft (AT41) and 47.5 ft (AT48) M/P, side reach of 26.3, 30.1 and 31.2 ft, a 400 lb platform rating (600 lb two-man platform optional) and ANSI Category C insulation (46 kV and below); figures assume a 40 in chassis frame height.",
+   "source_label": "Altec AT37/41/48 M/P spec sheet (2016)",
+   "source_url": "https://d3jb3ygwra587q.cloudfront.net/49237/listings/13900914/AT374148MP-onesheet_FINAL.pdf",
+   "source_date": "2016",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "altec-tam-series-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "TA37M, TA41M, TA45M and their T and L variants (TAM series)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Altec TAM series (TA37M, TA41M, TA45M and their T46, L46, L51, T50, L50 and L55 variants) reaches up to 60.6 ft working height and 34.3 ft side reach, with platform ratings of 400 lb (TA37M) or 350 lb (others) and material handling up to 850 lb; heights assume a 40 in chassis frame.",
+   "source_label": "Altec TAM series brochure (2018)",
+   "source_url": "https://d3jb3ygwra587q.cloudfront.net/49237/listings/13911046/TAM_series_web.pdf",
+   "source_date": "2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "altec-aa55-plus-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Altec",
+   "model": "AA55+ and AA55E+ non-overcenter aerial devices",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Altec AA55+ and AA55E+ have a 60.1 ft working height and 55.1 ft platform height, maximum reach from centerline of 37.7 ft (AA55+) or 43.1 ft (AA55E+), a 700 lb platform rating and a 2,000 lb jib; figures assume a 40 in chassis frame height.",
+   "source_label": "Altec AA55+ product literature (2025)",
+   "source_url": "https://d3jb3ygwra587q.cloudfront.net/49237/listings/14043269/AltecAA55AA55EProductLit_SBM_111725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "elliott-e145-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Elliott Equipment",
+   "model": "E-145 bucket truck (145 ft aerial work platform)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Elliott E-145 is a 145 ft working height ANSI A92.2 aerial work platform bucket truck with a 1,200 lb gravity-leveled platform capacity and a listed 18,000 lb lift capacity, offered on many chassis makes and models.",
+   "source_label": "Elliott E-145 spec sheet, Custom Truck One Source dealer copy (undated)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/04/Elliott-E145-Spec-Sheet.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "terex-mack-electric-bucket-truck-specs",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex Utilities",
+   "model": "Terex Mack all-electric bucket truck (Optima 55 ft on Mack MD7 Electric)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Terex Mack all-electric bucket truck pairs a Terex Optima 55 ft aerial with a Mack MD7 Electric chassis at 33,000 lb GVWR and a 28.2 kWh WorkForce electric PTO by Viatec that runs apart from the chassis battery; Terex lists 260 hp, NMC lithium-ion batteries, a 700 lb platform and 2,000 lb material handling.",
+   "source_label": "Terex Mack all-electric bucket truck page (undated)",
+   "source_url": "https://www.terex.com/utilities/en/products/electric-hybrid/all-electric-hybrid/terex-electric-vehicle-(ev)/terex-mack-all-electric-bucket-truck",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "dodge-charger-pursuit-2023-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "2023 Charger Pursuit (3.6L V6 AWD, 5.7L HEMI V8 RWD)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2023 Dodge Charger Pursuit comes with a 3.6L V6 (300 hp) and AWD or a 5.7L HEMI V8 (370 hp) and RWD, an 8-speed automatic, Police ABS heavy-duty disc brakes, a 220 amp alternator and 800 CCA AGM battery, with Police Group and Special Service Group standard and patrol wiring preps as fleet options.",
+   "source_label": "Dodge 2023 Charger Pursuit fleet brochure, dealer copy (04/29/2022)",
+   "source_url": "https://dealerimages.dealereprocess.com/image/upload/v1665425391/dvp/1640/DEP%20Commercial%20Content%20Athens/23DOMFLT_FBG_DG_Charger_Pursuit.pdf",
+   "source_date": "2022-04-29",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "wa-des-2023-charger-police-rwd-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Dodge",
+   "model": "2023 Charger Police RWD (LDDE48, 26A)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Washington State contract 2023 Dodge Charger Police RWD (LDDE48, 26A) has a 5.7L HEMI V8, an 8-speed HP70 automatic with column shifter, 5,500 lb GVWR, an 18.5 gal tank, Police ABS heavy-duty disc brakes, heavy-duty suspension with load leveling, an engine oil cooler, an 800 amp battery and a 220 amp alternator.",
+   "source_label": "Washington DES contract vehicle specification, 2023 Charger Police RWD",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2187",
+   "source_date": "Model year 2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-2010-cvpi-specs",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Ford",
+   "model": "2010 Crown Victoria Police Interceptor",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2010 Ford Crown Victoria Police Interceptor is a body-on-frame RWD sedan with a 4.6L SOHC flex-fuel V8 (250 hp, 297 lb-ft), a 4-speed automatic, 3.27 or 3.55 limited-slip axles, a 19 gal tank, a 200 amp alternator and 4,136 lb base curb weight, with optional NIJ 0108.01 ballistic door panels, fire suppression and trunk pack.",
+   "source_label": "Ford 2010 police fleet brochure, dealer copy (04/2009 order guides)",
+   "source_url": "https://pictures.dealer.com/sonicphilpottfleet/e500f6114046387201ad093c1884e545.pdf",
+   "source_date": "Copyright 2009 (from order guides as of April 2009)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "msp-2011-police-vehicle-test-results",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Michigan State Police (test results)",
+   "model": "2011 Ford Crown Victoria Police Interceptor, Chevrolet Caprice 9C1, Impala 9C1, Tahoe PPV 2WD and Dodge Charger police",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "In MSP 2011 model year tests, the Ford Crown Victoria Police Interceptor 4.6L (3.27 axle) hit 129 mph and 0-60 in 9.01 s with a 141.6 ft projected stop from 60; the Chevrolet Caprice 9C1 6.0L 148 mph, 6.18 s, 128.3 ft; Impala 9C1 3.9L 138 mph, 8.78 s, 139.8 ft; Tahoe PPV 2WD 5.3L 139 mph, 8.70 s, 141.2 ft; Dodge Charger 3.6L 130 mph, 8.65 s, 133.2 ft and 5.7L 146 mph, 6.24 s, 133.9 ft.",
+   "source_label": "Michigan State Police 2011 MY evaluation, NIJ copy (11/2010)",
+   "source_url": "https://www.ojp.gov/pdffiles1/nij/nlectc/233925.pdf",
+   "source_date": "2010-11",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "msp-2026-police-vehicle-test-results",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Michigan State Police (test results)",
+   "model": "2026 Ford Police Interceptor Utility, F-150 Police Responder, Chevrolet Tahoe and Blazer EV, Dodge Durango police vehicles",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Officer.com reports these MSP 2026 model year results (top speed, 0-60, stop from 60): Ford PI Utility AWD 3.0L EcoBoost 148 mph, 5.95 s, 137.24 ft; 3.3L Hybrid 136 mph, 7.52 s, 143.82 ft; 3.3L 136 mph, 8.19 s, 131.23 ft; Tahoe RWD 5.3L 130 mph, 7.39 s, 132.09 ft; Tahoe 4WD 124 mph, 7.83 s; Durango AWD 5.7L 130 mph, 7.24 s; 3.6L 128 mph, 8.26 s; Blazer EV 130 mph, 5.14 s; F-150 Police Responder 121 mph, 5.68 s.",
+   "source_label": "Officer.com, trade press (12/16/2025)",
+   "source_url": "https://www.officer.com/vehicles-fleet/article/55332370/shifting-into-high-gear-2026-model-year-michigan-state-police-vehicle-evaluations",
+   "source_date": "2025-12-16",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "msp-2027-police-vehicle-preliminary-results",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Michigan State Police (test results)",
+   "model": "2027 Ford Police Interceptor Utility, F-150 Police Responder, Chevrolet Tahoe PPV and Blazer EV PPV, Dodge Durango Pursuit",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "MSP preliminary 2027 model year results (top speed, 0-60, stop from 60), which may still change: Ford PI Utility AWD 3.0L EcoBoost 148 mph, 6.26 s, 129.69 ft; 3.3L Hybrid 136 mph, 8.02 s, 129.60 ft; 3.3L 136 mph, 8.37 s, 132.76 ft; Tahoe PPV RWD 130 mph, 7.87 s; 4WD 124 mph, 8.21 s; Durango Pursuit AWD 5.7L 143 mph, 7.56 s; 3.6L 127 mph, 8.65 s; Blazer EV PPV 129 mph, 4.99 s; F-150 Police Responder 121 mph, 5.94 s.",
+   "source_label": "Michigan State Police 2027 MY preliminary results (undated, live)",
+   "source_url": "https://www.michigan.gov/msp/-/media/Project/Websites/msp/training/2027-Model-Year-Police-Vehicle-Evaluation-Program-Preliminary-Results.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

@@ -19781,6 +19781,214 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Trade press news item on the first Spartan Emergency Response 107 ft rear-mount aerial with Smart Reach Multi-Stance stabilizing, bought by the Harrisburg, NC fire department; ladder and controls are from the Smeal brand."
+  },
+  {
+   "slug": "palfinger-etc-mh-40-ih-brochure",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Palfinger",
+   "models": "ETC MH 40 IH insulated material handling aerial",
+   "resource_kind": "spec_guide",
+   "title": "Palfinger ETC MH 40 IH aerial lift brochure",
+   "source_url": "https://assets.palfinger.com/importdata/product-data/pna/aerial-lift-trucks/brochures/aeriallift-etc-mh-40-ih.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Palfinger North America brochure for the ETC MH 40 IH material handling aerial: working height, platform height, side reach, bucket and jib capacity, rotation and minimum chassis."
+  },
+  {
+   "slug": "palfinger-pb-41-at-im-bucket-truck-2025",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Palfinger",
+   "models": "PB 41 AT IM insulated material handler bucket truck",
+   "resource_kind": "spec_guide",
+   "title": "Palfinger PB 41 AT IM bucket truck brochure (NAM_AWP_PB41ATIM_EN, 9/25)",
+   "source_url": "https://assets.palfinger.com/importdata/product-data/pna/aerial-lift-trucks/brochures/PB_41_AT_Bucket_truck_Final.pdf",
+   "source_date": "2025-09",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Palfinger North America brochure for the PB 41 AT IM articulating telescopic material handler bucket truck: heights, bucket and jib capacity, ANSI category and chassis ratings."
+  },
+  {
+   "slug": "altec-at37-41-48-mp-onesheet-2016",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec",
+   "models": "AT37 M/P, AT41 M/P and AT48 M/P telescopic articulating aerial devices",
+   "resource_kind": "spec_guide",
+   "title": "Altec AT37/AT41/AT48 M/P telescopic articulating aerial device spec sheet (AIOSAT374148MP-0616)",
+   "source_url": "https://d3jb3ygwra587q.cloudfront.net/49237/listings/13900914/AT374148MP-onesheet_FINAL.pdf",
+   "source_date": "2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Altec spec sheet for the AT37, AT41 and AT48 M/P aerial devices: working height, side reach, platform capacity and insulation category. Copy hosted on a dealer listing site."
+  },
+  {
+   "slug": "altec-tam-series-brochure-2018",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec",
+   "models": "TA37M, TA41M, TA45M and their T and L variants (TAM series)",
+   "resource_kind": "spec_guide",
+   "title": "Altec TAM series articulating telescopic aerial device brochure (AITAMSERIES-318)",
+   "source_url": "https://d3jb3ygwra587q.cloudfront.net/49237/listings/13911046/TAM_series_web.pdf",
+   "source_date": "2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Altec brochure for the TAM series insulated articulating telescopic aerial devices: models, working height, side reach, platform and material handling capacity. Copy hosted on a dealer listing site."
+  },
+  {
+   "slug": "altec-aa55-plus-brochure-2025",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Altec",
+   "models": "AA55+ and AA55E+ non-overcenter aerial devices",
+   "resource_kind": "spec_guide",
+   "title": "Altec AA55+ and AA55E+ aerial device product literature",
+   "source_url": "https://d3jb3ygwra587q.cloudfront.net/49237/listings/14043269/AltecAA55AA55EProductLit_SBM_111725.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Altec product literature for the AA55+ and AA55E+ non-overcenter aerial devices: heights, reach, platform capacity and jib capacity. Copy hosted on a dealer listing site."
+  },
+  {
+   "slug": "elliott-e145-spec-sheet-ctms",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Aerial device",
+   "maker": "Elliott Equipment",
+   "models": "E-145 bucket truck (145 ft aerial work platform)",
+   "resource_kind": "spec_guide",
+   "title": "Elliott Equipment E-145 bucket truck spec sheet (Custom Truck One Source dealer copy)",
+   "source_url": "https://www.customtruck.com/wp-content/uploads/2019/04/Elliott-E145-Spec-Sheet.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Elliott E-145 spec sheet posted by Custom Truck One Source: working height, platform capacity, lift capacity and chassis availability."
+  },
+  {
+   "slug": "terex-mack-all-electric-bucket-truck-page",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Terex Utilities",
+   "models": "Terex Mack all-electric bucket truck (Optima 55 ft on Mack MD7 Electric)",
+   "resource_kind": "product_page",
+   "title": "Terex Mack all-electric bucket truck page",
+   "source_url": "https://www.terex.com/utilities/en/products/electric-hybrid/all-electric-hybrid/terex-electric-vehicle-(ev)/terex-mack-all-electric-bucket-truck",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Terex Utilities page for its all-electric bucket truck: aerial, chassis, electric PTO, motor output, battery chemistry and capacities. The page lists both 55 ft and 60 ft heights, so only the 55 ft aerial named in its text is given here."
+  },
+  {
+   "slug": "dodge-charger-pursuit-2023-fleet-brochure",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Dodge",
+   "models": "2023 Charger Pursuit (3.6L V6 AWD, 5.7L HEMI V8 RWD)",
+   "resource_kind": "spec_guide",
+   "title": "2023 Dodge Charger Pursuit fleet brochure, 23DOMFLT (dealer copy)",
+   "source_url": "https://dealerimages.dealereprocess.com/image/upload/v1665425391/dvp/1640/DEP%20Commercial%20Content%20Athens/23DOMFLT_FBG_DG_Charger_Pursuit.pdf",
+   "source_date": "2022-04-29",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Dodge fleet brochure for the 2023 Charger Pursuit posted on a dealer site: engines, drivetrains, brakes, electrical and police fleet options."
+  },
+  {
+   "slug": "wa-des-2023-charger-police-rwd-ldde48",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Dodge",
+   "models": "2023 Charger Police RWD (LDDE48, 26A)",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES contract vehicle specification, 2023 Dodge Charger Police RWD (LDDE48)",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2187",
+   "source_date": "Model year 2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Washington State contract vehicle spec page for the 2023 Charger Police RWD: engine, transmission, GVWR, fuel tank and police package items."
+  },
+  {
+   "slug": "ford-2010-crown-victoria-police-interceptor-brochure",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Ford",
+   "models": "2010 Crown Victoria Police Interceptor",
+   "resource_kind": "spec_guide",
+   "title": "Ford 2010 police vehicles fleet brochure, Crown Victoria Police Interceptor (dealer copy)",
+   "source_url": "https://pictures.dealer.com/sonicphilpottfleet/e500f6114046387201ad093c1884e545.pdf",
+   "source_date": "Copyright 2009 (from order guides as of April 2009)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford fleet brochure for 2010 police vehicles posted by a Ford fleet dealer, led by the Crown Victoria Police Interceptor: engine, drivetrain, axle ratios, electrical, weight and police options."
+  },
+  {
+   "slug": "msp-2011-police-vehicle-evaluation-nij",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Michigan State Police (test results)",
+   "models": "2011 Ford Crown Victoria Police Interceptor, Chevrolet Caprice 9C1, Impala 9C1, Tahoe PPV 2WD and Dodge Charger police",
+   "resource_kind": "spec_guide",
+   "title": "2011 Model Year Police Vehicle Evaluation Program, Michigan State Police (NIJ copy)",
+   "source_url": "https://www.ojp.gov/pdffiles1/nij/nlectc/233925.pdf",
+   "source_date": "2010-11",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Michigan State Police Precision Driving Unit evaluation of 2011 model year police vehicles, published November 2010 and hosted by NIJ: top speed, acceleration and braking for each car tested."
+  },
+  {
+   "slug": "msp-2026-police-vehicle-evaluation-officer",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Michigan State Police (test results)",
+   "models": "2026 Ford Police Interceptor Utility, F-150 Police Responder, Chevrolet Tahoe and Blazer EV, Dodge Durango police vehicles",
+   "resource_kind": "spec_guide",
+   "title": "2026 model year Michigan State Police vehicle evaluations (Officer.com, trade press)",
+   "source_url": "https://www.officer.com/vehicles-fleet/article/55332370/shifting-into-high-gear-2026-model-year-michigan-state-police-vehicle-evaluations",
+   "source_date": "2025-12-16",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press report of the Michigan State Police 2026 model year police vehicle tests: top speed, acceleration and braking by vehicle and powertrain."
+  },
+  {
+   "slug": "msp-2027-police-vehicle-evaluation-preliminary",
+   "unit_types": [
+    "police-car"
+   ],
+   "component": "Police vehicle",
+   "maker": "Michigan State Police (test results)",
+   "models": "2027 Ford Police Interceptor Utility, F-150 Police Responder, Chevrolet Tahoe PPV and Blazer EV PPV, Dodge Durango Pursuit",
+   "resource_kind": "spec_guide",
+   "title": "2027 Model Year Police Vehicle Evaluation Program preliminary results, Michigan State Police",
+   "source_url": "https://www.michigan.gov/msp/-/media/Project/Websites/msp/training/2027-Model-Year-Police-Vehicle-Evaluation-Program-Preliminary-Results.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Michigan State Police preliminary (live) results for the 2027 model year police vehicle evaluation: top speed, acceleration and braking. The page says results update as data is entered, so figures may change."
   }
  ]
 }
