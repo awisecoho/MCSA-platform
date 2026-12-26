@@ -24521,6 +24521,36 @@
    "source_url": "https://www.osha.gov/sites/default/files/publications/shib091806.pdf",
    "source_date": "09/18/2006",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "reading-24v222-hood-fuse",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Reading Truck Equipment",
+   "model": "Reading dump bodied trucks, 2021 to 2024 (main electrical fuse terminal under hood)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Reading recall 24V222 says 2021 to 2024 Reading dump body trucks may have too little clearance between the hood and the main electrical fuse terminal, so contact can arc and raise fire risk; dealers relocate the fuse terminal and fuse.",
+   "source_label": "NHTSA recall 24V222",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V222-8180.pdf",
+   "source_date": "03/27/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcfrs-truck-740-dimensions",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce",
+   "model": "1995 Pierce Lance with 105 ft heavy duty steel aerial ladder (Sandy Spring VFD Truck 740)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Montgomery County sheet for Truck 740, a 1995 Pierce Lance 105 ft ladder, lists 41 ft 4 in overall length (42 ft with waterway), 11 ft 4 in height, a 252 in wheelbase, 69,500 lb GVW, four outriggers set 14 ft wide, and a tip rated 500 lb while flowing 1,000 GPM.",
+   "source_label": "MCFRS Truck 740 sheet",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/Truck%20740%20Information-%20Updated%20February%202016.pdf",
+   "source_date": "02/2016",
+   "checked_on": "2026-12-26"
   }
  ]
 }

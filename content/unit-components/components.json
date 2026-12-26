@@ -24334,6 +24334,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "OSHA Safety and Health Information Bulletin dated September 18, 2006, on raised dump truck bodies that move or fall during maintenance. Covers the usual causes, body prop limits and the OSHA construction and lockout rules that apply. It is advisory."
+  },
+  {
+   "slug": "reading-24v222-dump-body-fuse-terminal",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Reading Truck Equipment",
+   "models": "Reading dump bodied trucks, 2021 to 2024 (main electrical fuse terminal under hood)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall acknowledgement 24V222: Reading dump body trucks main fuse terminal clearance",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V222-8180.pdf",
+   "source_date": "03/27/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "NHTSA recall acknowledgement letter for campaign 24V222 (Reading NEF-107HG), dated March 27, 2024, on Reading Truck Equipment dump body trucks, model years 2021 to 2024. Covers the hood-to-fuse-terminal clearance defect and the relocation remedy. Counts are left out."
+  },
+  {
+   "slug": "mcfrs-truck-740-pierce-lance-105-ladder",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Body",
+   "maker": "Pierce",
+   "models": "1995 Pierce Lance with 105 ft heavy duty steel aerial ladder (Sandy Spring VFD Truck 740)",
+   "resource_kind": "spec_guide",
+   "title": "Truck 740 information sheet, Montgomery County MD fire and rescue copy (1995 Pierce Lance 105 ft ladder), updated February 2016",
+   "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/Truck%20740%20Information-%20Updated%20February%202016.pdf",
+   "source_date": "02/2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Driver information sheet, hosted by Montgomery County, Maryland fire and rescue, for Sandy Spring Volunteer Fire Department Truck 740, a 1995 Pierce Lance with a 105 ft four-section steel heavy duty aerial ladder, updated February 2016. Lists dimensions, weights, outrigger spread, compartment layout and ground ladder complement."
   }
  ]
 }
