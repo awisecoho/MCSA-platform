@@ -23861,6 +23861,81 @@
    "source_url": "https://www.michigan.gov/documents/localgov/5500010_471365_7.pdf",
    "source_date": "09/12/2019",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "rescue1-northumberland-sidewinder-fill-station",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Rescue 1",
+   "model": "Rescue 1 walk-around heavy rescue on Spartan Metro Star EMFD chassis (Northumberland Hook & Ladder Company, PA, 2024)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Fire Apparatus Magazine says this Rescue 1 heavy rescue carries a Sidewinder single-bottle fill station in its R3 compartment, and that a 100 ft hose reel in L3 is powered by the air cascade system to feed a TRIMAX 30 CAFS.",
+   "source_label": "Fire Apparatus Magazine (trade press)",
+   "source_url": "https://fireapparatusmagazine.com/?p=148690",
+   "source_date": "08/21/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "rescue1-northumberland-onan-night-scan",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Rescue 1",
+   "model": "Rescue 1 walk-around heavy rescue on Spartan Metro Star EMFD chassis (Northumberland Hook & Ladder Company, PA, 2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Fire Apparatus Magazine says this Rescue 1 heavy rescue has a 25 kW Onan generator and a cab-roof Will-Burt Night Scan light tower with two 600 watt Sirion LED heads, plus HiViz FireTech LED brow and Guardian scene lights.",
+   "source_label": "Fire Apparatus Magazine (trade press)",
+   "source_url": "https://fireapparatusmagazine.com/?p=148690",
+   "source_date": "08/21/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cartersville-rear-loader-hopper-tailgate",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "City of Cartersville GA (packer and chassis make left to bidder)",
+   "model": "20 cubic yard rear load refuse truck (Cartersville GA bid, 2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cartersville's 2024 rear load refuse truck spec calls for a 20 cubic yard usable body, a hopper of at least 3.0 cubic yards with a work light, a tailgate that cannot be secured by slide locks, and no hydraulic part touching packed refuse.",
+   "source_label": "City of Cartersville bid copy",
+   "source_url": "https://cityofcartersville.org/sites/default/files/fileattachments/public_works/page/9708/city_of_cartersville_rear_loader_specs.pdf",
+   "source_date": "07/09/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "muncie-dump-3-line-heat",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Muncie Power Products",
+   "model": "Dump body PTOs and pumps (TG, 8405/6A, CS6/8, F20 PTOs; S, E and EH series dump pumps; V050, V080, V130 valves)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Muncie's dump guide says the most common dump pump failure comes from high temperatures, that a 3-line system runs cooler and allows faster down cycles, to always use SAE 100R4 suction hose on the pump inlet, and never to work under a raised dump bed without body props.",
+   "source_label": "Muncie dump product guide",
+   "source_url": "https://www.munciepower.com/cms/files/Products/Literature/Documents/Marketing/MI18-19_Dump_Product_Guide.pdf",
+   "source_date": "11/2020",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "rdo-undercarriage-1000-hours",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "RDO Equipment (John Deere dealer)",
+   "model": "John Deere dozers and excavators (general guidance, no model named)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "RDO Equipment says to inspect a dozer or excavator undercarriage every 1,000 hours or at least once a year, more often in dense, sandy or wet soil, and notes dry pin chains are common on excavators and sealed-lube pin chains on dozers.",
+   "source_label": "RDO Equipment dealer article",
+   "source_url": "https://www.rdoequipment.com/resources/blogs/what-you-need-to-know-about-undercarriage-inspections-for-heavy-equipment",
+   "source_date": "09/30/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }

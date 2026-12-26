@@ -23630,6 +23630,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Same Michigan contract, listed here for the hydraulic system and hydraulic tank specifications."
+  },
+  {
+   "slug": "rescue1-northumberland-pa-heavy-rescue-air-2024",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Air system",
+   "maker": "Rescue 1",
+   "models": "Rescue 1 walk-around heavy rescue on Spartan Metro Star EMFD chassis (Northumberland Hook & Ladder Company, PA, 2024)",
+   "resource_kind": "product_page",
+   "title": "Fire Apparatus Magazine: Northumberland (PA) Hook & Ladder Company gets heavy rescue truck from Rescue 1 (August 2024)",
+   "source_url": "https://fireapparatusmagazine.com/?p=148690",
+   "source_date": "08/21/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Fire Apparatus Magazine trade press article by Al Petrillo (August 21, 2024) on a Rescue 1 walk-around heavy rescue on a Spartan Metro Star chassis. The article gives one bottle count for the air cascade in its text and another in a photo caption, so the count is left out."
+  },
+  {
+   "slug": "rescue1-northumberland-pa-heavy-rescue-power-2024",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Generator and lighting",
+   "maker": "Rescue 1",
+   "models": "Rescue 1 walk-around heavy rescue on Spartan Metro Star EMFD chassis (Northumberland Hook & Ladder Company, PA, 2024)",
+   "resource_kind": "product_page",
+   "title": "Fire Apparatus Magazine: Northumberland (PA) Hook & Ladder Company heavy rescue by Rescue 1, generator and scene lighting",
+   "source_url": "https://fireapparatusmagazine.com/?p=148690",
+   "source_date": "08/21/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Same Fire Apparatus Magazine article, listed here for the generator and scene lighting."
+  },
+  {
+   "slug": "cartersville-ga-2024-rear-load-refuse-truck",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Tailgate",
+   "maker": "City of Cartersville GA (packer and chassis make left to bidder)",
+   "models": "20 cubic yard rear load refuse truck (Cartersville GA bid, 2024)",
+   "resource_kind": "spec_guide",
+   "title": "City of Cartersville GA: rear loading refuse truck bid specifications (2024)",
+   "source_url": "https://cityofcartersville.org/sites/default/files/fileattachments/public_works/page/9708/city_of_cartersville_rear_loader_specs.pdf",
+   "source_date": "07/09/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Cartersville, Georgia sealed bid for one rear loading refuse truck, bids due July 9, 2024. Packer and chassis makes are left blank for the bidder. Cummins, Allison and Meritor parts are named \"or equal\"."
+  },
+  {
+   "slug": "muncie-mi18-19-dump-product-guide",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Muncie Power Products",
+   "models": "Dump body PTOs and pumps (TG, 8405/6A, CS6/8, F20 PTOs; S, E and EH series dump pumps; V050, V080, V130 valves)",
+   "resource_kind": "product_page",
+   "title": "Muncie Power Products MI18-19 Dump Product Guide: PTOs and hydraulic components for dump bodies",
+   "source_url": "https://www.munciepower.com/cms/files/Products/Literature/Documents/Marketing/MI18-19_Dump_Product_Guide.pdf",
+   "source_date": "11/2020",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Muncie Power Products dump catalog (MI18-19, S Series manual page Rev. 11-20) covering PTOs, dump pumps, valves and reservoirs for dump bodies and dump trailers. Muncie says the catalog is updated continually."
+  },
+  {
+   "slug": "rdo-equipment-undercarriage-inspections-2024",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Undercarriage",
+   "maker": "RDO Equipment (John Deere dealer)",
+   "models": "John Deere dozers and excavators (general guidance, no model named)",
+   "resource_kind": "service_bulletin",
+   "title": "RDO Equipment: What you need to know about undercarriage inspections for heavy equipment (September 2024)",
+   "source_url": "https://www.rdoequipment.com/resources/blogs/what-you-need-to-know-about-undercarriage-inspections-for-heavy-equipment",
+   "source_date": "09/30/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "RDO Equipment dealer article by a customer service advisor (September 30, 2024) on undercarriage inspections for dozers and excavators. It points to the John Deere Expert App for specs and gives no wear limits."
   }
  ]
 }
