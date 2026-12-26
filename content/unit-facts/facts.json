@@ -22946,6 +22946,51 @@
    "source_url": "https://shurco.wave.dev/media/5317/1128173-shur-matic.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "saf-holland-mark-v-id-code",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "SAF-HOLLAND",
+   "model": "Mark V and Heavy Duty Mark V landing gear (XA-S8, XA-S9, XA-H8, XA-H9)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "SAF-HOLLAND's Mark V landing gear repair manual (November 2024) says the identification code is behind the grease fittings on each leg; the first number is the serial number and the second is the part number, which encodes model, travel, mounting, footware, grease and axle type.",
+   "source_label": "SAF-HOLLAND XL-LG20082RM",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-LG20082RM-en-US_web.pdf",
+   "source_date": "2024-11-04",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "thermo-king-s750i-serial-plates",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Thermo King",
+   "model": "Precedent S-750i single temperature trailer unit (TK488CR1 engine)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Thermo King's Precedent S-750i operator's manual (February 2026) says the unit serial nameplate is on the frame in the engine compartment near the battery and on the roadside evaporator housing, the engine plate is on the valve cover or the side of the oil sump, and the compressor plate is above its terminal block.",
+   "source_label": "Thermo King TK 57041 operator's manual",
+   "source_url": "https://www.thermoking.com:443/content/dam/thermoking/documents/products/TK-57041-1-OP-Precedent-S-750i-Operators-Manual.pdf",
+   "source_date": "02/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "heil-half-pack-serial-plate",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil (Terex Environmental Solutions)",
+   "model": "Half/Pack front loader: Standard, LOWRIDER and Sierra, common body platform (model 402-nnnn)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's Half/Pack operation manual (May 2026) says the body serial plate is on the streetside (left side facing forward) and the model number reads 402-nnnn; the lube chart calls for greasing the fork, arm and packer cylinders weekly or every 40 hours and the packer panel tracks monthly or every 200 hours.",
+   "source_label": "Heil Half/Pack operation manual",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2026/06/TP1HPCBP-OM-0526.pdf",
+   "source_date": "05/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }

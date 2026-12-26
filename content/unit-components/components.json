@@ -22638,6 +22638,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Donovan owner's manual (February 2010), hosted on Shur-Co's site, for a direct drive roll tarp on a dump body, covering the head assembly, pivot arms, tarp and arm rests. The installer supplies the pipe for the pivot arms."
+  },
+  {
+   "slug": "saf-holland-mark-v-landing-gear-repair-xl-lg20082rm",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "SAF-HOLLAND",
+   "models": "Mark V and Heavy Duty Mark V landing gear (XA-S8, XA-S9, XA-H8, XA-H9)",
+   "resource_kind": "manual",
+   "title": "SAF-HOLLAND Mark V and Heavy Duty Mark V landing gear repair and rebuild manual XL-LG20082RM",
+   "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-LG20082RM-en-US_web.pdf",
+   "source_date": "2024-11-04",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SAF-HOLLAND repair and rebuild manual for Mark V trailer landing gear, with the identification code, part number tables, welding rules and grease amounts. The copy is marked draft, and it points to the separate installation manual XL-LG20015UM for greasing intervals."
+  },
+  {
+   "slug": "thermo-king-precedent-s750i-operators-2026",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Thermo King",
+   "models": "Precedent S-750i single temperature trailer unit (TK488CR1 engine)",
+   "resource_kind": "manual",
+   "title": "Thermo King Precedent S-750i single temperature unit operator's manual TK 57041-2-OP-EN Rev C",
+   "source_url": "https://www.thermoking.com:443/content/dam/thermoking/documents/products/TK-57041-1-OP-Precedent-S-750i-Operators-Manual.pdf",
+   "source_date": "02/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Thermo King operator's manual (Revision C, February 2026) for the Precedent S-750i trailer reefer, with nameplate locations, controls and the maintenance schedule. The link name says 57041-1 but the manual itself prints 57041-2."
+  },
+  {
+   "slug": "heil-half-pack-common-body-om-0526",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil (Terex Environmental Solutions)",
+   "models": "Half/Pack front loader: Standard, LOWRIDER and Sierra, common body platform (model 402-nnnn)",
+   "resource_kind": "manual",
+   "title": "Heil Half/Pack operation manual TP1HPCB-OM-0526 (Standard, LOWRIDER and Sierra)",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2026/06/TP1HPCBP-OM-0526.pdf",
+   "source_date": "05/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Terex Environmental Solutions operation manual (May 2026) for the Heil Half/Pack front end loader refuse body, with the serial plate, decals, daily checks and lube schedule."
   }
  ]
 }
