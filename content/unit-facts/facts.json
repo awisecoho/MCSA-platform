@@ -24476,6 +24476,51 @@
    "source_url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/rfi-updates/32110-13666-/Attachment_B_-_SWC226_Specs.pdf",
    "source_date": "05/2025",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "monroe-wing-models",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Monroe (Aebi Schmidt)",
+   "model": "Monroe wings: Junior, Mid Mount Extendable, Patrol and Heavy Duty Benching",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Monroe's wing sheet lists the Patrol wing in 8 to 12 ft cutting edges with 32 to 39 in discharge height and front, mid or rear mounting, and the Mid Mount Extendable in 8 and 9 ft models with hydraulic extension and lift run from the cab.",
+   "source_label": "Monroe wing product sheet",
+   "source_url": "https://www.aebi-schmidt.com/_PDFs/released/web/PFS/3446096/3446096_PFS_wing_monroe_snowplows_us-letter_i_en_US_web.pdf",
+   "source_date": "11/27/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eby-20v117-hoist-cotter-pin",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "M H EBY",
+   "model": "EBY truck dump body, 2017 to 2020 (hoist cylinder cotter pin)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "EBY recall 20V117 says the cotter pin that holds the hoist cylinder on 2017 to 2020 EBY dump bodies can come out and let the body drop unexpectedly; dealers replace it with a bolt and locking nut.",
+   "source_label": "NHTSA recall 20V117",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCAK-20V117-7057.pdf",
+   "source_date": "03/13/2020",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "osha-shib-dump-body-props",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "OSHA",
+   "model": "Dump truck body beds raised for service or maintenance",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "OSHA's 2006 bulletin says raised dump bodies have dropped on workers through control mistakes, pulled release cables, hydraulic failures or reconnected air lines, that factory body props hold only one near-full-up angle, and that construction rules require dump bodies to be fully lowered or blocked during repair.",
+   "source_label": "OSHA SHIB 09-18-2006",
+   "source_url": "https://www.osha.gov/sites/default/files/publications/shib091806.pdf",
+   "source_date": "09/18/2006",
+   "checked_on": "2026-12-26"
   }
  ]
 }

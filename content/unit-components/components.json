@@ -24286,6 +24286,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Tennessee Central Procurement Office Attachment B specifications summary for Statewide Contract 226, winter road maintenance equipment, with sections revised as late as May 2025. Covers heavy truck front snowplows, underbody scraper blades, tailgate and V-box spreaders, pumps and brine systems, naming acceptable brands."
+  },
+  {
+   "slug": "monroe-wing-plows-product-sheet",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Wing plow",
+   "maker": "Monroe (Aebi Schmidt)",
+   "models": "Monroe wings: Junior, Mid Mount Extendable, Patrol and Heavy Duty Benching",
+   "resource_kind": "spec_guide",
+   "title": "Monroe snowplow wings product sheet (Aebi Schmidt, US letter)",
+   "source_url": "https://www.aebi-schmidt.com/_PDFs/released/web/PFS/3446096/3446096_PFS_wing_monroe_snowplows_us-letter_i_en_US_web.pdf",
+   "source_date": "11/27/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Aebi Schmidt product sheet for Monroe snowplow wings, generated November 27, 2026. Lists the Junior, Mid Mount Extendable, Patrol and Heavy Duty Benching wings with lengths, wing heights, clearing paths, mounting and trip options."
+  },
+  {
+   "slug": "eby-20v117-dump-body-hoist-pin",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hoist",
+   "maker": "M H EBY",
+   "models": "EBY truck dump body, 2017 to 2020 (hoist cylinder cotter pin)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall acknowledgement 20V117: EBY truck dump body hoist cylinder pin",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2020/RCAK-20V117-7057.pdf",
+   "source_date": "03/13/2020",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "NHTSA recall acknowledgement letter for campaign 20V117, dated March 13, 2020, on M H EBY truck dump bodies, model years 2017 to 2020. Covers the hoist cylinder cotter pin defect and the bolt-and-nut remedy. Counts and contact details are left out."
+  },
+  {
+   "slug": "osha-shib-091806-dump-body-movement",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hoist",
+   "maker": "OSHA",
+   "models": "Dump truck body beds raised for service or maintenance",
+   "resource_kind": "service_bulletin",
+   "title": "OSHA Safety and Health Information Bulletin: Hazards of Unintended Movement of Dump Truck Body Beds (SHIB 09-18-2006)",
+   "source_url": "https://www.osha.gov/sites/default/files/publications/shib091806.pdf",
+   "source_date": "09/18/2006",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "OSHA Safety and Health Information Bulletin dated September 18, 2006, on raised dump truck bodies that move or fall during maintenance. Covers the usual causes, body prop limits and the OSHA construction and lockout rules that apply. It is advisory."
   }
  ]
 }
