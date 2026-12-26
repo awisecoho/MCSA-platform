@@ -25037,6 +25037,36 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V168-9565.pdf",
    "source_date": "03/19/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "apta-rp003-engine-zone-baseline",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "APTA",
+   "model": "Heavy-duty transit buses and over-the-road coaches (no maker named)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "APTA's baseline for a transit bus engine compartment is four spot thermal sensors or equivalent linear sensing; it describes a typical installation as at least three nozzles with blow-off caps and 20 to 25 lb of dry chemical, with a driver panel showing green, yellow and red lights and a manual actuator that works without system power.",
+   "source_label": "APTA BTS-BS-RP-003-08",
+   "source_url": "https://www.apta.com/wp-content/uploads/Standards_Documents/APTA-BTS-BS-RP-003-08.pdf",
+   "source_date": "10/25/2007",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "amerex-transit-detection-delay",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Amerex",
+   "model": "AVT Plus clean agent and Engine Bus Dry Chemical systems, SMVS, 17 Series and SafetyNet panels",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Amerex says its transit bus systems use linear heat cable, spot heat detectors or optical flame detectors in the engine compartment, discharge automatically through the control panel with a programmable 0 to 15 second delay, and can carry a pressure switch that warns of low cylinder pressure.",
+   "source_label": "Amerex transit bus brochure",
+   "source_url": "https://amerex-fire.com/upl/downloads/library/transit-brochure-english.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

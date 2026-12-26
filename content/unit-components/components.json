@@ -24900,6 +24900,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "International Motors Part 573 recall report 26V168, dated March 19, 2026, for IC Bus EVSB electric and CESB school buses: side emergency door interior vertical joints built without enough epoxy, so the bus may not meet FMVSS 221 school bus body joint strength and the joint could separate in a crash."
+  },
+  {
+   "slug": "apta-bts-bs-rp-003-08-transit-fire-protection",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Fire suppression",
+   "maker": "APTA",
+   "models": "Heavy-duty transit buses and over-the-road coaches (no maker named)",
+   "resource_kind": "spec_guide",
+   "title": "APTA BTS-BS-RP-003-08: Recommended Practice for Installation of Transit Vehicle Fire Protection Systems",
+   "source_url": "https://www.apta.com/wp-content/uploads/Standards_Documents/APTA-BTS-BS-RP-003-08.pdf",
+   "source_date": "10/25/2007",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "American Public Transportation Association recommended practice, approved October 25, 2007 and renumbered June 2009, for installing fire detection and suppression systems in heavy-duty transit buses and over-the-road coaches (not small cutaways or paratransit): engine compartment detection, driver control panel lights, manual actuator, wiring, power, agent containers, nozzles and third-party approval."
+  },
+  {
+   "slug": "amerex-transit-bus-fire-suppression-brochure",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Fire suppression",
+   "maker": "Amerex",
+   "models": "AVT Plus clean agent and Engine Bus Dry Chemical systems, SMVS, 17 Series and SafetyNet panels",
+   "resource_kind": "product_page",
+   "title": "Amerex Transit Bus Fire Suppression System brochure",
+   "source_url": "https://amerex-fire.com/upl/downloads/library/transit-brochure-english.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Amerex brochure for transit bus fire suppression: AVT Plus clean agent and dry chemical engine compartment systems, a combined fire suppression and gas detection system, small bus systems, and the SMVS, 17 Series and SafetyNet control panels, with linear heat cable, spot heat and optical flame detection."
   }
  ]
 }
