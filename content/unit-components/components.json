@@ -18389,6 +18389,102 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "SVI production spec for a mobile water supply apparatus for a Colorado fire protection district, dated 12/04/23."
+  },
+  {
+   "slug": "komatsu-pc365lc-11-brochure",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Komatsu",
+   "models": "PC365LC-11 hybrid hydraulic excavator",
+   "resource_kind": "spec_guide",
+   "title": "Komatsu PC365LC-11 brochure (EN-PC365LC-11-BR01-1226-V2)",
+   "source_url": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/excavators/pc365/EN-PC365LC-11-BR01-1226-V2.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Komatsu brochure in US units for the PC365LC-11 with electric motor boost. Engine, power, weight, dig depth, bucket range and fuel tank."
+  },
+  {
+   "slug": "kubota-kx080-4-product-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Kubota",
+   "models": "KX080-4 compact excavator",
+   "resource_kind": "product_page",
+   "title": "Kubota KX080-4 compact excavator product page",
+   "source_url": "https://www.kubotausa.com/series/construction/compact-excavators/kx080-4",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Kubota USA product page for the KX080-4 compact excavator with power, weights, breakout force and fuel tank. The page names two engine variants, so check the engine plate."
+  },
+  {
+   "slug": "kubota-mini-excavator-spec-sheets-2016",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Kubota",
+   "models": "K008-3, KX018-4, KX71-3S, KX033-4, KX040-4, KX057-4, KX080-4 and KX080-4S mini excavators",
+   "resource_kind": "spec_guide",
+   "title": "Kubota mini excavator spec sheets (catalog 8877-01-US and 8870-01-US)",
+   "source_url": "https://www.kubotausa.com/docs/default-source/spec-sheets/k-specs.pdf",
+   "source_date": "2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Kubota Tractor Corporation spec sheets for eight mini excavator models, printed 2016. Engines, power and operating weights by canopy, cab and track option."
+  },
+  {
+   "slug": "vacall-alljetvac-govfleet-2020",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vacall (Gradall Industries)",
+   "models": "AllJetVac combination sewer cleaner",
+   "resource_kind": "product_page",
+   "title": "Vacall AllJetVac combo sewer cleaner (Government Fleet, trade press)",
+   "source_url": "https://www.government-fleet.com/products/vacall-alljetvac-combo-sewer-cleaner",
+   "source_date": "2020-07-28",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press product note on the Vacall AllJetVac combination sewer cleaner, with the blower run off the chassis engine."
+  },
+  {
+   "slug": "vacall-alljet-jetter-sheet-2018",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Vacall (Gradall Industries)",
+   "models": "AllJet truck mounted sewer jetter",
+   "resource_kind": "product_page",
+   "title": "Vacall AllJet truck mounted jetter sheet, form 11847 (MSW Management download copy)",
+   "source_url": "https://mswmag.com/uploads/downloads/alljet-truck-mounted-jetter.pdf",
+   "source_date": "2018-12",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Gradall Industries product sheet for the Vacall AllJet truck mounted sewer jetter, form 11847 dated 12/18, posted by MSW Management."
+  },
+  {
+   "slug": "san-antonio-battle-heil-python-bid-2024",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Battle Motors and Heil (City of San Antonio bid tabulation)",
+   "models": "Battle Motors LET2-46 (2025) with Heil DuraPack Python 28 yd minimum automated side loader (2024)",
+   "resource_kind": "spec_guide",
+   "title": "City of San Antonio final bid tabulation: Battle Motors LET2-46 with Heil DuraPack Python refuse body",
+   "source_url": "https://webapp1.sanantonio.gov/RFPFiles/RFO_5393_202403290524230.pdf",
+   "source_date": "2024-02-23",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of San Antonio bid tabulation opened 02/23/2024 for automated side loader refuse trucks. Chassis, body, engine, transmission and warranty terms. Prices left out."
   }
  ]
 }

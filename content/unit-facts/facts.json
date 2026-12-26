@@ -19006,6 +19006,96 @@
    "source_url": "https://svitrucks.com/wp-content/uploads/2025/03/SW-Highway-115-VFD_1288_Production-Specification.pdf",
    "source_date": "2023-12-04",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "komatsu-pc365lc-11-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Komatsu",
+   "model": "PC365LC-11 hybrid hydraulic excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Komatsu PC365LC-11 has a Tier 4 Final SAA6D114E-6 engine at 269 net hp plus up to 70 hp of electric boost, weighs 81,791 to 85,495 lb and digs to 24 ft 3 in (10 ft 5 in arm).",
+   "source_label": "Komatsu brochure EN-PC365LC-11-BR01-1226-V2",
+   "source_url": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/excavators/pc365/EN-PC365LC-11-BR01-1226-V2.pdf",
+   "source_date": "2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "kubota-kx080-4-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Kubota",
+   "model": "KX080-4 compact excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Kubota KX080-4 makes 66.6 gross hp, weighs about 18,280 to 18,475 lb (about 19,140 to 19,335 lb with the angle blade), has 14,660 lb of bucket breakout force and a 30.4 gal fuel tank.",
+   "source_label": "Kubota KX080-4 product page",
+   "source_url": "https://www.kubotausa.com/series/construction/compact-excavators/kx080-4",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "kubota-mini-excavator-lineup-2016",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Kubota",
+   "model": "K008-3, KX018-4, KX71-3S, KX033-4, KX040-4, KX057-4, KX080-4 and KX080-4S mini excavators",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Kubota 2016 spec sheets list engines for its mini excavators: K008-3 with a D722-E4, KX018-4 with a D902-BH-E4, KX033-4 with a D1703M-DI-E4, KX057-4 with a V2607-CR-E4 and KX080-4 with a V3307-CR-TE4.",
+   "source_label": "Kubota spec sheets 8877-01-US / 8870-01-US (2016)",
+   "source_url": "https://www.kubotausa.com/docs/default-source/spec-sheets/k-specs.pdf",
+   "source_date": "2016",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "vacall-alljetvac-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vacall (Gradall Industries)",
+   "model": "AllJetVac combination sewer cleaner",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Vacall AllJetVac combination sewer cleaner comes with a 6, 8, 10 or 12 cu yd debris body, a 1,000, 1,200 or 1,500 gallon aluminum water tank, an 85 gpm 2,000 psi pump and a PD blower driven by the chassis engine.",
+   "source_label": "Government Fleet, trade press (07/28/2020)",
+   "source_url": "https://www.government-fleet.com/products/vacall-alljetvac-combo-sewer-cleaner",
+   "source_date": "2020-07-28",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "vacall-alljet-jetter-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vacall (Gradall Industries)",
+   "model": "AllJet truck mounted sewer jetter",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Vacall AllJet truck mounted sewer jetter has a 1,600 gallon water tank, a triplex plunger pump rated 87 gpm at 2,000 psi and a reel for 600 to 800 ft of 1 in hose.",
+   "source_label": "Vacall AllJet sheet, form 11847 (12/18)",
+   "source_url": "https://mswmag.com/uploads/downloads/alljet-truck-mounted-jetter.pdf",
+   "source_date": "2018-12",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "san-antonio-battle-heil-python-build",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Battle Motors and Heil (City of San Antonio bid tabulation)",
+   "model": "Battle Motors LET2-46 (2025) with Heil DuraPack Python 28 yd minimum automated side loader (2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "San Antonio awarded a 2024 bid for Battle Motors LET2-46 chassis (2025) with Heil DuraPack Python side loader refuse bodies of at least 28 yd (2024), a 380 hp Cummins X12 and an Allison 4500 RDS. Warranties: engine 2 yr/250,000 mi, body 2 yr/4,000 hr.",
+   "source_label": "City of San Antonio bid tabulation (02/23/2024)",
+   "source_url": "https://webapp1.sanantonio.gov/RFPFiles/RFO_5393_202403290524230.pdf",
+   "source_date": "2024-02-23",
+   "checked_on": "2026-12-26"
   }
  ]
 }
