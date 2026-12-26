@@ -24996,6 +24996,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Carolina Tarps 2019 installation instructions for its electric dump truck tarp system in aluminum or steel with 4 or 5 spring arms: loading the torsion springs, cutting the upper arms and tarp axle, locating the pivot pins, wiring, and warnings against running it under power lines or while moving."
+  },
+  {
+   "slug": "onan-microlite-4000-ky-install-981-0607",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Generator",
+   "maker": "Cummins Onan",
+   "models": "MicroLite 4000 Series (KY) RV generator sets: 4.0 KY and 3.6 KY gasoline, 3.6 KY and 3.3 KY LPG",
+   "resource_kind": "manual",
+   "title": "Onan MicroLite 4000 Series (KY) generator set installation manual (981-0607)",
+   "source_url": "https://www.cummins.com/sites/default/files/rv-manuals/0981-0607.pdf",
+   "source_date": "10/2008",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Cummins Power Generation (Onan) installation manual 981-0607, printed October 2008, for MicroLite 4000 Series KY gasoline and LPG generator sets in recreational vehicles: model ratings, oil capacity, fuel, exhaust routing and carbon monoxide warnings."
+  },
+  {
+   "slug": "onan-rv-diesel-hdkah-hdkaj-hdkak-install-a046l051",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Generator",
+   "maker": "Cummins Onan",
+   "models": "HDKAH, HDKAJ and HDKAK diesel RV generator sets",
+   "resource_kind": "manual",
+   "title": "Onan Generator Set for RV installation manual: HDKAH, HDKAJ, HDKAK (A046L051 Issue 3)",
+   "source_url": "https://www.cummins.com/sites/default/files/rv-manuals/A046L051.pdf",
+   "source_date": "05/2017",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Cummins installation manual A046L051 Issue 3 (May 2017) for the HDKAH, HDKAJ and HDKAK diesel Onan generator sets for RVs: capacities, diesel and biodiesel fuel limits, and carbon monoxide and exhaust warnings, with the maintenance schedule left to operator manual A046L053."
+  },
+  {
+   "slug": "onan-hdzaa-rv-operator-manual-0983-0103",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Generator",
+   "maker": "Cummins Onan",
+   "models": "HDZAA (Spec A to E) diesel RV generator set",
+   "resource_kind": "manual",
+   "title": "Onan Generator Set for RV operator manual: HDZAA Spec A-E (0983-0103 Issue 15), Forest River copy",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Generator/Onan%20-%20Generator%20Model%20HDZAA%20(A-E)%20Operator%20Manual.pdf",
+   "source_date": "12/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Cummins operator manual 0983-0103 Issue 15 (December 2018) for the HDZAA diesel Onan generator set for RVs, hosted by Forest River: nameplate, oil type and capacity, change intervals, diesel fuel grades and carbon monoxide warnings. The manual gives two different first oil change times (20 hours and 50 hours), so that detail is left out here."
   }
  ]
 }

@@ -25127,6 +25127,51 @@
    "source_url": "https://carolinatarps.com/docs/4Springsystem.pdf",
    "source_date": "2019",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "onan-microlite-4000-ky-oil-fuel-exhaust",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Cummins Onan",
+   "model": "MicroLite 4000 Series (KY) RV generator sets: 4.0 KY and 3.6 KY gasoline, 3.6 KY and 3.3 KY LPG",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Onan says the MicroLite 4000 KY RV generator holds 1.6 qt (1.5 L) of oil, burns unleaded of 87 octane or more with no methanol or HD-5 LPG, and its tailpipe must not end under the vehicle or near a vent, window or opening into the living area.",
+   "source_label": "Onan MicroLite 4000 KY installation manual 981-0607",
+   "source_url": "https://www.cummins.com/sites/default/files/rv-manuals/0981-0607.pdf",
+   "source_date": "10/2008",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "onan-hdkah-hdkaj-hdkak-capacities",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Cummins Onan",
+   "model": "HDKAH, HDKAJ and HDKAK diesel RV generator sets",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Cummins lists 2.6 L (3 qt) of oil with filter and 4 L (4.2 qt) of coolant including the recovery tank for the HDKAH, HDKAJ and HDKAK RV generators, and says to check for exhaust leaks and test CO detectors before every start and every 8 hours of running.",
+   "source_label": "Onan RV generator installation manual A046L051",
+   "source_url": "https://www.cummins.com/sites/default/files/rv-manuals/A046L051.pdf",
+   "source_date": "05/2017",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "onan-hdzaa-oil-and-fuel",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Cummins Onan",
+   "model": "HDZAA (Spec A to E) diesel RV generator set",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Cummins says the HDZAA RV generator holds 1.16 qt (1.1 L) of oil, changed every 250 hours after the first change and at least yearly, and runs on Grade 2-D diesel with a cetane number of 45 or more, or Grade 1-D below freezing.",
+   "source_label": "Onan HDZAA operator manual 0983-0103 (Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Generator/Onan%20-%20Generator%20Model%20HDZAA%20(A-E)%20Operator%20Manual.pdf",
+   "source_date": "12/2018",
+   "checked_on": "2026-12-26"
   }
  ]
 }
