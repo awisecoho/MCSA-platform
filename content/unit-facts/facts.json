@@ -21399,6 +21399,82 @@
    "source_url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG26365.pdf",
    "source_date": "Copyright 2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "fargo-nd-2019-sweeper-bid-spec",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "City of Fargo, ND (bid spec)",
+   "model": "Mechanical high dump street sweeper (builder not named)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Fargo's mechanical high dump sweeper spec (Dec 26, 2018) asks for at least 26,500 lb GVWR (10,000 lb front, 18,500 lb rear), a turbo diesel of at least 200 net HP with an Allison 5-speed, a dedicated 4-cylinder diesel sweeper engine of at least 47 HP, a urethane-lined hopper of at least 4.5 cu yd (3.3 usable) lifting at least 11,000 lb and dumping right side or front, two 42 in gutter brooms, a 34 by 58 in poly main broom, a 90 in sweep path on one side or 120 in with both, and a 220 gal poly water tank.",
+   "source_label": "City of Fargo bid spec (12/26/2018)",
+   "source_url": "https://download.fargond.gov/0/2019_sweeper_rfp.pdf",
+   "source_date": "December 26, 2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "viking-cives-pro-line-hw-ii-specs",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck"
+   ],
+   "builder": "Viking-Cives",
+   "model": "Pro-Line Heavy Weight-II (PLHW-II) combination spreader dump body: PL1011HW-II, PL1314HW-II, PL1415HW-II",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Viking-Cives' Pro-Line HW-II dump body manual (M00011, 4/7/2014) lists the PL1011HW-II at 7.6 cu yd water level capacity with 45 in sides, and the PL1314HW-II and PL1415HW-II at 11.4 and 12.4 cu yd with 50 in sides; the hoist relief is set at 2000 PSI and the spreader circuit at 1800 PSI, never raise the body on a grade over 6 degrees, and some tailgates weigh up to 800 lb.",
+   "source_label": "Viking-Cives owner's manual (4/7/2014)",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/proline-hw2-dump-body.pdf",
+   "source_date": "4/7/2014",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-pro-tl-6550-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO TL (Model 6550)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Stryker's Power-PRO TL powered ambulance cot (Model 6550, manual Rev AB.2, Nov 2021) has a 700 lb safe working load, weighs 145 lb with one battery, adjusts from 14 to 41.5 in high, works with fastener models 6385 to 6389, and has preventive maintenance due every month or 2 hours, 3 months or 6 hours, 6 months or 12 hours, and 12 months or 24 hours.",
+   "source_label": "Stryker operations manual (2021-11)",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6550/1604/operations/6550-709-001AB.pdf",
+   "source_date": "2021-11",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-pro-it-6510-serial-location",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO IT (Model 6510)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Stryker's Power-PRO IT cot (Model 6510, manual Rev C, Jan 2010) carries its serial number on the head end of the cot; it is rated for a 700 lb safe working load and 500 lb unassisted lift, weighs 134 lb with one battery, adjusts from 14 to 41.5 in high with a 26 to 36 in load height, and uses floor fasteners 6370 or 6377 or wall fastener 6371.",
+   "source_label": "Stryker operations manual (2010/01)",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6510/0906/6510-209-001C.pdf",
+   "source_date": "2010/01",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-pro-xt-6500-serial-location",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO XT (Model 6500)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Stryker's Power-PRO XT cot (Model 6500, manual Rev A, Nov 2008) carries its serial number on the head end of the cot; it is rated for a 700 lb load and 500 lb unassisted lift, weighs 122 lb with one battery, adjusts from 14 to 41.5 in high with a 26 to 36 in load height, and uses floor fasteners 6370 or 6377 or wall fastener 6371.",
+   "source_label": "Stryker operations manual (2008/11)",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0903/6500-309-001A.pdf",
+   "source_date": "2008/11",
+   "checked_on": "2026-12-26"
   }
  ]
 }

@@ -20941,6 +20941,87 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Honda emergency response guide for the CR-V e:FCEV fuel cell electric vehicle: 347.5 V battery, hydrogen tank venting, how to shut down the high-voltage system and cut points."
+  },
+  {
+   "slug": "fargo-nd-2019-mechanical-high-dump-sweeper-rfp",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Hopper",
+   "maker": "City of Fargo, ND (bid spec)",
+   "models": "Mechanical high dump street sweeper (builder not named)",
+   "resource_kind": "spec_guide",
+   "title": "City of Fargo Public Works request for proposals, one mechanical high dump street sweeper",
+   "source_url": "https://download.fargond.gov/0/2019_sweeper_rfp.pdf",
+   "source_date": "December 26, 2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Fargo bid spec for one new mechanical high dump street sweeper: chassis, dedicated sweeper engine, hopper, brooms, sweep path and water tank minimums."
+  },
+  {
+   "slug": "viking-cives-pro-line-hw-ii-dump-body-manual",
+   "unit_types": [
+    "dump-truck",
+    "plow-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Viking-Cives",
+   "models": "Pro-Line Heavy Weight-II (PLHW-II) combination spreader dump body: PL1011HW-II, PL1314HW-II, PL1415HW-II",
+   "resource_kind": "manual",
+   "title": "Viking-Cives owner's manual M00011, Pro-Line Heavy Weight-II dump body",
+   "source_url": "https://cives.com/wp-content/uploads/2024/01/proline-hw2-dump-body.pdf",
+   "source_date": "4/7/2014",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Viking-Cives owner's manual for the Pro-Line HW-II combination spreader dump body: sizes, capacities, hydraulic pressures and dumping safety. The capacity table labels only its water level column, so only those figures are given here."
+  },
+  {
+   "slug": "stryker-power-pro-tl-6550-operations-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO TL (Model 6550)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-PRO TL Model 6550 operations manual (6550-709-001 Rev AB.2)",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6550/1604/operations/6550-709-001AB.pdf",
+   "source_date": "2021-11",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker operations manual for the Power-PRO TL powered ambulance cot: load rating, weight, height range, compatible fasteners and maintenance schedule."
+  },
+  {
+   "slug": "stryker-power-pro-it-6510-operations-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO IT (Model 6510)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-PRO IT Model 6510 operations and maintenance manual (6510-209-001 Rev C)",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6510/0906/6510-209-001C.pdf",
+   "source_date": "2010/01",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker manual for the Power-PRO IT powered ambulance cot, Model 6510, designed to conform to KKK-A-1822: load ratings, weight, heights, fasteners and serial label location."
+  },
+  {
+   "slug": "stryker-power-pro-xt-6500-operations-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO XT (Model 6500)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-PRO XT Model 6500 operations and maintenance manual (6500-309-001 Rev A)",
+   "source_url": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0903/6500-309-001A.pdf",
+   "source_date": "2008/11",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker manual for the earlier Power-PRO XT powered ambulance cot, Model 6500, designed to conform to KKK-A-1822: load ratings, weight, heights, fasteners and serial label location."
   }
  ]
 }
