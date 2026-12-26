@@ -23546,6 +23546,96 @@
    "source_url": "https://www.darley.com/wp-content/uploads/2022/10/1200638.pdf",
    "source_date": "11/10/2011",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "fort-bend-encore-337-chassis",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce (Fort Bend County copy)",
+   "model": "ENCORE rescue on Peterbilt Model 337 chassis, breathing air support unit (Fort Bend County TX, 2012)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A 2012 Fort Bend County proposal puts a Pierce ENCORE rescue on a Peterbilt 337 with a 251 in. wheelbase, a 40,600 GVWR, a PACCAR PX-8 rated 350 hp, Allison 3000 EVS, and Dana Spicer axles rated 14,600 lb front and 26,000 lb rear.",
+   "source_label": "Fort Bend County agenda copy",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2012/CCTR/20121211_2421/9133%5FMobil%20Air%20Truck%20for%20OEM%2DHGAC%2Epdf",
+   "source_date": "10/25/2012",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "fort-bend-encore-rescue-body-size",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce (Fort Bend County copy)",
+   "model": "ENCORE rescue on Peterbilt Model 337 chassis, breathing air support unit (Fort Bend County TX, 2012)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2012 Fort Bend County Pierce ENCORE rescue specifies an all-aluminum body 272 in. long and 92 in. high with about 946 cu ft of storage, eight roll-up side doors, a 40 kW LIMA generator, a rack for 48 spare SCBA bottles and an NFPA 1989 air sample if breathing air is fitted.",
+   "source_label": "Fort Bend County agenda copy",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2012/CCTR/20121211_2421/9133%5FMobil%20Air%20Truck%20for%20OEM%2DHGAC%2Epdf",
+   "source_date": "10/25/2012",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-6385-fastener-service-life",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-PRO TL cot fastener system 6385 (floor plate), 6386 and 6388 (255 mm track), 6387 and 6389 (300 mm track)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Stryker's 6385 fastener manual (Rev AA, Aug 2023) spaces head and foot fasteners 948 mm apart, needs 3/8 in. grade 8 screws with steel backing plates, gives a seven year expected service life, dates units by the first two serial digits, and lists checks at 1, 3, 6 and 12 months.",
+   "source_label": "Stryker 6385-109-001 Rev AA",
+   "source_url": "https://techweb.stryker.com/EMS/Cot_Fasteners/6385/0919/operation/6385-109-001AA.pdf",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-6392-performance-load-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Performance-LOAD cot fastener system 6392 (for 6086, 6506, 6507 and 6516 cots)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Stryker's 6392 Performance-LOAD manual (Rev AC, Aug 2023) fits the 6086, 6506, 6507 and 6516 cots, is 70 by 19 by 6 in., bolts down with four floor plate bolts at 60 ft-lb, loads from 22 to 36 in., and has a seven year expected service life with monthly, quarterly and yearly checks.",
+   "source_label": "Stryker 6392-109-001 Rev AC",
+   "source_url": "https://techweb.stryker.com/EMS/Cot_Fasteners/6392/2208/Operation/6392-109-001AC.pdf",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "owosso-2023-type-iii-module-size",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "City of Owosso, MI (builder not named)",
+   "model": "Type III ambulance on Ford E-450 Super Duty cutaway, 158 in. wheelbase (Owosso MI bid, 2023)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Owosso's 2023 Type III bid calls for a Ford E-450 on a 158 in. wheelbase at 14,500 lb GVWR with a module 168 in. long, 96 in. wide and 87 in. high outside and 158 by 90 in. with 72 in. headroom inside, built to KKK-A-1822F change notice 8 and CAAS GVS V2.0.",
+   "source_label": "City of Owosso bid copy",
+   "source_url": "https://www.ci.owosso.mi.us/Portals/0/Files/Bids/2023%20Owosso%20Ambulance%20Bid.pdf",
+   "source_date": "09/07/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "owosso-2023-type-iii-electrical",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "City of Owosso, MI (builder not named)",
+   "model": "Type III ambulance on Ford E-450 Super Duty cutaway, 158 in. wheelbase (Owosso MI bid, 2023)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Owosso's 2023 Type III bid specifies the 225 A Ford alternator, two 750 CCA batteries on a slide-out tray with a 300 A cut-off, a Vanner 20-1050-CUL inverter, a Weldon V-MUX multiplex system, Whelen 9x7 LED warning lights and a Whelen 295 HFSC9 siren.",
+   "source_label": "City of Owosso bid copy",
+   "source_url": "https://www.ci.owosso.mi.us/Portals/0/Files/Bids/2023%20Owosso%20Ambulance%20Bid.pdf",
+   "source_date": "09/07/2023",
+   "checked_on": "2026-12-26"
   }
  ]
 }

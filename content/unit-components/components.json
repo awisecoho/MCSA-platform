@@ -23294,6 +23294,102 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Darley operation manual (1200638 Rev. 0, approved November 10, 2011) for the EMBC midship fire pump with integral rotary screw air compressor for compressed air foam. The manual gives two different compressor pressure figures, so neither is listed here."
+  },
+  {
+   "slug": "fort-bend-pierce-encore-rescue-peterbilt-337",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Pierce (Fort Bend County copy)",
+   "models": "ENCORE rescue on Peterbilt Model 337 chassis, breathing air support unit (Fort Bend County TX, 2012)",
+   "resource_kind": "spec_guide",
+   "title": "Fort Bend County: Pierce ENCORE rescue breathing air support vehicle proposal on Peterbilt 337 (H-GAC FS12-11)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2012/CCTR/20121211_2421/9133%5FMobil%20Air%20Truck%20for%20OEM%2DHGAC%2Epdf",
+   "source_date": "10/25/2012",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Fort Bend County Office of Emergency Services agenda copy of a Pierce proposal (October 2012) for a breathing air support rescue on a Peterbilt 337 chassis under an H-GAC cooperative contract. The visible text does not give the breathing air compressor or cascade details."
+  },
+  {
+   "slug": "fort-bend-pierce-encore-rescue-body",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce (Fort Bend County copy)",
+   "models": "ENCORE rescue on Peterbilt Model 337 chassis, breathing air support unit (Fort Bend County TX, 2012)",
+   "resource_kind": "spec_guide",
+   "title": "Fort Bend County: Pierce ENCORE rescue body specification (breathing air support unit)",
+   "source_url": "https://agendalink.fortbendcountytx.gov/docs/2012/CCTR/20121211_2421/9133%5FMobil%20Air%20Truck%20for%20OEM%2DHGAC%2Epdf",
+   "source_date": "10/25/2012",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Same Fort Bend County agenda copy, listed here for the rescue body, generator and SCBA storage."
+  },
+  {
+   "slug": "stryker-6385-power-pro-tl-cot-fastener",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "Power-PRO TL cot fastener system 6385 (floor plate), 6386 and 6388 (255 mm track), 6387 and 6389 (300 mm track)",
+   "resource_kind": "manual",
+   "title": "Stryker Power-PRO TL cot fastener system operations manual 6385-109-001 Rev AA",
+   "source_url": "https://techweb.stryker.com/EMS/Cot_Fasteners/6385/0919/operation/6385-109-001AA.pdf",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker operations manual (6385-109-001 Rev AA, August 2023) for the Power-PRO TL cot fastener that holds the 6550 Power-PRO TL cot in the ambulance patient compartment, with installation and inspection steps."
+  },
+  {
+   "slug": "stryker-6392-performance-load-manual",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Performance-LOAD cot fastener system 6392 (for 6086, 6506, 6507 and 6516 cots)",
+   "resource_kind": "manual",
+   "title": "Stryker Performance-LOAD cot fastener system operations manual 6392-109-001 Rev AC",
+   "source_url": "https://techweb.stryker.com/EMS/Cot_Fasteners/6392/2208/Operation/6392-109-001AC.pdf",
+   "source_date": "08/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker operations manual (6392-109-001 Rev AC, August 2023) for the Performance-LOAD fastener that secures compatible ambulance cots, with dimensions, installation, battery and maintenance."
+  },
+  {
+   "slug": "owosso-2023-type-iii-e450-ambulance-module",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "City of Owosso, MI (builder not named)",
+   "models": "Type III ambulance on Ford E-450 Super Duty cutaway, 158 in. wheelbase (Owosso MI bid, 2023)",
+   "resource_kind": "spec_guide",
+   "title": "City of Owosso, Michigan: Type III Ford E-450 ambulance bid specification (2023)",
+   "source_url": "https://www.ci.owosso.mi.us/Portals/0/Files/Bids/2023%20Owosso%20Ambulance%20Bid.pdf",
+   "source_date": "09/07/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Owosso bid package (cover dated September 7, 2023, bids due October 17, 2023) for a Type III ambulance on a Ford E-450 cutaway to KKK-A-1822F change notice 8 and CAAS GVS V2.0. No builder is named. An earlier 2021 Owosso bid with the same module is not listed separately."
+  },
+  {
+   "slug": "owosso-2023-type-iii-e450-electrical",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Electrical system",
+   "maker": "City of Owosso, MI (builder not named)",
+   "models": "Type III ambulance on Ford E-450 Super Duty cutaway, 158 in. wheelbase (Owosso MI bid, 2023)",
+   "resource_kind": "spec_guide",
+   "title": "City of Owosso, Michigan: Type III ambulance bid, electrical and warning systems (2023)",
+   "source_url": "https://www.ci.owosso.mi.us/Portals/0/Files/Bids/2023%20Owosso%20Ambulance%20Bid.pdf",
+   "source_date": "09/07/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Same Owosso bid package, listed here for its electrical, multiplex and warning light sections."
   }
  ]
 }
