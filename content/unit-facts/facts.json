@@ -20146,6 +20146,171 @@
    "source_url": "https://www.forconstructionpros.com/equipment/fleet-maintenance/hybrid-engines/product/22901396/hyundai-construction-equipment-americas-inc-hx220a-l",
    "source_date": "2024-05-03",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-strongsville-oh-100-platform",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "100 ft aerial platform on Monarch chassis (Strongsville, OH, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Strongsville, OH Sutphen 100 ft aerial platform is on a heavy-duty Monarch custom chassis with a 73 in extended cab and 10 in raised roof, a 500 hp Cummins X12, an Allison 4000EVS, a Hale QMAX 2,000 gpm pump and a 500 gal tank.",
+   "source_label": "Firehouse, trade press (11/03/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21245092/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-strongsville-oh-aerial-platform",
+   "source_date": "2021-11-03",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-morrisville-ny-75-aerial",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "75 ft aerial ladder on Monarch chassis (Morrisville, NY, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Morrisville, NY Sutphen 75 ft aerial ladder is on a heavy-duty Monarch chassis with a 62 in extended cab and 10 in raised roof, a 500 hp Cummins X12, an Allison EVS4500, a single-stage Hale QMAX 1,500 gpm pump and a 500 gal tank.",
+   "source_label": "Firehouse, trade press (09/09/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21237584/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-morrisville-ny-aerial-ladder",
+   "source_date": "2021-09-09",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-oneonta-al-75-midmount",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "75 ft mid-mount aerial on Monarch chassis (Oneonta, AL, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Oneonta, AL Sutphen 75 ft mid-mount aerial is on a heavy-duty Monarch chassis with a flat roof and 62 in extended cab, a 450 hp Cummins L9, an Allison 3000EVS, a single-stage Hale QMAX 1,500 gpm pump and a 500 gal tank.",
+   "source_label": "Firehouse, trade press (03/30/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21216459/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-oneonta-al-mid-mount-aerial",
+   "source_date": "2021-03-30",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-lake-ozark-mo-100-platform",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "100 ft mid-mount aerial platform on Monarch chassis (Lake Ozark, MO, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Lake Ozark, MO Sutphen 100 ft mid-mount aerial platform is on a custom Monarch chassis with a four-door, five-seat cab, a 600 hp Cummins, an Allison 4500EVS, a single-stage Hale QMAX 2,000 gpm pump and a 400 gal tank.",
+   "source_label": "Firehouse, trade press (05/31/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21224850/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-lake-ozark-mo-aerial-platform",
+   "source_date": "2021-05-31",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-chicago-l32-100-rearmount",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "100 ft rear-mount aerial on Cyclone chassis (Chicago FD Ladder 32, 2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Chicago FD Ladder 32 E-ONE 100 ft rear-mount aerial is on a Cyclone chassis with a 500 hp Cummins X12 and an Allison transmission, and carries 240 ft of ground ladders in a stainless steel body with roll-up doors.",
+   "source_label": "Firehouse, trade press (02/12/2024)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/53085048/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-e-one-aerial-ladder-for-chicago-fire-department-sold-by-fire-services-inc",
+   "source_date": "2024-02-12",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-harrison-twp-nj-95-platform",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "95 ft mid-mount aerial platform on Cyclone chassis (Harrison Township, NJ, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Harrison Township, NJ E-ONE 95 ft mid-mount aerial platform is on a custom Cyclone chassis with a four-door, six-seat raised-roof cab, a 600 hp Cummins X15, an Allison 4500EVS with retarder and Jake brake, a Hale 8FGR 2,000 gpm single-stage pump and a 250 gal tank.",
+   "source_label": "Firehouse, trade press (11/10/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21245925/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-harrison-nj-aerial-platform",
+   "source_date": "2021-11-10",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-totowa-nj-100-rearmount",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "100 ft rear-mount aerial ladder on Cyclone II chassis (Totowa, NJ, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Totowa, NJ E-ONE 100 ft rear-mount aerial ladder is on a custom Cyclone II chassis with a four-door, seven-seat cab, a 600 hp Cummins X15, an Allison EVS4000P, a Waterous CSU 2,000 gpm single-stage pump and a 500 gal tank.",
+   "source_label": "Firehouse, trade press (11/12/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21246297/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-totowa-nj-rear-mount-aerial",
+   "source_date": "2021-11-12",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-mount-airy-md-100-rearmount",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "100 ft rear-mount aerial ladder on Cyclone chassis, no pump or tank (Mount Airy, MD, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Mount Airy, MD E-ONE 100 ft rear-mount aerial ladder is on a Cyclone chassis with a four-door, six-seat cab, a Cummins X15 and an Allison 4500EVS, and was built with no pump or tank.",
+   "source_label": "Firehouse, trade press (05/19/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21223195/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-mount-airy-md-rear-mount-aerial",
+   "source_date": "2021-05-19",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-sauk-rapids-mn-100-platform",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "100 ft aerial platform on Cyclone II X chassis (Sauk Rapids, MN, 2022)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Sauk Rapids, MN E-ONE 100 ft aerial platform is on a Cyclone II X chassis with a medium cab, a 500 hp Cummins X12, a Waterous CSU 1,500 gpm pump and a 300 gal tank.",
+   "source_label": "Firehouse, trade press (08/04/2022)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21276401/sauk-rapids-mn-aerial-platform-by-e-one-fire-trucks",
+   "source_date": "2022-08-04",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "eone-deptford-twp-nj-95-platform",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "E-ONE",
+   "model": "95 ft mid-mount aerial platform on Cyclone chassis (Deptford Township, NJ, 2020)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Deptford Township, NJ E-ONE 95 ft mid-mount aerial platform is on a custom Cyclone chassis with a four-door, six-seat cab, a 500 hp Cummins, an Allison EVS3000, a Hale 8FGR200-19R single-stage pump and a 300 gal tank.",
+   "source_label": "Firehouse, trade press (11/16/2020)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21162777/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-deptford-township-nj-aerial-platform",
+   "source_date": "2020-11-16",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "spartan-harrisburg-nc-107-smart-reach",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Spartan Emergency Response (Smeal)",
+   "model": "107 ft rear-mount aerial with Smart Reach Multi-Stance (Harrisburg, NC, 2022)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Spartan Emergency Response (REV Group) sold its first 107 ft rear-mount aerial with Smart Reach Multi-Stance technology to the Harrisburg, NC fire department; the ladder and control system come from its Smeal brand, on a Spartan chassis.",
+   "source_label": "Fire Engineering, trade press (01/19/2022)",
+   "source_url": "https://www.fireengineering.com/industry-news/harrisburg-nc-fire-department-spartan-emergency-response/",
+   "source_date": "2022-01-19",
+   "checked_on": "2026-12-26"
   }
  ]
 }

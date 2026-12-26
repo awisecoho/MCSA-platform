@@ -19605,6 +19605,182 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Trade press product listing for the Hyundai HX220A L crawler excavator: engine, power, operating weight, power modes and safety features."
+  },
+  {
+   "slug": "sutphen-strongsville-oh-100-platform-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Sutphen",
+   "models": "100 ft aerial platform on Monarch chassis (Strongsville, OH, 2021)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Strongsville, OH, Sutphen 100 ft aerial platform (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21245092/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-strongsville-oh-aerial-platform",
+   "source_date": "2021-11-03",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for a Sutphen 100 ft aerial platform for Strongsville, OH: chassis and cab, engine, transmission, pump and tank."
+  },
+  {
+   "slug": "sutphen-morrisville-ny-75-aerial-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Sutphen",
+   "models": "75 ft aerial ladder on Monarch chassis (Morrisville, NY, 2021)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Morrisville, NY, Sutphen 75 ft aerial ladder (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21237584/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-morrisville-ny-aerial-ladder",
+   "source_date": "2021-09-09",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for a Sutphen 75 ft aerial ladder for the Morrisville, NY fire district: chassis and cab, engine, transmission, pump and tank."
+  },
+  {
+   "slug": "sutphen-oneonta-al-75-midmount-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Sutphen",
+   "models": "75 ft mid-mount aerial on Monarch chassis (Oneonta, AL, 2021)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Oneonta, AL, Sutphen 75 ft mid-mount aerial (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21216459/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-oneonta-al-mid-mount-aerial",
+   "source_date": "2021-03-30",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for a Sutphen 75 ft mid-mount aerial for Oneonta, AL: chassis and cab, engine, transmission, pump and tank."
+  },
+  {
+   "slug": "sutphen-lake-ozark-mo-100-midmount-platform-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Sutphen",
+   "models": "100 ft mid-mount aerial platform on Monarch chassis (Lake Ozark, MO, 2021)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Lake Ozark, MO, Sutphen 100 ft mid-mount aerial platform (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21224850/sutphen-corp-pumper-aerial-tower-ladder-custom-fire-apparaus-manufacturer-delivery-lake-ozark-mo-aerial-platform",
+   "source_date": "2021-05-31",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for a Sutphen 100 ft mid-mount aerial platform for the Lake Ozark, MO fire protection district. The article names the engine as both X15 and X12, so only the 600 hp rating is given here."
+  },
+  {
+   "slug": "eone-chicago-l32-100-rearmount-2024",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "100 ft rear-mount aerial on Cyclone chassis (Chicago FD Ladder 32, 2024)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Chicago 100 ft rear-mount aerial, E-ONE (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/53085048/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-e-one-aerial-ladder-for-chicago-fire-department-sold-by-fire-services-inc",
+   "source_date": "2024-02-12",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for an E-ONE 100 ft rear-mount aerial for Chicago Fire Department Ladder 32: chassis, engine, transmission, ground ladders and body."
+  },
+  {
+   "slug": "eone-harrison-twp-nj-95-midmount-platform-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "95 ft mid-mount aerial platform on Cyclone chassis (Harrison Township, NJ, 2021)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Harrison, NJ, E-ONE 95 ft mid-mount aerial platform (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21245925/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-harrison-nj-aerial-platform",
+   "source_date": "2021-11-10",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for an E-ONE 95 ft mid-mount aerial platform for a volunteer fire company in Harrison Township, NJ: cab, engine, transmission, pump and tank."
+  },
+  {
+   "slug": "eone-totowa-nj-100-rearmount-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "100 ft rear-mount aerial ladder on Cyclone II chassis (Totowa, NJ, 2021)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Totowa, NJ, E-ONE 100 ft rear-mount aerial (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21246297/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-totowa-nj-rear-mount-aerial",
+   "source_date": "2021-11-12",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for an E-ONE 100 ft rear-mount aerial ladder for the Totowa, NJ fire department: cab, engine, transmission, pump and tank."
+  },
+  {
+   "slug": "eone-mount-airy-md-100-rearmount-2021",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "100 ft rear-mount aerial ladder on Cyclone chassis, no pump or tank (Mount Airy, MD, 2021)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Mount Airy, MD, E-ONE 100 ft rear-mount aerial (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21223195/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-mount-airy-md-rear-mount-aerial",
+   "source_date": "2021-05-19",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for an E-ONE 100 ft rear-mount aerial ladder for Mount Airy, MD: cab, engine and transmission; built with no pump or tank."
+  },
+  {
+   "slug": "eone-sauk-rapids-mn-100-platform-2022",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "100 ft aerial platform on Cyclone II X chassis (Sauk Rapids, MN, 2022)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Sauk Rapids, MN, E-ONE 100 ft aerial platform (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21276401/sauk-rapids-mn-aerial-platform-by-e-one-fire-trucks",
+   "source_date": "2022-08-04",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for an E-ONE 100 ft aerial platform for the Sauk Rapids, MN fire department: chassis and cab, engine, pump and tank."
+  },
+  {
+   "slug": "eone-deptford-twp-nj-95-midmount-platform-2020",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "95 ft mid-mount aerial platform on Cyclone chassis (Deptford Township, NJ, 2020)",
+   "resource_kind": "product_page",
+   "title": "Delivery: Deptford Township, NJ, E-ONE 95 ft mid-mount aerial platform (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/article/21162777/e-one-is-a-fire-apparatus-manufacturer-of-pumpers-aerials-heavy-rescue-is-a-fire-apparatus-builder-delivery-deptford-township-nj-aerial-platform",
+   "source_date": "2020-11-16",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery note for an E-ONE 95 ft mid-mount aerial platform for Deptford Township, NJ: cab, engine, transmission, pump model and tank."
+  },
+  {
+   "slug": "spartan-smeal-harrisburg-nc-107-smart-reach-2022",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Spartan Emergency Response (Smeal)",
+   "models": "107 ft rear-mount aerial with Smart Reach Multi-Stance (Harrisburg, NC, 2022)",
+   "resource_kind": "product_page",
+   "title": "Harrisburg (NC) Fire Department purchases first 107 ft Smart Reach aerial from Spartan Emergency Response (Fire Engineering, trade press)",
+   "source_url": "https://www.fireengineering.com/industry-news/harrisburg-nc-fire-department-spartan-emergency-response/",
+   "source_date": "2022-01-19",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press news item on the first Spartan Emergency Response 107 ft rear-mount aerial with Smart Reach Multi-Stance stabilizing, bought by the Harrisburg, NC fire department; ladder and controls are from the Smeal brand."
   }
  ]
 }
