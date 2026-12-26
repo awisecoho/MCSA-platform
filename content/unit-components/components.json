@@ -22846,6 +22846,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Ford defect report to NHTSA for battery-electric Mustang Mach-E and F-150 Lightning, plus the 2025 to 2026 Maverick hybrid, whose Gen 2 Integrated Park Module can bind and fail to lock in Park, which may not meet FMVSS 114."
+  },
+  {
+   "slug": "carrier-vector-8500-operators-manual-62-11646",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Carrier Transicold",
+   "models": "Vector 8500 single-temperature trailer unit with APX control (model NDK537##-##-#)",
+   "resource_kind": "manual",
+   "title": "Carrier Transicold Vector 8500 trailer and rail refrigeration unit operator's manual 62-11646 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10115865-9999.pdf",
+   "source_date": "11/2014",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Carrier Transicold operator's manual (Rev A, November 2014) for Vector 8500 single-temperature trailer and rail refrigeration units with the APX control, filed with NHTSA. It covers the unit decal, Auto-Start, Inspect Mode and the fuse table."
+  },
+  {
+   "slug": "carrier-x2-series-operators-manual-62-11547",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Carrier Transicold",
+   "models": "X2 Series trailer units with APX control, such as the X2 2100APX (model NDL234 format)",
+   "resource_kind": "manual",
+   "title": "Carrier Transicold X2 Series trailer and rail refrigeration unit operator's manual 62-11547 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10115868-9999.pdf",
+   "source_date": "12/2014",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Carrier Transicold operator's manual (Rev B, December 2014) for X2 Series trailer and rail refrigeration units with the APX control, filed with NHTSA. It does not cover truck units."
+  },
+  {
+   "slug": "cat-undercarriage-management-guide-pegp5027",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Undercarriage",
+   "maker": "Caterpillar",
+   "models": "Track-type tractors D4 to D11, hydrostatic track loaders 943 to 973 and hydraulic excavators",
+   "resource_kind": "manual",
+   "title": "Cat Undercarriage System Management Guide PEGP5027 (Wheeler Cat dealer copy)",
+   "source_url": "https://wheelercat.com/wp-content/uploads/2022/09/PEGP5027-06-UC-Management-Guide.pdf",
+   "source_date": "2014",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Caterpillar undercarriage management guide (the copy reads PEGP5027-07, copyright 2014) for track-type tractors, track loaders and hydraulic excavators, on track tension checks and what speeds wear. It names no wear gauge or percent-worn method."
+  },
+  {
+   "slug": "blue-diamond-hydraulic-breaker-om-2025",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Attachments",
+   "maker": "Blue Diamond Attachments",
+   "models": "Hydraulic breakers HB50 to HB950 for skid steers and excavators",
+   "resource_kind": "manual",
+   "title": "Blue Diamond hydraulic breaker operation and maintenance manual (March 2025)",
+   "source_url": "https://bluediamondattachments.com/uploads/product-manual/Breaker.Hydraulic.All.Models.Manual.03.25.2025.pdf",
+   "source_date": "03/25/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Blue Diamond Attachments operation and maintenance manual (March 2025) for its hydraulic breakers on skid steers and excavators, with mounting, specs and parts for HB50 to HB950. Larger HB1400 to HB3000 models are listed but have no specs here."
+  },
+  {
+   "slug": "quick-attach-breaker-750-1150-om",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Attachments",
+   "maker": "Quick Attach",
+   "models": "Hydraulic breakers 750 and 1150 for skid steer loaders",
+   "resource_kind": "manual",
+   "title": "Quick Attach hydraulic breaker 750 and 1150 operation and maintenance manual",
+   "source_url": "https://quickattach.com/cdn/shop/files/QA_Breaker_750_1150.pdf",
+   "source_date": "07/28/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Quick Attach operation and maintenance manual for its 750 and 1150 hydraulic breakers for skid steer loaders. It gives two different back head nitrogen charges at the same temperature, so that figure is left out here."
   }
  ]
 }

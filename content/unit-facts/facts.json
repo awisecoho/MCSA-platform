@@ -23141,6 +23141,81 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V863-5550.pdf",
    "source_date": "02/17/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "carrier-vector-8500-unit-decal",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Carrier Transicold",
+   "model": "Vector 8500 single-temperature trailer unit with APX control (model NDK537##-##-#)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Carrier's Vector 8500 operator's manual (62-11646, November 2014) puts the unit decal on the frame inside the roadside door, on the bottom vertical frame next to the display; it gives the model number (NDK537 format), warranty ID, serial number, refrigerant type and charge, shown as R404A.",
+   "source_label": "Carrier Transicold 62-11646 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10115865-9999.pdf",
+   "source_date": "11/2014",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "carrier-x2-unit-decal",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Carrier Transicold",
+   "model": "X2 Series trailer units with APX control, such as the X2 2100APX (model NDL234 format)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Carrier's X2 Series operator's manual (62-11547, December 2014) puts the unit decal on the frame inside the roadside door, on the bottom vertical frame next to the display; its sample plate reads X2 2100APX, model NDL234 format, with R404A at 20 lbs and 100 psig low side and 465 psig high side.",
+   "source_label": "Carrier Transicold 62-11547 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10115868-9999.pdf",
+   "source_date": "12/2014",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cat-undercarriage-wear-factors",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "Track-type tractors D4 to D11, hydrostatic track loaders 943 to 973 and hydraulic excavators",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Cat's undercarriage guide (PEGP5027, 2014) says wide shoes, tight track, track slip, needless reverse and high travel speed all speed wear; on 943 and 953 track loaders a gap over 2 in. (50 mm) between adjuster piston and recoil housing, or 2.36 in. (60 mm) on 963 and 973, calls for the service manual.",
+   "source_label": "Cat PEGP5027 (Wheeler Cat dealer copy)",
+   "source_url": "https://wheelercat.com/wp-content/uploads/2022/09/PEGP5027-06-UC-Management-Guide.pdf",
+   "source_date": "2014",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "blue-diamond-breaker-serial-plate",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Blue Diamond Attachments",
+   "model": "Hydraulic breakers HB50 to HB950 for skid steers and excavators",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Blue Diamond's hydraulic breaker manual (March 2025) puts the serial number plate on the front of the breaker below the lifting hook; HB50 to HB530 breakers work at up to 1,740 psi and the HB950 at 1,885 psi, with oil flow from 7 gpm (HB50) to 34 gpm (HB950).",
+   "source_label": "Blue Diamond breaker manual 03.25.2025",
+   "source_url": "https://bluediamondattachments.com/uploads/product-manual/Breaker.Hydraulic.All.Models.Manual.03.25.2025.pdf",
+   "source_date": "03/25/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "quick-attach-breaker-relief",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Quick Attach",
+   "model": "Hydraulic breakers 750 and 1150 for skid steer loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Quick Attach's 750 and 1150 breaker manual (July 2026) lists circuit relief settings of 2,420 psi for the 750 and 2,560 psi for the 1150, 230 psi back pressure, an accumulator charge of 783 psi at 68 F, and oil temperature of 68 to 176 F in use.",
+   "source_label": "Quick Attach 750/1150 breaker manual",
+   "source_url": "https://quickattach.com/cdn/shop/files/QA_Breaker_750_1150.pdf",
+   "source_date": "07/28/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }
