@@ -22685,6 +22685,87 @@
    "source_url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178811-9999.pdf",
    "source_date": "09/01/2019",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "honeywell-footwear-inspection-storage",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Protective footwear for emergency operations, PRO Series and Ranger Series (NFPA 1971, 1951, 1977, 1992, 1999)",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Honeywell's footwear guide (March 2018) calls for a routine inspection after every use and an advanced inspection at least every 12 months by a trained person; it gives a storage life of 5 years unused if properly stored, and the product label shows which NFPA standards the boot meets.",
+   "source_label": "Honeywell footwear user guide",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-footwear-user-guide.pdf",
+   "source_date": "03/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "lion-particulate-hood-retirement",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Structural firefighting particulate blocking hood (RedZone Hood), NFPA 1970 (1971) 2025 edition",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "LION's particulate hood guide (March 2026) says the hood is inspected after each use or at least monthly, cleaned as soon as possible after smoke or body fluid exposure and at least every 6 months, and retired no more than 10 years from its date of manufacture.",
+   "source_label": "LION particulate hood user guide",
+   "source_url": "https://www.lionprotects.com/hubfs/NFPA%201970(1971)%2c%202025%20LION%20Particulate%20Hood%20UG_03.09.26.pdf",
+   "source_date": "03/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "lion-station-1-boot-label",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "LION",
+   "model": "Station 1 Fire Boot by Thorogood, NFPA 1999 and NFPA 1977 (not for structural firefighting)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "LION's Station 1 Fire Boot guide (January 2024) says the product label is on the inside of the lining and shows the stock number, size, ASTM F2413 rating and a date code; the boot is for EMS and wildland work, not structural firefighting, and is retired no more than 10 years from manufacture.",
+   "source_label": "LION Station 1 Fire Boot user guide",
+   "source_url": "https://www.lionprotects.com/hubfs/User%20Guides/LIJA3646%20Station%201%20Fire%20Boot%20UG_1-21-24.pdf?hsLang=en",
+   "source_date": "01/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "honeywell-rescue-garments-inspection",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Protective garments for technical rescue, hazmat splash and EMS (NFPA 1951, 1992, 1999)",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Honeywell's technical rescue garment guide (August 2019) calls for a routine inspection before first use and after every use, plus advanced inspection and advanced cleaning at least every 12 months; it gives a 10-year shelf life unused, and only Honeywell or a qualified shop may repair it.",
+   "source_label": "Honeywell NFPA 1951/1992/1999 garment user guide",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/Garments_NFPA1951_1992_1999_User_Guide.pdf",
+   "source_date": "08/2019",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stoughton-ag-hopper-coupler-upgrade",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Stoughton Trailers",
+   "model": "Ag Hopper trailer Model AHV, 2010 to 2012",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Stoughton repair document RD-00037 (September 2012) covers 2010 to 2012 Ag Hopper Model AHV trailers, where side movement between the upper coupler and front hopper can cause fatigue cracks; the fix adds a full-width shear plate and gussets and swaps fasteners for bolts, after checking crossmember flanges for cracks.",
+   "source_label": "Stoughton RD-00037 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10205080-9999.pdf",
+   "source_date": "09/06/2012",
+   "checked_on": "2026-12-26"
   }
  ]
 }
