@@ -24791,6 +24791,51 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCRIT-16V904-6288.pdf",
    "source_date": "11/08/2016",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "vector-electric-fire-truck-800v-msd",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Vector",
+   "model": "Vector electric fire truck with range extender, production start 2023",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Vector's electric fire truck has three lithium-ion packs at 800 V DC. Its guide says to put the truck to sleep with the WAKE/SLEEP dash button, then remove the manual service disconnect on each pack, never cut orange high-voltage cables, and use a large sustained volume of water on a battery fire.",
+   "source_label": "Vector electric fire truck emergency response guide",
+   "source_url": "https://e-one.com/wp-content/uploads/2026/02/Vector-Emergency-Response-Guide-231220.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-volterra-hv-behind-cab",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Pierce Volterra parallel-electric fire truck platform",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Pierce says the Volterra puts and isolates its high-voltage parts in one area of the body behind the cab, needs 480 V three-phase station power to charge (about one hour in most cases), and can pump up to 2,000 gpm in all-electric or engine mode.",
+   "source_label": "Pierce electric fire truck reference guide",
+   "source_url": "https://www.piercemfg.com/electric-fire-truck-reference-guide",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mta-2023-new-flyer-beb-shutdown",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "New Flyer",
+   "model": "2023 New Flyer 60 ft battery electric bus (Siemens/XALT 520 kWh), MDOT MTA fleet",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "On MTA's 2023 New Flyer 60 ft electric bus, high-voltage batteries are on the roof and in the rear compartment (600 V DC and 230 V AC). Shutdown is the Master Run switch on the driver's console, then the 12/24 V battery disconnect and the High Voltage Interlock switch behind one access door; the batteries stay energized after that.",
+   "source_label": "MDOT MTA first responder sheet",
+   "source_url": "https://zeb.mta.maryland.gov/first-responders/SR2726.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

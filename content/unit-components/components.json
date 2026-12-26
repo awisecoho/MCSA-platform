@@ -24622,6 +24622,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Stryker Medical field safety notice dated November 8, 2016, filed with NHTSA under recall 16V-904, for the Performance-LOAD cot fastener (model 6392) that secures compatible ambulance cots in a ground transport vehicle. Some cots may not fasten securely at the foot end; Stryker arranges a modification or repair of the Performance-LOAD unit."
+  },
+  {
+   "slug": "vector-electric-fire-truck-erg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Vector",
+   "models": "Vector electric fire truck with range extender, production start 2023",
+   "resource_kind": "manual",
+   "title": "Vector Emergency Response Guide: Electric Fire Truck with Range Extender (E-ONE hosted copy)",
+   "source_url": "https://e-one.com/wp-content/uploads/2026/02/Vector-Emergency-Response-Guide-231220.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Emergency response guide for the Vector electric fire truck with range extender (production start 2023), hosted on E-ONE's site and referencing REV. Covers the 800 V battery system, putting the truck to sleep, removing the manual service disconnects, cutting cautions and battery fires. The file name and the guide's own number differ, so no guide number is given here."
+  },
+  {
+   "slug": "pierce-volterra-electric-fire-truck-reference-guide",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "High-voltage battery",
+   "maker": "Pierce Manufacturing",
+   "models": "Pierce Volterra parallel-electric fire truck platform",
+   "resource_kind": "product_page",
+   "title": "Pierce Manufacturing: Electric Fire Truck Reference Guide (Volterra)",
+   "source_url": "https://www.piercemfg.com/electric-fire-truck-reference-guide",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing page on its Volterra parallel-electric fire truck, with an electro-mechanical infinitely variable transmission, onboard batteries and a combustion engine. Covers where the high-voltage parts sit, station charging power, recharge time and pumping in electric and engine modes. It does not cover high-voltage shutdown."
+  },
+  {
+   "slug": "mdot-mta-2023-new-flyer-60ft-beb-first-responder",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "New Flyer",
+   "models": "2023 New Flyer 60 ft battery electric bus (Siemens/XALT 520 kWh), MDOT MTA fleet",
+   "resource_kind": "manual",
+   "title": "Maryland Transit Administration first responder sheet: 2023 BEB 60-foot bus (New Flyer)",
+   "source_url": "https://zeb.mta.maryland.gov/first-responders/SR2726.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Maryland Department of Transportation MTA first responder page for its 2023 New Flyer 60 ft battery electric bus with a Siemens/XALT 520 kWh system. Gives high-voltage locations, the shutdown sequence, charger shutdown, and access through doors, windows and roof hatches."
   }
  ]
 }
