@@ -22520,6 +22520,96 @@
    "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2022/04/2022_GMC-HUMMER-EV_Emergency-Response-Guide_english_US.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "union-county-nj-2019-road-rescue-remount",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "County of Union, NJ (bid spec)",
+   "model": "Road Rescue 147 Type I body remounted on a 2016 Ford F-350 cutaway, 165 in. wheelbase, 4x4, 6.7L diesel",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Union County, NJ bid BA# 19-2019 (bids due June 6, 2019) asks for a Road Rescue 147 Type I body remounted on a 2016 Ford F-350 cutaway (165 in. wheelbase, 14,000 lb GVW, 4x4, 6.7L diesel) by a Ford QVM remount facility, with wiring to KKK-1822 and a 6 year, 72,000 mile electrical warranty.",
+   "source_label": "Union County, NJ bid BA# 19-2019",
+   "source_url": "https://ucnj.org/external-forms/itbupload/formdata/uploads_fileuploader/BA_2019_19_type_1_ambulance.pdf",
+   "source_date": "06/06/2019",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "demers-mx170-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MX 170 Type III on Chevrolet Express 4500 or Ford E-450",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Demers' MX 170 Type III brochure lists the Chevrolet Express 4500 or Ford E-450 chassis, overall length 278 to 284 in., width 95 in. without fenders, height about 106 in. and 72 in. interior headroom, with all-aluminum extruded doors and aluminum cabinets.",
+   "source_label": "Demers MX 170 brochure (Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MX170-T3-Brochure-8.5x11-web.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "demers-mx151-mx152-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MX 151 (Ford E-350), MX 152 (Mercedes-Benz 3500), MX 164 and MX 170 Type III",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Demers' Type III lineup sheet gives the MX 151 on a Ford E-350 at 258 in. long, 88 in. wide, 68 in. headroom and 138 in. wheelbase, and the MX 152 on a Mercedes-Benz 3500 at 264 in. long, 86 in. wide, 72 in. headroom and 144 in. wheelbase.",
+   "source_label": "Demers Type III sheet (Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/download/69225",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "demers-mxp150-chassis-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MXP 150 Type I on Ram 4500, Ford F-350/F-450 or GM 3500; MXP 170 Type I",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Demers' Type I page lists the MXP 150 on a Ram 4500, Ford F-350/F-450 or GM 3500 (2x4 or 4x4), 285 to 291 in. long, 95 in. wide, 110 in. high, 72 in. headroom and 162 to 168 in. wheelbase; the MXP 170 adds the Freightliner M2 chassis.",
+   "source_label": "Demers Type I page (Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/download/69130",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "demers-mxp170dfe-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MXP 170DFE Type I on Ford F-450/F-550 or Ram 4500/5500",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Demers' MXP 170DFE Type I brochure lists the Ford F-450/F-550 or Ram 4500/5500 chassis (2x4 or 4x4), overall length 294 to 311 in., width 95 in., height about 112 in., 72 in. headroom, 189 to 192 in. wheelbase and average payload up to 5,500 lb.",
+   "source_label": "Demers MXP 170DFE brochure (Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/download/261313",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "demers-type-ii-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "EX Sprinter (Mercedes Sprinter 2500) and Ford Transit T250/T350 Type II",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Demers' Type II brochure gives the EX Sprinter (Sprinter 2500) at 233.5 in. long, 75 in. headroom and 144 in. wheelbase, and the Ford Transit T250/T350 at 236 in. long, 69 in. headroom and 148 in. wheelbase.",
+   "source_label": "Demers Type II brochure (Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-T2-Brochure-8.5x11-web.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

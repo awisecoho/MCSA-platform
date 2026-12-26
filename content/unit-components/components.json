@@ -22168,6 +22168,102 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "First and second responder guide for the GMC HUMMER EV pickup: identification, battery, disabling, restraints, towing and storage. Copy hosted by Boron Extrication, a rescue training site."
+  },
+  {
+   "slug": "union-county-nj-ba-19-2019-type-1-remount",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "County of Union, NJ (bid spec)",
+   "models": "Road Rescue 147 Type I body remounted on a 2016 Ford F-350 cutaway, 165 in. wheelbase, 4x4, 6.7L diesel",
+   "resource_kind": "spec_guide",
+   "title": "County of Union, NJ bid BA# 19-2019: Type 1 ambulance remount",
+   "source_url": "https://ucnj.org/external-forms/itbupload/formdata/uploads_fileuploader/BA_2019_19_type_1_ambulance.pdf",
+   "source_date": "06/06/2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Union County, NJ purchasing bid for remounting a Road Rescue 147 Type I ambulance body on a new Ford chassis, with chassis, electrical and warranty requirements."
+  },
+  {
+   "slug": "demers-mx170-type-iii-brochure",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "MX 170 Type III on Chevrolet Express 4500 or Ford E-450",
+   "resource_kind": "spec_guide",
+   "title": "Demers MX 170 Type III ambulance brochure (MX170-T3-02-2023, Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MX170-T3-Brochure-8.5x11-web.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Demers brochure for the MX 170 full-size Type III ambulance: chassis, overall dimensions, headroom and construction. Copy hosted by Penn Care, a Demers dealer."
+  },
+  {
+   "slug": "demers-type-iii-lineup-sheet",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "MX 151 (Ford E-350), MX 152 (Mercedes-Benz 3500), MX 164 and MX 170 Type III",
+   "resource_kind": "spec_guide",
+   "title": "Demers Type III ambulance lineup sheet (Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/download/69225",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Demers sheet comparing its four Type III ambulances, MX 151, MX 152, MX 164 and MX 170: chassis, overall dimensions, headroom and wheelbase. Copy hosted by Penn Care, a Demers dealer."
+  },
+  {
+   "slug": "demers-mxp150-mxp170-type-i-page",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "MXP 150 Type I on Ram 4500, Ford F-350/F-450 or GM 3500; MXP 170 Type I",
+   "resource_kind": "spec_guide",
+   "title": "Demers Type I ambulance page, MXP 150 and MXP 170 (Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/download/69130",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Demers page for its MXP 150 and MXP 170 Type I ambulances: chassis choices, drive, overall dimensions, headroom and wheelbase. Copy hosted by Penn Care, a Demers dealer."
+  },
+  {
+   "slug": "demers-mxp170dfe-type-i-brochure",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "MXP 170DFE Type I on Ford F-450/F-550 or Ram 4500/5500",
+   "resource_kind": "spec_guide",
+   "title": "Demers MXP 170DFE Type I ambulance brochure (MXP170DFE-T1-01-2026, Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/download/261313",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Demers brochure for the MXP 170DFE Type I ambulance: chassis, drive, overall dimensions, headroom, wheelbase and payload. Copy hosted by Penn Care, a Demers dealer."
+  },
+  {
+   "slug": "demers-type-ii-brochure-sprinter-transit",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "EX Sprinter (Mercedes Sprinter 2500) and Ford Transit T250/T350 Type II",
+   "resource_kind": "spec_guide",
+   "title": "Demers Type II ambulance brochure (Trans-Sprint-T2-02-2023, Penn Care dealer copy)",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-T2-Brochure-8.5x11-web.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Demers brochure for its Type II van ambulances on the Mercedes Sprinter and Ford Transit: dimensions, headroom, wheelbase and features. Copy hosted by Penn Care, a Demers dealer."
   }
  ]
 }
