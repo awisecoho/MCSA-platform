@@ -23426,6 +23426,36 @@
    "source_url": "https://www.thermoking.com/na/en/road/bus/all-electric-hvac.html",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-sltda105-interlock",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "SLTDA 105 105 ft aerial ladder (trailer gooseneck, tractor cab)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Sutphen's SLTDA 105 manual (Rev. 2, April 2024) uses eight double-acting stabilizer cylinders, requires ground jack pads on every setup and level within 5 degrees side to side, and allows operation only with the main stabilizers fully out, safety pins in and the front axle lock engaged; the tip is rated 500 lb with water, 750 lb dry.",
+   "source_label": "Sutphen SLTDA105 manual Rev. 2",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_sltda-105-rev.-2-may-2024.pdf",
+   "source_date": "04/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-slr75-short-jack",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "SLR 75 rear-mount 75 ft aerial ladder",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Sutphen's SLR 75 manual (Rev. 2, May 2024) allows short jacking with only the short side deployed and lowered and rotation only toward the fully extended side, and unlocks the ladder only when the main stabilizers are out, safety pins are in and the rear jacks trip the pressure switch; the body tank holds 50 gal of DexMerc.",
+   "source_label": "Sutphen SLR 75 manual Rev. 2",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_slr75-rev.-2-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }

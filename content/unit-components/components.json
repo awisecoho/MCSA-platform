@@ -23150,6 +23150,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Thermo King North America page for its all-electric bus HVAC lines for battery-electric, fuel cell and hybrid buses. It gives no cooling capacity or voltage; those are on the linked spec sheets."
+  },
+  {
+   "slug": "sutphen-sltda105-manual-outriggers",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Sutphen",
+   "models": "SLTDA 105 105 ft aerial ladder (trailer gooseneck, tractor cab)",
+   "resource_kind": "manual",
+   "title": "Sutphen Model SLTDA105 aerial ladder operator and maintenance manual, Rev. 2",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_sltda-105-rev.-2-may-2024.pdf",
+   "source_date": "04/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Sutphen operator and maintenance manual (Rev. 2, April 2024) for the SLTDA 105 aerial ladder, with stabilizer controls in the trailer gooseneck. The manual gives two different hydraulic oil change intervals, so neither is listed here."
+  },
+  {
+   "slug": "sutphen-slr75-manual-outriggers",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Sutphen",
+   "models": "SLR 75 rear-mount 75 ft aerial ladder",
+   "resource_kind": "manual",
+   "title": "Sutphen Model SLR 75 aerial ladder operator and maintenance manual, Rev. 2",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_slr75-rev.-2-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Sutphen operator and maintenance manual (Rev. 2, May 2024) for the SLR 75 rear-mount aerial ladder. The manual gives two different hydraulic oil change intervals, so neither is listed here."
+  },
+  {
+   "slug": "e-one-rml-75-137-aerial-manual",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "E-ONE",
+   "models": "RML 75-137 Reach aerial ladder",
+   "resource_kind": "manual",
+   "title": "E-ONE aerial ladder operations and service manual, RML 75-137 Reach",
+   "source_url": "https://e-one.com/wp-content/uploads/2025/12/E-ONE-RML-AL-75-137-2504.pdf",
+   "source_date": "05/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "E-ONE operations and service manual (May 2025) for the RML 75-137 Reach aerial ladder, covering aerial operation, stabilizers and fire apparatus safety. The catalog number printed on the cover differs from the file name, so check the cover before citing it."
   }
  ]
 }
