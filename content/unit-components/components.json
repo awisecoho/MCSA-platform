@@ -21830,6 +21830,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Anthony operation manual for its AST family of truck liftgates: models and capacities, safety rules, operation, decals and hydraulic fluid."
+  },
+  {
+   "slug": "genesis-gv60-2023-erqrg",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Genesis",
+   "models": "GV60, 2023 and later (first sold in the United States)",
+   "resource_kind": "manual",
+   "title": "Genesis GV60 emergency response quick reference guide, 2023 and later (KMH-JW, 2023.02.21)",
+   "source_url": "https://sweb-owners.genesis.com/genesis/us/mygenesis/manuals/erqrg/2023/gv60-electric/2023-GV60-Electric-ERQRG.pdf",
+   "source_date": "2023.02.21",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Two-page Genesis quick reference guide for the US GV60 electric SUV: component locations, high-voltage and 12 V shutdown, wait times and towing. It points to the full Genesis emergency response guide for more detail."
+  },
+  {
+   "slug": "genesis-electrified-g80-erg-2023",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Genesis",
+   "models": "Electrified G80 (host lists 2023)",
+   "resource_kind": "manual",
+   "title": "Genesis Electrified G80 emergency rescue manual (Genesis US owners site, listed as 2023)",
+   "source_url": "https://sweb-owners.genesis.com/genesis/us/mygenesis/manuals/erg/2023/g80-electric/2023-G80-Electric-ERG.pdf",
+   "source_date": "Undated (host lists 2023)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Genesis emergency rescue manual for the Electrified G80 sedan: the underfloor battery, shutdown, wait times, firefighting, submersion and towing. The manual gives two different places for the 12 V battery, so that place is left out here."
+  },
+  {
+   "slug": "genesis-electrified-gv70-erg-2023",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Genesis",
+   "models": "Electrified GV70 (host lists 2023)",
+   "resource_kind": "manual",
+   "title": "Genesis Electrified GV70 emergency rescue manual (Genesis US owners site, listed as 2023)",
+   "source_url": "https://sweb-owners.genesis.com/genesis/us/mygenesis/manuals/erg/2023/gv70-electric/2023-G70-Electric-ERG.pdf",
+   "source_date": "Undated (host lists 2023)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Genesis emergency rescue manual for the Electrified GV70 SUV: the underfloor battery, shutdown, wait times, firefighting and towing. The manual's airbag count does not match its own lists, so the count is left out here."
+  },
+  {
+   "slug": "anthony-sm-tuckunder-maintenance-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Anthony Liftgates",
+   "models": "Side Mount Tuckunder SM-1800, SM-2500 and SM-3000",
+   "resource_kind": "manual",
+   "title": "Anthony Liftgates Side Mount Tuckunder liftgate maintenance manual (Form L-102-MM, 03-20)",
+   "source_url": "https://www.anthonyliftgates.com/Portals/0/documents/SM_Maintenance.pdf",
+   "source_date": "03/2020",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Anthony maintenance manual for its SM side mount tuckunder truck liftgates: monthly and semi-annual checks, fluid level, pressure chart, fuses and decals. Its decal list names different fluids than its text, so the fluid is left out here."
   }
  ]
 }

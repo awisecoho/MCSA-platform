@@ -22203,6 +22203,66 @@
    "source_url": "https://www.anthonyliftgates.com/Portals/0/documents/AST_Operation_Manual.pdf",
    "source_date": "Undated (Form L-101A-OM)",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "genesis-gv60-towing-12v",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Genesis",
+   "model": "GV60, 2023 and later (first sold in the United States)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Genesis's GV60 quick reference guide (2023 on, US) puts the 12 V disconnect in the front trunk under a cover, says to wait 5 minutes after the 12 V disconnect or after pulling the yellow-tab fuse, and says the car goes on a flatbed or wheel dollies, never towed with the front or rear wheels on the ground.",
+   "source_label": "Genesis GV60 quick reference guide (2023)",
+   "source_url": "https://sweb-owners.genesis.com/genesis/us/mygenesis/manuals/erqrg/2023/gv60-electric/2023-GV60-Electric-ERQRG.pdf",
+   "source_date": "2023.02.21",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "genesis-electrified-g80-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Genesis",
+   "model": "Electrified G80 (host lists 2023)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Genesis's Electrified G80 manual gives a 522.7 V, 87.2 kWh underfloor battery; after the 12 V negative cable is off, crews remove junction block cover A in the PE room under the hood and pull the high voltage cut-off switch B, then wait 5 minutes, and the car is towed only by wheel lift or flatbed, never with the front wheels on the ground.",
+   "source_label": "Genesis Electrified G80 manual (2023)",
+   "source_url": "https://sweb-owners.genesis.com/genesis/us/mygenesis/manuals/erg/2023/g80-electric/2023-G80-Electric-ERG.pdf",
+   "source_date": "Undated (host lists 2023)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "genesis-electrified-gv70-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Genesis",
+   "model": "Electrified GV70 (host lists 2023)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Genesis's Electrified GV70 manual gives a 697 V, 77.4 kWh underfloor battery; crews disconnect the 12 V negative terminal through the tailgate under the floorboard and luggage tray, then remove junction block cover A in the PE room under the hood and pull cut-off switch B, waiting 5 minutes for the high-voltage system and 3 minutes for airbags.",
+   "source_label": "Genesis Electrified GV70 manual (2023)",
+   "source_url": "https://sweb-owners.genesis.com/genesis/us/mygenesis/manuals/erg/2023/gv70-electric/2023-G70-Electric-ERG.pdf",
+   "source_date": "Undated (host lists 2023)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "anthony-sm-id-plate",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Anthony Liftgates",
+   "model": "Side Mount Tuckunder SM-1800, SM-2500 and SM-3000",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Anthony's SM tuckunder liftgate maintenance manual (03/2020) says the serial number is stamped into the identification plate on the side of the power unit, and calls for monthly mechanical, power unit, electrical and decal checks, a semi-annual fluid check, a 200 A power cable fuse and a 10 A control switch fuse.",
+   "source_label": "Anthony SM maintenance manual (03/2020)",
+   "source_url": "https://www.anthonyliftgates.com/Portals/0/documents/SM_Maintenance.pdf",
+   "source_date": "03/2020",
+   "checked_on": "2026-12-26"
   }
  ]
 }
