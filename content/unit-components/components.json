@@ -23390,6 +23390,118 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Same Owosso bid package, listed here for its electrical, multiplex and warning light sections."
+  },
+  {
+   "slug": "goshen-2025-sewer-jetter-rodder-114sd-chassis",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Chassis",
+   "maker": "City of Goshen, IN (builder not named)",
+   "models": "Combination sewer jetter rodder truck on Freightliner 114SD Plus, 277 in. wheelbase (Goshen IN RFP, 2024)",
+   "resource_kind": "spec_guide",
+   "title": "City of Goshen, Indiana: 2025 combination sewer jetter rodder truck RFP",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "10/21/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Goshen Water and Sewer Department request for proposals (issued October 21, 2024) for a combination sewer jetter rodder truck on a Freightliner 114SD Plus. No body builder is named. The spec gives axle ratings but no GVWR, and its hose reel capacity and supplied hose length differ, so neither is listed here."
+  },
+  {
+   "slug": "goshen-2025-sewer-jetter-water-system",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "City of Goshen, IN (builder not named)",
+   "models": "Combination sewer jetter rodder truck on Freightliner 114SD Plus, 277 in. wheelbase (Goshen IN RFP, 2024)",
+   "resource_kind": "spec_guide",
+   "title": "City of Goshen, Indiana: sewer jetter rodder water pump and tank specification",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "10/21/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Same Goshen RFP, listed here for the high-pressure water pump and water tank sections."
+  },
+  {
+   "slug": "clackamas-wes-2024-114sd-vactor-chassis",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Freightliner chassis, Owen Equipment Vactor upfit (Clackamas County copy)",
+   "models": "2024 Freightliner 114SD Plus set-back axle chassis with Vactor sewer combination body (Clackamas County WES, 2023)",
+   "resource_kind": "spec_guide",
+   "title": "Clackamas County WES board packet: Freightliner 114SD Plus sewer combination truck quote",
+   "source_url": "https://dochub.clackamas.us/documents/drupal/310ce9c7-e3f5-4b3f-86a1-d6ebf10081c9",
+   "source_date": "05/18/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Clackamas County Board of County Commissioners agenda packet (May 18, 2023) for Water Environment Services, with a chassis quote for a sewer/industrial vacuum truck under a State of Oregon cooperative contract and an Owen Equipment Vactor upfit. The quote gives an expected gross weight but no formal GVWR, and no vacuum, tank or jetter details."
+  },
+  {
+   "slug": "mentor-2024-stainless-dump-body-tailgate",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Tailgate",
+   "maker": "City of Mentor, OH (builder not named)",
+   "models": "Stainless steel dump body for Western Star 47X cab and chassis (Mentor OH bid, 2024)",
+   "resource_kind": "spec_guide",
+   "title": "City of Mentor, Ohio: dump truck body bid specification (2024)",
+   "source_url": "https://cityofmentor.com/wp-content/uploads/DUMP-BODY-BIDSET-103024.pdf",
+   "source_date": "09/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Mentor bid packet (September 2024, bids due October 30, 2024) for a 304 stainless dump truck body to fit a Western Star 47X. No body builder is named."
+  },
+  {
+   "slug": "maine-ma-plow-gear-dump-body-hoist",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Hoist",
+   "maker": "Howard P. Fairfield (State of Maine contract)",
+   "models": "Plow gear, attachments and dump bodies for Maine DOT and Motor Transport (master agreement, 2019 to 2023)",
+   "resource_kind": "spec_guide",
+   "title": "State of Maine master agreement: plow gear, attachments and dump bodies (Howard P. Fairfield)",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/2021%20MA%20190814-020%20Web%20Doc.pdf",
+   "source_date": "10/15/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "State of Maine Division of Procurement Services master agreement modification (signed October 2021) for plow gear, plows, wings, a road scraper, spreaders and dump bodies. No hoist maker or model is named."
+  },
+  {
+   "slug": "maine-ma-plow-gear-road-scraper",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Underbody scraper",
+   "maker": "Howard P. Fairfield (State of Maine contract)",
+   "models": "Wausau road scraper, 10 ft blade, under the Maine plow gear master agreement",
+   "resource_kind": "spec_guide",
+   "title": "State of Maine master agreement: road scraper section (Wausau or approved equal)",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/2021%20MA%20190814-020%20Web%20Doc.pdf",
+   "source_date": "10/15/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Same State of Maine master agreement, listed here for the road scraper section."
+  },
+  {
+   "slug": "duluth-2012-quint-ladder-body",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Body",
+   "maker": "Duluth Fire Department, MN (spec)",
+   "models": "100 ft four-section heavy duty aerial ladder quint (Duluth MN spec, 2012)",
+   "resource_kind": "spec_guide",
+   "title": "Duluth Fire Department: fire ladder truck quint apparatus specification (2012)",
+   "source_url": "https://duluthmn.gov/media/2948/ladder-truck-2012.pdf",
+   "source_date": "04/02/2012",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Duluth Fire Department specification (April 2, 2012) for a 100 ft quint ladder truck. It lists acceptable custom chassis instead of naming one, and the compartment sizes and water tank capacity are not given in the part read."
   }
  ]
 }

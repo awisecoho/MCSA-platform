@@ -23636,6 +23636,111 @@
    "source_url": "https://www.ci.owosso.mi.us/Portals/0/Files/Bids/2023%20Owosso%20Ambulance%20Bid.pdf",
    "source_date": "09/07/2023",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "goshen-2025-jetter-114sd-chassis",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Goshen, IN (builder not named)",
+   "model": "Combination sewer jetter rodder truck on Freightliner 114SD Plus, 277 in. wheelbase (Goshen IN RFP, 2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Goshen's 2024 sewer jetter rodder RFP calls for a Freightliner 114SD Plus on a 277 in. wheelbase with a Cummins ISL 370 hp, an Allison 3000 RDS, a 20,000 lb Meritor front axle and a 46,000 lb Meritor RT-46-160P rear on Hendrickson RT463 suspension.",
+   "source_label": "City of Goshen RFP copy",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "10/21/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "goshen-2025-jetter-pump-tank",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "City of Goshen, IN (builder not named)",
+   "model": "Combination sewer jetter rodder truck on Freightliner 114SD Plus, 277 in. wheelbase (Goshen IN RFP, 2024)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Goshen's 2024 jetter rodder RFP asks for a hydraulically driven water pump rated 100 gpm at 2,500 psi continuous, a 0 to 22 gpm hydro-excavation mode, and a 1,500 gallon aluminum water tank in baffled compartments of 150 gallons or less.",
+   "source_label": "City of Goshen RFP copy",
+   "source_url": "https://goshen.in.gov/wp-content/uploads/2024/10/2025-Sewer-Jetter-and-Rodder-truck-bid-package-final.pdf",
+   "source_date": "10/21/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "clackamas-wes-114sd-vactor-chassis",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Freightliner chassis, Owen Equipment Vactor upfit (Clackamas County copy)",
+   "model": "2024 Freightliner 114SD Plus set-back axle chassis with Vactor sewer combination body (Clackamas County WES, 2023)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "A 2023 Clackamas County WES quote specs a 2024 Freightliner 114SD Plus with a 277 in. wheelbase, Detroit DD13 505 hp, Allison 4000 RDS, a 20,000 lb Detroit front axle and a 46,000 lb Meritor RT-46-160P rear, for an Owen Equipment Vactor sewer combination upfit.",
+   "source_label": "Clackamas County agenda copy",
+   "source_url": "https://dochub.clackamas.us/documents/drupal/310ce9c7-e3f5-4b3f-86a1-d6ebf10081c9",
+   "source_date": "05/18/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mentor-2024-dump-tailgate",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "City of Mentor, OH (builder not named)",
+   "model": "Stainless steel dump body for Western Star 47X cab and chassis (Mentor OH bid, 2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Mentor's 2024 dump body bid calls for a 38 in. tall 7 gauge 304 stainless tailgate with six-panel bracing, a center patch gate, plate upper offset hinges, lower latching fingers, and an air release cylinder in the rear corner post, on a 9 ft 6 in. body rated 6.2 to 7.8 struck cubic yards.",
+   "source_label": "City of Mentor bid copy",
+   "source_url": "https://cityofmentor.com/wp-content/uploads/DUMP-BODY-BIDSET-103024.pdf",
+   "source_date": "09/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "maine-ma-plow-dump-hoist",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Howard P. Fairfield (State of Maine contract)",
+   "model": "Plow gear, attachments and dump bodies for Maine DOT and Motor Transport (master agreement, 2019 to 2023)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Maine's plow gear and dump body master agreement specs a single-piston front telescopic hoist, NTEA Class 80, dumping about 50 degrees, on its 10 to 12 yard and 13 ft multipurpose dump bodies, both 13 ft long with 42 in. tailgates and 36 in. sides.",
+   "source_label": "State of Maine contract copy",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/2021%20MA%20190814-020%20Web%20Doc.pdf",
+   "source_date": "10/15/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "maine-ma-wausau-road-scraper",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Howard P. Fairfield (State of Maine contract)",
+   "model": "Wausau road scraper, 10 ft blade, under the Maine plow gear master agreement",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Maine's plow gear master agreement lists a Wausau road scraper or approved equal with a 10 ft blade and a 500 psi relief valve.",
+   "source_label": "State of Maine contract copy",
+   "source_url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/2021%20MA%20190814-020%20Web%20Doc.pdf",
+   "source_date": "10/15/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "duluth-2012-quint-body",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Duluth Fire Department, MN (spec)",
+   "model": "100 ft four-section heavy duty aerial ladder quint (Duluth MN spec, 2012)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Duluth's 2012 quint spec calls for a stainless steel compartmented hose body in 12 gauge minimum with roll-up doors, slide-in ladder and pike pole storage, a 42 ft overall length limit, a 100 ft four-section aerial, and a Waterous two-stage 2,000 gpm midship pump.",
+   "source_label": "Duluth Fire Department copy",
+   "source_url": "https://duluthmn.gov/media/2948/ladder-truck-2012.pdf",
+   "source_date": "04/02/2012",
+   "checked_on": "2026-12-26"
   }
  ]
 }
