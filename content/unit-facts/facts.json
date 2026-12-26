@@ -19546,6 +19546,216 @@
    "source_url": "https://www.truckinginfo.com/articles/godwin-unveils-hybrid-series-of-dump-bodies",
    "source_date": "2010-07-23",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "global-22v598-steering-gear-recall",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Global Environmental Products",
+   "model": "M4, R4, M4 HSD and M4 CNG sweepers, 2021 to 2022",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 22V598: 2021 to 2022 Global M4, R4, M4 HSD and M4 CNG street sweepers may have Sheppard M100P steering gears built June 1, 2021 to February 10, 2022 that can fracture; affected gears are replaced free.",
+   "source_label": "NHTSA recall 22V598 notice (08/24/2022)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V598-5150.pdf",
+   "source_date": "2022-08-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "global-m4-electric-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Global Environmental Products",
+   "model": "M4 all-electric mechanical broom sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The all-electric Global M4 street sweeper runs up to 11 hours, charges on a 240 V J1772 Level 2 system, has a 5.6 cu yd hopper, sweeps up to 11 mph, travels up to 65 mph and high dumps at up to 116 in.",
+   "source_label": "For Construction Pros, trade press (07/12/2019)",
+   "source_url": "https://www.forconstructionpros.com/pavement-maintenance/blacktop/paving/article/21077566/global-environmentals-allelectric-m4-street-sweeper-cuts-emissions-to-zero",
+   "source_date": "2019-07-12",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcneilus-split-body-rear-loader-sizes",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "Split body rear loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The McNeilus split body rear loader for dual-stream refuse collection comes in 25 and 32 cu yd bodies with a 40/60 split.",
+   "source_label": "McNeilus split body rear loader page",
+   "source_url": "https://mcneilusgarbagetrucks.com/rear-loader-garbage-trucks/split-body-rear-loader",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcneilus-atlantic-front-loader-arms",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "Atlantic Series front loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "McNeilus rates the Atlantic Series front loader arms to lift up to 10,000 lb, and offers tailgate CNG systems of 60, 75, 90 and 105 DGE.",
+   "source_label": "McNeilus Atlantic Series page",
+   "source_url": "https://mcneilusgarbagetrucks.com/front-loader-garbage-trucks/atlantic-series",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcneilus-15v857-tailgate-reflectors-recall",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "McNeilus",
+   "model": "Atlantic front loader (Model 29) with CNG tailgate, 2015",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Recall 15V857: 2015 McNeilus Atlantic (Model 29) front loader refuse vehicles with the optional CNG tailgate were built without rear and side rear red reflectors; the fix is four reflectors installed per FMVSS 108.",
+   "source_label": "NHTSA recall 15V857 report (12/30/2015)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V857-3622.PDF",
+   "source_date": "2015-12-30",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "curbtender-fuzion-sizes",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Curbtender (Southeastern Equipment dealer copy)",
+   "model": "Fuzion automated side loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Curbtender Fuzion refuse body comes in 27 and 31 cu yd models with a PowerArm that lifts up to 2,000 lb, and can be set up with roof-mounted CNG.",
+   "source_label": "Southeastern Equipment dealer copy",
+   "source_url": "https://www.southeasternequip.com/new-equipment/fuzion",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "heil-econic-halfpack-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Half/Pack front loader on Freightliner EconicSD",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Heil Half/Pack on a Freightliner EconicSD has a 28 cu yd body and 12 cu yd hopper (81 by 94 in opening), arms rated 6,500 lb and an 18 to 22 second packer cycle.",
+   "source_label": "Heil Econic Half/Pack brochure (2025)",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/Econic-HalfPack-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "heil-halfpack-halo-option",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Half/Pack front loader with H.A.L.O.",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Heil H.A.L.O. (Heil Autonomous Lift Option) on Half/Pack front loaders levels and dumps the container with one button press; Heil says new-operator dump times can drop up to 30%.",
+   "source_label": "Heil Half/Pack H.A.L.O. brochure (2025)",
+   "source_url": "https://heil.com/wp-content/uploads/2021/09/HalfPack-HALO-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "heil-halfpack-sierra-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil",
+   "model": "Half/Pack Sierra automated front loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Heil lists Half/Pack bodies in 20, 23, 28 and 33 cu yd; the Half/Pack Sierra weighs 18,277 lb and has a 108 in cart dump height.",
+   "source_label": "Heil Half/Pack Sierra page",
+   "source_url": "https://www.heil.com/bodies/half-pack-sierra-residential-front-load-garbage-truck/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "vactor-2100i-west-fargo-boom",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i PD combination sewer cleaner",
+   "model_years": null,
+   "kind": "component",
+   "fact": "West Fargo ND bought a positive-displacement Vactor 2100i combination sewer cleaner in 2019; its RDB 1015 boom telescopes 10 ft out and drops the debris hose about 15 ft further.",
+   "source_label": "MSW, trade press (04/01/2020)",
+   "source_url": "https://mswmag.com/online_exclusives/2020/04/west-fargo-tackles-multiple-challenges-with-vactor-2100i-combination-sewer-cleaner_sc_003d9",
+   "source_date": "2020-04-01",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "vactor-2100i-27in-vacuum",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Vactor",
+   "model": "2100i with 27 in vacuum option",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The 27 in vacuum option for the Vactor 2100i combination sewer cleaner adds a reinforced debris body recess, two silencers and an extra blower inlet.",
+   "source_label": "Government Fleet, trade press (06/14/2024)",
+   "source_url": "https://www.government-fleet.com/products/vactor-releases-27-in-vacuum-for-2100i-combination-sewer-cleaner",
+   "source_date": "2024-06-14",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "schwarze-m6-avalanche-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Schwarze (Southeastern Equipment dealer copy)",
+   "model": "M6 Avalanche mechanical broom sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Schwarze M6 Avalanche has a 5 cu yd hopper, 350 gal water, dual 49 in gutter brooms on a 134 in path, dumps up to 11.5 ft, and runs on a Freightliner M2 (33,000 lb GVWR) with a 74 hp Cummins QSF2.8 auxiliary engine.",
+   "source_label": "Southeastern Equipment dealer copy",
+   "source_url": "https://www.southeasternequip.com/new-equipment/m6-avalanche",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "volvo-ec220e-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Volvo Construction Equipment",
+   "model": "EC220E crawler excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Volvo EC220E (Tier 4 Final) has a Volvo D6J engine rated 172 net hp, 32,820 lb of bucket breakout force with the 2.0 m arm and an 85 gal fuel tank.",
+   "source_label": "Volvo EC220E brochure (2019.10)",
+   "source_url": "https://www.volvoce.com/-/media/volvoce/global/products/excavators/crawler-excavators/brochures/brochure_ec220e_t4f_en_22_20044772_g.pdf?v=d6JJPw",
+   "source_date": "2019-10",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "kubota-svl97-2-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Kubota",
+   "model": "SVL97-2 compact track loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Kubota SVL97-2 has a V3800-TIEF4 engine at 96.4 gross hp, weighs 11,299 lb (open cab) or 11,574 lb (closed cab), rates 3,200 lb at 35% of a 9,143 lb tipping load, and has a 28.8 gal fuel tank.",
+   "source_label": "Kubota SVL97-2 spec sheet (2021)",
+   "source_url": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf",
+   "source_date": "2021-01",
+   "checked_on": "2026-12-26"
   }
  ]
 }

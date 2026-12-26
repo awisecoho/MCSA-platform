@@ -18965,6 +18965,230 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Trade press article on the Godwin Hybrid Series dump bodies with a steel floor and aluminum sides for single, tandem and multi-axle chassis."
+  },
+  {
+   "slug": "global-22v598-sheppard-steering-gear",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Chassis",
+   "maker": "Global Environmental Products",
+   "models": "M4, R4, M4 HSD and M4 CNG sweepers, 2021 to 2022",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 22V598: Global sweeper Sheppard M100P steering gear",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCMN-22V598-5150.pdf",
+   "source_date": "2022-08-24",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Global Environmental Products recall notice for 2021 to 2022 M4, R4, M4 HSD and M4 CNG street sweepers with Sheppard M100P steering gears that may have been assembled wrong."
+  },
+  {
+   "slug": "global-m4-all-electric-fcp-2019",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Hopper",
+   "maker": "Global Environmental Products",
+   "models": "M4 all-electric mechanical broom sweeper",
+   "resource_kind": "product_page",
+   "title": "Global all-electric M4 street sweeper (For Construction Pros, trade press)",
+   "source_url": "https://www.forconstructionpros.com/pavement-maintenance/blacktop/paving/article/21077566/global-environmentals-allelectric-m4-street-sweeper-cuts-emissions-to-zero",
+   "source_date": "2019-07-12",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press article on the all-electric Global M4 street sweeper: run time, charging, hopper, speeds and dump height."
+  },
+  {
+   "slug": "mcneilus-split-body-rear-loader-page",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "McNeilus",
+   "models": "Split body rear loader",
+   "resource_kind": "product_page",
+   "title": "McNeilus split body rear loader page",
+   "source_url": "https://mcneilusgarbagetrucks.com/rear-loader-garbage-trucks/split-body-rear-loader",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "McNeilus page for its dual-stream split body rear loader refuse body: body sizes and split ratio."
+  },
+  {
+   "slug": "mcneilus-atlantic-front-loader-page",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "McNeilus",
+   "models": "Atlantic Series front loader",
+   "resource_kind": "product_page",
+   "title": "McNeilus Atlantic Series front loader garbage truck page",
+   "source_url": "https://mcneilusgarbagetrucks.com/front-loader-garbage-trucks/atlantic-series",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "McNeilus page for the Atlantic Series front loader garbage truck: arm lift rating and tailgate CNG fuel options."
+  },
+  {
+   "slug": "mcneilus-15v857-atlantic-cng-tailgate-reflectors",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Tailgate",
+   "maker": "McNeilus",
+   "models": "Atlantic front loader (Model 29) with CNG tailgate, 2015",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 15V857: McNeilus Atlantic front loader CNG tailgate reflectors",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V857-3622.PDF",
+   "source_date": "2015-12-30",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "McNeilus recall report for 2015 Atlantic (Model 29) front loader refuse vehicles whose optional CNG tailgates were built without the red reflectors FMVSS 108 requires."
+  },
+  {
+   "slug": "curbtender-fuzion-southeastern-dealer",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Curbtender (Southeastern Equipment dealer copy)",
+   "models": "Fuzion automated side loader",
+   "resource_kind": "product_page",
+   "title": "Curbtender Fuzion side loader (Southeastern Equipment dealer copy)",
+   "source_url": "https://www.southeasternequip.com/new-equipment/fuzion",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Dealer page for the Curbtender Fuzion refuse collection truck body: sizes, PowerArm lift rating and CNG roof-mount option."
+  },
+  {
+   "slug": "heil-econic-halfpack-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "Half/Pack front loader on Freightliner EconicSD",
+   "resource_kind": "spec_guide",
+   "title": "Heil Half/Pack on Freightliner EconicSD brochure (2025)",
+   "source_url": "https://www.heil.com/wp-content/uploads/2021/09/Econic-HalfPack-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Heil brochure for the Half/Pack commercial and residential front loader on the Freightliner EconicSD chassis: body, hopper, arm rating and cycle times."
+  },
+  {
+   "slug": "heil-halfpack-halo-brochure-2025",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Heil",
+   "models": "Half/Pack front loader with H.A.L.O.",
+   "resource_kind": "spec_guide",
+   "title": "Heil Half/Pack H.A.L.O. brochure (2025)",
+   "source_url": "https://heil.com/wp-content/uploads/2021/09/HalfPack-HALO-brochure-2025.pdf",
+   "source_date": "2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Heil brochure for H.A.L.O., the Heil Autonomous Lift Option on Half/Pack front loader refuse bodies."
+  },
+  {
+   "slug": "heil-halfpack-sierra-page",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil",
+   "models": "Half/Pack Sierra automated front loader",
+   "resource_kind": "product_page",
+   "title": "Heil Half/Pack Sierra automated front loader page",
+   "source_url": "https://www.heil.com/bodies/half-pack-sierra-residential-front-load-garbage-truck/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Heil page for the Half/Pack Sierra residential automated front load garbage truck: body sizes, weight and cart dump height."
+  },
+  {
+   "slug": "vactor-2100i-west-fargo-msw-2020",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Hose reel and boom",
+   "maker": "Vactor",
+   "models": "2100i PD combination sewer cleaner",
+   "resource_kind": "product_page",
+   "title": "West Fargo ND Vactor 2100i combination sewer cleaner (MSW, trade press)",
+   "source_url": "https://mswmag.com/online_exclusives/2020/04/west-fargo-tackles-multiple-challenges-with-vactor-2100i-combination-sewer-cleaner_sc_003d9",
+   "source_date": "2020-04-01",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press story on West Fargo ND buying a positive-displacement Vactor 2100i combination sewer cleaner: boom, water recycling and cold-weather option."
+  },
+  {
+   "slug": "vactor-2100i-27in-vacuum-govfleet-2024",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Vactor",
+   "models": "2100i with 27 in vacuum option",
+   "resource_kind": "product_page",
+   "title": "Vactor 27 in vacuum option for the 2100i sewer cleaner (Government Fleet, trade press)",
+   "source_url": "https://www.government-fleet.com/products/vactor-releases-27-in-vacuum-for-2100i-combination-sewer-cleaner",
+   "source_date": "2024-06-14",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press note on the 27 in vacuum option for the Vactor 2100i combination sewer cleaner: reinforced debris body, silencers and blower inlet."
+  },
+  {
+   "slug": "schwarze-m6-avalanche-southeastern-dealer",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Schwarze (Southeastern Equipment dealer copy)",
+   "models": "M6 Avalanche mechanical broom sweeper",
+   "resource_kind": "product_page",
+   "title": "Schwarze M6 Avalanche sweeper (Southeastern Equipment dealer copy)",
+   "source_url": "https://www.southeasternequip.com/new-equipment/m6-avalanche",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Dealer page for the Schwarze M6 Avalanche heavy-duty mechanical broom sweeper: hopper, water, gutter brooms, dump height, chassis and auxiliary engine."
+  },
+  {
+   "slug": "volvo-ec220e-t4f-brochure-2019",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Volvo Construction Equipment",
+   "models": "EC220E crawler excavator",
+   "resource_kind": "spec_guide",
+   "title": "Volvo EC220E crawler excavator brochure (Tier 4 Final, ref 20044772_G)",
+   "source_url": "https://www.volvoce.com/-/media/volvoce/global/products/excavators/crawler-excavators/brochures/brochure_ec220e_t4f_en_22_20044772_g.pdf?v=d6JJPw",
+   "source_date": "2019-10",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Volvo CE Tier 4 Final brochure for the EC220E crawler excavator: engine, power, breakout force and fuel tank."
+  },
+  {
+   "slug": "kubota-svl97-2-spec-sheet-2021",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Kubota",
+   "models": "SVL97-2 compact track loader",
+   "resource_kind": "spec_guide",
+   "title": "Kubota SVL97-2 compact track loader spec sheet (2021)",
+   "source_url": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf",
+   "source_date": "2021-01",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Kubota USA spec sheet for the SVL97-2 compact track loader: engine, power, weights, rated capacity, tipping load, hinge pin height and fuel tank."
   }
  ]
 }
