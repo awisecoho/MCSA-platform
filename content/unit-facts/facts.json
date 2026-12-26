@@ -23741,6 +23741,66 @@
    "source_url": "https://duluthmn.gov/media/2948/ladder-truck-2012.pdf",
    "source_date": "04/02/2012",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "nddot-towplow-hookup-handling",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Viking-Cives Midwest",
+   "model": "TowPlow steerable trailer plow (NDDOT evaluation, 2011)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "NDDOT's 2011 TowPlow evaluation reports about 25 ft of cleared width, hookup taking 20 to 30 minutes with added hydraulic hoses, hoses near the hitch breaking in sharp turns, a mechanical jack struggling with full tanks, and the dump box hitting the trailer tongue when raised.",
+   "source_label": "NDDOT research report",
+   "source_url": "https://www.dot.nd.gov/divisions/materials/research_project/MR201001final.pdf",
+   "source_date": "12/2011",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "caltrans-towplow-weight-steering",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Viking-Cives",
+   "model": "TowPlow trailer with brine tank or sander insert (Caltrans CA18-3085, 2018)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Caltrans report CA18-3085 (2018) describes a Viking-Cives TowPlow with a 26 ft moldboard, tandem axles that steer hydraulically up to 30 degrees, an 18,820 lb tare trailer, a 725 gallon brine tank and 7.8 cu yd sander insert, later changed to one 1,000 gallon tank because the sander setup could exceed axle limits.",
+   "source_label": "Caltrans research report",
+   "source_url": "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/final-reports/ca18-3085-finalreport-a11y.pdf",
+   "source_date": "01/23/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "portsmouth-sweeper-water-system",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "City of Portsmouth, NH (builder not named)",
+   "model": "7.3 cu yd regenerative air street sweeper on GMC T-Series cab-over, 32,000 lb GVW (Portsmouth NH bid, 2007)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Portsmouth's 2007 regenerative air sweeper bid asks for a 330 gallon minimum polyethylene water tank, a belt-driven triplex pump giving 3.5 gpm at 1,200 psi, at least two nozzles per gutter broom, and a 20 ft fill hose with a storage rack.",
+   "source_label": "City of Portsmouth bid copy",
+   "source_url": "https://files.portsmouthnh.gov/finance/bids/02-08.pdf",
+   "source_date": "07/30/2007",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "riverside-cec-fleet-charger-minimums",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "County of Riverside, CA (chargers not named)",
+   "model": "Light-duty fleet charging, Level 2 and DC fast (CEC GFO-23-606 application, 2024)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The CEC fleet charging solicitation in Riverside County's 2024 board packet requires each Level 2 port to output at least 6.2 kW and each DC fast port at least 150 kW, with at least half of Level 2 connectors J1772 and at least half of DC fast connectors CCS.",
+   "source_label": "County of Riverside board copy",
+   "source_url": "https://media.rivcocob.org/proceeds/2024/p2024_03_19_files/03.13001.pdf",
+   "source_date": "03/19/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }

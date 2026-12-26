@@ -23502,6 +23502,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Duluth Fire Department specification (April 2, 2012) for a 100 ft quint ladder truck. It lists acceptable custom chassis instead of naming one, and the compartment sizes and water tank capacity are not given in the part read."
+  },
+  {
+   "slug": "nddot-2011-viking-cives-towplow-evaluation",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Tow plow",
+   "maker": "Viking-Cives Midwest",
+   "models": "TowPlow steerable trailer plow (NDDOT evaluation, 2011)",
+   "resource_kind": "service_bulletin",
+   "title": "North Dakota DOT: Evaluation of Viking-Cives Midwest, Inc. TowPlow (December 2011)",
+   "source_url": "https://www.dot.nd.gov/divisions/materials/research_project/MR201001final.pdf",
+   "source_date": "12/2011",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "North Dakota DOT Materials and Research Division evaluation (December 2011) of the Viking-Cives TowPlow used by Bismarck and Fargo crews, covering clearing width, liquid tanks, hookup and problems found. No model number is given."
+  },
+  {
+   "slug": "caltrans-2018-towplow-continued-evaluation",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Tow plow",
+   "maker": "Viking-Cives",
+   "models": "TowPlow trailer with brine tank or sander insert (Caltrans CA18-3085, 2018)",
+   "resource_kind": "service_bulletin",
+   "title": "Caltrans: Continued Evaluation of the TowPlow Trailer System (CA18-3085, January 2018)",
+   "source_url": "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/final-reports/ca18-3085-finalreport-a11y.pdf",
+   "source_date": "01/23/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Caltrans research report CA18-3085 (AHMCT, UC Davis, January 23, 2018) on two Viking-Cives TowPlow trailers in the Sierra, with weights, steering, power needs and the switch to a brine-only setup."
+  },
+  {
+   "slug": "portsmouth-nh-regenerative-air-sweeper-water",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Water system",
+   "maker": "City of Portsmouth, NH (builder not named)",
+   "models": "7.3 cu yd regenerative air street sweeper on GMC T-Series cab-over, 32,000 lb GVW (Portsmouth NH bid, 2007)",
+   "resource_kind": "spec_guide",
+   "title": "City of Portsmouth, NH: invitation to bid 02-08, regenerative air street sweeper",
+   "source_url": "https://files.portsmouthnh.gov/finance/bids/02-08.pdf",
+   "source_date": "07/30/2007",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "City of Portsmouth Public Works invitation to bid 02-08 (bids due July 30, 2007) for a diesel regenerative air street sweeper with twin gutter brooms. No sweeper builder is named."
+  },
+  {
+   "slug": "riverside-county-2024-fleet-ev-charging-cec",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Charging equipment",
+   "maker": "County of Riverside, CA (chargers not named)",
+   "models": "Light-duty fleet charging, Level 2 and DC fast (CEC GFO-23-606 application, 2024)",
+   "resource_kind": "spec_guide",
+   "title": "County of Riverside Board item 3.13: fleet EV charging grant application under CEC GFO-23-606",
+   "source_url": "https://media.rivcocob.org/proceeds/2024/p2024_03_19_files/03.13001.pdf",
+   "source_date": "03/19/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "County of Riverside Board of Supervisors submittal (March 19, 2024) to seek California Energy Commission funding for electric vehicle charging for its light-duty fleet, with the CEC solicitation attached. No charger maker or vehicle model is named, and the scanned charger counts are hard to read, so they are not listed."
   }
  ]
 }
