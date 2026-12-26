@@ -23291,6 +23291,66 @@
    "source_url": "https://knowledge.tiffinmotorhomes.com/Owner_Hub/Tiffin_Motorhome_Units/Open_Trail/Open_Trail_Components_Manuals/2027_Open_Trail_Component_Manuals/Titan_Leveling_Systems_Owner's_Manual",
    "source_date": "12/22/2025",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "immi-sabre-seat-label",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IMMI (SafeGuard)",
+   "model": "SafeGuard Sabre school bus seats: Base, ICS, FlexSeat and Belt Ready Inline",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "IMMI's Sabre school bus seat manual (962149, February 2024) puts the model number and build date on a label on the lower seat frame under the cushion; the integrated child seat fits children 22 to 85 lb, at least 2 years old and 49 in. or shorter, and the seat and belts are replaced if the SmartFrame Plus has deployed.",
+   "source_label": "IMMI SafeGuard 962149 Rev 01",
+   "source_url": "https://www.imminet.com/wp-content/uploads/2024/04/SABRE-I-Manual_962149_Rev-01_8361P.pdf",
+   "source_date": "02/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "immi-flexplus-belt-label",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IMMI (SafeGuard)",
+   "model": "SafeGuard FlexPlus school bus seats: Base, FlexSeat and integrated child seat",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "IMMI's FlexPlus school bus seat manual (revision 08/16) puts the seat model and build date on a label on the lower seat frame under the cushion and the belt part number on a label sewn to the webbing at the anchorage; a seat whose SmartFrame Plus label green area is covered by the frame must be replaced.",
+   "source_label": "IMMI SafeGuard FlexPlus manual",
+   "source_url": "https://www.imminet.com/wp-content/uploads/2019/11/SafeGuard-FlexPlus-User-Guide.pdf",
+   "source_date": "08/2016",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "nova-bus-24v449-door-rotary-plate",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Nova Bus (Vapor door operators)",
+   "model": "Nova Bus transit buses with Vapor pneumatic front door operators, in one transit agency fleet (LD09 series)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Nova Bus recall 24V449 (August 2024) covers transit buses with Vapor pneumatic front door operators whose rotary plate weld can fail and unlink the door panels, so a door could open while the bus moves; Vapor replaces both left and right front door operators.",
+   "source_label": "NHTSA recall 24V449 (Nova Bus CR5612E)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCRIT-24V449-1010.pdf",
+   "source_date": "08/12/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "vapor-ossp-door-specs",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Vapor Bus International (Wabtec)",
+   "model": "Vapor OSSP electric outside sliding plug door, single and dual panel",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Wabtec lists the Vapor OSSP electric sliding plug door for transit and shuttle buses with a 39.3 in. single-panel or 47.25 to 55.9 in. dual-panel portal, 3.94 in. plug travel, 12 to 24 V power, electric sensitive edges with vDEC controller sensing, and a 1,000,000 cycle design life.",
+   "source_label": "Wabtec Vapor OSSP page",
+   "source_url": "https://wabteccorp.com/transit-bus-OSSP-Electric-Outside-Sliding-Plug-Door",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

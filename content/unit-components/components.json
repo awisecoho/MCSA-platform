@@ -23006,6 +23006,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Lippert owner's manual for the Titan four-jack hydraulic leveling system on Sprinter, Transit and E450 chassis coaches, published in the Tiffin Motorhomes component library. It gives no model numbers or label location."
+  },
+  {
+   "slug": "immi-safeguard-sabre-manual-962149",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Seating",
+   "maker": "IMMI (SafeGuard)",
+   "models": "SafeGuard Sabre school bus seats: Base, ICS, FlexSeat and Belt Ready Inline",
+   "resource_kind": "manual",
+   "title": "IMMI SafeGuard Sabre school bus seating usage, care and conversion procedure 962149",
+   "source_url": "https://www.imminet.com/wp-content/uploads/2024/04/SABRE-I-Manual_962149_Rev-01_8361P.pdf",
+   "source_date": "02/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "IMMI SafeGuard manual (962149 Rev 01, February 2024) for Sabre lap-shoulder belt school bus seats, covering use of the integrated child seat, care, after-crash inspection and conversion."
+  },
+  {
+   "slug": "immi-safeguard-flexplus-user-guide",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Seating",
+   "maker": "IMMI (SafeGuard)",
+   "models": "SafeGuard FlexPlus school bus seats: Base, FlexSeat and integrated child seat",
+   "resource_kind": "manual",
+   "title": "IMMI SafeGuard FlexPlus school bus seating usage and care manual",
+   "source_url": "https://www.imminet.com/wp-content/uploads/2019/11/SafeGuard-FlexPlus-User-Guide.pdf",
+   "source_date": "08/2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "IMMI SafeGuard usage and care manual (revision 08/16) for FlexPlus lap-shoulder belt school bus seats, with child seat limits, belt care and after-crash inspection."
+  },
+  {
+   "slug": "nova-bus-24v449-vapor-front-door-operator",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Doors",
+   "maker": "Nova Bus (Vapor door operators)",
+   "models": "Nova Bus transit buses with Vapor pneumatic front door operators, in one transit agency fleet (LD09 series)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 24V449 (Nova Bus): Vapor front door operator rotary plate weld",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2024/RCRIT-24V449-1010.pdf",
+   "source_date": "08/12/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Nova Bus recall campaign notice CR5612E and Vapor field modification FMI-24-016-E, filed with NHTSA, for transit buses whose pneumatic front door operator rotary plate weld can fail. It lists no model years."
+  },
+  {
+   "slug": "vapor-ossp-electric-sliding-plug-door",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Doors",
+   "maker": "Vapor Bus International (Wabtec)",
+   "models": "Vapor OSSP electric outside sliding plug door, single and dual panel",
+   "resource_kind": "product_page",
+   "title": "Vapor OSSP electric outside sliding plug door (Wabtec product page)",
+   "source_url": "https://wabteccorp.com/transit-bus-OSSP-Electric-Outside-Sliding-Plug-Door",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Wabtec product page for the Vapor OSSP electric outside sliding plug door for transit and shuttle buses, with the vDEC controller, sensitive edges and portal sizes."
   }
  ]
 }
