@@ -22128,6 +22128,81 @@
    "source_url": "https://www.mass.gov/doc/emergency-response-guide-tucson-plug-in-hybrid-2022my/download",
    "source_date": "Undated (host lists 2022 model year)",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "gm-two-mode-hybrid-vin-12v",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "General Motors",
+   "model": "Two-mode hybrid GMC Yukon and Sierra, Chevrolet Tahoe and Silverado, Cadillac Escalade",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM's two-mode hybrid sheet says an 8th VIN digit of 5 marks a hybrid; the 300 V battery sits under the second-row seat sub-floor and cannot be disabled, so crews turn the key off, remove the 12 V positive cable (or cut the three labeled 12 V positive cables) and wait at least 10 seconds before cutting.",
+   "source_label": "GM two-mode hybrid sheet (2007), Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/chevrolet-tahoe-hev-2008-2013-qrg/download",
+   "source_date": "2007 (copyright date)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "acura-mdx-sport-hybrid-vin-battery",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Acura",
+   "model": "MDX Sport Hybrid, 2017 to 2020",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Acura's 2017 to 2020 MDX Sport Hybrid guide says VIN characters 4 to 6 read YD7; the 259.2 V lithium-ion battery is under the driver and front passenger seats, the alternative shutdown is cutting the 12 V negative cable and the power control unit cable at the two labeled cut points under the hood, and airbags can stay live up to 3 minutes.",
+   "source_label": "Acura MDX Sport Hybrid guide (2021), Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/2017-20-mdx-sport-hybrid/download",
+   "source_date": "2021 (copyright, version 1)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "chevrolet-bolt-euv-12v-cut",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Chevrolet",
+   "model": "Bolt EUV, 2022 and later",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "The Chevrolet Bolt EUV rescue sheet (2022 on) says to press POWER off, remove the keys, open the hood and double-cut the low-voltage cable marked with yellow tape, never an orange cable, then wait at least 10 seconds for airbag reserve energy and at least 1 minute for high-voltage energy to discharge.",
+   "source_label": "Chevrolet Bolt EUV rescue sheet, Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/chevrolet-bolt-euv-rescue-sheet-2022/download",
+   "source_date": "Undated (version 1)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hyundai-tucson-hybrid-battery-towing",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Hyundai",
+   "model": "Tucson Hybrid (host lists 2022 model year)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Hyundai's Tucson Hybrid guide gives a 270 V, 1,485 Wh battery under the floor; crews pull the IG1 and IG2 fuses or relays, disconnect the 12 V battery and the service interlock, then wait over 5 minutes, and the car should be towed only by wheel lift or flatbed with the front wheels off the ground.",
+   "source_label": "Hyundai Tucson Hybrid guide, Massachusetts copy",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-tuscon-hybrid-2022-my/download",
+   "source_date": "Undated (host lists 2022 model year)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "anthony-ast-id-plate",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Anthony Liftgates",
+   "model": "AST 1500 to 3500, AST-L 1800 and 2500, AST-PLUS 2500 and 3000",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Anthony's AST, AST-L and AST-PLUS truck liftgate manual says the model and serial information is stamped into the identification plate on the side of the power unit box; the family runs 1,500 to 3,500 lb and the power unit takes Dexron VI, Dexron III or Hyken Glacial Blue, never brake fluid.",
+   "source_label": "Anthony AST operation manual",
+   "source_url": "https://www.anthonyliftgates.com/Portals/0/documents/AST_Operation_Manual.pdf",
+   "source_date": "Undated (Form L-101A-OM)",
+   "checked_on": "2026-12-26"
   }
  ]
 }

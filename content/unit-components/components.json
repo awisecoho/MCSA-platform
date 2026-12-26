@@ -21750,6 +21750,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Hyundai emergency response guide for the Tucson plug-in hybrid: identification, the underfloor 360 V battery, shutdown steps, fire, electrolyte, storage and towing. This copy is posted by Massachusetts. The guide gives two different places for the 12 V battery, so that place is left out here."
+  },
+  {
+   "slug": "gm-two-mode-hybrid-quick-reference-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "General Motors",
+   "models": "Two-mode hybrid GMC Yukon and Sierra, Chevrolet Tahoe and Silverado, Cadillac Escalade",
+   "resource_kind": "manual",
+   "title": "GM two-mode hybrid quick reference sheet for first responders (GM Service Technical College), copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/chevrolet-tahoe-hev-2008-2013-qrg/download",
+   "source_date": "2007 (copyright date)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "GM quick reference sheet for its two-mode hybrid full-size SUVs and pickups: how to tell a hybrid, the 300 V battery, 12 V shutdown, the manual disconnect and do-not-cut zones. This copy is posted by Massachusetts, which lists it for 2008 to 2013 Tahoe hybrids; the sheet itself gives no model years."
+  },
+  {
+   "slug": "acura-mdx-sport-hybrid-2017-2020-erg-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Acura",
+   "models": "MDX Sport Hybrid, 2017 to 2020",
+   "resource_kind": "manual",
+   "title": "Acura 2017 to 2020 MDX Sport Hybrid emergency response guide (American Honda, version 1), copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/2017-20-mdx-sport-hybrid/download",
+   "source_date": "2021 (copyright, version 1)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "American Honda emergency response guide for the MDX Sport Hybrid: identification, the battery under the front seats, shutdown and cut points, airbags and firefighting. This copy is posted by Massachusetts."
+  },
+  {
+   "slug": "chevrolet-bolt-euv-2022-rescue-sheet-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Chevrolet",
+   "models": "Bolt EUV, 2022 and later",
+   "resource_kind": "manual",
+   "title": "Chevrolet Bolt EUV first responder rescue sheet (1G1-21202, version 1), copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/chevrolet-bolt-euv-rescue-sheet-2022/download",
+   "source_date": "Undated (version 1)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Rescue sheet for the Chevrolet Bolt EUV electric crossover: shutdown, the low-voltage cut point, airbag and high-voltage wait times, charging and firefighting. This copy is posted by Massachusetts."
+  },
+  {
+   "slug": "hyundai-tucson-hybrid-erg-mass-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Hyundai",
+   "models": "Tucson Hybrid (host lists 2022 model year)",
+   "resource_kind": "manual",
+   "title": "Hyundai Tucson Hybrid emergency response guide, copy posted by the Massachusetts Department of Fire Services",
+   "source_url": "https://www.mass.gov/doc/emergency-response-guide-tuscon-hybrid-2022-my/download",
+   "source_date": "Undated (host lists 2022 model year)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hyundai emergency response guide for the Tucson hybrid: identification, the underfloor 270 V battery, shutdown steps, fire, battery discharge and towing. This copy is posted by Massachusetts. The guide gives two different sides for the service interlock and the 12 V battery, so those places are left out here."
+  },
+  {
+   "slug": "anthony-ast-operation-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Liftgate",
+   "maker": "Anthony Liftgates",
+   "models": "AST 1500 to 3500, AST-L 1800 and 2500, AST-PLUS 2500 and 3000",
+   "resource_kind": "manual",
+   "title": "Anthony Liftgates AST, AST-L and AST-PLUS operation manual (Form L-101A-OM)",
+   "source_url": "https://www.anthonyliftgates.com/Portals/0/documents/AST_Operation_Manual.pdf",
+   "source_date": "Undated (Form L-101A-OM)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Anthony operation manual for its AST family of truck liftgates: models and capacities, safety rules, operation, decals and hydraulic fluid."
   }
  ]
 }
