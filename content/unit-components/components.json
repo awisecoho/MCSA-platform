@@ -23566,6 +23566,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "County of Riverside Board of Supervisors submittal (March 19, 2024) to seek California Energy Commission funding for electric vehicle charging for its light-duty fleet, with the CEC solicitation attached. No charger maker or vehicle model is named, and the scanned charger counts are hard to read, so they are not listed."
+  },
+  {
+   "slug": "terex-utilities-hydraulic-line-failure-aerial",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Terex Utilities",
+   "models": "Terex aerial devices on bucket trucks (general guidance, no model named)",
+   "resource_kind": "service_bulletin",
+   "title": "Terex Utilities: What to do if a hydraulic line fails on an aerial device (August 2025)",
+   "source_url": "https://www.terex.com/utilities/en/about/utility-pros/what-to-do-if-a-hydraulic-line-fails-on-an-aerial-device",
+   "source_date": "08/27/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Terex Utilities article by a senior product engineer (August 27, 2025) on stopping oil flow after a hydraulic line failure on an aerial device, from the platform, the bed and the ground. It sends readers to the operator's manual for lowering steps."
+  },
+  {
+   "slug": "ridot-2018-single-wing-plow-dump-truck",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Wing plow",
+   "maker": "RIDOT (Henke, Henderson or Viking or equal)",
+   "models": "Heavy duty 10-wheel dump truck with single wing plow and all-season dump body (RIDOT bid 7590555, 2018)",
+   "resource_kind": "spec_guide",
+   "title": "Rhode Island DOT bid 7590555: heavy duty dump truck with single wing plow and all-season dump body",
+   "source_url": "https://purchasing.ri.gov/rivip/stateagencybids/7590555.pdf",
+   "source_date": "02/28/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Rhode Island DOT Highway and Bridge Maintenance bid 7590555 (created February 28, 2018) for 10-wheel dump trucks with a front plow, a single wing plow and an all-season dump body. It lists acceptable chassis and plow frame makers but names no plow model."
+  },
+  {
+   "slug": "michigan-mdot-071b5500010-prewet-system",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Liquid system",
+   "maker": "Truck & Trailer Specialties (Michigan contract)",
+   "models": "MDOT winter maintenance truck equipment, pre-wet system spec 04-PREWET.C14 (contract 071B5500010, 2014 to 2019)",
+   "resource_kind": "spec_guide",
+   "title": "Michigan DTMB contract 071B5500010: MDOT winter maintenance truck equipment (change notice 6)",
+   "source_url": "https://www.michigan.gov/documents/localgov/5500010_471365_7.pdf",
+   "source_date": "09/12/2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Michigan DTMB contract 071B5500010 with Truck & Trailer Specialties for MDOT winter maintenance truck equipment, as of change notice 6 (effective September 12, 2019). The pre-wet spec reads Monroe/LDS or equal. Prices are left out."
+  },
+  {
+   "slug": "michigan-mdot-071b5500010-hydraulic-system",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Truck & Trailer Specialties (Michigan contract)",
+   "models": "MDOT winter maintenance truck equipment, hydraulic system spec HYD-PP.C14 (contract 071B5500010, 2014 to 2019)",
+   "resource_kind": "spec_guide",
+   "title": "Michigan DTMB contract 071B5500010: MDOT plow truck hydraulic system and tank specifications",
+   "source_url": "https://www.michigan.gov/documents/localgov/5500010_471365_7.pdf",
+   "source_date": "09/12/2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Same Michigan contract, listed here for the hydraulic system and hydraulic tank specifications."
   }
  ]
 }

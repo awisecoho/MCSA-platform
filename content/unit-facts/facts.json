@@ -23801,6 +23801,66 @@
    "source_url": "https://media.rivcocob.org/proceeds/2024/p2024_03_19_files/03.13001.pdf",
    "source_date": "03/19/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "terex-hydraulic-line-failure-shutoff",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex Utilities",
+   "model": "Terex aerial devices on bucket trucks (general guidance, no model named)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Terex Utilities says a leak between the pump and the first valve can only be stopped by shutting off the engine or PTO, that platform operators should use the stop control to divert flow to tank, and that hydraulic oil is flammable and its spray can be explosive.",
+   "source_label": "Terex Utilities article",
+   "source_url": "https://www.terex.com/utilities/en/about/utility-pros/what-to-do-if-a-hydraulic-line-fails-on-an-aerial-device",
+   "source_date": "08/27/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ridot-2018-trip-edge-wing",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "RIDOT (Henke, Henderson or Viking or equal)",
+   "model": "Heavy duty 10-wheel dump truck with single wing plow and all-season dump body (RIDOT bid 7590555, 2018)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "RIDOT's 2018 bid specs a 12 ft heavy duty trip edge wing, 29 in. at the nose and 40 in. at discharge, mounted behind the cab on a rear mast or push arm, with double-acting cylinders of 3 in. or more, flow restrictors and a counterbalance valve against drops from line failure.",
+   "source_label": "RIDOT bid copy",
+   "source_url": "https://purchasing.ri.gov/rivip/stateagencybids/7590555.pdf",
+   "source_date": "02/28/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mdot-prewet-tanks-pump",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Truck & Trailer Specialties (Michigan contract)",
+   "model": "MDOT winter maintenance truck equipment, pre-wet system spec 04-PREWET.C14 (contract 071B5500010, 2014 to 2019)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "MDOT's winter truck contract specs a pre-wet pump of 7 gpm with a built-in relief valve, coupled to its hydraulic motor, and twin liquid tanks of at least 100 gallons on combination bodies joined by an equalizing hose.",
+   "source_label": "Michigan contract copy",
+   "source_url": "https://www.michigan.gov/documents/localgov/5500010_471365_7.pdf",
+   "source_date": "09/12/2019",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mdot-closed-center-hydraulics",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Truck & Trailer Specialties (Michigan contract)",
+   "model": "MDOT winter maintenance truck equipment, hydraulic system spec HYD-PP.C14 (contract 071B5500010, 2014 to 2019)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "MDOT's winter truck contract calls for a closed center, piston pump, ground speed controlled hydraulic system with a 30 gallon minimum reservoir, a Zinga return filter, and joystick controls that work with a Rexroth M4 valve.",
+   "source_label": "Michigan contract copy",
+   "source_url": "https://www.michigan.gov/documents/localgov/5500010_471365_7.pdf",
+   "source_date": "09/12/2019",
+   "checked_on": "2026-12-26"
   }
  ]
 }
