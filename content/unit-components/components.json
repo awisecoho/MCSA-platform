@@ -23966,6 +23966,70 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Chicago Transit Authority scope of work SC-1 for Thermo King bus HVAC warranty and non-warranty repair, undated, with a 36-month term from award. It lists the Thermo King HVAC models on CTA revenue buses that the vendor must be certified to repair. Fleet counts and prices are left out."
+  },
+  {
+   "slug": "ferno-power-x2-fda-z-0133-2026",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno-Washington",
+   "models": "POWER X2 powered ambulance cot, catalog 0015816",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-0133-2026: Ferno POWER X2 powered ambulance cot fastening post",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=216084",
+   "source_date": "10/10/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record Z-0133-2026, Class 2, initiated by Ferno-Washington September 11, 2025 and posted October 10, 2025, for the POWER X2 powered ambulance cot used in ground ambulances. Quantities and lot details are left out."
+  },
+  {
+   "slug": "ferno-power-f2-fastening-recall-2026",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Ferno-Washington",
+   "models": "Power F2 powered fastening system, product 0567091",
+   "resource_kind": "service_bulletin",
+   "title": "FDA Class 2 recall: Ferno Power F2 powered fastening system roller assembly",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=221198",
+   "source_date": "07/17/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record, Class 2, initiated by Ferno-Washington June 19, 2026 and posted July 17, 2026, for the Power F2 powered fastening system that secures a wheeled stretcher in a ground ambulance. Quantities and lot details are left out."
+  },
+  {
+   "slug": "stryker-antler-cot-fastener-tsb-2015",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Stryker",
+   "models": "ANTLER cot fasteners 6370, 6371, 6377, 6378 and 6391; Power-PRO XT 6506 and MX-PRO R3 6082 cots",
+   "resource_kind": "service_bulletin",
+   "title": "Stryker ANTLER cot fastener system technical service bulletin (Virginia Department of Health copy)",
+   "source_url": "https://www.vdh.virginia.gov/content/uploads/sites/23/2016/05/TechnicalBulletin-StrykerANTLERCotFasteningSystem-.pdf",
+   "source_date": "08/11/2015",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker ANTLER technical service bulletin, literature Mkt Lit-1168 Rev A.1 dated August 11, 2015, posted by the Virginia Department of Health. Covers ANTLER cot fastener compatibility, floor and wall plate installation checks and maintenance schedules for the Power-PRO XT and MX-PRO R3 cots. Contact details are left out."
+  },
+  {
+   "slug": "stryker-power-load-6390-fda-z-1389-2018",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Power-LOAD cot fastening system model 6390 (catalog 6390-000-000)",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-1389-2018: Stryker Power-LOAD 6390 floor plates",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=162855",
+   "source_date": "05/01/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record Z-1389-2018, Class 2, initiated by Stryker March 12, 2018 and posted May 1, 2018, for the Power-LOAD 6390 cot fastening system. A later record, Z-1350-2019, names the same floor plate concern. Quantities and lot details are left out."
   }
  ]
 }

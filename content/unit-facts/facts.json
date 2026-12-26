@@ -24176,6 +24176,66 @@
    "source_url": "https://lapi.transitchicago.com/assets/1/6/Thermo-King_SOW-R.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ferno-power-x2-fastening-post",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno-Washington",
+   "model": "POWER X2 powered ambulance cot, catalog 0015816",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-0133-2026 says fastening post hardware on the Ferno POWER X2 powered ambulance cot could loosen and let the post detach; Ferno asked owners to inspect for loose or missing hardware and keep any such cot out of service until a trained technician repairs it.",
+   "source_label": "FDA recall Z-0133-2026",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=216084",
+   "source_date": "10/10/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ferno-power-f2-roller-rail",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno-Washington",
+   "model": "Power F2 powered fastening system, product 0567091",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA records a 2026 Class 2 correction on the Ferno Power F2 powered fastening system: the roller assembly can rub the rail and wear or deform, and the rail can lodge so the stretcher will not move powered or by hand; Ferno technicians replace the roller assembly on site.",
+   "source_label": "FDA recall record, Ferno Power F2",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=221198",
+   "source_date": "07/17/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-antler-kkk-compat",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "ANTLER cot fasteners 6370, 6371, 6377, 6378 and 6391; Power-PRO XT 6506 and MX-PRO R3 6082 cots",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Stryker's 2015 ANTLER bulletin says the ANTLER safety hook is designed for ambulances that comply with KKK-A-1822, that a certified mechanic should install it, and that the cot must match the floor plate and wall plate installation specifications or injury may result.",
+   "source_label": "Stryker ANTLER bulletin, VDH copy",
+   "source_url": "https://www.vdh.virginia.gov/content/uploads/sites/23/2016/05/TechnicalBulletin-StrykerANTLERCotFasteningSystem-.pdf",
+   "source_date": "08/11/2015",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-load-floor-plate-brackets",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-LOAD cot fastening system model 6390 (catalog 6390-000-000)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-1389-2018 says Power-LOAD 6390 floor plates, which hold the ambulance cot anchors in place during transport, may be broken; Stryker field service replaces the four floor plate attachment brackets that hold the anchor.",
+   "source_label": "FDA recall Z-1389-2018",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=162855",
+   "source_date": "05/01/2018",
+   "checked_on": "2026-12-26"
   }
  ]
 }
