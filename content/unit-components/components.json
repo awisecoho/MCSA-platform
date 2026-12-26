@@ -18277,6 +18277,118 @@
    "checked_on": "2026-12-25",
    "source_status": "read",
    "note": "Trade press note on Wayne Engineering small refuse bodies: the Super Series rear loader and the TomCat side loader."
+  },
+  {
+   "slug": "svi-1118-austin-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue SVI #1118 on Gladiator chassis",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks heavy rescue production specification #1118 (Austin Fire Department)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2020/04/Austin_TX_hr22_1118_ProductionSpecs_review.pdf",
+   "source_date": "2019-04-22",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI production spec for a heavy rescue for the Austin Fire Department, TX, dated 04/22/19. The spec names a Gladiator chassis and its warranty section names Spartan Chassis."
+  },
+  {
+   "slug": "svi-1060-jersey-village-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue SVI #1060 on Spartan Metro Star",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks heavy rescue production specification #1060 (Jersey Village Fire Department)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2019/01/Jeresey-Village-1060-Specs.pdf",
+   "source_date": "2018-06-07",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI production spec for a heavy rescue for the Jersey Village Fire Department, TX, dated 06/07/18."
+  },
+  {
+   "slug": "svi-1056-fort-worth-20ft-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue 20 ft body SVI #1056 on Metro Star (2018)",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks heavy rescue 20 ft production specification #1056 (Fort Worth Fire Department)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2018/10/Fort-Worth-1056-Specs.pdf",
+   "source_date": "2017-10-24",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI production spec for a 20 ft heavy rescue for the Fort Worth Fire Department, TX, dated 10/24/17. The cab section names a Metro Star model and the warranty sections name Spartan."
+  },
+  {
+   "slug": "svi-884-houston-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue SVI #884 on Gladiator chassis (2013)",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks apparatus specification HOUTXHR-0002 (Houston Fire Department heavy rescue #884)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2016/05/Houston_TX_884_Production-Specs_.pdf",
+   "source_date": "2014-01-30",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI specification for a rescue vehicle for the Houston Fire Department, dated 01/30/14. Chassis, body width and overall length."
+  },
+  {
+   "slug": "svi-1072-spartan-demo-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Heavy rescue demo SVI #1072 on Spartan Metro Star (2019)",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks Spartan demo heavy rescue production specification #1072",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2018/12/2019-SVI-Heavy-Rescue-Demo-1072-Drawings.pdf",
+   "source_date": "2018-07-11",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI production spec for a 2019 Spartan demo heavy rescue, dated 07/11/18. Chassis, engine, axle ratings and body width."
+  },
+  {
+   "slug": "svi-731-western-demo-heavy-rescue-spec",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Generator and lighting",
+   "maker": "SVI Trucks",
+   "models": "Western demo heavy rescue SVI #731 on Spartan cab and chassis",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks Western demo heavy rescue build specification #731",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2016/05/SVI_10WestDemo_hr_731_Build-Specification.pdf",
+   "source_date": "2009-08-19",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI build spec for a Western demo heavy rescue, dated August 19, 2009. Spartan cab and chassis, aluminum body and PTO generator."
+  },
+  {
+   "slug": "svi-1288-sw-highway-115-water-supply-spec",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Chassis",
+   "maker": "SVI Trucks",
+   "models": "Mobile water supply SVI #1288 on Freightliner M2 106 4x4 (2024)",
+   "resource_kind": "body_builder",
+   "title": "SVI Trucks water supply production specification #1288 (Southwestern Highway 115 Fire Protection District, CO)",
+   "source_url": "https://svitrucks.com/wp-content/uploads/2025/03/SW-Highway-115-VFD_1288_Production-Specification.pdf",
+   "source_date": "2023-12-04",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI production spec for a mobile water supply apparatus for a Colorado fire protection district, dated 12/04/23."
   }
  ]
 }

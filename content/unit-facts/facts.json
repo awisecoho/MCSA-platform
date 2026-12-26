@@ -18901,6 +18901,111 @@
    "source_url": "https://www.recyclingproductnews.com/article/12340/small-rear-loaders",
    "source_date": "2008-12-24",
    "checked_on": "2026-12-25"
+  },
+  {
+   "slug": "svi-1118-austin-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue SVI #1118 on Gladiator chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI heavy rescue #1118 for Austin, TX uses a Gladiator chassis with a Cummins X15 rated 505 hp at 1800 RPM, a 144.60 in cab and a 100 in wide body (102 in at the drip rails).",
+   "source_label": "SVI production spec #1118 (04/22/19)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2020/04/Austin_TX_hr22_1118_ProductionSpecs_review.pdf",
+   "source_date": "2019-04-22",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "svi-1060-jersey-village-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue SVI #1060 on Spartan Metro Star",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI heavy rescue #1060 for Jersey Village, TX uses a Metro Star chassis with a Cummins L9 rated 450 hp at 2100 RPM, a 100 in wide body and about 34 ft 10 in overall length.",
+   "source_label": "SVI production spec #1060 (06/07/18)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2019/01/Jeresey-Village-1060-Specs.pdf",
+   "source_date": "2018-06-07",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "svi-1056-fort-worth-20ft-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue 20 ft body SVI #1056 on Metro Star (2018)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI heavy rescue #1056 for Fort Worth, TX has a 20 ft body on a 2018 Metro Star chassis with a Cummins L9 rated 450 hp at 2100 RPM, a 100 in wide body and about 35 ft 5 in overall length.",
+   "source_label": "SVI production spec #1056 (10/24/17)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2018/10/Fort-Worth-1056-Specs.pdf",
+   "source_date": "2017-10-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "svi-884-houston-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue SVI #884 on Gladiator chassis (2013)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI rescue #884 for Houston (spec HOUTXHR-0002) rides on a 2013 Gladiator chassis with a 100 in wide body and is about 41 ft 9 in overall.",
+   "source_label": "SVI spec HOUTXHR-0002 (01/30/14)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2016/05/Houston_TX_884_Production-Specs_.pdf",
+   "source_date": "2014-01-30",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "svi-1072-demo-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Heavy rescue demo SVI #1072 on Spartan Metro Star (2019)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI demo heavy rescue #1072 rides on a 2019 Metro Star chassis with a Cummins L9, a 21,500 lb front and 24,000 lb rear axle rating and a 100 in wide body.",
+   "source_label": "SVI production spec #1072 (07/11/18)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2018/12/2019-SVI-Heavy-Rescue-Demo-1072-Drawings.pdf",
+   "source_date": "2018-07-11",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "svi-731-western-demo-heavy-rescue-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Western demo heavy rescue SVI #731 on Spartan cab and chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI Western demo heavy rescue #731 (2009 build spec) has an aluminum exterior body on a Spartan cab and chassis and an Onan PTO generator.",
+   "source_label": "SVI build spec #731 (08/19/2009)",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2016/05/SVI_10WestDemo_hr_731_Build-Specification.pdf",
+   "source_date": "2009-08-19",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "svi-1288-sw-highway-115-water-supply-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Mobile water supply SVI #1288 on Freightliner M2 106 4x4 (2024)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI water supply #1288 (Colorado) rides on a 2024 Freightliner M2 106 4x4 with a Cummins L9 rated 360 hp and a 100 in wide aluminum tread plate body.",
+   "source_label": "SVI production spec #1288 (12/04/23)",
+   "source_url": "https://svitrucks.com/wp-content/uploads/2025/03/SW-Highway-115-VFD_1288_Production-Specification.pdf",
+   "source_date": "2023-12-04",
+   "checked_on": "2026-12-26"
   }
  ]
 }
