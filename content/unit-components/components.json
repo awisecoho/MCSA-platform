@@ -25076,6 +25076,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "State of Louisiana Equipment Specification 170-000H, revised 10/24/2023 (RFx 3000022416), for a Class 6 single axle box truck at 25,500 lb GVWR with a dry van body and liftgate, using a Freightliner M2-106 and a Lyncoach body as representative models: axle ratings, air ride rear suspension, van body size and liftgate."
+  },
+  {
+   "slug": "mainedot-tb-09-4-viking-cives-tow-plow",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Tow plow",
+   "maker": "Viking-Cives",
+   "models": "Tow Plow towed by a 2009 Volvo Wheeler plow truck",
+   "resource_kind": "spec_guide",
+   "title": "MaineDOT Technical Brief 09-4: Evaluation of the Viking-Cives Tow Plow (May 2009)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/28478/dot_28478_DS1.pdf",
+   "source_date": "05/2009",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Maine Department of Transportation Technical Brief 09-4 (May 2009) on its first winter with a Viking-Cives Tow Plow behind a 2009 Volvo Wheeler: truck retrofit, combined clearing width, steering axle articulation, the hopper, horsepower on hills and staff views on how well it cleared the road."
+  },
+  {
+   "slug": "mainedot-tb-10-4-tow-plow-second-year",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Tow plow",
+   "maker": "Viking-Cives",
+   "models": "Tow Plow towed by a 2009 Volvo Wheeler plow truck",
+   "resource_kind": "spec_guide",
+   "title": "MaineDOT Technical Brief 10-4: Second Year Evaluation of the Viking-Cives Tow Plow (June 2010)",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/37954/dot_37954_DS1.pdf",
+   "source_date": "06/2010",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Maine Department of Transportation Technical Brief 10-4 (June 2010) on a second winter with its Viking-Cives Tow Plow on Route 1A and Interstate 95: salt use, hill climbing, traffic on two lane roads, hook up time and the improvements staff recommended."
   }
  ]
 }

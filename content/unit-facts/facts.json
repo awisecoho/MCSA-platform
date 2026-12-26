@@ -25202,6 +25202,36 @@
    "source_url": "https://wwwprd.doa.louisiana.gov/osp/lapac/agency/pdf/8357300-02.pdf",
    "source_date": "10/24/2023",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mainedot-tow-plow-2009-setup",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Viking-Cives",
+   "model": "Tow Plow towed by a 2009 Volvo Wheeler plow truck",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "MaineDOT says its 2009 Volvo Wheeler was fitted with a 45 ton pintle hook and hydraulic hoses to tow the Viking-Cives Tow Plow, whose 26 ft blade with the 13 ft front plow cleared about 25 ft, with steering axles that articulate up to 30 degrees and an 8 yard hopper run from the truck's spreader controls.",
+   "source_label": "MaineDOT Technical Brief 09-4",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/28478/dot_28478_DS1.pdf",
+   "source_date": "05/2009",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mainedot-tow-plow-2010-operations",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Viking-Cives",
+   "model": "Tow Plow towed by a 2009 Volvo Wheeler plow truck",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "MaineDOT says hooking up and removing its Tow Plow took about 30 minutes, the biggest operating issue in its second winter, and that the unit worked well on Interstate 95 but slowed traffic on two lane roads; staff stressed turnarounds at route ends and an experienced driver.",
+   "source_label": "MaineDOT Technical Brief 10-4",
+   "source_url": "https://rosap.ntl.bts.gov/view/dot/37954/dot_37954_DS1.pdf",
+   "source_date": "06/2010",
+   "checked_on": "2026-12-26"
   }
  ]
 }
