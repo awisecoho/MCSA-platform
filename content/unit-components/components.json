@@ -24366,6 +24366,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Driver information sheet, hosted by Montgomery County, Maryland fire and rescue, for Sandy Spring Volunteer Fire Department Truck 740, a 1995 Pierce Lance with a 105 ft four-section steel heavy duty aerial ladder, updated February 2016. Lists dimensions, weights, outrigger spread, compartment layout and ground ladder complement."
+  },
+  {
+   "slug": "ram-2016-chassis-cab-design-recommendations",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Ram",
+   "models": "Ram 3500, 4500 and 5500 chassis cab, 2016 body builder guide (Ambulance Prep Package AH2)",
+   "resource_kind": "body_builder",
+   "title": "Ram 2016 body builder guide: Chassis Cab Design Recommendations and Cautionary Notes",
+   "source_url": "https://www.ramtrucks.com/assets/bbg/pdf/2016/docs/cc/dddpdrec.pdf",
+   "source_date": "09/01/2014",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ram body builder guide section, dated September 1, 2014 and filed with the 2016 chassis cab guide, giving design recommendations and cautions for upfitters: fuel, exhaust, cooling, body mounting, frame changes, welding, lighting circuits and the AC taps in the Ambulance Prep Package (AH2)."
+  },
+  {
+   "slug": "wa-des-2025-express-cutaway-cg33503",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Chassis",
+   "maker": "Chevrolet",
+   "models": "2025 Express Commercial Cutaway (CG33503), 139 in wheelbase, with YF2 Ambulance Package option",
+   "resource_kind": "spec_guide",
+   "title": "Washington DES vehicle specifications page: 2025 Chevrolet Express Commercial Cutaway (CG33503)",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2968",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Vehicle specification page hosted by the Washington State Department of Enterprise Services for the 2025 Chevrolet Express Commercial Cutaway (CG33503) on a 139 in wheelbase. Lists standard GVWR and engine and notes the YF2 Ambulance Package restriction; it does not list what the package includes."
   }
  ]
 }

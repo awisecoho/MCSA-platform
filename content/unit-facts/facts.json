@@ -24551,6 +24551,36 @@
    "source_url": "https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/Aerial_Units/Truck%20740%20Information-%20Updated%20February%202016.pdf",
    "source_date": "02/2016",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ram-ah2-ambulance-prep-ac-taps",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ram",
+   "model": "Ram 3500, 4500 and 5500 chassis cab, 2016 body builder guide (Ambulance Prep Package AH2)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Ram's 2016 chassis cab design notes for upfitters show the AC taps that come with the Ambulance Prep Package (code AH2), and warn that adding lamps to the headlamp or taillamp circuits without a separate relay can damage the electrical system.",
+   "source_label": "Ram 2016 body builder guide",
+   "source_url": "https://www.ramtrucks.com/assets/bbg/pdf/2016/docs/cc/dddpdrec.pdf",
+   "source_date": "09/01/2014",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "wa-des-express-yf2-ambulance",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Chevrolet",
+   "model": "2025 Express Commercial Cutaway (CG33503), 139 in wheelbase, with YF2 Ambulance Package option",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Washington DES lists the 2025 Chevrolet Express Commercial Cutaway (CG33503) at 9,900 lb standard GVWR and notes that the 4.3L V6 is not available with the YF2 Ambulance Package.",
+   "source_label": "Washington DES vehicle specifications",
+   "source_url": "https://apps.des.wa.gov/CARS/VehicleSpecifications.aspx?id=2968",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }
