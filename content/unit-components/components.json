@@ -24558,6 +24558,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "SVI Trucks production specification for rescue pumper #1303 for Surprise Fire and Medical in Arizona, with page headers dated March 8, 2024. It covers the Metro Star custom cab and chassis, the midship pump, the water tank and hose body, and the paperwork owed if the apparatus has an air system. No chassis maker is named in the part read."
+  },
+  {
+   "slug": "fda-z-0566-2013-stryker-6390-load-switch-slide",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Model 6390 Power-LOAD cot fastener system (catalog 6390000000), built September 12 to 27, 2012",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-0566-2013: Stryker Model 6390 Power-LOAD load switch slide",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?ID=114920",
+   "source_date": "10/11/2012",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record for the Stryker Model 6390 Power-LOAD cot fastener system, used to lift, lower and steer ambulance cots into and out of the ambulance. Initiated October 11, 2012 and posted December 19, 2012; Stryker field service replaced the affected load switch slide."
+  },
+  {
+   "slug": "fda-z-1350-2019-stryker-6390-floor-plate",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Model 6390 Power-LOAD cot fastening system (catalog 6390-000-000)",
+   "resource_kind": "service_bulletin",
+   "title": "FDA recall Z-1350-2019: Stryker Power-LOAD cot fastening system floor plates",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=169058",
+   "source_date": "11/20/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FDA medical device recall record for the Stryker Power-LOAD cot fastening system, Model 6390. Initiated November 20, 2018 with customer letters and posted May 15, 2019; the floor plates that hold the ambulance cot anchors in place during transport may be broken."
+  },
+  {
+   "slug": "ferno-viper-loading-system-installation-ifu",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Ferno",
+   "models": "VIPER Loading System (VLS) for Ferno Viper stretcher and Viper transporter",
+   "resource_kind": "manual",
+   "title": "Ferno VIPER Loading System: Installation Guidelines and Instructions for Use (Rev 1, July 2023)",
+   "source_url": "https://ferno.com/getmedia/ff81c248-be48-4f3b-9f52-852a455206eb/UM_Viper-Loading-System-Rev-1_0723.pdf?ext=.pdf",
+   "source_date": "07/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ferno installation guidelines and instructions for use for the VIPER Loading System, which loads and secures a stretcher inside a ground ambulance. Covers installation, compatibility, operation and the stretcher battery charging indicator."
   }
  ]
 }

@@ -24731,6 +24731,51 @@
    "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/07/Surprise_AZ_pm_1303_Production-Specification-1.pdf",
    "source_date": "03/08/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-6390-z0566-2013-load-switch",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Model 6390 Power-LOAD cot fastener system (catalog 6390000000), built September 12 to 27, 2012",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-0566-2013 covers Stryker Model 6390 Power-LOAD systems built September 12 to 27, 2012, whose load switch slide may not meet spec and can reduce the arms' lifting ability. Stryker field service replaces the slide.",
+   "source_label": "FDA recall record Z-0566-2013",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?ID=114920",
+   "source_date": "10/11/2012",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-6390-z1350-2019-floor-plate",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Model 6390 Power-LOAD cot fastening system (catalog 6390-000-000)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "FDA recall Z-1350-2019 says the Stryker Model 6390 Power-LOAD floor plates, which hold the ambulance cot anchors in place during patient transport, may be broken.",
+   "source_label": "FDA recall record Z-1350-2019",
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=169058",
+   "source_date": "11/20/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ferno-viper-vls-compatibility",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "VIPER Loading System (VLS) for Ferno Viper stretcher and Viper transporter",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Ferno's VIPER Loading System works only with the Ferno Viper stretcher and Viper transporter, and Ferno says to install a new loading system when an ambulance box is remounted.",
+   "source_label": "Ferno VIPER Loading System instructions",
+   "source_url": "https://ferno.com/getmedia/ff81c248-be48-4f3b-9f52-852a455206eb/UM_Viper-Loading-System-Rev-1_0723.pdf?ext=.pdf",
+   "source_date": "07/2023",
+   "checked_on": "2026-12-26"
   }
  ]
 }
