@@ -18693,6 +18693,278 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Montgomery County MD apparatus sheet with length, weight, pump, water and key equipment for each unit, including rescue engines and the rescue squad."
+  },
+  {
+   "slug": "pierce-mountaintop-hose-rescue-32299",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Enforcer non-walk-in rescue",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Mountaintop Hose Company Number 1 non-walk-in rescue",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/mountaintop-hose-company-number-1-rescue-32299",
+   "source_date": "2018-09-25",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Mountaintop Hose Company Number 1 non-walk-in rescue. Chassis, engine, generator, job number and delivery date."
+  },
+  {
+   "slug": "pierce-usaf-rescue-34583",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Enforcer non-walk-in rescue",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: U.S. Air Force non-walk-in rescue",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/u-s-air-force-rescue-34583",
+   "source_date": "2021-02-23",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the U.S. Air Force non-walk-in rescue. Chassis, engine, generator, job number and delivery date."
+  },
+  {
+   "slug": "pierce-stock-enforcer-non-walk-in-rescue-45232",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Enforcer non-walk-in heavy-duty rescue, stock job 45232",
+   "resource_kind": "product_page",
+   "title": "Pierce stock unit: Enforcer non-walk-in heavy-duty rescue, job 45232",
+   "source_url": "https://www.piercemfg.com/fire-trucks/stock/enforcer-nonwalkin-heavydutyrescue-45232",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce stock unit page for an Enforcer non-walk-in heavy-duty rescue in production. Engine, generator, height and electrical system. Price left out."
+  },
+  {
+   "slug": "pierce-pinecroft-sedgefield-tanker-30099",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "Enforcer elliptical tanker",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Pinecroft Sedgefield Fire District tanker",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/pinecroft-sedgefield-fire-district-tanker-30099",
+   "source_date": "2016-12-29",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Pinecroft Sedgefield Fire District tanker. Body type, chassis, engine, pump, tank, job number and delivery date."
+  },
+  {
+   "slug": "pierce-elderville-lakeport-tanker-36406",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "Freightliner BX tanker",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Elderville Lakeport Volunteer Fire Department tanker",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/lakeport-volunteer-fire-department-tanker-36406",
+   "source_date": "2022-06-10",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Elderville Lakeport Volunteer Fire Department tanker. Body type, chassis, engine, pump, tank, job number and delivery date."
+  },
+  {
+   "slug": "pierce-prospect-pumper-tanker-32967",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "Velocity pumper tanker",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Prospect Fire Department tanker",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/prospect-fire-department-tanker-32967",
+   "source_date": "2019-04-30",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Prospect Fire Department tanker. Body type, chassis, engine, pump, tank, job number and delivery date."
+  },
+  {
+   "slug": "pierce-cedarburg-pumper-tanker-33147",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "Kenworth pumper tanker",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Cedarburg Fire Department tanker",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/cedarburg-fire-department-tanker-33147",
+   "source_date": "2020-01-16",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Cedarburg Fire Department tanker. Body type, chassis, engine, pump, tank, job number and delivery date."
+  },
+  {
+   "slug": "pierce-millersport-bx-tanker-30079",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "Freightliner BX tanker",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Millersport Fire Department tanker",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/millersport-fire-department-tanker-30079",
+   "source_date": "2016-11-18",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Millersport Fire Department tanker. Body type, chassis, engine, pump, tank, job number and delivery date."
+  },
+  {
+   "slug": "pierce-arnoldsburg-pumper-tanker-35608",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "Kenworth pumper tanker",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Arnoldsburg Fire Department tanker",
+   "source_url": "https://piercemfg.com/customers/new-deliveries/arnoldsburg-fire-department-tanker-35608",
+   "source_date": "2022-04-05",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Arnoldsburg Fire Department tanker. Body type, chassis, engine, pump, tank, job number and delivery date."
+  },
+  {
+   "slug": "firehouse-hedgesville-pierce-elliptical-tanker-2019",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "2019 Kenworth elliptical tanker",
+   "resource_kind": "product_page",
+   "title": "Hedgesville WV Vol. Fire Co. 3,000 gallon Pierce elliptical tanker (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/apparatus/21093068/hedgesville-wv-vol-fire-co-puts-3000gallon-elliptical-tanker-built-by-pierce-in-service",
+   "source_date": "2019-08-21",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery write-up of the Hedgesville WV elliptical tanker built by Pierce: chassis, engine, transmission, pump, tank, dump valves and portable tank rack."
+  },
+  {
+   "slug": "firehouse-newton-nh-pierce-kenworth-tanker-2016",
+   "unit_types": [
+    "water-tender"
+   ],
+   "component": "Water tank",
+   "maker": "Pierce Manufacturing",
+   "models": "2016 Kenworth T800 commercial tanker",
+   "resource_kind": "product_page",
+   "title": "Newton NH commercial tanker by Pierce (Firehouse, trade press)",
+   "source_url": "https://www.firehouse.com/apparatus/apparatus/12231706/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-newton-nh-fire-dept-moves-big-water-with-commercial-tanker",
+   "source_date": "2016-07-13",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press delivery write-up of the Newton NH Fire/Rescue commercial tanker built by Pierce: chassis, engine, transmission, pump and tank."
+  },
+  {
+   "slug": "hitachi-zx210lc-7h-us-product-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Hitachi Construction Machinery Americas",
+   "models": "ZX210LC-7H hydraulic excavator",
+   "resource_kind": "product_page",
+   "title": "Hitachi ZX210LC-7H excavator product page (US)",
+   "source_url": "https://www.hitachicm.com/us/en/products/excavators/medium-large/product.zx210lc-7h",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hitachi Construction Machinery Americas product page for the ZX210LC-7H excavator with power, weight and dig depth. Engine model not listed on the page."
+  },
+  {
+   "slug": "takeuchi-tb290-spec-sheet-2019",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Takeuchi",
+   "models": "TB290 compact excavator",
+   "resource_kind": "spec_guide",
+   "title": "Takeuchi TB290 compact excavator spec sheet (Feb 2019)",
+   "source_url": "https://takeuchi-us.com/wp-content/uploads/2019/04/TB290-Trifold-Web-2019.pdf",
+   "source_date": "2019-02",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Takeuchi US spec sheet for the TB290 compact excavator: engine, power, cab weights, dig depth, breakout force and fuel tank."
+  },
+  {
+   "slug": "gradall-xl-4100-v-wpi-copy",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Gradall (WPI dealer copy)",
+   "models": "XL 4100 V wheeled telescoping excavator",
+   "resource_kind": "product_page",
+   "title": "Gradall XL 4100 V wheeled excavator sheet (WPI dealer copy)",
+   "source_url": "https://www.wpi.com/wp-content/uploads/Gradall-XL-4100-V-Wheeled-Excavator-08162023.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Gradall XL 4100 V wheeled telescoping excavator sheet hosted by dealer WPI: engine, travel speed, reach, boom telescope and tilt, weight and carrier drive options."
+  },
+  {
+   "slug": "gradall-xe-4100-equipmentworld-2026",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Gradall",
+   "models": "XE 4100 highway speed telescoping excavator",
+   "resource_kind": "product_page",
+   "title": "Gradall XE 4100 excavator debut (Equipment World, trade press)",
+   "source_url": "https://www.equipmentworld.com/construction-equipment/heavy-equipment/excavators/article/15818110/gradall-xe-4100-excavator-debuts-at-conexpo-2026",
+   "source_date": "2026-03-04",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press article on the lighter Gradall XE 4100 telescoping excavator: weight, reach, dig depth, road speed and carrier."
+  },
+  {
+   "slug": "reading-landscape-dump-brochure-l103c",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Reading Truck",
+   "models": "Landscaper SL, Marauder SL and Marauder dump bodies",
+   "resource_kind": "spec_guide",
+   "title": "Reading Truck landscape dump brochure, form L103-C",
+   "source_url": "https://www.readingtruck.com/wp-content/uploads/sites/2/2024/07/Landscape-Dump_Brochure-L103C_070124.pdf",
+   "source_date": "2024-06",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Reading Truck brochure for its Landscaper SL, Marauder SL and Marauder steel dump bodies: lengths, wall heights, materials, hoists and chassis fit."
+  },
+  {
+   "slug": "godwin-hybrid-series-truckinginfo-2010",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Godwin",
+   "models": "Hybrid Series dump bodies",
+   "resource_kind": "product_page",
+   "title": "Godwin Hybrid Series dump bodies (Heavy Duty Trucking, trade press)",
+   "source_url": "https://www.truckinginfo.com/articles/godwin-unveils-hybrid-series-of-dump-bodies",
+   "source_date": "2010-07-23",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press article on the Godwin Hybrid Series dump bodies with a steel floor and aluminum sides for single, tandem and multi-axle chassis."
   }
  ]
 }

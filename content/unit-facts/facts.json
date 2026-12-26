@@ -19291,6 +19291,261 @@
    "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/apparatus/apparatus-specification-sheet-2023.pdf",
    "source_date": "Spring 2023",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-mountaintop-hose-rescue-32299-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Enforcer non-walk-in rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Mountaintop Hose Company Number 1 Pierce non-walk-in rescue, job 32299 delivered September 25, 2018, is on an Enforcer chassis with a 525 hp Detroit DD13 and a 35 kW Onan PTO generator.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/mountaintop-hose-company-number-1-rescue-32299",
+   "source_date": "2018-09-25",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-usaf-rescue-34583-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Enforcer non-walk-in rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The U.S. Air Force Pierce non-walk-in rescue, job 34583 delivered February 23, 2021, is on an Enforcer chassis with a 380 hp Cummins L9 and a 25 kW PTO generator.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/u-s-air-force-rescue-34583",
+   "source_date": "2021-02-23",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-stock-enforcer-non-walk-in-rescue-45232-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Enforcer non-walk-in heavy-duty rescue, stock job 45232",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce stock rescue job 45232 is an Enforcer non-walk-in heavy-duty rescue with a 510 hp PACCAR MX-13, a 25 kW Harrison PTO generator, Command Zone electrics and an overall height of 10 ft 8 in.",
+   "source_label": "Pierce stock unit page",
+   "source_url": "https://www.piercemfg.com/fire-trucks/stock/enforcer-nonwalkin-heavydutyrescue-45232",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-pinecroft-sedgefield-tanker-30099-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Enforcer elliptical tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Pinecroft Sedgefield Fire District Pierce elliptical tanker, job 30099 delivered December 29, 2016, is on an Enforcer chassis with a 525 hp Detroit DD13, a 1,500 gpm pump and a 3,000 gallon tank.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/pinecroft-sedgefield-fire-district-tanker-30099",
+   "source_date": "2016-12-29",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-elderville-lakeport-tanker-36406-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Freightliner BX tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Elderville Lakeport Volunteer Fire Department Pierce BX tanker, job 36406 delivered June 10, 2022, is on a Freightliner chassis with a 360 hp Cummins L9, a 1,000 gpm pump and a 3,000 gallon foam and water tank.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/lakeport-volunteer-fire-department-tanker-36406",
+   "source_date": "2022-06-10",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-prospect-pumper-tanker-32967-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Velocity pumper tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Prospect Fire Department Pierce pumper tanker, job 32967 delivered April 30, 2019, is on a Velocity chassis with a 565 hp Cummins X15, a 1,250 gpm Waterous midship pump and a 3,000 gallon foam and water tank.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/prospect-fire-department-tanker-32967",
+   "source_date": "2019-04-30",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-cedarburg-pumper-tanker-33147-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Kenworth pumper tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Cedarburg Fire Department Pierce pumper tanker, job 33147 delivered January 16, 2020, is on a Kenworth chassis with a 600 hp Cummins X15, a 1,500 gpm pump and a 3,000 gallon tank.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/cedarburg-fire-department-tanker-33147",
+   "source_date": "2020-01-16",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-millersport-bx-tanker-30079-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Freightliner BX tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Millersport Fire Department Pierce BX tanker, job 30079 delivered November 18, 2016, is on a Freightliner chassis with a 350 hp Cummins ISL9, a 1,000 gpm Hale midship pump and a 3,000 gallon tank.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/millersport-fire-department-tanker-30079",
+   "source_date": "2016-11-18",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-arnoldsburg-pumper-tanker-35608-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Kenworth pumper tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Arnoldsburg Fire Department Pierce pumper tanker, job 35608 delivered April 5, 2022, is on a Kenworth chassis with a 510 hp Cummins X15, a 1,500 gpm Waterous midship pump and a 2,000 gallon tank.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://piercemfg.com/customers/new-deliveries/arnoldsburg-fire-department-tanker-35608",
+   "source_date": "2022-04-05",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hedgesville-pierce-elliptical-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "2019 Kenworth elliptical tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2019 Hedgesville WV Pierce elliptical tanker is on a Kenworth chassis with a 600 hp Cummins X15, Allison 4500EVS, Waterous CSU C20C 1,500 gpm pump, 3,000 gallon UPF Poly Tank III, 10 in Newton dumps and a Zico swing-down portable tank lift.",
+   "source_label": "Firehouse, trade press (08/21/2019)",
+   "source_url": "https://www.firehouse.com/apparatus/type/tanker-tender/apparatus/21093068/hedgesville-wv-vol-fire-co-puts-3000gallon-elliptical-tanker-built-by-pierce-in-service",
+   "source_date": "2019-08-21",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "newton-nh-pierce-kenworth-tanker-build",
+   "unit_types": [
+    "water-tender"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "2016 Kenworth T800 commercial tanker",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2016 Newton NH Pierce tanker is on a Kenworth T800 with a 425 hp Cummins ISL, an Allison 4000EVS, a Hale Q-Pak 1,000 gpm pump and a 3,000 gallon elliptical water tank.",
+   "source_label": "Firehouse, trade press (07/13/2016)",
+   "source_url": "https://www.firehouse.com/apparatus/apparatus/12231706/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-newton-nh-fire-dept-moves-big-water-with-commercial-tanker",
+   "source_date": "2016-07-13",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hitachi-zx210lc-7h-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Hitachi Construction Machinery Americas",
+   "model": "ZX210LC-7H hydraulic excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Hitachi ZX210LC-7H excavator has 164 net hp, weighs 50,927 lb and digs to 21 ft 11 in.",
+   "source_label": "Hitachi ZX210LC-7H US product page",
+   "source_url": "https://www.hitachicm.com/us/en/products/excavators/medium-large/product.zx210lc-7h",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "takeuchi-tb290-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Takeuchi",
+   "model": "TB290 compact excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Takeuchi TB290 has a 69.2 hp Yanmar 4TNV98CT, weighs 18,630 lb (rubber tracks) or 19,145 lb (steel tracks) with cab, digs to 15 ft, has 16,565 lb of bucket breakout force and a 33.8 gal fuel tank.",
+   "source_label": "Takeuchi TB290 spec sheet (Feb 2019)",
+   "source_url": "https://takeuchi-us.com/wp-content/uploads/2019/04/TB290-Trifold-Web-2019.pdf",
+   "source_date": "2019-02",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "gradall-xl-4100-v-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Gradall (WPI dealer copy)",
+   "model": "XL 4100 V wheeled telescoping excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Gradall XL 4100 V runs on one Tier 4 Final Volvo engine, travels up to 55 mph, reaches 30 ft 3 in at groundline, digs 20 ft 3 in, telescopes 12 ft 6 in, tilts the boom 220 degrees and weighs 49,684 lb.",
+   "source_label": "WPI dealer copy of Gradall XL 4100 V sheet",
+   "source_url": "https://www.wpi.com/wp-content/uploads/Gradall-XL-4100-V-Wheeled-Excavator-08162023.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "gradall-xe-4100-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Gradall",
+   "model": "XE 4100 highway speed telescoping excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Gradall XE 4100 weighs 45,900 lb (about 4,000 lb under the XL 4100 V), reaches 27 ft, digs 20 ft and drives up to 60 mph on a 6x4 carrier with a Volvo engine.",
+   "source_label": "Equipment World, trade press (03/04/2026)",
+   "source_url": "https://www.equipmentworld.com/construction-equipment/heavy-equipment/excavators/article/15818110/gradall-xe-4100-excavator-debuts-at-conexpo-2026",
+   "source_date": "2026-03-04",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "reading-marauder-sl-dump-specs",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Reading Truck",
+   "model": "Landscaper SL, Marauder SL and Marauder dump bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Reading Marauder SL dump body (SLMD92, SLMD113) has 16 in sides, a 22 in tailgate and 52 in bulkhead, an electric-hydraulic double-acting hoist rated 8 to 12 tons, and fits Class 3 to 5 chassis with at least 60 in cab to axle.",
+   "source_label": "Reading Truck brochure L103-C (6/2024)",
+   "source_url": "https://www.readingtruck.com/wp-content/uploads/sites/2/2024/07/Landscape-Dump_Brochure-L103C_070124.pdf",
+   "source_date": "2024-06",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "godwin-hybrid-series-build",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Godwin",
+   "model": "Hybrid Series dump bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Godwin Hybrid Series dump bodies pair a Hardox 450 floor with a 12 in formed radius and aluminum sides and tailgate on a crossmemberless understructure, in lengths from 10 to 24 ft.",
+   "source_label": "Heavy Duty Trucking, trade press (07/23/2010)",
+   "source_url": "https://www.truckinginfo.com/articles/godwin-unveils-hybrid-series-of-dump-bodies",
+   "source_date": "2010-07-23",
+   "checked_on": "2026-12-26"
   }
  ]
 }
