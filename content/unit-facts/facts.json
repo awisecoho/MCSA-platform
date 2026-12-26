@@ -23456,6 +23456,51 @@
    "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_slr75-rev.-2-may-2024.pdf",
    "source_date": "05/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "boss-central-hydraulics-pressure",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "BOSS Snowplow",
+   "model": "Power V-Blade (7 ft 6 in, 8 ft 2 in, 9 ft 2 in, 10 ft), Super Duty Straight Blade and 10 ft Straight Blade on central hydraulics",
+   "model_years": null,
+   "kind": "component",
+   "fact": "BOSS says a snowplow run on truck central hydraulics needs 2 to 4 gpm at 2,500 to 3,000 psi max, three bumper quick couplings and one harness plug; V-Blade wing valves need 2,800 psi reliefs to tank, Straight Blade valves need a 3,500 psi crossover relief, and SmartHitch is not offered with central hydraulics.",
+   "source_label": "BOSS central hydraulics setup sheet",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/central_hydraulics_setup.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "muncie-in25-09-relief-settings",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "Muncie Power Products",
+   "model": "PTO-driven cartridge valve manifold for plow, hoist, auger and spinner (HP022451-21)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Muncie's IN25-09 manifold (June 2025) takes up to 40 GPM at 3,000 PSI max and splits plow 6 GPM, hoist 18 GPM, and auger and spinner 10 GPM each; factory main relief is 2,750 PSI, hoist 2,500 PSI, spreader 2,000 PSI and plow down 750 PSI, and it runs open or closed center.",
+   "source_label": "Muncie IN25-09 manual",
+   "source_url": "https://www.munciepower.com/cms/files/Products/IN25-09.pdf",
+   "source_date": "06/2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "force-america-fa604-pumps-valves",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "FORCE America",
+   "model": "Truck mount central hydraulic systems for medium and heavy duty trucks: pumps, valves, CommandAll controllers, pre-wet",
+   "model_years": null,
+   "kind": "component",
+   "fact": "FORCE America's FA604 brochure (2019) lists variable piston pumps to 55 GPM, stackable valves up to 13 sections from 40 GPM for telescopic hoists down to 3 GPM for spreader functions, five CommandAll spreader control modules, and tailgate pre-wet units up to 150 gallons.",
+   "source_label": "FORCE America FA604 brochure",
+   "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Corporate%20Brochures/FA604%20Medium%20to%20Heavy%20Duty%20Truck_%20.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-26"
   }
  ]
 }

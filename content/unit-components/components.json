@@ -23198,6 +23198,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "E-ONE operations and service manual (May 2025) for the RML 75-137 Reach aerial ladder, covering aerial operation, stabilizers and fire apparatus safety. The catalog number printed on the cover differs from the file name, so check the cover before citing it."
+  },
+  {
+   "slug": "boss-central-hydraulics-setup",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "BOSS Snowplow",
+   "models": "Power V-Blade (7 ft 6 in, 8 ft 2 in, 9 ft 2 in, 10 ft), Super Duty Straight Blade and 10 ft Straight Blade on central hydraulics",
+   "resource_kind": "manual",
+   "title": "Central hydraulics setup for BOSS snowplow",
+   "source_url": "https://cdn.bossplow.com/content/servicecenter/documents/central_hydraulics_setup.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "BOSS setup sheet for running BOSS snowplows built without their own hydraulics off a truck's central hydraulic system, with valve layout, relief settings and parts list. Undated."
+  },
+  {
+   "slug": "muncie-in25-09-plow-hoist-spreader-manifold",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Muncie Power Products",
+   "models": "PTO-driven cartridge valve manifold for plow, hoist, auger and spinner (HP022451-21)",
+   "resource_kind": "manual",
+   "title": "Muncie Power Products valve manifold installation and operator's manual IN25-09",
+   "source_url": "https://www.munciepower.com/cms/files/Products/IN25-09.pdf",
+   "source_date": "06/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Muncie installation and operator's manual (HP022451-21, rev IN25-09, June 2025) for a PTO-driven cartridge valve manifold running plow raise, lower and angle, hoist, and spreader auger and spinner, with ports, reliefs and troubleshooting."
+  },
+  {
+   "slug": "force-america-fa604-truck-central-hydraulics",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Spreader controls",
+   "maker": "FORCE America",
+   "models": "Truck mount central hydraulic systems for medium and heavy duty trucks: pumps, valves, CommandAll controllers, pre-wet",
+   "resource_kind": "product_page",
+   "title": "FORCE America truck mount central hydraulic systems brochure FA604-1019-02",
+   "source_url": "https://resources.forceamerica.com/library/Product%20Documents/Corporate%20Brochures/FA604%20Medium%20to%20Heavy%20Duty%20Truck_%20.pdf",
+   "source_date": "2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FORCE America brochure (FA604-1019-02, 2019) for medium and heavy duty truck central hydraulics, covering variable piston pumps, stackable valves, CommandAll spreader controllers, auger and spinner motors and tailgate pre-wet tanks."
   }
  ]
 }
