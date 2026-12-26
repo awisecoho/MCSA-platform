@@ -19461,6 +19461,150 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "John Deere spec sheet for the 50 P-Tier compact excavator: engine, power, operating weights, dig depth and bucket digging force."
+  },
+  {
+   "slug": "elgin-pelican-phev-spec-sheet-2023",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Sweeper body",
+   "maker": "Elgin Sweeper (Federal Signal)",
+   "models": "Pelican Plug-in Hybrid Electric 3-wheel broom sweeper",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Pelican Plug-in Hybrid Electric sweeper spec sheet (P/N 0705440-B, 4/23)",
+   "source_url": "https://www.federalsignal.com/hubfs/Pelican%20Plug-in%20Hybrid%20Electric%20Spec%20Sheet_4%2023.pdf",
+   "source_date": "2023-04",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Elgin spec sheet for the Pelican Plug-in Hybrid Electric three-wheel broom sweeper: battery type, charging, hopper, water, brooms, sweep path, dump height and engine."
+  },
+  {
+   "slug": "seca-model-400-eco-cleaner-2020",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Vacuum system",
+   "maker": "Sewer Equipment Co. of America",
+   "models": "Model 400 ECO mini combination sewer cleaner (non-CDL)",
+   "resource_kind": "product_page",
+   "title": "Sewer Equipment Model 400 ECO mini combination sewer cleaner (Cleaner, trade press)",
+   "source_url": "https://www.cleaner.com/online_exclusives/2020/04/a-jet-vac-truck-with-a-smaller-footprint-and-no-cdl-required-the-model-400-eco_sc_01vui",
+   "source_date": "2020-04-09",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press feature on the Sewer Equipment Model 400 ECO mini combination sewer cleaner: chassis rating, debris body, water, blower, pump and hose reel."
+  },
+  {
+   "slug": "bucher-cityflex-c40-stormwater-2021",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Water jetter",
+   "maker": "Bucher Municipal",
+   "models": "CityFlex C40 non-CDL compact combination sewer cleaner",
+   "resource_kind": "product_page",
+   "title": "Bucher Municipal CityFlex C40 combination sewer cleaner (Stormwater, trade press)",
+   "source_url": "https://www.stormwater.com/home/product/33043486/bucher-municipal-cityflex-c40-combination-sewer-cleaner",
+   "source_date": "2021-05-18",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press product listing for the Bucher Municipal CityFlex C40 non-CDL compact combination sewer cleaner: tank, vacuum pump, jetting pump, hose reel and suction hose."
+  },
+  {
+   "slug": "rugby-aluminum-dump-body-hdt-2010",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Rugby Manufacturing",
+   "models": "Aluminum fold-down side dump body (Class 3 to 5)",
+   "resource_kind": "product_page",
+   "title": "Rugby aluminum dump body (Heavy Duty Trucking, trade press)",
+   "source_url": "https://www.truckinginfo.com/150805/rugby-introduces-new-aluminum-dump-body",
+   "source_date": "2010-12-31",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press product note on the Rugby aluminum fold-down side dump body for Class 3 to 5 trucks: material, weight and understructure."
+  },
+  {
+   "slug": "henderson-dump-bodies-roadsbridges-2013",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Dump body",
+   "maker": "Henderson Products",
+   "models": "MARK E, MARK III, MARK IV and Magnum dump bodies",
+   "resource_kind": "product_page",
+   "title": "Henderson Products dump bodies (Roads & Bridges, trade press)",
+   "source_url": "https://www.roadsbridges.com/equipment/product/10645131/henderson-products-inc-dump-bodies",
+   "source_date": "2013-05-31",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press product listing for the Henderson dump body line: crossmemberless unibody design, models by chassis class and configurable options."
+  },
+  {
+   "slug": "bobcat-e35-non-current-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Bobcat",
+   "models": "E35 compact excavator (non-current model)",
+   "resource_kind": "product_page",
+   "title": "Bobcat E35 compact excavator page (non-current model)",
+   "source_url": "https://bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e35",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Bobcat North America page for the non-current E35 compact excavator: engine, power, operating weight, dig depth and bucket digging force."
+  },
+  {
+   "slug": "liebherr-l550-xpower-us-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Liebherr",
+   "models": "L 550 XPower wheel loader",
+   "resource_kind": "product_page",
+   "title": "Liebherr L 550 XPower wheel loader page (USA)",
+   "source_url": "https://WWW.LIEBHERR.COM/en/usa/products/construction-machines/earthmoving/wheel-loaders/details/69217.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Liebherr USA page for the L 550 XPower wheel loader: operating weight, engine output, bucket range, tipping load and emission stage."
+  },
+  {
+   "slug": "jcb-3cx-backhoe-us-page",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "JCB",
+   "models": "3CX and 3CX PLUS backhoe loaders",
+   "resource_kind": "product_page",
+   "title": "JCB 3CX backhoe loader page (US)",
+   "source_url": "https://jcb.com/en-us/products/backhoe-loaders/3cx",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "JCB US page for the 3CX backhoe loader family: engine size, power and excavator reach."
+  },
+  {
+   "slug": "hyundai-hx220a-l-fcp-2024",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Machine",
+   "maker": "Hyundai Construction Equipment Americas",
+   "models": "HX220A L crawler excavator",
+   "resource_kind": "product_page",
+   "title": "Hyundai HX220A L crawler excavator (For Construction Pros, trade press)",
+   "source_url": "https://www.forconstructionpros.com/equipment/fleet-maintenance/hybrid-engines/product/22901396/hyundai-construction-equipment-americas-inc-hx220a-l",
+   "source_date": "2024-05-03",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press product listing for the Hyundai HX220A L crawler excavator: engine, power, operating weight, power modes and safety features."
   }
  ]
 }

@@ -20011,6 +20011,141 @@
    "source_url": "https://www.deere.com/assets/pdfs/common/products/sync/ME50PAU-50-p-tier-compact-excavator.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "elgin-pelican-phev-specs",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper (Federal Signal)",
+   "model": "Pelican Plug-in Hybrid Electric 3-wheel broom sweeper",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Elgin Pelican Plug-in Hybrid Electric has a high-voltage lithium-ion (NMC) battery, Level 2 J1772 charging (4.8 kW or more recommended), a 3.5 cu yd hopper, 220 gal water, a 35 in main broom and 36 in gutter brooms, an 8 ft path (10 ft with two side brooms), up to 9 ft 6 in dump height and a Deere 4045 Tier 4 Final engine.",
+   "source_label": "Elgin Pelican PHEV spec sheet (04/2023)",
+   "source_url": "https://www.federalsignal.com/hubfs/Pelican%20Plug-in%20Hybrid%20Electric%20Spec%20Sheet_4%2023.pdf",
+   "source_date": "2023-04",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "seca-400-eco-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Sewer Equipment Co. of America",
+   "model": "Model 400 ECO mini combination sewer cleaner (non-CDL)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Sewer Equipment Model 400 ECO mini combination sewer cleaner is on a 19,500 GVWR chassis with a 4 cu yd debris body, up to 600 gal water, a Hibon positive-displacement blower at 28 in Hg on a 4 in system, a UDOR 18 gpm at 4,000 psi water pump and a stainless reel with 500 ft of 1/2 in sewer hose.",
+   "source_label": "Cleaner, trade press (04/09/2020)",
+   "source_url": "https://www.cleaner.com/online_exclusives/2020/04/a-jet-vac-truck-with-a-smaller-footprint-and-no-cdl-required-the-model-400-eco_sc_01vui",
+   "source_date": "2020-04-09",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bucher-cityflex-c40-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Bucher Municipal",
+   "model": "CityFlex C40 non-CDL compact combination sewer cleaner",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Bucher Municipal CityFlex C40 non-CDL compact combination sewer cleaner lists a 5 cu yd tank, a Jurop RV 360 vacuum pump, a Uraca P3-10 jetting pump at 33.5 gpm and 2,320 psi, a 492 ft jetting hose reel and a 3 in suction hose with a 7 ft extension.",
+   "source_label": "Stormwater, trade press (05/18/2021)",
+   "source_url": "https://www.stormwater.com/home/product/33043486/bucher-municipal-cityflex-c40-combination-sewer-cleaner",
+   "source_date": "2021-05-18",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "rugby-aluminum-dump-body-features",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Rugby Manufacturing",
+   "model": "Aluminum fold-down side dump body (Class 3 to 5)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Rugby aluminum fold-down side dump body for Class 3 to 5 trucks uses a hardened aluminum alloy that needs no paint, weighs over 30 percent less than carbon steel and is offered with a crossmember-free understructure.",
+   "source_label": "Heavy Duty Trucking, trade press (12/31/2010)",
+   "source_url": "https://www.truckinginfo.com/150805/rugby-introduces-new-aluminum-dump-body",
+   "source_date": "2010-12-31",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "henderson-dump-body-lineup",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Henderson Products",
+   "model": "MARK E, MARK III, MARK IV and Magnum dump bodies",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Henderson dump bodies are a crossmemberless unibody design: the MARK E is for heavy-duty chassis, the MARK III and MARK IV for medium-duty chassis, and the Magnum is an elliptical demolition body; hoist, sides, tailgate and steel grade are configurable.",
+   "source_label": "Roads & Bridges, trade press (05/31/2013)",
+   "source_url": "https://www.roadsbridges.com/equipment/product/10645131/henderson-products-inc-dump-bodies",
+   "source_date": "2013-05-31",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bobcat-e35-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Bobcat",
+   "model": "E35 compact excavator (non-current model)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The non-current Bobcat E35 compact excavator has a 1.8 L Bobcat engine at 33 hp, a 7,893 lb operating weight, 11.1 ft dig depth with the standard arm and 7,284 lbf bucket digging force.",
+   "source_label": "Bobcat E35 page (non-current model)",
+   "source_url": "https://bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e35",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "liebherr-l550-xpower-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Liebherr",
+   "model": "L 550 XPower wheel loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Liebherr L 550 XPower wheel loader weighs 18,550 to 20,600 kg, puts out 160 kW (218 hp) per ISO 9249, takes 2.60 to 9.50 cu m buckets, has an 8,300 to 12,500 kg tipping load and meets Tier 4f.",
+   "source_label": "Liebherr L 550 XPower page (USA)",
+   "source_url": "https://WWW.LIEBHERR.COM/en/usa/products/construction-machines/earthmoving/wheel-loaders/details/69217.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "jcb-3cx-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "JCB",
+   "model": "3CX and 3CX PLUS backhoe loaders",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "JCB lists the 3CX backhoe loader with a 4.4 L engine at 74 hp and the 3CX PLUS at 109 hp; excavator reach is 14 ft on the 3CX and 14 or 15 ft on the 3CX PLUS.",
+   "source_label": "JCB 3CX page (US)",
+   "source_url": "https://jcb.com/en-us/products/backhoe-loaders/3cx",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hyundai-hx220a-l-specs",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Hyundai Construction Equipment Americas",
+   "model": "HX220A L crawler excavator",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Hyundai HX220A L has a Cummins B6.7 Stage 5/Tier 4 Final engine at 170 net hp, weighs 50,265 to 54,516 lb, has P, S and E power modes, and offers AAVM 360 degree cameras with IMOD alerts for people or objects within 5 m.",
+   "source_label": "For Construction Pros, trade press (05/03/2024)",
+   "source_url": "https://www.forconstructionpros.com/equipment/fleet-maintenance/hybrid-engines/product/22901396/hyundai-construction-equipment-americas-inc-hx220a-l",
+   "source_date": "2024-05-03",
+   "checked_on": "2026-12-26"
   }
  ]
 }
