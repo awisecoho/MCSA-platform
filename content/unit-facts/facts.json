@@ -20656,6 +20656,186 @@
    "source_url": "https://www.carrier.com/us/en/cold-chain/truck-trailer/truck/supra-s7/technical-specifications/",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hyundai-26v307-elantra-inflator-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Hyundai",
+   "model": "2015 to 2016 Elantra and 2016 Elantra GT (driver dual-stage hybrid inflator 3Y569-30010)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Hyundai recall 26V-307 (May 14, 2026) covers 2015 to 2016 Elantra and 2016 Elantra GT passenger cars whose driver dual-stage hybrid airbag inflator (part 3Y569-30010) may contain lower-density propellant that raises internal pressure and can rupture the inflator in a deployment; dealers inspect the inflator serial number and replace it if needed.",
+   "source_label": "NHTSA Part 573 report 26V-307 (05/14/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V307-7963.pdf",
+   "source_date": "2026-05-14",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hyundai-26v254-side-impact-sensor-recall",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Hyundai",
+   "model": "2026 Elantra, 2025 Elantra N, 2026 Tucson, Tucson Hybrid and Tucson Plug-In Hybrid (B-pillar side impact sensor)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Hyundai recall 26V-254 (April 21, 2026) covers the 2026 Elantra, 2025 Elantra N and 2026 Tucson, Tucson Hybrid and Tucson Plug-In Hybrid, whose B-pillar side impact sensors (supplier Aumovio) may have been built with incorrect circuit boards that can change airbag deployment timing in some crashes; sensors are inspected and replaced if needed.",
+   "source_label": "NHTSA Part 573 report 26V-254 (04/21/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V254-6192.pdf",
+   "source_date": "2026-04-21",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "toyota-2026-corolla-specs",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Toyota",
+   "model": "2026 Corolla sedan (LE, SE, XSE), 2.0L gas",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2026 Toyota Corolla gas sedan (LE, SE, XSE) has a 2.0L Dynamic Force 4-cylinder (169 hp, 151 lb-ft) with a Dynamic Shift CVT, and Toyota Safety Sense 3.0 standard (Pre-Collision with Pedestrian Detection, full-speed radar cruise, Lane Departure Alert with Steering Assist, Lane Tracing Assist, Road Sign Assist, Automatic High Beams, Proactive Driving Assist) plus Blind Spot Monitor with Rear Cross-Traffic Alert on all grades.",
+   "source_label": "Toyota pressroom release (07/24/2025)",
+   "source_url": "https://pressroom.toyota.com/?p=107039",
+   "source_date": "2025-07-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "toyota-2026-corolla-hybrid-specs",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Toyota",
+   "model": "2026 Corolla Hybrid (LE, LE AWD, SE, SE AWD, XLE)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2026 Toyota Corolla Hybrid (LE, LE AWD, SE, SE AWD, XLE) pairs a 1.8L 4-cylinder with the fifth-generation Toyota Hybrid System for 138 net hp and 105 lb-ft; LE and SE offer Electronic On-Demand AWD with a separate rear electric motor, and Toyota Safety Sense 3.0 plus Blind Spot Monitor with Rear Cross-Traffic Alert are standard.",
+   "source_label": "Toyota pressroom release (07/24/2025)",
+   "source_url": "https://pressroom.toyota.com/the-toyota-corolla-hybrid-brings-efficiency-and-style-into-2026/",
+   "source_date": "2025-07-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "nissan-2026-sentra-specs",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Nissan",
+   "model": "2026 Sentra (all-new, US market)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The all-new 2026 Nissan Sentra has a 2.0L inline-4 (149 hp, 146 lb-ft) with a retuned Xtronic CVT, 10 standard airbags, and standard Safety Shield 360 items including Automatic Emergency Braking with Pedestrian Detection, Intelligent Forward Collision Warning, Lane Departure Prevention, High Beam Assist, Traffic Sign Recognition and Intelligent Cruise Control.",
+   "source_label": "Nissan news release (09/24/2025)",
+   "source_url": "https://global.nissannews.com/en/releases/nissan-unveils-the-all-new-2026-nissan-sentra-in-the-us",
+   "source_date": "2025-09-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "msp-2025-police-vehicle-test-results",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Michigan State Police (test results)",
+   "model": "2025 Ford Police Interceptor Utility, F-150 Police Responder, Chevrolet Tahoe and Blazer EV, Dodge Durango police vehicles",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Officer.com reports these MSP 2025 model year results (top speed, 0-60, stop from 60): Ford PI Utility AWD 3.0L EcoBoost 148 mph, 6.17 s, 136.99 ft; 3.3L Hybrid 136 mph, 7.76 s, 135.29 ft; 3.3L 136 mph, 8.77 s, 138.40 ft; Tahoe RWD 5.3L 130 mph, 7.52 s, 129.83 ft; Tahoe 4WD 124 mph, 7.85 s; Durango AWD 5.7L 130 mph, 7.30 s; 3.6L 127 mph, 9.03 s; Blazer EV 130 mph, 5.08 s; F-150 Police Responder 121 mph, 5.95 s.",
+   "source_label": "Officer.com, trade press (12/19/2024)",
+   "source_url": "https://www.officer.com/vehicles-fleet/vehicles-equipment/vehicles/article/55245380/track-record-2025-model-year-mich-state-police-vehicle-evaluations",
+   "source_date": "2024-12-19",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "msp-2024-police-vehicle-test-results",
+   "unit_types": [
+    "police-car"
+   ],
+   "builder": "Michigan State Police (test results)",
+   "model": "2024 Ford Police Interceptor Utility, F-150 Police Responder, Mustang Mach-E, Chevrolet Tahoe and Blazer EV, Dodge Durango police vehicles",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Officer.com reports these MSP 2024 model year results (top speed, 0-60, stop from 60): Ford PI Utility AWD 3.0L EcoBoost 148 mph, 5.81 s, 129.4 ft; Hybrid 3.3L 136 mph, 6.99 s, 131.1 ft; 3.3L 136 mph, 7.64 s, 131.7 ft; Tahoe RWD 5.3L 130 mph, 7.69 s, 130.4 ft; Tahoe 4WD 124 mph, 7.94 s; Durango AWD 5.7L 130 mph, 6.67 s; 3.6L 125 mph, 8.25 s; Blazer EV 130 mph, 5.17 s; Mustang Mach-E 124 mph, 4.07 s; F-150 Police Responder 120 mph, 5.69 s.",
+   "source_label": "Officer.com, trade press (12/19/2023)",
+   "source_url": "https://www.officer.com/vehicles-fleet/vehicles-equipment/vehicles/article/53079447/paving-the-way-results-from-the-2024-model-year-michigan-state-police-vehicle-evaluations",
+   "source_date": "2023-12-19",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-ascendant-107-murfreesboro-tn-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Ascendant 107 ft heavy-duty aerial ladder, single rear axle, Enforcer chassis (Murfreesboro TN, three units)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Murfreesboro TN Fire Rescue took three Pierce Ascendant 107 ft heavy-duty aerial ladders on single rear axle Enforcer chassis with PACCAR MX-13 engines, Waterous CSU 2,000 gpm pumps, 500 gal tanks, frontal and side roll protection, remote aerial control and a Lyfe pulley rescue system at the tip.",
+   "source_label": "Firehouse, trade press (08/11/2026)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/news/55397140/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-murfreesboro-tn-fire-rescue-department-takes-delivery-of-three-pierce-aerials",
+   "source_date": "2026-08-11",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-ascendant-107-tiller-tuscaloosa-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Ascendant 107 ft tractor-drawn aerial tiller on Arrow XT (Tuscaloosa AL, 2017)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Tuscaloosa AL Fire and Rescue took the first Pierce Ascendant 107 ft tractor-drawn aerial tiller (107 ft vertical, 100 ft horizontal reach, -10 degree below grade) on a Pierce Arrow XT four-door six-seat cab with a 500 hp engine, TAK-4 independent suspension on the trailer and about 570 cu ft of compartments.",
+   "source_label": "Firehouse, trade press (05/02/2017)",
+   "source_url": "https://www.firehouse.com/apparatus/press-release/12331042/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-first-ever-pierce-ascendant-107-foot-aerial-tiller-delivered-to-tuscaloosa-al-fire-apparatus-news",
+   "source_date": "2017-05-02",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-ascendant-107-columbus-oh-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Ascendant 107 ft aerial ladder, tandem axle Enforcer (Columbus OH, 2022)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Columbus OH Division of Fire took a Pierce Ascendant steel aerial ladder (107 ft vertical, 100 ft horizontal reach, 750 lb tip load, pre-piped with a remote Akron nozzle) on a tandem axle Enforcer chassis with a 550 hp Detroit DD13 and a 15 kW Harrison hydraulic generator.",
+   "source_label": "Firehouse, trade press (04/28/2022)",
+   "source_url": "https://www.firehouse.com/apparatus/article/21265633/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-delivery-columbus-oh-aerial",
+   "source_date": "2022-04-28",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-ascendant-107-vineland-nj-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Ascendant 107 ft aerial ladder on Enforcer, Cummins L9 (Vineland NJ, 2021)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Vineland NJ Fire Department took a 107 ft Pierce Ascendant aerial ladder on a custom Enforcer chassis (four-door, six-seat flat-roof cab) with a 450 hp Cummins L9, Allison 3000EVS, Hale QMAX200 single-stage pump, 300 gal UPF poly tank, short jacking capability and a rescue-style body.",
+   "source_label": "Firehouse, trade press (07/23/2021)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21231594/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-delivery-vineland-nj-custom-aerial",
+   "source_date": "2021-07-23",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-ascendant-107-cherokee-nc-specs",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Ascendant 107 ft aerial on Enforcer, Detroit 525 hp (Cherokee NC, 2019)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Cherokee NC Fire and Rescue put in service a 107 ft Pierce Ascendant aerial on a Pierce Enforcer cab and chassis with a 525 hp Detroit Diesel, Allison transmission, Hale 2,000 gpm pump, 500 gal tank and a 10 kW Harrison Hydra-Gen generator.",
+   "source_label": "Firehouse, trade press (10/15/2019)",
+   "source_url": "https://www.firehouse.com/apparatus/type/aerial/apparatus/21110210/pierce-manufacturing-custom-fire-truck-builder-pumpers-ladders-quints-rescues-puc-enforcer-cherokee-nc-fire-rescue-put-107-foot-aerial-built-by-pierce-mfg-in-service",
+   "source_date": "2019-10-15",
+   "checked_on": "2026-12-26"
   }
  ]
 }
