@@ -22415,6 +22415,111 @@
    "source_url": "https://www.haix.com/us/wp-content/uploads/sites/11/2020/10/00676_userguide_general_eng_102020.pdf",
    "source_date": "09/2020",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "peterbilt-md-bbm-2024-frame-rails",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Peterbilt",
+   "model": "Models 535, 536, 537 and 548 (2.1m medium duty cab)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Peterbilt's 2024 medium duty body builder manual lists single frame rails of 9 7/8 in. (section modulus 10.5 cu. in.), 10 5/8 in. (14.8), 10 11/16 in. (22.35), 10 3/4 in. (17.8) and 11 5/8 in. (21.4) per rail; measure rail height in inches to tell them apart.",
+   "source_label": "Peterbilt MD body builder manual (2024)",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2.1m%20Medium%20Duty%20Body%20Builder%20Manual%20-%202024%20(Rev%20A).pdf",
+   "source_date": "07/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hurst-s789-e3-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "HURST Jaws of Life",
+   "model": "S 789 E3 and S 789 E3 CONNECT battery cutter",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "HURST's S 789 E3 rescue cutter sheet (7.22) gives an 8.07 in. (205 mm) opening, 49.6 lb (22.5 kg) without battery, NFPA cutter rating A8/B9/C8/D9/E9/F5 and NFPA 1960 (2024) compliance; the tool is IP58 and runs on the E3/EWXT 9 Ah or 9 Ah saltwater battery (IP68).",
+   "source_label": "HURST S 789 E3 product sheet",
+   "source_url": "https://media.idexcorp.com/asset/08bf7603-bf15-4de9-8ee1-2ad4a05c6d76/E3-Connect_S789_New_V4_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hurst-sc358-e3-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "HURST Jaws of Life",
+   "model": "SC 358 E3 and SC 358 E3 CONNECT battery combi tool",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "HURST's SC 358 E3 combi tool sheet (7.22) gives a 12.2 in. (309 mm) cutter opening, 14.5 in. (368 mm) spreading distance, 40.3 lb (18.3 kg), NFPA cutter rating A7/B8/C7/D8/E7/F4 and NFPA 1960 (2024) compliance; the tool is IP58 and runs on the E3/EWXT 9 Ah or 9 Ah saltwater battery.",
+   "source_label": "HURST SC 358 E3 product sheet",
+   "source_url": "https://media.idexcorp.com/asset/d9ebe824-476c-40c9-8ae7-58c76343a088/E3-Connect_SC358_New_v4_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hurst-sp555-e3-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "HURST Jaws of Life",
+   "model": "SP 555 E3 and SP 555 E3 CONNECT battery spreader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "HURST's SP 555 E3 rescue spreader sheet (7.22) gives a maximum spreading force of 147,925 lb (658 kN), 28.7 in. (730 mm) spreading distance, NFPA high spreading force 16,186 lb (72 kN) and NFPA 1960 (2024) compliance, on the E3/EWXT 9 Ah or 9 Ah saltwater battery.",
+   "source_label": "HURST SP 555 E3 product sheet",
+   "source_url": "https://media.idexcorp.com/asset/a163613e-ac74-4c82-9aa0-a44e0bf0638c/E3-Connect_555_New_v5_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hurst-m40-e3-specs",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "HURST Jaws of Life",
+   "model": "M 40 E3 and M 40 E3 CONNECT battery spreader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "HURST's M 40 E3 rescue spreader sheet (3.23) gives a maximum spreading force of 112,400 lb (500 kN), a 40.1 in. (1,018 mm) spreading distance and 54.9 lb (24.9 kg); the tool is IP58 and runs on the E3/EWXT 9 Ah or 9 Ah saltwater battery (IP68).",
+   "source_label": "HURST M 40 E3 product sheet",
+   "source_url": "https://media.idexcorp.com/asset/db39a7b4-4a50-4079-a2d0-707fd871819f/E3-Connect_M40_New_V4_Print.pdf",
+   "source_date": "03/2023",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cadillac-lyriq-erg-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Cadillac",
+   "model": "LYRIQ",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Cadillac's LYRIQ responder guide says to open the hood, lift off the low voltage cable access cover and double-cut the low voltage cables on both sides of the yellow tape, which disables the airbags and high voltage; wait 10 seconds for airbags and 1 minute for high voltage, never cut orange cables, tow on a flatbed and park it 50 ft (15 m) from other vehicles.",
+   "source_label": "Cadillac LYRIQ ERG (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2022/04/2023-Cadillac-LYRIQ_Emergency-Response-Guide_english.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "gmc-hummer-ev-erg-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "GMC",
+   "model": "HUMMER EV pickup",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GMC's HUMMER EV responder guide says to put it in Park, press POWER, remove the front compartment sight shield and cut both yellow-taped low voltage cables above the battery on the right side, which disables the airbags and high voltage; never cut orange cables, and GM recommends a flatbed for a disabled vehicle.",
+   "source_label": "GMC HUMMER EV ERG (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2022/04/2022_GMC-HUMMER-EV_Emergency-Response-Guide_english_US.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

@@ -22056,6 +22056,118 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "HAIX user guide for its NFPA compliant firefighting boots: which models meet which standards, limits of protection, label, inspection, cleaning, storage and retirement."
+  },
+  {
+   "slug": "peterbilt-md-body-builder-manual-2024",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Peterbilt",
+   "models": "Models 535, 536, 537 and 548 (2.1m medium duty cab)",
+   "resource_kind": "body_builder",
+   "title": "Peterbilt Medium Duty Body Builder Manual (released February 2024, updated July 2024)",
+   "source_url": "https://peterbilt.com/static-assets/documents/resources/2.1m%20Medium%20Duty%20Body%20Builder%20Manual%20-%202024%20(Rev%20A).pdf",
+   "source_date": "07/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Peterbilt body builder manual for the 535, 536, 537 and 548 medium duty trucks: dimensions, exhaust layouts, frame rails, body mounting and electrical."
+  },
+  {
+   "slug": "hurst-s789-e3-cutter-sheet",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST Jaws of Life",
+   "models": "S 789 E3 and S 789 E3 CONNECT battery cutter",
+   "resource_kind": "spec_guide",
+   "title": "HURST Jaws of Life S 789 E3 cutter product sheet (S789E3C, 7.22)",
+   "source_url": "https://media.idexcorp.com/asset/08bf7603-bf15-4de9-8ee1-2ad4a05c6d76/E3-Connect_S789_New_V4_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "HURST product sheet for the S 789 E3 battery rescue cutter, including the CONNECT version: opening, weight, NFPA cutter rating and batteries."
+  },
+  {
+   "slug": "hurst-sc358-e3-combi-sheet",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST Jaws of Life",
+   "models": "SC 358 E3 and SC 358 E3 CONNECT battery combi tool",
+   "resource_kind": "spec_guide",
+   "title": "HURST Jaws of Life SC 358 E3 combi tool product sheet (SC358E3C, 7.22)",
+   "source_url": "https://media.idexcorp.com/asset/d9ebe824-476c-40c9-8ae7-58c76343a088/E3-Connect_SC358_New_v4_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "HURST product sheet for the SC 358 E3 battery combination cutter and spreader, including the CONNECT version: forces, openings, weight, NFPA ratings and batteries."
+  },
+  {
+   "slug": "hurst-sp555-e3-spreader-sheet",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST Jaws of Life",
+   "models": "SP 555 E3 and SP 555 E3 CONNECT battery spreader",
+   "resource_kind": "spec_guide",
+   "title": "HURST Jaws of Life SP 555 E3 spreader product sheet (S555E3C, 7.22)",
+   "source_url": "https://media.idexcorp.com/asset/a163613e-ac74-4c82-9aa0-a44e0bf0638c/E3-Connect_555_New_v5_Print.pdf",
+   "source_date": "07/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "HURST product sheet for the SP 555 E3 battery rescue spreader, including the CONNECT version; the sheet's weight line has no unit on its first figure, so weight is left out here."
+  },
+  {
+   "slug": "hurst-m40-e3-spreader-sheet",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Extrication tools",
+   "maker": "HURST Jaws of Life",
+   "models": "M 40 E3 and M 40 E3 CONNECT battery spreader",
+   "resource_kind": "spec_guide",
+   "title": "HURST Jaws of Life M 40 E3 spreader product sheet (M40E3C, 3.23)",
+   "source_url": "https://media.idexcorp.com/asset/db39a7b4-4a50-4079-a2d0-707fd871819f/E3-Connect_M40_New_V4_Print.pdf",
+   "source_date": "03/2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "HURST product sheet for the M 40 E3 long-reach battery rescue spreader, including the CONNECT version: forces, spreading distance, weight and batteries."
+  },
+  {
+   "slug": "cadillac-lyriq-erg-boron-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Cadillac",
+   "models": "LYRIQ",
+   "resource_kind": "manual",
+   "title": "Cadillac LYRIQ Emergency Response Guide, Version 1 (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2022/04/2023-Cadillac-LYRIQ_Emergency-Response-Guide_english.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "First and second responder guide for the Cadillac LYRIQ electric crossover: identification, battery, disabling, airbags, towing and storage. Copy hosted by Boron Extrication, a rescue training site."
+  },
+  {
+   "slug": "gmc-hummer-ev-erg-boron-copy",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "GMC",
+   "models": "HUMMER EV pickup",
+   "resource_kind": "manual",
+   "title": "GMC HUMMER EV Emergency Response Guide, Version 1, US (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2022/04/2022_GMC-HUMMER-EV_Emergency-Response-Guide_english_US.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "First and second responder guide for the GMC HUMMER EV pickup: identification, battery, disabling, restraints, towing and storage. Copy hosted by Boron Extrication, a rescue training site."
   }
  ]
 }
