@@ -20779,6 +20779,168 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Akron Brass operating and maintenance instructions for the Mercury fire fighting nozzles: pressure limit, pattern and flow setting, and inspection."
+  },
+  {
+   "slug": "jost-h450-h451-magnum-landing-gear-manual",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Landing gear",
+   "maker": "Jost International",
+   "models": "H450 and H451 10-Year Heavy Duty Magnum landing gear",
+   "resource_kind": "manual",
+   "title": "Jost H4 series landing gear operating, maintenance, repair and reassembly (LT LG450-10 Rev A)",
+   "source_url": "https://jostinternational.com/hubfs/LT-LG450-10%20-%20H4%20Series%20Operating%2c%20Maintenance%2c%20Repair%20with%20Reassembly.pdf?hsLang=en",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Jost manual for the H450 (outside mount) and H451 (inside mount) heavy duty Magnum trailer landing gear: operation, grease points, repair and reassembly."
+  },
+  {
+   "slug": "honeywell-firefighter-glove-user-guide-2018",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Honeywell",
+   "models": "Emergency operations gloves (NFPA 1971, 1951, 1992, 1999)",
+   "resource_kind": "manual",
+   "title": "Honeywell First Responder Products glove user guide",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-glove-user-guide.pdf",
+   "source_date": "Copyright 2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Honeywell user guide for its structural and proximity firefighting gloves and other emergency operations gloves: labels, inspection, cleaning, storage and retirement."
+  },
+  {
+   "slug": "akron-brass-4450-4452-aquastream-nozzle-instructions",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Akron Brass Company",
+   "models": "Style 4450 and 4452 AquaStream nozzles",
+   "resource_kind": "manual",
+   "title": "Akron Brass Style 4450 and 4452 AquaStream nozzle operating instructions (sheet 121773)",
+   "source_url": "https://media.idexcorp.com/m/9a949323ce314bff/original/Style-4450-4452-Operating-Instructions.pdf",
+   "source_date": "07/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Akron Brass operating instructions for the AquaStream fire fighting nozzles: pressure limit, flow spacers, pattern control and care."
+  },
+  {
+   "slug": "akron-brass-5075-akromatic-electric-nozzle-instructions",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Akron Brass Company",
+   "models": "Akromatic Electric Style 5075 flat fog nozzle",
+   "resource_kind": "manual",
+   "title": "Akron Brass Akromatic Electric Style 5075 nozzle operating instructions",
+   "source_url": "https://media.idexcorp.com/m/ddf3099fea4aa123/original/Style-5075-Operating-Instructions.pdf",
+   "source_date": "06/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Akron Brass operating instructions for the electric Akromatic Style 5075 fire fighting nozzle with flat fog pattern: flow, pressure, electrical and mounting needs."
+  },
+  {
+   "slug": "tft-av5nj-2-5-in-hydrant-valve-lia-355",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Task Force Tips",
+   "models": "2.5 in hydrant valve AV5NJ-NJ and slow close AV5NJ-NJ-SC",
+   "resource_kind": "manual",
+   "title": "Task Force Tips 2.5 in hydrant valve instructions LIA-355 Rev09",
+   "source_url": "https://webdataapi.tft.com/documents/lia-355_09.pdf",
+   "source_date": "2025-10-20",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Task Force Tips instruction manual for its 2.5 in firefighting hydrant valves: ratings, operation and inspection schedule."
+  },
+  {
+   "slug": "newmar-26v273-freedom-aire-occc-label",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Newmar",
+   "models": "Freedom Aire, 2026",
+   "resource_kind": "service_bulletin",
+   "title": "Newmar Part 573 safety recall report 26V-273, cargo carrying capacity label",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V273-6691.pdf",
+   "source_date": "2026-04-29",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Newmar Part 573 report for recall 26V-273 on 2026 Freedom Aire recreational vehicles: wrong value printed on the yellow occupant and cargo carrying capacity label."
+  },
+  {
+   "slug": "newmar-26v107-freedom-aire-hydronic-heat-wiring",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Appliances",
+   "maker": "Newmar",
+   "models": "Freedom Aire, 2026 (Elwell Timberline hydronic heating)",
+   "resource_kind": "service_bulletin",
+   "title": "Newmar Part 573 safety recall report 26V-107, hydronic heater wiring",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V107-4380.pdf",
+   "source_date": "2026-02-24",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Newmar Part 573 report for recall 26V-107 on 2026 Freedom Aire recreational vehicles: Timberline hydronic heater wired to constant 12V power instead of the disconnect side."
+  },
+  {
+   "slug": "newmar-26v015-freedom-aire-tank-heat-pad",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Appliances",
+   "maker": "Newmar",
+   "models": "Freedom Aire, 2026 (ThermaHeat tank pad 310043-AA)",
+   "resource_kind": "service_bulletin",
+   "title": "Newmar Part 573 safety recall report 26V-015, water tank heating pad",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V015-2359.pdf",
+   "source_date": "2026-01-16",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Newmar Part 573 report for recall 26V-015 on 2026 Freedom Aire recreational vehicles: ThermaHeat water tank heating pad with high resistance at the neutral terminal."
+  },
+  {
+   "slug": "tesla-cybercab-2026-emergency-response-guide",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Tesla",
+   "models": "Cybercab, 2026 and later",
+   "resource_kind": "manual",
+   "title": "Tesla Cybercab 2026+ emergency response guide, version 003",
+   "source_url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2026-cybercab-Emergency-Response-Guide.pdf",
+   "source_date": "2026-11-20",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Tesla emergency response guide for the two-seat autonomous Cybercab: 400V battery, cut loop locations, fire and towing guidance."
+  },
+  {
+   "slug": "honda-cr-v-efcev-2025-2026-emergency-response-guide",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Honda",
+   "models": "CR-V e:FCEV fuel cell electric vehicle, 2025 to 2026",
+   "resource_kind": "manual",
+   "title": "Honda CR-V e:FCEV emergency response guide for first and second responders, version 3",
+   "source_url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG26365.pdf",
+   "source_date": "Copyright 2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Honda emergency response guide for the CR-V e:FCEV fuel cell electric vehicle: 347.5 V battery, hydrogen tank venting, how to shut down the high-voltage system and cut points."
   }
  ]
 }

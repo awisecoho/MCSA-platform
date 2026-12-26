@@ -21247,6 +21247,158 @@
    "source_url": "https://media.idexcorp.com/m/9c1134c0d85dac97/original/Style-4445-4447-Mercury-Nozzle-Operating-and-Maintenance-Instructions.pdf",
    "source_date": "08/2011",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "jost-h450-magnum-landing-gear-care",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Jost International",
+   "model": "H450 and H451 10-Year Heavy Duty Magnum landing gear",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Jost's H450 and H451 heavy duty Magnum trailer landing gear manual (LT LG450-10 Rev A) says to lift and lower only in low gear and never shift under load, inspect every 3 to 6 months, and re-grease at least every 5 years with 4 oz in the bevel gears, 4 oz in the lift screw and 24 oz in the lower-leg grease tube, using lithium EP-2 grease with no Teflon.",
+   "source_label": "Jost manual (undated)",
+   "source_url": "https://jostinternational.com/hubfs/LT-LG450-10%20-%20H4%20Series%20Operating%2c%20Maintenance%2c%20Repair%20with%20Reassembly.pdf?hsLang=en",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "honeywell-firefighter-glove-care",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Emergency operations gloves (NFPA 1971, 1951, 1992, 1999)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Honeywell's glove guide (copyright 2018) says to inspect firefighting gloves before first use and after every use, with advanced inspection and cleaning at least every 12 months; wash by hand only with pH 6.0 to 10.5 detergent at 105 F or less, no chlorine bleach, solvents or dry cleaning; storage life is 5 years unused, and gloves come out of service if the wearer's hands are burned or injured.",
+   "source_label": "Honeywell user guide (copyright 2018)",
+   "source_url": "https://automation.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-glove-user-guide.pdf",
+   "source_date": "Copyright 2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "akron-brass-aquastream-nozzle-ratings",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Akron Brass Company",
+   "model": "Style 4450 and 4452 AquaStream nozzles",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Akron Brass AquaStream nozzles (Style 4450 and 4452, rev 7/2021) are for fire fighting use only, rated to 200 psi, with flow set by baffle head spacers at 300, 500, 700 or 750 GPM; drain after use to prevent freeze damage and lubricate the pattern sleeve at least yearly.",
+   "source_label": "Akron Brass instructions (07/2021)",
+   "source_url": "https://media.idexcorp.com/m/9a949323ce314bff/original/Style-4450-4452-Operating-Instructions.pdf",
+   "source_date": "07/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "akron-brass-5075-akromatic-ratings",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Akron Brass Company",
+   "model": "Akromatic Electric Style 5075 flat fog nozzle",
+   "model_years": null,
+   "kind": "component",
+   "fact": "The Akron Brass Akromatic Electric Style 5075 nozzle (rev 6/18) flows 250 to 750 or 250 to 1,000 GPM at about 80 psi, is rated to 200 psi, needs at least 11.5 V and up to 3 A, and its mount must take up to 500 lb of reaction force; it is not for electrical fires.",
+   "source_label": "Akron Brass instructions (06/2018)",
+   "source_url": "https://media.idexcorp.com/m/ddf3099fea4aa123/original/Style-5075-Operating-Instructions.pdf",
+   "source_date": "06/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "tft-av5nj-hydrant-valve-care",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Task Force Tips",
+   "model": "2.5 in hydrant valve AV5NJ-NJ and slow close AV5NJ-NJ-SC",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Task Force Tips' 2.5 in hydrant valves (AV5NJ-NJ and slow close AV5NJ-NJ-SC, LIA-355 Rev09, Oct 20, 2025) are rated to 300 psi working pressure; check operation before each use, rinse after each use, clean and inspect at least quarterly, and service test at least yearly per NFPA 1930.",
+   "source_label": "Task Force Tips manual (10/20/2025)",
+   "source_url": "https://webdataapi.tft.com/documents/lia-355_09.pdf",
+   "source_date": "2025-10-20",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "newmar-26v273-occc-label-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Newmar",
+   "model": "Freedom Aire, 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Newmar recall 26V-273 (Apr 29, 2026) covers 2026 Freedom Aire recreational vehicles whose yellow occupant and cargo carrying capacity (OCCC) label shows a wrong cargo value, which could lead owners to overload tires or axles; Newmar replaces the label with a corrected one.",
+   "source_label": "NHTSA Part 573 report 26V-273 (04/29/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V273-6691.pdf",
+   "source_date": "2026-04-29",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "newmar-26v107-hydronic-heat-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Newmar",
+   "model": "Freedom Aire, 2026 (Elwell Timberline hydronic heating)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Newmar recall 26V-107 (Feb 24, 2026) covers 2026 Freedom Aire recreational vehicles whose Elwell Timberline hydronic heater was wired to constant 12V power, so it can turn on by itself and give off exhaust if the coach is stored indoors; Newmar rewires it to the battery disconnect side.",
+   "source_label": "NHTSA Part 573 report 26V-107 (02/24/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V107-4380.pdf",
+   "source_date": "2026-02-24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "newmar-26v015-tank-pad-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Newmar",
+   "model": "Freedom Aire, 2026 (ThermaHeat tank pad 310043-AA)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Newmar recall 26V-015 (Jan 16, 2026) covers 2026 Freedom Aire recreational vehicles with ThermaHeat tank heating pads (Newmar part 310043-AA) that can have high resistance at the neutral terminal and overheat; Newmar replaces the pad with another brand.",
+   "source_label": "NHTSA Part 573 report 26V-015 (01/16/2026)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V015-2359.pdf",
+   "source_date": "2026-01-16",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "tesla-cybercab-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Cybercab, 2026 and later",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Tesla's Cybercab guide (version 003, Nov 20, 2026) puts the primary cut loop under the hood on the passenger side and a second one behind the right B-pillar trim; also double cut the 48V negative cable and wait 2 minutes. A battery fire may need 3,000 to 8,000 gallons of water, with no foam, and the car needs all four wheels off the ground for towing.",
+   "source_label": "Tesla emergency response guide (11/20/2026)",
+   "source_url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2026-cybercab-Emergency-Response-Guide.pdf",
+   "source_date": "2026-11-20",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "honda-cr-v-efcev-hv-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Honda",
+   "model": "CR-V e:FCEV fuel cell electric vehicle, 2025 to 2026",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Honda's CR-V e:FCEV guide (version 3, copyright 2026) says to hold the POWER button 3 seconds to shut down, or cut the 12V negative cable and the PCU cable inside the marked engine bay cut zone; allow 3 minutes for airbags and about 5 more for capacitors; hydrogen tank relief devices vent under the rear at about 230 F.",
+   "source_label": "Honda emergency response guide (copyright 2026)",
+   "source_url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG26365.pdf",
+   "source_date": "Copyright 2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }
