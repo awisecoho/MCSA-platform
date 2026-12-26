@@ -22718,6 +22718,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Heil operation manual (September 2024) for the NYC Half/Pack front end loader refuse body, with serial plates, decals, daily checks and cold weather steps. Its decals carry city sanitation markings, but the manual does not name the buyer."
+  },
+  {
+   "slug": "nissan-26v526-altima-airbag-bolts",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Airbags and restraints",
+   "maker": "Nissan",
+   "models": "Altima, 2025",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V526 (Nissan): Altima passenger and knee airbag mounting bolts",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V526-2061.pdf",
+   "source_date": "08/12/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Nissan defect report to NHTSA for 2025 Altima passenger cars built with the wrong mounting bolts on the passenger airbag and passenger knee airbag modules, which may not meet FMVSS 208."
+  },
+  {
+   "slug": "nissan-26v023-door-striker",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Nissan",
+   "models": "Altima and Sentra, 2025 (passenger cars in this report)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V023 (Nissan): front and rear door striker weld",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V023-1627.pdf",
+   "source_date": "01/20/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Nissan defect report to NHTSA for door strikers with a weak weld on the wire loop. It lists the 2025 Altima and Sentra as passenger cars and also covers the 2026 Kicks and 2025 to 2026 Frontier, which it types as other vehicle classes."
+  },
+  {
+   "slug": "nissan-26v410-sentra-drive-shaft",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Nissan",
+   "models": "Sentra, 2025",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V410 (Nissan): Sentra front left drive shaft seating in the CVT",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V410-8978.pdf",
+   "source_date": "06/26/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Nissan defect report to NHTSA for 2025 Sentra passenger cars whose front left-hand drive shaft may not be fully seated in the CVT because of a supplier tooling error."
+  },
+  {
+   "slug": "hyundai-26v308-elantra-hybrid-hpcu",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Vehicle",
+   "maker": "Hyundai",
+   "models": "Elantra Hybrid, 2024 to 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V308 (Hyundai): Elantra Hybrid power control unit MOSFET overheating",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V308-8651.pdf",
+   "source_date": "05/15/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hyundai defect report to NHTSA for 2024 to 2026 Elantra Hybrid passenger cars whose Hybrid Power Control Unit has a MOSFET that can overheat under high electrical load."
+  },
+  {
+   "slug": "nissan-26v145-front-seat-hook-bracket",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "component": "Airbags and restraints",
+   "maker": "Nissan",
+   "models": "Kicks and Sentra, 2026 (typed as passenger cars in this report)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V145 (Nissan): front seat recliner hook bracket weld",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V145-9802.pdf",
+   "source_date": "03/13/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Nissan defect report to NHTSA for 2026 Kicks and Sentra front seats with a weak laser weld on the recliner hook bracket, which may not meet the FMVSS rules on seat adjustment, belt anchorages and head restraints."
   }
  ]
 }

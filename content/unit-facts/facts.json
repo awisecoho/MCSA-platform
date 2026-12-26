@@ -23021,6 +23021,81 @@
    "source_url": "https://support.terexesg.com/wp-content/uploads/2024/10/TP1NYCHP-OM-0924.pdf",
    "source_date": "09/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "nissan-26v526-airbag-bolts",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Nissan",
+   "model": "Altima, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Nissan recall 26V526 (August 2026) covers 2025 Altima passenger cars whose passenger airbag and passenger knee airbag modules may have the wrong mounting bolts, so a module could shift or deploy improperly; the fix replaces the four bolts with the correct ones.",
+   "source_label": "NHTSA recall report 26V526",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V526-2061.pdf",
+   "source_date": "08/12/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "nissan-26v023-door-striker-weld",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Nissan",
+   "model": "Altima and Sentra, 2025 (passenger cars in this report)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Nissan recall 26V023 (January 2026) covers 2025 Altima and Sentra passenger cars whose front and rear door striker loops can crack from a weak supplier weld, so the door may not stay latched; a rattle can be an early sign, and the fix replaces the strikers.",
+   "source_label": "NHTSA recall report 26V023",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V023-1627.pdf",
+   "source_date": "01/20/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "nissan-26v410-sentra-drive-shaft",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Nissan",
+   "model": "Sentra, 2025",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Nissan recall 26V410 (June 2026) covers 2025 Sentra passenger cars whose front left drive shaft may not be fully seated in the CVT and can pull out, causing sudden loss of drive; signs can include a fluid leak, jerking and a warning light. Dealers inspect it and replace the drive shaft and CVT if needed.",
+   "source_label": "NHTSA recall report 26V410",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V410-8978.pdf",
+   "source_date": "06/26/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hyundai-26v308-elantra-hev-hpcu",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Hyundai",
+   "model": "Elantra Hybrid, 2024 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Hyundai recall 26V308 (May 2026) covers 2024 to 2026 Elantra Hybrid passenger cars whose Hybrid Power Control Unit MOSFET can overheat, causing a no-start or reduced-power mode with the warning light on and, in limited cases, a fire risk; the fix is an HPCU software update.",
+   "source_label": "NHTSA recall report 26V308",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V308-8651.pdf",
+   "source_date": "05/15/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "nissan-26v145-seat-bracket-weld",
+   "unit_types": [
+    "passenger-car"
+   ],
+   "builder": "Nissan",
+   "model": "Kicks and Sentra, 2026 (typed as passenger cars in this report)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Nissan recall 26V145 (March 2026) covers 2026 Kicks and Sentra whose front seat recliner hook bracket may have a weak weld and detach, raising injury risk in a crash; an odd noise when reclining can be a sign, and the fix replaces the front seat assembly.",
+   "source_label": "NHTSA recall report 26V145",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V145-9802.pdf",
+   "source_date": "03/13/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }
