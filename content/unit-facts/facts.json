@@ -22991,6 +22991,36 @@
    "source_url": "https://support.terexesg.com/wp-content/uploads/2026/06/TP1HPCBP-OM-0526.pdf",
    "source_date": "05/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "heil-asl-serial-plates",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil Environmental",
+   "model": "Automated side loader, Eject and Service Hoist models, Python Lift and CNG options (model 612-nnn-nnnn)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's automated side loader manual (April 2021) says the body serial plate is on the street side of the body and the loader serial plate is on the loader arm; model numbers read 612-nnn-nnnn, and it lists Shell Tellus S2 VX 32 hydraulic oil with the air regulator set to 90 psi.",
+   "source_label": "Heil TP1C-OSM-0421",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2020/06/TP1C-OSM-0421.pdf",
+   "source_date": "04/2021",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "heil-nyc-half-pack-date-code",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Heil Environmental",
+   "model": "NYC Half/Pack front loader: Standard, Freedom and Sierra (24AB series 301 to 325 and 401 to 417)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Heil's NYC Half/Pack manual (September 2024) says serial plates are on the street side of the body and the tailgate; the plate gives model 612-nnnn, the serial number, body size in cubic yards and a build date code, where J078 means 2018, day 78.",
+   "source_label": "Heil TP1NYCHP-OM-0924",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2024/10/TP1NYCHP-OM-0924.pdf",
+   "source_date": "09/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }

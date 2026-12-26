@@ -22686,6 +22686,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Terex Environmental Solutions operation manual (May 2026) for the Heil Half/Pack front end loader refuse body, with the serial plate, decals, daily checks and lube schedule."
+  },
+  {
+   "slug": "heil-automated-side-loader-osm-0421",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Lift arm or cart tipper",
+   "maker": "Heil Environmental",
+   "models": "Automated side loader, Eject and Service Hoist models, Python Lift and CNG options (model 612-nnn-nnnn)",
+   "resource_kind": "manual",
+   "title": "Heil automated side loader operation and service manual TP1C-OSM-0421",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2020/06/TP1C-OSM-0421.pdf",
+   "source_date": "04/2021",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Heil operation and service manual (April 2021) for its automated side loader refuse bodies, with serial plates, daily checklist, fluids and preventive maintenance charts."
+  },
+  {
+   "slug": "heil-nyc-half-pack-om-0924",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Heil Environmental",
+   "models": "NYC Half/Pack front loader: Standard, Freedom and Sierra (24AB series 301 to 325 and 401 to 417)",
+   "resource_kind": "manual",
+   "title": "Heil NYC Half/Pack operation manual TP1NYCHP-OM-0924",
+   "source_url": "https://support.terexesg.com/wp-content/uploads/2024/10/TP1NYCHP-OM-0924.pdf",
+   "source_date": "09/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Heil operation manual (September 2024) for the NYC Half/Pack front end loader refuse body, with serial plates, decals, daily checks and cold weather steps. Its decals carry city sanitation markings, but the manual does not name the buyer."
   }
  ]
 }
