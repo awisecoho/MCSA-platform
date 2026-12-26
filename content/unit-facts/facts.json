@@ -24776,6 +24776,21 @@
    "source_url": "https://ferno.com/getmedia/ff81c248-be48-4f3b-9f52-852a455206eb/UM_Viper-Loading-System-Rev-1_0723.pdf?ext=.pdf",
    "source_date": "07/2023",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-16v904-performance-load-bounce-back",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Performance-LOAD cot fastener, model 6392",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "In recall 16V-904, some cots may not fasten securely in the Stryker Performance-LOAD (model 6392) or may bounce back during loading, at the cot's foot end fastener and the unit's foot end interface. Until Stryker repairs the unit, users hold the release button while pushing the cot in and check that it is locked.",
+   "source_label": "Stryker 16V-904 field safety notice",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCRIT-16V904-6288.pdf",
+   "source_date": "11/08/2016",
+   "checked_on": "2026-12-26"
   }
  ]
 }

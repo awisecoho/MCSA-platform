@@ -24606,6 +24606,22 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Ferno installation guidelines and instructions for use for the VIPER Loading System, which loads and secures a stretcher inside a ground ambulance. Covers installation, compatibility, operation and the stretcher battery charging indicator."
+  },
+  {
+   "slug": "stryker-16v904-performance-load-foot-end",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Performance-LOAD cot fastener, model 6392",
+   "resource_kind": "service_bulletin",
+   "title": "Stryker urgent field safety notice, NHTSA recall 16V-904: Performance-LOAD foot end interface (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2016/RCRIT-16V904-6288.pdf",
+   "source_date": "11/08/2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker Medical field safety notice dated November 8, 2016, filed with NHTSA under recall 16V-904, for the Performance-LOAD cot fastener (model 6392) that secures compatible ambulance cots in a ground transport vehicle. Some cots may not fasten securely at the foot end; Stryker arranges a modification or repair of the Performance-LOAD unit."
   }
  ]
 }
