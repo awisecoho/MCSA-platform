@@ -19096,6 +19096,201 @@
    "source_url": "https://webapp1.sanantonio.gov/RFPFiles/RFO_5393_202403290524230.pdf",
    "source_date": "2024-02-23",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "curbtender-quantum-xl-specs",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Curbtender (Southeastern Equipment dealer copy)",
+   "model": "Quantum XL rear loader",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Curbtender Quantum XL rear-load refuse body comes in 16 or 20 cu yd, with a 15 to 18 second cycle, compaction up to 1,000 lb per cu yd and a swing panel packer that moves up to 9.5 cu yd per minute.",
+   "source_label": "Southeastern Equipment dealer page",
+   "source_url": "https://www.southeasternequip.com/new-equipment/quantum-xl",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "curbtender-haul-all-electric-quantum-build",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "builder": "Curbtender and Haul-All Equipment",
+   "model": "Quantum all-electric rear loader on BYD 6R chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The all-electric Curbtender and Haul-All Quantum is a 10 yd small rear loading refuse body on a BYD 6R chassis with iron phosphate batteries and regenerative braking.",
+   "source_label": "Recycling Product News, trade press (03/14/2018)",
+   "source_url": "https://www.recyclingproductnews.com/article/27780/curbtender-and-haul-all-introduce-first-of-its-kind-all-electric-rear-loader",
+   "source_date": "2018-03-14",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "super-products-camel-maxxx-1200-specs",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "builder": "Super Products",
+   "model": "Camel Maxxx 1200 sewer cleaner",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Super Products Camel Maxxx 1200 sewer cleaner carries 1,500 gallons of water and a 12 yd debris body, with hot shift blower control at the front station and a front hose reel that extends 18 in and turns 270 degrees.",
+   "source_label": "MSW Management, trade press (06/25/2018)",
+   "source_url": "https://www.mswmag.com/g/product-news/2018/06/super-products-camel-maxxx-1200-sewer-cleaner",
+   "source_date": "2018-06-25",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-indianapolis-fd-rescue-33934-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Velocity walk-in rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Indianapolis Fire Department Pierce walk-in rescue, job 33934 delivered April 13, 2020, is on a Velocity chassis with a 525 hp Detroit DD13, TAK-4 front suspension and a 30 kW Harrison hydraulic generator.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/indianapolis-fire-department-rescue-33934",
+   "source_date": "2020-04-13",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-woburn-fd-rescue-36343-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Freightliner walk-in rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Woburn Fire Department Pierce walk-in rescue, listed as job 36343 and delivered August 2, 2022, is on a Freightliner chassis with a 400 hp Cummins L9 and a 25 kW Onan PTO generator.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/woburn-fire-department-rescue-36347",
+   "source_date": "2022-08-02",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-commack-fd-rescue-31192-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Velocity walk-in rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Commack Fire Department Pierce walk-in rescue, job 31192 delivered January 29, 2018, is on a Velocity chassis with a 505 hp Detroit DD13 and a 30 kW Onan PTO generator.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/commack-fire-department-rescue-31192",
+   "source_date": "2018-01-29",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-wichita-fd-rescue-33304-build",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Velocity walk-in rescue",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Wichita Fire Department Pierce walk-in rescue, job 33304 delivered December 31, 2019, is on a Velocity chassis with a 600 hp Cummins X15 and a 20 kW generator.",
+   "source_label": "Pierce new deliveries page",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/wichita-fire-department-rescue-33304",
+   "source_date": "2019-12-31",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-walk-in-rescue-range",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Heavy-duty walk-in rescue on Enforcer, Impel and Velocity",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce builds its walk-in rescue on Enforcer, Impel and Velocity custom chassis, with aluminum or 304L stainless bodies from 14 ft single axle to 26 ft tandem axle and 97 to 106 in tall.",
+   "source_label": "Pierce walk-in rescue page",
+   "source_url": "https://www.piercemfg.com/trucks/rescues/walk-in-rescue",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-non-walk-in-rescue-range",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Heavy-duty non-walk-in rescue on Enforcer, Impel and Velocity",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce builds its non-walk-in rescue on Enforcer, Impel and Velocity custom chassis, 14 to 26 ft long, 96 in wide (28 in deep compartments) or 100 in wide (30 in deep) and 90 to 106 in tall, in aluminum or 304L stainless.",
+   "source_label": "Pierce non-walk-in rescue page",
+   "source_url": "https://www.piercemfg.com/trucks/rescues/non-walk-in-rescue",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "pierce-combination-rescue-range",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Pierce Manufacturing",
+   "model": "Combination rescue on Enforcer, Impel and Velocity",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Pierce builds its combination rescue on Enforcer, Impel and Velocity custom chassis, 14 to 26 ft long and 97 to 106 in tall in aluminum or 304L stainless, with PUC pump and HERCULES CAFS or Husky foam options.",
+   "source_label": "Pierce combination rescue page",
+   "source_url": "https://www.piercemfg.com/trucks/rescues/combination-rescue",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "kme-rescue-lineup",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "KME",
+   "model": "Combination, walk-around and walk-in rescues",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "KME offers combination, walk-around and walk-in rescues on its Predator, Panther, Severe Service and FC-94 chassis. The combination rescue also fits Freightliner, Kenworth and International commercial chassis.",
+   "source_label": "KME rescue page",
+   "source_url": "https://kmefire.com//rescue/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "rosenbauer-rescues-overview",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "Rosenbauer America",
+   "model": "Walk-around and walk-in rescues on Commander, Warrior and General chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Rosenbauer builds walk-around and walk-in rescues in steel or aluminum on its Commander, Warrior and General custom chassis or major commercial chassis, with compartments up to 72 in tall.",
+   "source_label": "Rosenbauer rescues page",
+   "source_url": "https://rosenbaueramerica.com/?p=7905",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mcfrs-4-guys-rescue-engine-2020",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "builder": "4-Guys (Montgomery County Fire and Rescue sheet)",
+   "model": "2020 4-Guys rescue engine",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2020 4-Guys rescue engine on the Montgomery County MD sheet is 38 ft 3 in long, weighs 62,800 lb and carries a 1,500 gpm pump, 1,500 gal of water, a 13 kW generator, hydraulic rescue tools and a 10,000 lb winch.",
+   "source_label": "Montgomery County Fire and Rescue apparatus sheet (Spring 2023)",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/apparatus/apparatus-specification-sheet-2023.pdf",
+   "source_date": "Spring 2023",
+   "checked_on": "2026-12-26"
   }
  ]
 }

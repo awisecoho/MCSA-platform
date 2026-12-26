@@ -18485,6 +18485,214 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "City of San Antonio bid tabulation opened 02/23/2024 for automated side loader refuse trucks. Chassis, body, engine, transmission and warranty terms. Prices left out."
+  },
+  {
+   "slug": "curbtender-quantum-xl-southeastern-dealer",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Curbtender (Southeastern Equipment dealer copy)",
+   "models": "Quantum XL rear loader",
+   "resource_kind": "product_page",
+   "title": "Curbtender Quantum XL rear loader (Southeastern Equipment dealer page)",
+   "source_url": "https://www.southeasternequip.com/new-equipment/quantum-xl",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Southeastern Equipment Company dealer page for the Curbtender Quantum XL rear-load refuse body. Capacity, cycle time, compaction and the swing panel packer."
+  },
+  {
+   "slug": "curbtender-haul-all-electric-quantum-rpn-2018",
+   "unit_types": [
+    "refuse-truck"
+   ],
+   "component": "Packer body",
+   "maker": "Curbtender and Haul-All Equipment",
+   "models": "Quantum all-electric rear loader on BYD 6R chassis",
+   "resource_kind": "product_page",
+   "title": "Curbtender and Haul-All all-electric rear loader (Recycling Product News, trade press)",
+   "source_url": "https://www.recyclingproductnews.com/article/27780/curbtender-and-haul-all-introduce-first-of-its-kind-all-electric-rear-loader",
+   "source_date": "2018-03-14",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press article on the all-electric Quantum small rear loading refuse collection body from Curbtender and Haul-All, mounted on a BYD chassis."
+  },
+  {
+   "slug": "super-products-camel-maxxx-1200-msw-2018",
+   "unit_types": [
+    "sewer-truck"
+   ],
+   "component": "Debris body",
+   "maker": "Super Products",
+   "models": "Camel Maxxx 1200 sewer cleaner",
+   "resource_kind": "product_page",
+   "title": "Super Products Camel Maxxx 1200 sewer cleaner (MSW Management, trade press)",
+   "source_url": "https://www.mswmag.com/g/product-news/2018/06/super-products-camel-maxxx-1200-sewer-cleaner",
+   "source_date": "2018-06-25",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Trade press product note on the Camel Maxxx 1200 sewer cleaner: water and debris capacity, front controls, blower control and hose reel."
+  },
+  {
+   "slug": "pierce-indianapolis-fd-rescue-33934",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Velocity walk-in rescue",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Indianapolis Fire Department walk-in rescue",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/indianapolis-fire-department-rescue-33934",
+   "source_date": "2020-04-13",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Indianapolis Fire Department walk-in rescue. Chassis, engine, generator, job number and delivery date."
+  },
+  {
+   "slug": "pierce-woburn-fd-rescue-36343",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Freightliner walk-in rescue",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Woburn Fire Department walk-in rescue",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/woburn-fire-department-rescue-36347",
+   "source_date": "2022-08-02",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Woburn Fire Department walk-in rescue. Chassis, engine, generator, job number and delivery date."
+  },
+  {
+   "slug": "pierce-commack-fd-rescue-31192",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Velocity walk-in rescue",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Commack Fire Department walk-in rescue",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/commack-fire-department-rescue-31192",
+   "source_date": "2018-01-29",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Commack Fire Department walk-in rescue. Chassis, engine, generator, job number and delivery date."
+  },
+  {
+   "slug": "pierce-wichita-fd-rescue-33304",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Velocity walk-in rescue",
+   "resource_kind": "product_page",
+   "title": "Pierce new delivery: Wichita Fire Department walk-in rescue",
+   "source_url": "https://www.piercemfg.com/customers/new-deliveries/wichita-fire-department-rescue-33304",
+   "source_date": "2019-12-31",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce Manufacturing delivery page for the Wichita Fire Department walk-in rescue. Chassis, engine, generator, job number and delivery date."
+  },
+  {
+   "slug": "pierce-walk-in-rescue-product-page",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Heavy-duty walk-in rescue on Enforcer, Impel and Velocity",
+   "resource_kind": "product_page",
+   "title": "Pierce heavy-duty walk-in rescue product page",
+   "source_url": "https://www.piercemfg.com/trucks/rescues/walk-in-rescue",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce product page for its walk-in rescue: custom chassis, body lengths and heights, materials and options."
+  },
+  {
+   "slug": "pierce-non-walk-in-rescue-product-page",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Heavy-duty non-walk-in rescue on Enforcer, Impel and Velocity",
+   "resource_kind": "product_page",
+   "title": "Pierce heavy-duty non-walk-in rescue product page",
+   "source_url": "https://www.piercemfg.com/trucks/rescues/non-walk-in-rescue",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce product page for its non-walk-in rescue: custom chassis, body sizes, materials and foam options."
+  },
+  {
+   "slug": "pierce-combination-rescue-product-page",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Pierce Manufacturing",
+   "models": "Combination rescue on Enforcer, Impel and Velocity",
+   "resource_kind": "product_page",
+   "title": "Pierce combination rescue product page",
+   "source_url": "https://www.piercemfg.com/trucks/rescues/combination-rescue",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Pierce product page for its combination rescue: custom chassis, body sizes, materials, foam and pump options, and roof access choices."
+  },
+  {
+   "slug": "kme-rescue-lineup-page",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "KME",
+   "models": "Combination, walk-around and walk-in rescues",
+   "resource_kind": "product_page",
+   "title": "KME rescue lineup page",
+   "source_url": "https://kmefire.com//rescue/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "KME page comparing its combination, walk-around and walk-in rescues by chassis, material and width."
+  },
+  {
+   "slug": "rosenbauer-rescues-page",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "Rosenbauer America",
+   "models": "Walk-around and walk-in rescues on Commander, Warrior and General chassis",
+   "resource_kind": "product_page",
+   "title": "Rosenbauer rescues page",
+   "source_url": "https://rosenbaueramerica.com/?p=7905",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Rosenbauer America overview page for its rescues: custom chassis names, body types, materials and compartment heights."
+  },
+  {
+   "slug": "mcfrs-apparatus-spec-sheet-2023",
+   "unit_types": [
+    "rescue-truck"
+   ],
+   "component": "Rescue body",
+   "maker": "4-Guys (Montgomery County Fire and Rescue sheet)",
+   "models": "2020 4-Guys rescue engine",
+   "resource_kind": "spec_guide",
+   "title": "Montgomery County Fire and Rescue Service apparatus specification sheet, Spring 2023",
+   "source_url": "https://www.montgomerycountymd.gov/frs-ql/Resources/Files/apparatus/apparatus-specification-sheet-2023.pdf",
+   "source_date": "Spring 2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Montgomery County MD apparatus sheet with length, weight, pump, water and key equipment for each unit, including rescue engines and the rescue squad."
   }
  ]
 }
