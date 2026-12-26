@@ -24142,6 +24142,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "SAF-Holland service bulletin XL-FW20230SB-en-US Rev A, dated November 5, 2024, with cold weather inspection and maintenance tips for Holland fifth wheels on tractors, naming the FW35 and FW33 series."
+  },
+  {
+   "slug": "thomas-26v407-hdx2-efx2-entrance-door",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Doors",
+   "maker": "Thomas Built Buses",
+   "models": "Saf-T-Liner HDX 2 and Saf-T-Liner EFX 2, 2026 to 2027 (battery-operated entrance door solenoid)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall report 26V407 (DTNA F1035): Thomas Saf-T-Liner HDX 2 and EFX 2 entrance door",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V407-9138.pdf",
+   "source_date": "06/26/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "NHTSA Part 573 recall report 26V407 from Daimler Trucks North America (recall F1035), submitted June 26, 2026, product type school bus. Counts and owner parking advice are left out."
+  },
+  {
+   "slug": "carrier-20x-35x-operator-62-10892",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Carrier Transicold",
+   "models": "20X and 35X road-only truck refrigeration units with Cab Command controller",
+   "resource_kind": "manual",
+   "title": "Carrier Transicold operator's manual 62-10892 Rev B: 20X and 35X truck refrigeration units",
+   "source_url": "https://locator.ttdealers.carrier.com/upload/62-10892_B.pdf",
+   "source_date": "03/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Carrier Transicold operator's manual 62-10892 Rev B, March 2018, for the 20X and 35X road-only truck refrigeration units with the Cab Command controller, hosted on Carrier's dealer site. Covers the nameplate, refrigerant, controls, defrost, pre-trip checks and service intervals."
+  },
+  {
+   "slug": "thermo-king-ut-1280-operator-manual",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Thermo King",
+   "models": "UT-1280 two-piece undermount truck refrigeration unit with SR-3 Truck HMI",
+   "resource_kind": "manual",
+   "title": "Thermo King UT-1280 operator's manual, truck edition (TK 56373-1-OP)",
+   "source_url": "https://www.thermoking.com/content/dam/thermoking/documents/technical-literature/56373-1-OP-UT-1280-operators-manual.pdf",
+   "source_date": "10/2016",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Thermo King operator's manual TK 56373-1-OP Rev 0, October 2016, truck edition, for the UT-1280 two-piece undermount truck refrigeration unit with the SR-3 controller. Covers the serial plate, refrigerant charge, pretrip test, maintenance schedule and electric standby hazards."
   }
  ]
 }

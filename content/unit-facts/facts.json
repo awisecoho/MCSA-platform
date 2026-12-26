@@ -24341,6 +24341,51 @@
    "source_url": "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-FW20230SB-en-US%20Rev%20A_Service%20Bulletin_Holland%20Fifth%20Wheel_Winterization.pdf",
    "source_date": "11/05/2024",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "thomas-26v407-door-relay",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "Thomas Built Buses",
+   "model": "Saf-T-Liner HDX 2 and Saf-T-Liner EFX 2, 2026 to 2027 (battery-operated entrance door solenoid)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Thomas recall 26V407 says 2026 to 2027 Saf-T-Liner HDX 2 and EFX 2 school buses with a battery-operated entrance door solenoid can have a time-delay relay that needs a momentary signal while the door switch gives a maintained one, so the door may not respond; dealers rewire the door system.",
+   "source_label": "NHTSA recall report 26V407",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V407-9138.pdf",
+   "source_date": "06/26/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "carrier-20x-35x-refrigerant-charge",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Carrier Transicold",
+   "model": "20X and 35X road-only truck refrigeration units with Cab Command controller",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Carrier's 20X and 35X manual says the unit nameplate shows model, serial number, refrigerant charge and in-service date; both run R-404A, with 3.1 lb in the 20X and 3.3 lb in the 35X, and manual defrost works only when the box is 40 F or colder.",
+   "source_label": "Carrier manual 62-10892 Rev B",
+   "source_url": "https://locator.ttdealers.carrier.com/upload/62-10892_B.pdf",
+   "source_date": "03/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "thermo-king-ut-1280-undermount",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Thermo King",
+   "model": "UT-1280 two-piece undermount truck refrigeration unit with SR-3 Truck HMI",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Thermo King's UT-1280 manual describes a two-piece unit with the condenser mounted under the truck and the evaporator inside the body, charged with about 9.9 lb of R-404A, and says units with electric standby carry a high-voltage hazard.",
+   "source_label": "Thermo King manual TK 56373-1-OP",
+   "source_url": "https://www.thermoking.com/content/dam/thermoking/documents/technical-literature/56373-1-OP-UT-1280-operators-manual.pdf",
+   "source_date": "10/2016",
+   "checked_on": "2026-12-26"
   }
  ]
 }
