@@ -24254,6 +24254,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "McNeilus remedy bulletin VSR-TSB-014 for NHTSA campaign 15V720, December 2015, on front end loader refuse trucks shipped March 2, 2012 through October 14, 2015 with the optional hydraulic pressure test port tube. Covers the failure mode and the remove-and-cap repair."
+  },
+  {
+   "slug": "cat-blog-maintain-steel-tracks",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "component": "Undercarriage",
+   "maker": "Caterpillar",
+   "models": "Cat machines with steel tracks (dozers and other track machines)",
+   "resource_kind": "product_page",
+   "title": "Caterpillar: How to Maintain Cat Steel Tracks",
+   "source_url": "https://www.cat.com/en_US/blog/maintain-cat-steel-tracks.html",
+   "source_date": "11/18/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Caterpillar how-to article, published November 18, 2024, on steel track care: measuring sag with a string line, adjusting tension, cleaning and inspection. It sends readers to each machine's Operation and Maintenance Manual for the tension range."
+  },
+  {
+   "slug": "tn-swc226-winter-road-equipment-specs",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "component": "Underbody scraper",
+   "maker": "State of Tennessee (Central Procurement Office)",
+   "models": "Statewide Contract 226 winter road maintenance equipment: truck front plows, underbody scraper blades, spreaders and brine systems",
+   "resource_kind": "spec_guide",
+   "title": "Tennessee Statewide Contract 226 winter road maintenance equipment specifications (Attachment B)",
+   "source_url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/rfi-updates/32110-13666-/Attachment_B_-_SWC226_Specs.pdf",
+   "source_date": "05/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Tennessee Central Procurement Office Attachment B specifications summary for Statewide Contract 226, winter road maintenance equipment, with sections revised as late as May 2025. Covers heavy truck front snowplows, underbody scraper blades, tailgate and V-box spreaders, pumps and brine systems, naming acceptable brands."
   }
  ]
 }

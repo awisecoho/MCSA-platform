@@ -24446,6 +24446,36 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2015/RCRIT-15V720-5662.pdf",
    "source_date": "12/2015",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cat-steel-track-sag-check",
+   "unit_types": [
+    "heavy-equipment"
+   ],
+   "builder": "Caterpillar",
+   "model": "Cat machines with steel tracks (dozers and other track machines)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Caterpillar says to check steel track sag by stretching a string over the grousers from sprocket to front idler and measuring down to the grouser (averaging two readings on machines with carrier rollers), add grease to tighten, open the relief valve to loosen, and take the range from the machine's manual.",
+   "source_label": "Cat steel track care article",
+   "source_url": "https://www.cat.com/en_US/blog/maintain-cat-steel-tracks.html",
+   "source_date": "11/18/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "tn-swc226-underbody-blades",
+   "unit_types": [
+    "plow-truck"
+   ],
+   "builder": "State of Tennessee (Central Procurement Office)",
+   "model": "Statewide Contract 226 winter road maintenance equipment: truck front plows, underbody scraper blades, spreaders and brine systems",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Tennessee's SWC 226 specs list carbide-insert underbody scraper blades in 3 ft and 4 ft lengths (7/8 in by 5 in, Chemung or Valk or equal) and ceramic-insert underbody plow blades in rubber (Kuper Kombi or Joma or equal).",
+   "source_label": "Tennessee SWC 226 specifications",
+   "source_url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/rfi-updates/32110-13666-/Attachment_B_-_SWC226_Specs.pdf",
+   "source_date": "05/2025",
+   "checked_on": "2026-12-26"
   }
  ]
 }
