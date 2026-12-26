@@ -24386,6 +24386,36 @@
    "source_url": "https://www.thermoking.com/content/dam/thermoking/documents/technical-literature/56373-1-OP-UT-1280-operators-manual.pdf",
    "source_date": "10/2016",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "elgin-crosswind-water-system",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "builder": "Elgin Sweeper Company",
+   "model": "Crosswind four-wheel regenerative air sweeper with John Deere 4045T auxiliary engine",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Elgin's Crosswind spec sheet lists a 240 gal polyethylene water tank, 16 spray nozzles (21 with the optional center broom) and a run-dry diaphragm pump rated 8 GPM at 40 PSI, with a John Deere 4045T auxiliary engine and an 8 cu yd hopper.",
+   "source_label": "Elgin Crosswind spec sheet",
+   "source_url": "https://haaker.com/wp-content/uploads/2022/12/Elgin-Crosswind-Spec-Sheet.pdf",
+   "source_date": "04/2019",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "braun-vl917-capacity-id-tags",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "The Braun Corporation",
+   "model": "VL917 Vista Series wheelchair lift (including VL917IB)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Braun's VL917 Vista manual says a plastic ID tag is on the pump side vertical arm and a metal ID tag is on the opposite pump side tower; the lift is rated for 800 lb and has a hand pump for manual backup.",
+   "source_label": "Braun VL917 operator manual, NHTSA file",
+   "source_url": "https://static.nhtsa.gov/odi/inv/2011/INOT-PE11030-53670P.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

@@ -24190,6 +24190,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Thermo King operator's manual TK 56373-1-OP Rev 0, October 2016, truck edition, for the UT-1280 two-piece undermount truck refrigeration unit with the SR-3 controller. Covers the serial plate, refrigerant charge, pretrip test, maintenance schedule and electric standby hazards."
+  },
+  {
+   "slug": "elgin-crosswind-4-wheel-spec-sheet-0419",
+   "unit_types": [
+    "street-sweeper"
+   ],
+   "component": "Water system",
+   "maker": "Elgin Sweeper Company",
+   "models": "Crosswind four-wheel regenerative air sweeper with John Deere 4045T auxiliary engine",
+   "resource_kind": "spec_guide",
+   "title": "Elgin Crosswind four-wheel regenerative air sweeper spec sheet (effective 4/19, dealer copy)",
+   "source_url": "https://haaker.com/wp-content/uploads/2022/12/Elgin-Crosswind-Spec-Sheet.pdf",
+   "source_date": "04/2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Elgin Sweeper Company spec sheet for the Crosswind four-wheel regenerative air sweeper, effective April 2019 (P/N 0705299-O), hosted by dealer Haaker Equipment. Covers the water system, auxiliary engine, hopper and brooms."
+  },
+  {
+   "slug": "braun-vl917-vista-lift-operator-manual",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Wheelchair lift",
+   "maker": "The Braun Corporation",
+   "models": "VL917 Vista Series wheelchair lift (including VL917IB)",
+   "resource_kind": "manual",
+   "title": "Braun VL917 Vista Series wheelchair lift operator's manual (NHTSA investigation file copy)",
+   "source_url": "https://static.nhtsa.gov/odi/inv/2011/INOT-PE11030-53670P.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Braun operator's manual for the VL917 Vista Series wheelchair lift, filed in NHTSA investigation PE11-030. It states the lift conforms to the National Standards for School Buses in effect when built, and covers operation, the hand-pump manual backup, ID tags and preventive maintenance. The manual shows a month but no year."
   }
  ]
 }
