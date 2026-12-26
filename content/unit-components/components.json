@@ -23070,6 +23070,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Wabtec product page for the Vapor OSSP electric outside sliding plug door for transit and shuttle buses, with the vDEC controller, sensitive edges and portal sizes."
+  },
+  {
+   "slug": "sutphen-slr108-manual-outriggers",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Sutphen",
+   "models": "SLR 108 rear-mount 108 ft aerial ladder",
+   "resource_kind": "manual",
+   "title": "Sutphen Model SLR 108 aerial ladder operator and maintenance manual, Rev. 3",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_slr108-rev.-3-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Sutphen operator and maintenance manual (Rev. 3, May 2024) for the SLR 108 rear-mount aerial ladder, covering stabilizer setup, short jacking, interlocks, tip load and the hydraulic system."
+  },
+  {
+   "slug": "sutphen-slr108-manual-hydraulics",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Aerial ladder or platform",
+   "maker": "Sutphen",
+   "models": "SLR 108 rear-mount 108 ft aerial ladder",
+   "resource_kind": "manual",
+   "title": "Sutphen SLR 108 aerial ladder manual: hydraulic system and maintenance",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_slr108-rev.-3-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Same Sutphen SLR 108 manual (Rev. 3, May 2024), listed here for its aerial hydraulic system and maintenance sections."
+  },
+  {
+   "slug": "sutphen-spi95-manual-outriggers",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "component": "Outriggers",
+   "maker": "Sutphen",
+   "models": "SPI 95 aerial platform, four-section tower",
+   "resource_kind": "manual",
+   "title": "Sutphen SPI 95 aerial platform operator and maintenance manual, Rev. 2",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_spi-95-rev.-2-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Sutphen operator and maintenance manual (Rev. 2, May 2024) for the SPI 95 aerial platform, covering outrigger setup, interlocks, short jacking, rated load and maintenance. It gives no tower length or outrigger spread figure."
+  },
+  {
+   "slug": "terex-utilities-hydraulic-oil-tech-tip",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Terex Utilities",
+   "models": "Bucket trucks and digger derricks (general)",
+   "resource_kind": "service_bulletin",
+   "title": "Terex Utilities: cleaning and replacing the oil in a hydraulic system (Tech Tips 196 and 197)",
+   "source_url": "https://terex.com/utilities/en/utility-pros/cleaning-and-replacing-the-oil-in-a-hydraulic-system",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Terex Utilities page on cleaning and replacing hydraulic oil in bucket trucks and digger derricks, pointing to Tech Tips 196 and 197. It gives no oil type or change interval and defers to the machine manuals."
+  },
+  {
+   "slug": "thermo-king-all-electric-bus-hvac",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "HVAC",
+   "maker": "Thermo King",
+   "models": "TE-Series (TE14, TE15), RLFE-Series and AMII E-Series electric bus HVAC",
+   "resource_kind": "product_page",
+   "title": "Thermo King all-electric bus HVAC systems (North America product page)",
+   "source_url": "https://www.thermoking.com/na/en/road/bus/all-electric-hvac.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Thermo King North America page for its all-electric bus HVAC lines for battery-electric, fuel cell and hybrid buses. It gives no cooling capacity or voltage; those are on the linked spec sheets."
   }
  ]
 }

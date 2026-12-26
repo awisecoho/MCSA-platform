@@ -23351,6 +23351,81 @@
    "source_url": "https://wabteccorp.com/transit-bus-OSSP-Electric-Outside-Sliding-Plug-Door",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-slr108-short-jack",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "SLR 108 rear-mount 108 ft aerial ladder",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Sutphen's SLR 108 manual (Rev. 3, May 2024) allows short jacking only with both stabilizers on one side fully extended and lowered, limits rotation to that side, requires pads under the outrigger feet (metal only under the rear jacks, a grounding point) and rates the tip at 500 lb with water or 750 lb without.",
+   "source_label": "Sutphen SLR 108 manual Rev. 3",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_slr108-rev.-3-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-slr108-hydraulic-oil",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "SLR 108 rear-mount 108 ft aerial ladder",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Sutphen's SLR 108 aerial ladder manual (Rev. 3, May 2024) lists a 50 gallon hydraulic reservoir filled with DexMerc oil filtered to ISO 22/18/13, changed every 500 operating hours or one year, whichever comes first.",
+   "source_label": "Sutphen SLR 108 manual Rev. 3",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_slr108-rev.-3-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "sutphen-spi95-level-limits",
+   "unit_types": [
+    "ladder-truck"
+   ],
+   "builder": "Sutphen",
+   "model": "SPI 95 aerial platform, four-section tower",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Sutphen's SPI 95 platform manual (Rev. 2, May 2024) requires setup on concrete, blacktop or gravel with pads under every outrigger foot, level within 5 degrees side to side and 10 degrees front to rear, and rates the platform at 1,000 lb, or 500 lb while flowing water or with a charged waterway.",
+   "source_label": "Sutphen SPI 95 manual Rev. 2",
+   "source_url": "https://sutphen.com/wp-content/uploads/2024/05/manual_spi-95-rev.-2-may-2024.pdf",
+   "source_date": "05/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "terex-utilities-hydraulic-filters",
+   "unit_types": [
+    "bucket-truck"
+   ],
+   "builder": "Terex Utilities",
+   "model": "Bucket trucks and digger derricks (general)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Terex Utilities says pilot and radio-controlled bucket trucks and digger derricks carry a high-pressure filter between the pump and controls and a return filter before the reservoir, that the high-pressure filter may bypass when oil is cold, and that a badly contaminated system may need full disassembly and flush.",
+   "source_label": "Terex Utilities hydraulic oil page",
+   "source_url": "https://terex.com/utilities/en/utility-pros/cleaning-and-replacing-the-oil-in-a-hydraulic-system",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "thermo-king-electric-bus-hvac-r407c",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "Thermo King",
+   "model": "TE-Series (TE14, TE15), RLFE-Series and AMII E-Series electric bus HVAC",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Thermo King lists three electric bus HVAC lines: the rear-mount TE-Series, the through-roof RLFE-Series and the low-profile rooftop AMII E-Series, all on R-407C with an integrated variable-speed electric compressor and the IntelligAIRE III controller.",
+   "source_label": "Thermo King NA electric bus HVAC page",
+   "source_url": "https://www.thermoking.com/na/en/road/bus/all-electric-hvac.html",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }
