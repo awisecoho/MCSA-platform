@@ -24992,6 +24992,51 @@
    "source_url": "https://www.clevelandohio.gov/sites/clevelandohio/files/fin/dps/bid/2026/554RFB2026.pdf",
    "source_date": "10/29/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "lippert-slimrack-override-torque",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Lippert",
+   "model": "SlimRack rack-and-pinion slide-out",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Lippert says to retract a SlimRack room with no power by unplugging and lifting out each motor from the vertical channel, pushing the room in evenly, then refitting the motors with the retaining screw torqued to 40 in-lbs and installing a transit bar before dealer service.",
+   "source_label": "Lippert SlimRack owner's manual",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Slide%20Room/Lippert%20-%20Slide%20Out%20Model%20Slim%20Rack%20Owner's%20Manual.pdf",
+   "source_date": "07/30/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "keystone-in-wall-rack-column-gap",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Keystone RV",
+   "model": "2022 Alpine, Arcadia, Avalanche, Cameo, Cougar, Fuzion, HC Montana, Hideout, Impact, Montana, Redwood, Springdale (Lippert In-Wall slide-out)",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Keystone and Lippert say after an In-Wall guide shoe rebuild the gear rack face to column edge should measure 2 1/2 inches at all four corners, taken at 6 inches of extension and at full extension (Lippert allows 2 3/8 to 2 5/8 inches).",
+   "source_label": "Keystone KSB-220630 and Lippert TSB 146-001-2022",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10224798-0001.pdf",
+   "source_date": "10/21/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ic-bus-26v168-emergency-door-epoxy",
+   "unit_types": [
+    "school-bus"
+   ],
+   "builder": "IC Bus",
+   "model": "IC Bus EVSB and CESB school buses, 2023 to 2027 (side emergency door joints)",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "International Motors says some 2023 to 2027 IC Bus EVSB and CESB school buses have side emergency door interior vertical joints missing epoxy, failing FMVSS 221 joint strength; the remedy is to inspect the joints and add screws where epoxy is missing.",
+   "source_label": "NHTSA recall 26V168",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V168-9565.pdf",
+   "source_date": "03/19/2026",
+   "checked_on": "2026-12-26"
   }
  ]
 }

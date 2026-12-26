@@ -24852,6 +24852,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "City of Cleveland, Ohio Division of Purchases and Supplies request for bids for street sweeper parts for its Streets Division, closing October 29, 2026: replacement tube brooms for Johnston and Elgin sweepers, listed by item number."
+  },
+  {
+   "slug": "lippert-slimrack-slide-out-owners-manual",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Slide-outs",
+   "maker": "Lippert",
+   "models": "SlimRack rack-and-pinion slide-out",
+   "resource_kind": "manual",
+   "title": "Lippert SlimRack Slide-Out Owner's Manual (CCD-0001459, Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Slide%20Room/Lippert%20-%20Slide%20Out%20Model%20Slim%20Rack%20Owner's%20Manual.pdf",
+   "source_date": "07/30/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Lippert SlimRack slide-out owner's manual, CCD-0001459 Rev 07.30.18, hosted on Forest River's component manual library: how the 12V gear motor and gear rack system works in an RV side wall, extend and retract steps, manual override with power off, gear rack upkeep and LED fault codes."
+  },
+  {
+   "slug": "keystone-ksb-220630-in-wall-guide-shoe",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Slide-outs",
+   "maker": "Keystone RV",
+   "models": "2022 Alpine, Arcadia, Avalanche, Cameo, Cougar, Fuzion, HC Montana, Hideout, Impact, Montana, Redwood, Springdale (Lippert In-Wall slide-out)",
+   "resource_kind": "service_bulletin",
+   "title": "Keystone RV KSB-220630 with Lippert TSB 146-001-2022: jammed In-Wall slide-out guide shoe repair (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10224798-0001.pdf",
+   "source_date": "10/21/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Keystone RV service bulletin KSB-220630 of October 21, 2022, filed with NHTSA, attaching Lippert TSB 146-001-2022 on jammed or inoperable In-Wall (Schwintek) slide-outs with inverted gear racks built around October 2021 to January 2022 in 2022 Keystone recreational vehicles: rebuild kits for both sides and gear rack measurements. The two documents disagree on whether a repair needs pre-authorization, so that detail is left out here."
+  },
+  {
+   "slug": "nhtsa-26v168-ic-bus-side-emergency-door-joints",
+   "unit_types": [
+    "school-bus"
+   ],
+   "component": "Doors",
+   "maker": "IC Bus",
+   "models": "IC Bus EVSB and CESB school buses, 2023 to 2027 (side emergency door joints)",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V168: IC Bus side emergency door interior vertical joints (Part 573 report)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V168-9565.pdf",
+   "source_date": "03/19/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "International Motors Part 573 recall report 26V168, dated March 19, 2026, for IC Bus EVSB electric and CESB school buses: side emergency door interior vertical joints built without enough epoxy, so the bus may not meet FMVSS 221 school bus body joint strength and the joint could separate in a crash."
   }
  ]
 }
