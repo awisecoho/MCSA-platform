@@ -23216,6 +23216,81 @@
    "source_url": "https://quickattach.com/cdn/shop/files/QA_Breaker_750_1150.pdf",
    "source_date": "07/28/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hale-smartfoam-specs",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Hale Products",
+   "model": "SmartFOAM electronic foam proportioning systems 1.7AHP, 2.1A, 3.3, 5.0 and 6.5",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Hale's SmartFOAM manual (FSG-MNL-00158 Rev G, August 2022) says the systems inject 0.1% to 10% concentrate; the 1.7AHP and 2.1A are Class A only and the 3.3, 5.0 and 6.5 do Class A and B, with concentrate output of 1.7 to 6.5 gpm and top pressure of 400 psi (1.7AHP, 3.3), 250 psi (2.1A, 5.0) or 200 psi (6.5).",
+   "source_label": "Hale FSG-MNL-00158 Rev G",
+   "source_url": "https://media.idexcorp.com/m/5468b224ced3cc1b/original/SmartFOAM-Manual.pdf",
+   "source_date": "08/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "foampro-model-ranges",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "FoamPro (Fire Research Corp.)",
+   "model": "FoamPro 1600, 1601, 2001, 2002, TurboFoam TFC100 to TFC400 and 3012",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "FoamPro dealer training (Sutphen copy, undated) puts the 1600 and 1601 at 0.1% to 1% Class A only, with the 1600 pumping 0.1 to 1.7 gpm; the 2001, 2002, TurboFoam and 3012 run 0.1% to 6%, at 400 psi standard and 600 psi on high-pressure 2000 series and TurboFoam versions.",
+   "source_label": "FoamPro deck (Sutphen dealer copy)",
+   "source_url": "https://dealers.sutphen.com/wp-content/uploads/foampro.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ford-charge-station-pro-specs",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Ford (built by Siemens Industry)",
+   "model": "Ford Charge Station Pro 80 A wallbox, model NL38-10C823-AC",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ford's Charge Station Pro guide (model NL38-10C823-AC) calls for a 100 A non-GFCI breaker on 208 or 240 V, delivers up to 80 A (19.2 kW) through a 25 ft J1772 CCS Combo 1 cable, and puts the Station ID sticker on the front of the user manual or under the face plate.",
+   "source_label": "Ford R817945 R10 installation guide",
+   "source_url": "https://chargers.ford.com/gcs/B2C/chargers/InstallationGuide/NLNL38-10C823-AC.pdf",
+   "source_date": "01/2022",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "lippert-motorized-leveling-limits",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Lippert Components",
+   "model": "Hydraulic leveling with LCD touchpad, 4 point and 3 valve, motorized coaches (5K steel or 8K aluminum jacks)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Lippert's motorized 4 point leveling manual (CCD-0002366, March 2020) says auto level needs the engine running, park brake set and at least 12.75 V, stops at about 3.5 degrees with Excess Angle, uses Dexron III or Mercon V ATF, and lets jacks be retracted by hand by opening the valves and turning the pump with a drill.",
+   "source_label": "Lippert CCD-0002366 (Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Leveling%20-%20Stabilizing/Lippert%20-%20Auto%20Level%20Model%20Motorized%20Hydraulic%20Leveling%20With%20LCD%20Touchpad%20(4%20Point,%203%20Valve%20Motorized)%20Owner's%20Manual.pdf",
+   "source_date": "03/17/2020",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "lippert-titan-leveling-fluid",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Lippert Components",
+   "model": "Titan four-jack, four-valve hydraulic leveling for Sprinter, Transit and E450 chassis",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Lippert's Titan leveling manual (Tiffin copy, December 2025) says the system runs only with the ignition on and park brake set, must never lift all wheels off the ground, uses Type A ATF (Dexron III or Mercon 5), can be slow at or below 40 F, and is filled only with the jacks fully retracted.",
+   "source_label": "Lippert Titan manual (Tiffin copy)",
+   "source_url": "https://knowledge.tiffinmotorhomes.com/Owner_Hub/Tiffin_Motorhome_Units/Open_Trail/Open_Trail_Components_Manuals/2027_Open_Trail_Component_Manuals/Titan_Leveling_Systems_Owner's_Manual",
+   "source_date": "12/22/2025",
+   "checked_on": "2026-12-26"
   }
  ]
 }

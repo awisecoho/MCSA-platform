@@ -22926,6 +22926,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Quick Attach operation and maintenance manual for its 750 and 1150 hydraulic breakers for skid steer loaders. It gives two different back head nitrogen charges at the same temperature, so that figure is left out here."
+  },
+  {
+   "slug": "hale-smartfoam-manual-fsg-mnl-00158",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Foam system",
+   "maker": "Hale Products",
+   "models": "SmartFOAM electronic foam proportioning systems 1.7AHP, 2.1A, 3.3, 5.0 and 6.5",
+   "resource_kind": "manual",
+   "title": "Hale SmartFOAM electronic foam proportioning system manual FSG-MNL-00158",
+   "source_url": "https://media.idexcorp.com/m/5468b224ced3cc1b/original/SmartFOAM-Manual.pdf",
+   "source_date": "08/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hale description, installation and operation manual (Rev G, August 2022) for SmartFOAM electronic foam proportioners on fire apparatus, with an apparatus information page to record the system serial number."
+  },
+  {
+   "slug": "foampro-sutphen-dealer-training",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Foam system",
+   "maker": "FoamPro (Fire Research Corp.)",
+   "models": "FoamPro 1600, 1601, 2001, 2002, TurboFoam TFC100 to TFC400 and 3012",
+   "resource_kind": "spec_guide",
+   "title": "FoamPro foam proportioning systems dealer training deck (Sutphen dealer copy)",
+   "source_url": "https://dealers.sutphen.com/wp-content/uploads/foampro.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "FoamPro training slides on foam proportioning systems from a Sutphen dealer meeting, covering the 1600 to 3000 series pumps, concentrate ranges and pressure limits for deck gun, mop-up and overhaul use."
+  },
+  {
+   "slug": "ford-charge-station-pro-install-guide",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Charging equipment",
+   "maker": "Ford (built by Siemens Industry)",
+   "models": "Ford Charge Station Pro 80 A wallbox, model NL38-10C823-AC",
+   "resource_kind": "manual",
+   "title": "Ford Charge Station Pro installation guide R817945 R10",
+   "source_url": "https://chargers.ford.com/gcs/B2C/chargers/InstallationGuide/NLNL38-10C823-AC.pdf",
+   "source_date": "01/2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ford installation guide, quick start and technical data for the Charge Station Pro 80 A electric vehicle charging wallbox, which it says can back up home power from the vehicle battery with a home integration system."
+  },
+  {
+   "slug": "lippert-4pt-3valve-motorized-leveling-ccd-0002366",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Leveling system",
+   "maker": "Lippert Components",
+   "models": "Hydraulic leveling with LCD touchpad, 4 point and 3 valve, motorized coaches (5K steel or 8K aluminum jacks)",
+   "resource_kind": "manual",
+   "title": "Lippert hydraulic leveling with LCD touchpad (4 point, 3 valve motorized) owner's manual CCD-0002366 (Forest River copy)",
+   "source_url": "https://forestriverinc.com/files/Component-Manuals/Leveling%20-%20Stabilizing/Lippert%20-%20Auto%20Level%20Model%20Motorized%20Hydraulic%20Leveling%20With%20LCD%20Touchpad%20(4%20Point,%203%20Valve%20Motorized)%20Owner's%20Manual.pdf",
+   "source_date": "03/17/2020",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Lippert owner's manual (Rev 03.17.20) for its four-point, three-valve hydraulic leveling on motorized Class C coaches, posted by Forest River. It gives no ID label location for the pump."
+  },
+  {
+   "slug": "lippert-titan-leveling-tiffin",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Leveling system",
+   "maker": "Lippert Components",
+   "models": "Titan four-jack, four-valve hydraulic leveling for Sprinter, Transit and E450 chassis",
+   "resource_kind": "manual",
+   "title": "Lippert Titan Leveling Systems owner's manual (Tiffin Motorhomes copy)",
+   "source_url": "https://knowledge.tiffinmotorhomes.com/Owner_Hub/Tiffin_Motorhome_Units/Open_Trail/Open_Trail_Components_Manuals/2027_Open_Trail_Component_Manuals/Titan_Leveling_Systems_Owner's_Manual",
+   "source_date": "12/22/2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Lippert owner's manual for the Titan four-jack hydraulic leveling system on Sprinter, Transit and E450 chassis coaches, published in the Tiffin Motorhomes component library. It gives no model numbers or label location."
   }
  ]
 }
