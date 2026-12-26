@@ -23854,6 +23854,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "NHTSA Part 573 recall report 25V789 (Ford recall 25SC4), report dated November 14, 2025, product type multipurpose passenger vehicle. The final remedy was still in development. Counts and owner parking advice are left out."
+  },
+  {
+   "slug": "arboc-26v137-spirit-rear-brake-lines",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "component": "Bus",
+   "maker": "ARBOC Specialty Vehicles",
+   "models": "Spirit of Mobility and Spirit of Freedom on Chevrolet chassis, 2018 to 2026",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall report 26V137: ARBOC Spirit of Mobility and Spirit of Freedom rear brake lines",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V137-6846.pdf",
+   "source_date": "03/26/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "NHTSA Part 573 recall report 26V137 from ARBOC Specialty Vehicles, submitted March 26, 2026, product type bus. Counts and owner parking advice are left out."
+  },
+  {
+   "slug": "paccar-26v022-steering-cross-shaft-rhsu",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "PACCAR (Peterbilt and Kenworth)",
+   "models": "Peterbilt 520 (2024 to 2026) and Kenworth L770 (2026), right-hand stand-up steering",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall report 26V022 (PACCAR 26PACA): Peterbilt 520 and Kenworth L770 steering cross-shaft",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V022-7749.pdf",
+   "source_date": "03/03/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "NHTSA Part 573 recall report 26V022 (PACCAR recall 26PACA), report dated March 3, 2026, product type truck. Counts and owner parking advice are left out."
+  },
+  {
+   "slug": "st-johns-fl-2024-braun-chief-xl-f550",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Braun Industries",
+   "models": "Chief XL Type I, 169 in. module, Ford F-550 4x2 DRW, 193 in. wheelbase, 2025 (St. Johns County FL)",
+   "resource_kind": "spec_guide",
+   "title": "St. Johns County FL resolution (December 2024) for two Braun Chief XL Type I ambulances",
+   "source_url": "https://stjohnsclerk.com/minrec/Resolutions/2024/RES2024-530.pdf",
+   "source_date": "12/03/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "St. Johns County, Florida Board of County Commissioners resolution adopted December 3, 2024 for two Braun Chief XL Type I ambulances on Ford F-550 for county fire rescue, with the Braun spec sheet attached. The spec sheet says diesel while the resolution says gas, so the engine is left out. Prices are left out."
   }
  ]
 }

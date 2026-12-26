@@ -24071,6 +24071,51 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V789-2536.pdf",
    "source_date": "11/14/2025",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "arboc-26v137-abs-brake-lines",
+   "unit_types": [
+    "transit-bus"
+   ],
+   "builder": "ARBOC Specialty Vehicles",
+   "model": "Spirit of Mobility and Spirit of Freedom on Chevrolet chassis, 2018 to 2026",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "ARBOC recall 26V137 says rear brake lines on 2018 to 2026 Spirit of Mobility and Spirit of Freedom buses on Chevrolet chassis may have been connected improperly after chassis changes, so the rear ABS modulator may not control the rear brakes as FMVSS 105 requires.",
+   "source_label": "NHTSA recall report 26V137",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V137-6846.pdf",
+   "source_date": "03/26/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "paccar-26v022-cross-shaft-holes",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "PACCAR (Peterbilt and Kenworth)",
+   "model": "Peterbilt 520 (2024 to 2026) and Kenworth L770 (2026), right-hand stand-up steering",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "PACCAR recall 26V022 says misdrilled bearing mounting holes in the doghouse can stress the steering cross-shaft on right-hand stand-up Peterbilt 520 and Kenworth L770 trucks, risking loss of right-side steering; dealers inspect, realign and replace damaged shafts.",
+   "source_label": "NHTSA recall report 26V022",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V022-7749.pdf",
+   "source_date": "03/03/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "st-johns-chief-xl-stat-trac",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Braun Industries",
+   "model": "Chief XL Type I, 169 in. module, Ford F-550 4x2 DRW, 193 in. wheelbase, 2025 (St. Johns County FL)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "St. Johns County's 2024 Braun Chief XL spec sheet lists a 169 in. long, 96 in. wide module with about 72 in. of headroom on a Ford F-550 193 in. wheelbase, and a 96 in. Ferno Stat-Trac single center-mount cot system.",
+   "source_label": "St. Johns County resolution copy",
+   "source_url": "https://stjohnsclerk.com/minrec/Resolutions/2024/RES2024-530.pdf",
+   "source_date": "12/03/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }
