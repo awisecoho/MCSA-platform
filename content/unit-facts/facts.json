@@ -24701,6 +24701,36 @@
    "source_url": "https://www.newtonma.gov/home/showpublisheddocument/132548/638955174461400000",
    "source_date": "10/09/2025",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "belmont-nh-rescue-pumper-1000-gal-tank",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Belmont NH Fire Department (bid spec)",
+   "model": "Class A rescue pumper, Belmont NH Fire Department (builder not named; Cummins ISL and Allison EVS3000P or comparable)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Belmont, NH's Class A rescue pumper spec asks for a 1,000 gallon booster tank of pinned baffle design, with top, sides and bottom made of UV-stabilized copolymer polypropylene joined by thermoplastic welding.",
+   "source_label": "Belmont NH Fire Department rescue pumper spec",
+   "source_url": "https://nhafc.memberclicks.net/assets/FILE-SHARE-SOPS-SOGS-REGULATIONS/SOGS-SOPS/CLASS%20A%20RESCUE%20PUMPER%20SPECIFICATIONS.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "svi-1303-waterous-750-gpm",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "SVI Trucks",
+   "model": "Rescue pumper SVI #1303 for Surprise Fire and Medical, Surprise, AZ, on a Metro Star custom cab and chassis",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "SVI's production spec #1303 for Surprise Fire and Medical calls for a midship pump with provisions for a Waterous CSUC20 or C22, rated at least 750 gpm, with the chassis able to carry up to 750 gallons of water.",
+   "source_label": "SVI production specification #1303",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/07/Surprise_AZ_pm_1303_Production-Specification-1.pdf",
+   "source_date": "03/08/2024",
+   "checked_on": "2026-12-26"
   }
  ]
 }

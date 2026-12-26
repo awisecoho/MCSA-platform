@@ -24526,6 +24526,38 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Hydraulic and body sections of City of Newton, Massachusetts bid 26-16 for two forestry and rear-mount aerial bucket trucks, including the aerial device hydraulics, the chip dump body hoist and two hydraulic long-reach pole chainsaws."
+  },
+  {
+   "slug": "belmont-nh-class-a-rescue-pumper-water-tank",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Water tank",
+   "maker": "Belmont NH Fire Department (bid spec)",
+   "models": "Class A rescue pumper, Belmont NH Fire Department (builder not named; Cummins ISL and Allison EVS3000P or comparable)",
+   "resource_kind": "spec_guide",
+   "title": "Class A Rescue Pumper Specification for the Belmont, NH Fire Department (New Hampshire Association of Fire Chiefs file share copy)",
+   "source_url": "https://nhafc.memberclicks.net/assets/FILE-SHARE-SOPS-SOGS-REGULATIONS/SOGS-SOPS/CLASS%20A%20RESCUE%20PUMPER%20SPECIFICATIONS.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Bid specification for a Class A rescue pumper for the Belmont, New Hampshire Fire Department, shared in the New Hampshire Association of Fire Chiefs file library. It names no builder and no date. It covers the cab and chassis, engine, transmission, electrical, warning lights, SCBA brackets and the booster tank; the part read ends in the water tank section, before the fire pump details."
+  },
+  {
+   "slug": "svi-1303-surprise-az-rescue-pumper",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Fire pump",
+   "maker": "SVI Trucks",
+   "models": "Rescue pumper SVI #1303 for Surprise Fire and Medical, Surprise, AZ, on a Metro Star custom cab and chassis",
+   "resource_kind": "spec_guide",
+   "title": "SVI Trucks production specification #1303: rescue pumper for Surprise Fire and Medical, Surprise, AZ",
+   "source_url": "https://www.svitrucks.com/wp-content/uploads/2026/07/Surprise_AZ_pm_1303_Production-Specification-1.pdf",
+   "source_date": "03/08/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "SVI Trucks production specification for rescue pumper #1303 for Surprise Fire and Medical in Arizona, with page headers dated March 8, 2024. It covers the Metro Star custom cab and chassis, the midship pump, the water tank and hose body, and the paperwork owed if the apparatus has an air system. No chassis maker is named in the part read."
   }
  ]
 }
