@@ -20506,6 +20506,156 @@
    "source_url": "https://www.michigan.gov/msp/-/media/Project/Websites/msp/training/2027-Model-Year-Police-Vehicle-Evaluation-Program-Preliminary-Results.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "thor-25v171-slideout-park-brake-recall",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Thor Motor Coach",
+   "model": "Axis, Chateau, Four Winds, Coleman, Echelon, Freedom Elite, Geneva, Outlaw, Quantum, Vegas, Magnitude, Eddie Bauer, Freedom Traveler, Pasadena",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Thor Motor Coach recall 25V-171 (May 2025) covers 2023-2026 model year motorhomes (years vary by line) whose slideout may operate without the park brake engaged, because of the park brake harness connected to the slideout; dealers inspect the harness (about 15 minutes) and replace it if it fails (about 15 more).",
+   "source_label": "NHTSA recall 25V-171 owner notice (05/2025)",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCONL-25V171-2240.pdf",
+   "source_date": "May 2025",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "airstream-interstate-24gt-2026-specs",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Airstream",
+   "model": "2026 Interstate 24GT touring coach (Mercedes-Benz Sprinter 3500 Extended AWD)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2026 Airstream Interstate 24GT is built on a Mercedes-Benz Sprinter 3500 Extended AWD with a 2.0L turbo 4-cylinder high-output diesel (208 hp) and 9G-TRONIC Plus automatic; it is 24 ft 6 in long and 9 ft 9 in high with A/C, 11,030 lb GVWR, 23 gal fresh, 24 gal gray and 11 gal waste tanks, a 10.3 kWh lithium battery (17.2 kWh optional) and 400W solar.",
+   "source_label": "Airstream 2026.5 Interstate 24GT brochure (model year 2026)",
+   "source_url": "https://www.airstream.com/wp-content/uploads/2026/01/Interstate-24GT-Brochure-2026.5-sm.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "airstream-interstate-24gl-2026-specs",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Airstream",
+   "model": "2026 Interstate 24GL touring coach (Mercedes-Benz Sprinter 3500 Extended, RWD or optional AWD)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2026 Airstream Interstate 24GL rides on a Mercedes-Benz Sprinter 3500 Extended with rear-wheel drive standard and AWD optional, a 2.0L turbo 4-cylinder high-output diesel and 9G-TRONIC Plus automatic; it is 24 ft 6 in long and 9 ft 9 in high with A/C, 11,030 lb GVWR, with 23 gal fresh, 24 gal gray and 11 gal waste tanks, a 10.3 kWh lithium battery (17.2 kWh optional) and 400W solar.",
+   "source_label": "Airstream 2026.5 Interstate 24GL brochure (model year 2026)",
+   "source_url": "https://www.airstream.com/wp-content/uploads/2025/11/Interstate-24GL-Brochure-2026.5.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "airstream-interstate-24gtx-2026-specs",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Airstream",
+   "model": "2026 Interstate 24GTX touring coach (Mercedes-Benz Sprinter 3500 Extended AWD)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2026 Airstream Interstate 24GTX uses a Mercedes-Benz Sprinter 3500 Extended AWD with a 2.0L turbo 4-cylinder high-output diesel (208 hp) and 9G-TRONIC Plus automatic; it is 24 ft 9 in long and 9 ft 9 in high with A/C, 11,030 lb GVWR, with 23 gal fresh, 24 gal gray and 11 gal waste tanks, a 10.3 kWh lithium battery (17.2 kWh optional) and 400W solar.",
+   "source_label": "Airstream 2026.5 Interstate 24GTX brochure (model year 2026)",
+   "source_url": "https://www.airstream.com/wp-content/uploads/2026/02/Interstate-24GTX-Brochure-2026.5.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "newmar-2006-kountry-star-dp-specs",
+   "unit_types": [
+    "rv"
+   ],
+   "builder": "Newmar",
+   "model": "2006 Kountry Star Diesel Pusher (floorplans 3509, 3510, 3909-3913) on Spartan Mountain Master",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The 2006 Newmar Kountry Star Diesel Pusher rides on a Spartan Mountain Master chassis with IFS and 32,000 lb GVWR; 35 ft 7 in floorplans (3509, 3510) have a Cummins ISC 330 hp and 216 in wheelbase, 39 ft 2 in floorplans (3909-3913) a Cummins ISL 350 hp and 258 in wheelbase, with an 8.0 kW PowerTech diesel generator standard, hydraulic leveling jacks, 105 gal fresh, 65 gal gray and 45 gal black tanks.",
+   "source_label": "Newmar 2006 Kountry Star Diesel Pusher brochure (model year 2006)",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/2006KSDPB.pdf",
+   "source_date": "Model year 2006",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "isuzu-2027-n-f-series-specs",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Isuzu",
+   "model": "2027 N-Series gas (NPR, NPR-HD, NQR, NRR), N-Series diesel (NPR-HD, NPR-XD, NRR), NRR EV and F-Series (FTR, FVR)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Isuzu 2027 N-Series gas trucks use a 6.6L V8 (350 hp) with an 8L90 8-speed (NPR 12,000, NPR-HD 14,500 lb GVWR) or Allison 1000 RDS (NQR 17,950, NRR 19,500 lb); diesel NPR-HD, NPR-XD (16,000 lb) and NRR use the 4HK1-TC 5.2L (215 hp) with an Aisin A465id 6-speed; the FTR (25,950 lb) and FVR (33,000 lb) use a Cummins B6.7 (260 hp) with Allison automatics.",
+   "source_label": "Isuzu 2027 pocket guide (model year 2027)",
+   "source_url": "https://www.isuzucv.com/pdfs/2027_Pocket_Guide.pdf",
+   "source_date": "Model year 2027",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "utilimaster-dry-freight-specs",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Utilimaster",
+   "model": "Dry freight truck bodies (aluminum or Utiliplate sidewalls)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Utilimaster dry freight truck bodies come 12 to 30 ft on Ford, 12 to 26 ft on Chevy, 12 to 20 ft on Dodge, 16 to 30 ft on International, Freightliner, Isuzu, Peterbilt/Kenworth, Hino and Mack, and 16 to 20 ft on Mitsubishi, with 72 to 108 in interior heights, 96 or 102 in widths and aluminum or Utiliplate sidewalls.",
+   "source_label": "Utilimaster dry freight brochure (undated)",
+   "source_url": "https://utilimaster.com/wp-content/uploads/2018/08/Dry-Freight-2025Feb19.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "morgan-gvsd-aluminum-dimensions",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Morgan",
+   "model": "GVSD79 to GVSD109 dry freight aluminum truck bodies, 10 to 28 ft, 96 or 102 in wide",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Morgan aluminum dry freight truck bodies come in nominal 10 to 28 ft lengths in 2 ft steps (interior 9 ft 11-1/2 in to 27 ft 11-1/2 in) and models GVSD79 to GVSD109 in 6 in steps with interior heights of 79-1/8 to 109-1/8 in; widths are 96 or 102 in (interior 92-3/8 or 98-3/8 in), with 1-3/8 in galvanized Z posts on 16 in centers, a 1-1/8 in laminated hardwood floor and a standard roll-up rear door.",
+   "source_label": "Morgan dry freight aluminum spec sheet (01/2018)",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/products/dry-freight/gold-star/Morgan-DF-Aluminum-English-03a.pdf",
+   "source_date": "Copyright 01/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "carrier-supra-s10-capacity",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Carrier Transicold",
+   "model": "Supra S10 diesel truck refrigeration unit (TDB-5B, TDS-5B with electric standby)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Carrier Supra S10 truck refrigeration unit (TDB-5B, or TDS-5B with electric standby) is rated at 100 F ambient for 37,000, 22,500 and 14,000 BTU/hr on diesel at 35, 0 and -20 F return air (27,000, 21,000 and 13,500 on standby); the TDB-5B weighs 1,025 lb.",
+   "source_label": "Carrier Supra S10 specifications page (undated)",
+   "source_url": "https://www.carrier.com/us/en/cold-chain/truck-trailer/truck/supra-s10/technical-specifications/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "carrier-supra-s7-capacity",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Carrier Transicold",
+   "model": "Supra S7 diesel truck refrigeration unit (TDB-57, TDS-57 with electric standby)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "The Carrier Supra S7 truck refrigeration unit (TDB-57, or TDS-57 with electric standby) is rated at 100 F ambient for 19,000, 12,000 and 6,000 BTU/hr at 35, 0 and -20 F return air on both diesel and standby, and weighs 860 lb (TDB-57) or 955 lb (TDS-57).",
+   "source_label": "Carrier Supra S7 specifications page (undated)",
+   "source_url": "https://www.carrier.com/us/en/cold-chain/truck-trailer/truck/supra-s7/technical-specifications/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }

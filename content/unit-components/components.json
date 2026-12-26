@@ -19989,6 +19989,166 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Michigan State Police preliminary (live) results for the 2027 model year police vehicle evaluation: top speed, acceleration and braking. The page says results update as data is entered, so figures may change."
+  },
+  {
+   "slug": "thor-25v171-slideout-park-brake-harness-notice",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Slide-outs",
+   "maker": "Thor Motor Coach",
+   "models": "2023-2026 Axis, Chateau, Four Winds; 2023-2025 Coleman, Echelon, Freedom Elite, Geneva, Outlaw, Quantum, Vegas; 2024-2025 Magnitude; 2025 Eddie Bauer, Freedom Traveler, Pasadena",
+   "resource_kind": "service_bulletin",
+   "title": "Thor Motor Coach recreational vehicle safety recall notice 25V-171 (RC000325), slideout park brake harness",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCONL-25V171-2240.pdf",
+   "source_date": "May 2025",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Thor Motor Coach owner notice filed with NHTSA for recall 25V-171: on listed motorhomes the slideout could operate without the park brake set; dealers inspect and replace the park brake harness."
+  },
+  {
+   "slug": "airstream-interstate-24gt-2026-5-brochure",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Airstream",
+   "models": "2026 Interstate 24GT touring coach (Mercedes-Benz Sprinter 3500 Extended AWD)",
+   "resource_kind": "spec_guide",
+   "title": "Airstream 2026.5 Interstate 24GT touring coach brochure",
+   "source_url": "https://www.airstream.com/wp-content/uploads/2026/01/Interstate-24GT-Brochure-2026.5-sm.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Airstream brochure for the 2026 Interstate 24GT recreational vehicle: chassis, engine, length, height, GVWR, tanks, lithium battery and solar."
+  },
+  {
+   "slug": "airstream-interstate-24gl-2026-5-brochure",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Airstream",
+   "models": "2026 Interstate 24GL touring coach (Mercedes-Benz Sprinter 3500 Extended, RWD or optional AWD)",
+   "resource_kind": "spec_guide",
+   "title": "Airstream 2026.5 Interstate 24GL touring coach brochure",
+   "source_url": "https://www.airstream.com/wp-content/uploads/2025/11/Interstate-24GL-Brochure-2026.5.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Airstream brochure for the 2026 Interstate 24GL recreational vehicle: chassis, drivetrain, length, height, GVWR, tanks, lithium battery and solar."
+  },
+  {
+   "slug": "airstream-interstate-24gtx-2026-5-brochure",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Airstream",
+   "models": "2026 Interstate 24GTX touring coach (Mercedes-Benz Sprinter 3500 Extended AWD)",
+   "resource_kind": "spec_guide",
+   "title": "Airstream 2026.5 Interstate 24GTX touring coach brochure",
+   "source_url": "https://www.airstream.com/wp-content/uploads/2026/02/Interstate-24GTX-Brochure-2026.5.pdf",
+   "source_date": "Model year 2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Airstream brochure for the 2026 Interstate 24GTX recreational vehicle: chassis, engine, length, height, GVWR, tanks, lithium battery and solar."
+  },
+  {
+   "slug": "newmar-2006-kountry-star-diesel-pusher-brochure",
+   "unit_types": [
+    "rv"
+   ],
+   "component": "Motorhome chassis",
+   "maker": "Newmar",
+   "models": "2006 Kountry Star Diesel Pusher (floorplans 3509, 3510, 3909-3913) on Spartan Mountain Master",
+   "resource_kind": "spec_guide",
+   "title": "Newmar 2006 Kountry Star Diesel Pusher brochure",
+   "source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/2006KSDPB.pdf",
+   "source_date": "Model year 2006",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Newmar brochure for the 2006 Kountry Star Diesel Pusher motorhome: chassis, engines by length, GVWR, wheelbases, generator, leveling and tank sizes."
+  },
+  {
+   "slug": "isuzu-2027-commercial-truck-pocket-guide",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Isuzu",
+   "models": "2027 N-Series gas (NPR, NPR-HD, NQR, NRR), N-Series diesel (NPR-HD, NPR-XD, NRR), NRR EV and F-Series (FTR, FVR)",
+   "resource_kind": "spec_guide",
+   "title": "Isuzu Commercial Truck of America 2027 pocket guide",
+   "source_url": "https://www.isuzucv.com/pdfs/2027_Pocket_Guide.pdf",
+   "source_date": "Model year 2027",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Isuzu 2027 model year pocket guide for its low cab forward trucks: engines, transmissions, GVWR, wheelbases and body lengths by model."
+  },
+  {
+   "slug": "utilimaster-dry-freight-walk-in-van-brochure",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Utilimaster",
+   "models": "Dry freight truck bodies (aluminum or Utiliplate sidewalls)",
+   "resource_kind": "spec_guide",
+   "title": "Utilimaster dry freight truck body brochure (UTM_2023_0079_2)",
+   "source_url": "https://utilimaster.com/wp-content/uploads/2018/08/Dry-Freight-2025Feb19.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Utilimaster brochure for its dry freight truck bodies: body lengths by chassis make, interior heights, widths and sidewall materials. No print date beyond a document code."
+  },
+  {
+   "slug": "morgan-dry-freight-aluminum-gvsd-spec-2018",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Van body",
+   "maker": "Morgan",
+   "models": "GVSD79 to GVSD109 dry freight aluminum truck bodies, 10 to 28 ft, 96 or 102 in wide",
+   "resource_kind": "spec_guide",
+   "title": "Morgan dry freight aluminum truck body specifications (Morgan-DF-Aluminum-English-03a)",
+   "source_url": "https://www.morgancorp.com/assets/front-end/downloads/products/dry-freight/gold-star/Morgan-DF-Aluminum-English-03a.pdf",
+   "source_date": "Copyright 01/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Morgan spec sheet for its aluminum dry freight truck bodies: construction, nominal lengths, interior and exterior heights by GVSD model, widths and rear door openings."
+  },
+  {
+   "slug": "carrier-supra-s10-tech-specs",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Carrier Transicold",
+   "models": "Supra S10 diesel truck refrigeration unit (TDB-5B, TDS-5B with electric standby)",
+   "resource_kind": "spec_guide",
+   "title": "Carrier Supra S10 diesel truck refrigeration unit technical specifications",
+   "source_url": "https://www.carrier.com/us/en/cold-chain/truck-trailer/truck/supra-s10/technical-specifications/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Carrier page with Supra S10 truck refrigeration unit specs: capacity on diesel and standby, model numbers, weights and condenser and evaporator dimensions."
+  },
+  {
+   "slug": "carrier-supra-s7-tech-specs",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Refrigeration unit",
+   "maker": "Carrier Transicold",
+   "models": "Supra S7 diesel truck refrigeration unit (TDB-57, TDS-57 with electric standby)",
+   "resource_kind": "spec_guide",
+   "title": "Carrier Supra S7 diesel truck refrigeration unit technical specifications",
+   "source_url": "https://www.carrier.com/us/en/cold-chain/truck-trailer/truck/supra-s7/technical-specifications/",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Carrier page with Supra S7 truck refrigeration unit specs: capacity on diesel and standby, model numbers, weights and condenser and evaporator dimensions."
   }
  ]
 }
