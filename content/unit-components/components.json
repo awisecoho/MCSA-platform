@@ -21249,6 +21249,103 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Ferno users' manual for the Pedi-Mate PLUS child restraint that straps to an ambulance cot: weight range, cot compatibility, attachment, inspection and cleaning. This copy is posted by Maine EMS."
+  },
+  {
+   "slug": "haldex-reman-adb22x-installation-l31335",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Haldex",
+   "models": "Remanufactured ADB22X and ADB22X-V air disc brakes (vertical, axial and trailer calipers)",
+   "resource_kind": "service_bulletin",
+   "title": "Haldex remanufactured ADB22X and ADB22X-V air disc brake installation guide (L31335)",
+   "source_url": "https://haldex.com/globalassets/north-america/documents/air-disc-brakes/l31335.pdf",
+   "source_date": "Undated (footer R11/21 P9/22)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Haldex installation guide for its remanufactured ADB22X and ADB22X-V calipers, with rotor checks and a torque table that lists a trailer caliper style."
+  },
+  {
+   "slug": "hendrickson-trailer-air-disc-brake-application-l1225",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Hendrickson",
+   "models": "MAXX22T, WABCO PAN22-1 and PAN19, Bendix ADB22X-LT, Haldex ModulT and ModulX trailer disc brake packages",
+   "resource_kind": "spec_guide",
+   "title": "Hendrickson trailer air disc brake application guidelines (L1225 Rev G), copy filed with NHTSA",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10146195-9999.pdf",
+   "source_date": "September 2018 (Rev G)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Hendrickson guide to which air disc brake packages fit its trailer suspensions and axles (INTRAAX, VANTRAAX, HT Series, TRLAXLE and others), with rotor sizes, wheel sizes and track widths. This copy is filed with NHTSA."
+  },
+  {
+   "slug": "bendix-adb22x-lt-trailer-service-data-sd-23-7541",
+   "unit_types": [
+    "trailer"
+   ],
+   "component": "Brakes",
+   "maker": "Bendix",
+   "models": "ADB22X-LT trailer air disc brake (with ADB22X and ADB22X-V)",
+   "resource_kind": "service_bulletin",
+   "title": "Bendix ADB22X, ADB22X-V and ADB22X-LT air disc brakes service data (SD-23-7541), copy filed with NHTSA in 2021",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10200752-0001.pdf",
+   "source_date": "Undated (filed with NHTSA 2021)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Bendix service data sheet that adds the ADB22X-LT, its trailer version of the ADB22X, with pad and rotor limits, running clearance, torque and the ID label. This copy is filed with NHTSA."
+  },
+  {
+   "slug": "paccar-mx-11-operators-manual-2017-2018",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "component": "Engine",
+   "maker": "PACCAR",
+   "models": "MX-11 engine, 2017 to 2018 model years, in Kenworth and Peterbilt trucks",
+   "resource_kind": "manual",
+   "title": "PACCAR MX-11 engine operator's manual, 2017 to 2018 model years (Y53-1166-1G1), posted by Peterbilt",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/paccar_mx-11_operators_manual_2017.pdf",
+   "source_date": "08/2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "PACCAR operator's manual for the MX-11 engine in Kenworth and Peterbilt trucks and tractors: specifications, the EPA label, capacities and maintenance intervals."
+  },
+  {
+   "slug": "cummins-x15-efficiency-maintenance-quick-reference",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Engine",
+   "maker": "Cummins",
+   "models": "X15 efficiency series, 2020 and 2021 hardware (CM2450 X124B)",
+   "resource_kind": "service_bulletin",
+   "title": "Cummins X15 truck maintenance and operation quick reference guide (bulletin 5600512)",
+   "source_url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0064269.pdf",
+   "source_date": "Rev. 10/24",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Cummins quick reference card for X15 truck maintenance: oil drain intervals by fuel mileage, capacities and filters."
+  },
+  {
+   "slug": "demers-mxp-170-type-i-brochure",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Patient module",
+   "maker": "Demers",
+   "models": "MXP 170 Type I on Dodge 4500/5500 or Ford F-450/F-550",
+   "resource_kind": "product_page",
+   "title": "Demers MXP 170 Type I ambulance brochure, dealer copy (PennCare)",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MXP170-T1-Brochure-8.5x11-web.pdf",
+   "source_date": "Document code MXP170-T1-02-2023",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Demers brochure for the MXP 170 Type I ambulance with chassis choices and overall dimensions. This copy is posted by the dealer PennCare."
   }
  ]
 }

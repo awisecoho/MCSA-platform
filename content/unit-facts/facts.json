@@ -21673,6 +21673,97 @@
    "source_url": "https://www.maine.gov/ems/sites/maine.gov.ems/files/inline-files/ERS-PediMate-PLUS-Users-00106-v02-201702.pdf",
    "source_date": "v02 (footer 2017022)",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "haldex-reman-adb22x-rotor-torque",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Haldex",
+   "model": "Remanufactured ADB22X and ADB22X-V air disc brakes (vertical, axial and trailer calipers)",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Haldex's remanufactured ADB22X installation guide (L31335) sets rotor minimum thickness at 1.5 in (37 mm), with replacement for more than 0.005 in thickness variation or cracks or grooves over 0.060 in; trailer and axial calipers torque to 350 to 400 ft-lb, vertical mount to 200 to 220 ft-lb, and chamber nuts to 118 to 148 ft-lb.",
+   "source_label": "Haldex guide L31335 (undated)",
+   "source_url": "https://haldex.com/globalassets/north-america/documents/air-disc-brakes/l31335.pdf",
+   "source_date": "Undated (footer R11/21 P9/22)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "hendrickson-trailer-adb-rotor-sizes",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Hendrickson",
+   "model": "MAXX22T, WABCO PAN22-1 and PAN19, Bendix ADB22X-LT, Haldex ModulT and ModulX trailer disc brake packages",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Hendrickson's trailer air disc brake guide (L1225 Rev G, Sept 2018) lists a 415 mm rotor for its MAXX22T, 430 mm for WABCO PAN22-1, Bendix ADB22X-LT and Haldex ModulT and ModulX, and 375 mm for WABCO PAN19, on 19.5, 22.5 and 24.5 in wheels; disc brake axles need dust shields and straight ABS sensors, not the 90 degree drum type.",
+   "source_label": "Hendrickson guide L1225 Rev G, NHTSA copy",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10146195-9999.pdf",
+   "source_date": "September 2018 (Rev G)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "bendix-adb22x-lt-id-label",
+   "unit_types": [
+    "trailer"
+   ],
+   "builder": "Bendix",
+   "model": "ADB22X-LT trailer air disc brake (with ADB22X and ADB22X-V)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Bendix's ADB22X service data (SD-23-7541, which covers the ADB22X-LT trailer version) puts the identification label near the guide pin housing, showing the Bendix part number, serial number and customer part number; pads are 30 mm new and replaced at 11 mm overall, and Bendix rotors are 45 mm new and replaced at 37 mm.",
+   "source_label": "Bendix SD-23-7541, NHTSA copy",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10200752-0001.pdf",
+   "source_date": "Undated (filed with NHTSA 2021)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "paccar-mx-11-epa-label-location",
+   "unit_types": [
+    "tractor-trailer",
+    "straight-truck"
+   ],
+   "builder": "PACCAR",
+   "model": "MX-11 engine, 2017 to 2018 model years, in Kenworth and Peterbilt trucks",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "PACCAR's MX-11 operator's manual (Y53-1166-1G1, 08/2018) says horsepower is shown on the EPA label on top of the valve cover or on the mixer manifold; the engine is 10.8 liters (659 cu in), holds 38.5 US quarts of oil with new filters, and changes oil every 75,000 miles in line haul under 20 percent idle or every 30,000 miles in vocational use.",
+   "source_label": "PACCAR manual Y53-1166-1G1 (08/2018)",
+   "source_url": "https://www.peterbilt.com/static-assets/documents/resources/paccar_mx-11_operators_manual_2017.pdf",
+   "source_date": "08/2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cummins-x15-oil-drain-by-duty-cycle",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Cummins",
+   "model": "X15 efficiency series, 2020 and 2021 hardware (CM2450 X124B)",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Cummins' X15 quick reference (bulletin 5600512, rev 10/24) for 2020 and 2021 X15 efficiency hardware sets oil drains by fuel mileage: 25,000 miles at 3 to 4.9 mpg, 50,000 at 5 to 5.9, 60,000 at 6 to 6.9 and 75,000 at 7 mpg or better, each within 12 months; an oil change takes 9.6 to 11.6 gal and the engine holds 28 qt of coolant.",
+   "source_label": "Cummins bulletin 5600512 (rev 10/24)",
+   "source_url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0064269.pdf",
+   "source_date": "Rev. 10/24",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "demers-mxp-170-dimensions",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Demers",
+   "model": "MXP 170 Type I on Dodge 4500/5500 or Ford F-450/F-550",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Demers' MXP 170 Type I ambulance brochure (code MXP170-T1-02-2023) lists Dodge 4500/5500 or Ford F-450/F-550 chassis in 2x4 or 4x4, 294 to 311 in overall length, 95 in width, 112 in height, 189 to 192 in wheelbase and 72 in interior headroom, with length and height depending on chassis.",
+   "source_label": "Demers brochure, PennCare dealer copy",
+   "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-MXP170-T1-Brochure-8.5x11-web.pdf",
+   "source_date": "Document code MXP170-T1-02-2023",
+   "checked_on": "2026-12-26"
   }
  ]
 }
