@@ -22558,6 +22558,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "International defect report to NHTSA for 2023 to 2027 IC Bus CESB school buses that may have the wrong mounting hardware on a brake line retainer, letting the line rub the steering shaft."
+  },
+  {
+   "slug": "stryker-power-load-6390-maintenance-2023",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Power-LOAD cot fastener system 6390",
+   "resource_kind": "manual",
+   "title": "Stryker Power-LOAD cot fastener system maintenance manual 6390-509-002 Rev AA.0",
+   "source_url": "https://techweb.stryker.com/EMS/Cot_Fasteners/6390/2302/Maintenance/6390-509-002AA.pdf",
+   "source_date": "2023-02",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker maintenance manual (February 2023) for the Power-LOAD system installed in the ambulance patient compartment, with the preventive maintenance schedule, parts and troubleshooting. It points to a figure for the serial number and says the serial tag shows the build date."
+  },
+  {
+   "slug": "stryker-power-load-6390-spec-sheet",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Power load system",
+   "maker": "Stryker",
+   "models": "Power-LOAD cot fastener system 6390",
+   "resource_kind": "spec_guide",
+   "title": "Stryker Power-LOAD cot fastener system spec sheet (Mkt Lit-539 Rev E)",
+   "source_url": "https://Stryker.com/content/dam/stryker/ems/products/power-load/resources/PowerLOAD%20Spec_Sheet_MktLit-539.pdf",
+   "source_date": "06/08/2011",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Stryker spec sheet for the Power-LOAD 6390 with lift capacity, safe working load, weight, size, battery and crash standards. It carries a June 2011 date with a 2018 copyright notice."
+  },
+  {
+   "slug": "ferno-inline-fastening-system-ifu-2024",
+   "unit_types": [
+    "ambulance"
+   ],
+   "component": "Cot and cot mount",
+   "maker": "Ferno",
+   "models": "iNLINE fastening system (S, M and L lengths)",
+   "resource_kind": "manual",
+   "title": "Ferno iNLINE fastening system instructions for use 234-3621-04",
+   "source_url": "https://ferno.com/getattachment/44eee454-d1d8-4d00-a4ab-3aeed200fbb7/UM_iNLINE-Users-3621-04.pdf?lang=en-US",
+   "source_date": "08/2024",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Ferno instructions (August 2024) for the iNLINE system that secures a cot inside a ground ambulance, with sizes, compatible cots, crash standards, charging and inspection. The label template lists model, build date and serial number but not where the label sits."
+  },
+  {
+   "slug": "shurco-shur-matic-arm-tarp-1128173",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Tarp system",
+   "maker": "Shur-Co",
+   "models": "Shur-Matic spring arm tarp system for belly dumps, end dumps, dump bodies and pups",
+   "resource_kind": "manual",
+   "title": "Shur-Co Shur-Matic arm system installation and operation manual P/N 1128173 Rev. A",
+   "source_url": "https://shurco.wave.dev/media/5317/1128173-shur-matic.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Shur-Co installation and operation manual for its spring arm tarp system on dump bodies and pups, with cut lengths, wiring, safety and maintenance. No date is printed."
+  },
+  {
+   "slug": "donovan-mech-in-a-box-tarp-2010",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Tarp system",
+   "maker": "Donovan Enterprises (Shur-Co)",
+   "models": "Mech-In-A-Box tarp system",
+   "resource_kind": "manual",
+   "title": "Donovan Mech-In-A-Box tarping system owner's manual",
+   "source_url": "https://shurco.wave.dev/media/2628/c025om-mechbox.pdf",
+   "source_date": "02/2010",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Donovan owner's manual (February 2010), hosted on Shur-Co's site, for a direct drive roll tarp on a dump body, covering the head assembly, pivot arms, tarp and arm rests. The installer supplies the pipe for the pivot arms."
   }
  ]
 }

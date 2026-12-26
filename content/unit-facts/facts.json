@@ -22886,6 +22886,66 @@
    "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V111-4068.pdf",
    "source_date": "02/26/2026",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-load-6390-pm-schedule",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-LOAD cot fastener system 6390",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "Stryker's Power-LOAD 6390 maintenance manual (February 2023) sets checks monthly or every 2 motor hours, every 3 months or 6 hours, and every 12 months or 24 hours, based on 10 calls a day, and gives an expected service life of seven years with proper maintenance; the serial tag shows the date of manufacture.",
+   "source_label": "Stryker 6390 maintenance manual",
+   "source_url": "https://techweb.stryker.com/EMS/Cot_Fasteners/6390/2302/Maintenance/6390-509-002AA.pdf",
+   "source_date": "2023-02",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "stryker-power-load-6390-specs",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Stryker",
+   "model": "Power-LOAD cot fastener system 6390",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Stryker's Power-LOAD 6390 spec sheet lists a 700 lb lift capacity, an 870 lb safe working load for cot plus patient, a total weight of 211.5 lb and a 12 V battery with inductive charging, and says it meets SAE J3027 when used with the Power-PRO XT cot and is designed to the KKK-A-1822 ambulance spec.",
+   "source_label": "Stryker Power-LOAD spec sheet",
+   "source_url": "https://Stryker.com/content/dam/stryker/ems/products/power-load/resources/PowerLOAD%20Spec_Sheet_MktLit-539.pdf",
+   "source_date": "06/08/2011",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "ferno-inline-sizes-crash",
+   "unit_types": [
+    "ambulance"
+   ],
+   "builder": "Ferno",
+   "model": "iNLINE fastening system (S, M and L lengths)",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Ferno's iNLINE manual (August 2024) lists three lengths, 86, 95 and 102 inches, all 9.5 inches wide, crash tested to SAE J3027, for the Ferno iNX and PRO 28Z cots, with an Integrated Charging System that charges the cot battery while it is secured.",
+   "source_label": "Ferno iNLINE instructions for use",
+   "source_url": "https://ferno.com/getattachment/44eee454-d1d8-4d00-a4ab-3aeed200fbb7/UM_iNLINE-Users-3621-04.pdf?lang=en-US",
+   "source_date": "08/2024",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "shurco-shur-matic-install",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Shur-Co",
+   "model": "Shur-Matic spring arm tarp system for belly dumps, end dumps, dump bodies and pups",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Shur-Co's Shur-Matic manual says the system runs on a Durabuilt motor wired with 6 gauge wire to a 50 amp auto-reset breaker, the tarp rolls off the top of the axle toward the rear, and the warning decals go on the box near the spring pivot and near the switch.",
+   "source_label": "Shur-Co Shur-Matic manual",
+   "source_url": "https://shurco.wave.dev/media/5317/1128173-shur-matic.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }
