@@ -22610,6 +22610,81 @@
    "source_url": "https://www.penncare.net/wp-content/uploads/2023/02/Demers-T2-Brochure-8.5x11-web.pdf",
    "source_date": "Undated",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "mack-26v351-wheel-nuts",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "builder": "Mack Trucks",
+   "model": "Anthem (AN), Pioneer (PR), Pinnacle (PI/PN) and Granite (GR), 2026 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Mack recall 26V351 (June 2026) is for 2026 to 2027 Mack trucks where paint masking shaped like the hub was left between the wheels and hubs; as it compresses the lug nuts can loosen and a wheel can come off, so technicians inspect the mating surfaces, remove masking and replace worn wheel-end parts.",
+   "source_label": "NHTSA recall report 26V351",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V351-7963.pdf",
+   "source_date": "06/01/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "dtna-26v635-insulation",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "builder": "Daimler Trucks North America",
+   "model": "Freightliner Business Class M2 with gasoline engine and underbody insulation, 2025 to 2027",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Daimler Truck recall 26V635 (October 2026) covers 2025 to 2027 Freightliner Business Class M2 trucks with a gasoline engine whose underbody insulation can come loose and touch hot exhaust parts; signs are sagging insulation or a melting smell, and the fix was still in development at filing.",
+   "source_label": "NHTSA recall report 26V635",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V635-2954.pdf",
+   "source_date": "10/01/2026",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "godwin-14v453-pto-switch",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "builder": "Godwin Manufacturing",
+   "model": "Dump trucks on Ford F-350 (built 09/2012), F-450 (built 09/2009) and F-550 (built 06 to 10/2010) with PTO FR67-F-F1506-D4N",
+   "model_years": null,
+   "kind": "recall",
+   "fact": "Godwin recall 14V453 (July 2014) covers Ford F-350, F-450 and F-550 dump trucks with PTO FR67-F-F1506-D4N whose indicator pressure switch, mounted near the exhaust, can overheat and seep transmission fluid; a Muncie kit adds a new switch and a hose that moves it away from the heat.",
+   "source_label": "NHTSA recall report 14V453",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V453-4368P.pdf",
+   "source_date": "07/21/2014",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "polestar-2-rescue-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Polestar",
+   "model": "Polestar 2 (2021)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Polestar's rescue instructions for the 2021 Polestar 2 (July 2020) say that if Safety Mode shows on the driver display after a crash the high voltage system has already shut off, so only disconnect the 12 V battery; otherwise disconnect high voltage first, then the 12 V battery, and wait at least 30 seconds before working.",
+   "source_label": "Polestar SJ 1000321P (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178812-9999.pdf",
+   "source_date": "07/17/2020",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "polestar-1-rescue-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Polestar",
+   "model": "Polestar 1 (2020)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Polestar's rescue information for the 2020 Polestar 1 (September 2019) says disconnecting the 12 V battery also disconnects the high voltage system; wait at least 30 seconds after disconnecting before working, and do not touch high voltage parts.",
+   "source_label": "Polestar SJ376947-66.1.0 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178811-9999.pdf",
+   "source_date": "09/01/2019",
+   "checked_on": "2026-12-26"
   }
  ]
 }

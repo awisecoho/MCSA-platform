@@ -22264,6 +22264,86 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Demers brochure for its Type II van ambulances on the Mercedes Sprinter and Ford Transit: dimensions, headroom, wheelbase and features. Copy hosted by Penn Care, a Demers dealer."
+  },
+  {
+   "slug": "mack-26v351-wheel-hub-masking",
+   "unit_types": [
+    "tractor-trailer"
+   ],
+   "component": "Axles",
+   "maker": "Mack Trucks",
+   "models": "Anthem (AN), Pioneer (PR), Pinnacle (PI/PN) and Granite (GR), 2026 to 2027",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V351 (Mack Trucks): paint masking left between wheels and hubs",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V351-7963.pdf",
+   "source_date": "06/01/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Mack defect report to NHTSA for 2026 and 2027 trucks where paint masking left between the wheels and hubs can let the lug nuts loosen. The report lists Anthem, Pioneer, Pinnacle and Granite but its defect text names only 2026 Granite, so which models are affected is unclear."
+  },
+  {
+   "slug": "dtna-26v635-m2-gas-underbody-insulation",
+   "unit_types": [
+    "straight-truck"
+   ],
+   "component": "Chassis",
+   "maker": "Daimler Trucks North America",
+   "models": "Freightliner Business Class M2 with gasoline engine and underbody insulation, 2025 to 2027",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 26V635 (Daimler Trucks North America): M2 gasoline underbody insulation",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V635-2954.pdf",
+   "source_date": "10/01/2026",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Daimler Truck defect report to NHTSA for 2025 to 2027 Freightliner M2 trucks with a gasoline engine whose underbody insulation can sag onto hot exhaust parts. The remedy was still being developed when the report was filed."
+  },
+  {
+   "slug": "godwin-14v453-ford-dump-pto-switch",
+   "unit_types": [
+    "dump-truck"
+   ],
+   "component": "Hydraulics",
+   "maker": "Godwin Manufacturing",
+   "models": "Dump trucks on Ford F-350 (built 09/2012), F-450 (built 09/2009) and F-550 (built 06 to 10/2010) with PTO FR67-F-F1506-D4N",
+   "resource_kind": "service_bulletin",
+   "title": "NHTSA recall 14V453 (Godwin Manufacturing): PTO indicator pressure switch on Ford dump trucks",
+   "source_url": "https://static.nhtsa.gov/odi/rcl/2014/RCDNN-14V453-4368P.pdf",
+   "source_date": "07/21/2014",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Godwin defect report to NHTSA for Ford F-350, F-450 and F-550 dump trucks whose PTO indicator pressure switch, placed during upfit, can sit too close to the exhaust."
+  },
+  {
+   "slug": "polestar-2-rescue-safety-sj1000321p",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Polestar",
+   "models": "Polestar 2 (2021)",
+   "resource_kind": "manual",
+   "title": "Polestar service journal SJ 1000321P: safety instructions for rescue work, Polestar 2 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178812-9999.pdf",
+   "source_date": "07/17/2020",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Polestar service journal filed with NHTSA giving rescue safety steps for the 2021 Polestar 2: stored energy, high voltage shutdown and airbag waiting time."
+  },
+  {
+   "slug": "polestar-1-rescue-info-sj376947",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Polestar",
+   "models": "Polestar 1 (2020)",
+   "resource_kind": "manual",
+   "title": "Polestar service journal SJ376947-66.1.0: rescue information, Polestar 1 (NHTSA-filed copy)",
+   "source_url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178811-9999.pdf",
+   "source_date": "09/01/2019",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Polestar service journal filed with NHTSA giving rescue safety steps and the stored energy list for the 2020 Polestar 1, which has a high voltage battery and a gasoline engine."
   }
  ]
 }
