@@ -21824,6 +21824,85 @@
    "source_url": "https://www.gmupfitter.com/wp-content/uploads/2021/07/2021-Police-Tahoe-9C1-Municipal-Specification-Guide_v01272021.pdf",
    "source_date": "V012621 (copyright 2020)",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "tft-blitzfire-ratings",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Task Force Tips",
+   "model": "BLITZFIRE, High Elevation BLITZFIRE and oscillating BLITZFIRE portable monitors",
+   "model_years": null,
+   "kind": "component",
+   "fact": "Task Force Tips' BLITZFIRE portable monitor manual (LIX-630 Rev22, July 2023) rates the monitor to 500 gpm at up to 175 psi flowing (300 psi shut off) through a 2-1/2 in NH female inlet, weighing 24.5 lb (32 lb for oscillating models) without nozzle, with a safety shutoff valve that closes if the monitor starts to move; it elevates 10 to 46 degrees (86 on HE models) and sweeps 20 degrees each side.",
+   "source_label": "TFT manual LIX-630 Rev22 (07/2023)",
+   "source_url": "https://webdataapi.tft.com/documents/lix-630_22.pdf",
+   "source_date": "July 13, 2023 (Rev22)",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "akron-1703-turbojet-pressure",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Akron Brass Company",
+   "model": "Style 1703 1 in Turbojet tip",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Akron Brass' Style 1703 1 in Turbojet tip instructions (revised 7/11) say it is for water or standard fire fighting foams only and not for electrical fires, with a 100 psi recommended inlet pressure and 580 psi maximum operating pressure; the flow is set by its flow control ring and the pattern runs from straight stream to wide fog by turning the bumper.",
+   "source_label": "Akron Brass instructions (7/11)",
+   "source_url": "https://www.akronbrass.com/media/pdf/1703_116437.pdf",
+   "source_date": "Revised 7/11",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "akron-1772-flow-settings",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "builder": "Akron Brass Company",
+   "model": "Style 1772 Ultra-Wide Turbojet nozzle",
+   "model_years": null,
+   "kind": "build_spec",
+   "fact": "Akron Brass' Style 1772 Ultra-Wide Turbojet flyer (10/14) gives flow settings of 13, 25, 40 and 60 gpm at 100 to 250 psi, a 1 in swivel inlet in NH, BSP, BIM, JIM or Storz, a 3 lb weight and a 9-1/2 in length.",
+   "source_label": "Akron Brass flyer (10/14)",
+   "source_url": "https://media.idexcorp.com/m/ba1c51649c482826/original/Style-1772-Ultra-wide-Turbojet-Product-Flyer.pdf",
+   "source_date": "10/14",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "honeywell-morning-pride-helmet-label-inspection",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "Honeywell",
+   "model": "Morning Pride Ben 2 and Lite Force helmets (Plus and Low Rider)",
+   "model_years": null,
+   "kind": "tag_location",
+   "fact": "Honeywell's Morning Pride helmet guide (99-BK-S07, rev March 2018) says the product and certification labels are inside the helmet and show whether it is certified for structural or proximity firefighting; helmets are inspected before first use and after every use, get an advanced inspection at least every 12 months, and are replaced after a severe impact or excessive heat.",
+   "source_label": "Honeywell guide 99-BK-S07 (03/2018)",
+   "source_url": "https://sps.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-helmets-morning-pride-1971-user-guide.pdf",
+   "source_date": "Rev. March 2018",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "msa-g1-regulator-hose-inspection",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "builder": "MSA",
+   "model": "Fire Service G1 SCBA second stage regulator hose",
+   "model_years": null,
+   "kind": "testing",
+   "fact": "MSA's user safety notice PS22007-01 (Feb 3, 2022) tells users of its Fire Service G1 SCBA to inspect the second stage regulator hose with the SCBA pressurized, daily and after each use, and to remove from service any unit whose hose bulges or shows cracks, tears, holes, stickiness, or heat or chemical damage.",
+   "source_label": "MSA notice PS22007-01, SEI copy",
+   "source_url": "https://www.seinet.org/sites/default/files/2022-02/MSA_G1%20Regulator%20Hose%20Inspection_User%20Notice_20220203_English%20.pdf",
+   "source_date": "February 3, 2022",
+   "checked_on": "2026-12-26"
   }
  ]
 }

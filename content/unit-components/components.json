@@ -21410,6 +21410,90 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "GM specification guide for the 2021 Tahoe 9C1 police package: powertrain, ratings, police equipment options and identification labels."
+  },
+  {
+   "slug": "tft-blitzfire-portable-monitor-lix-630",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Task Force Tips",
+   "models": "BLITZFIRE, High Elevation BLITZFIRE and oscillating BLITZFIRE portable monitors",
+   "resource_kind": "manual",
+   "title": "Task Force Tips BLITZFIRE portable monitor series operation and maintenance instructions (LIX-630 Rev22)",
+   "source_url": "https://webdataapi.tft.com/documents/lix-630_22.pdf",
+   "source_date": "July 13, 2023 (Rev22)",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "TFT manual for its BLITZFIRE portable ground monitors used by trained emergency personnel for firefighting: ratings, setup, the safety shutoff valve, maintenance and parts."
+  },
+  {
+   "slug": "akron-brass-style-1703-turbojet-tip",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Akron Brass Company",
+   "models": "Style 1703 1 in Turbojet tip",
+   "resource_kind": "manual",
+   "title": "Akron Brass Style 1703 1 in Turbojet tip operating instructions",
+   "source_url": "https://www.akronbrass.com/media/pdf/1703_116437.pdf",
+   "source_date": "Revised 7/11",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Akron Brass operating instructions for its 1 in Turbojet fog tip, for use by firefighters with water or standard firefighting foams only."
+  },
+  {
+   "slug": "akron-brass-style-1772-ultra-wide-turbojet",
+   "unit_types": [
+    "fire-engine"
+   ],
+   "component": "Hose and equipment",
+   "maker": "Akron Brass Company",
+   "models": "Style 1772 Ultra-Wide Turbojet nozzle",
+   "resource_kind": "product_page",
+   "title": "Akron Brass Style 1772 Ultra-Wide Turbojet nozzle product flyer",
+   "source_url": "https://media.idexcorp.com/m/ba1c51649c482826/original/Style-1772-Ultra-wide-Turbojet-Product-Flyer.pdf",
+   "source_date": "10/14",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Akron Brass product flyer for the Ultra-Wide Turbojet nozzle, a 1 in selectable gallonage fog nozzle for firefighters, with flow settings, inlets and size. The flyer labels its chart 1722, which looks like a misprint, and its liter figures for 60 gpm do not agree, so those are left out."
+  },
+  {
+   "slug": "honeywell-morning-pride-helmets-user-guide",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "Turnout gear",
+   "maker": "Honeywell",
+   "models": "Morning Pride Ben 2 and Lite Force helmets (Plus and Low Rider)",
+   "resource_kind": "manual",
+   "title": "Honeywell user information guide for Morning Pride protective helmets for structural and proximity firefighting (99-BK-S07)",
+   "source_url": "https://sps.honeywell.com/content/dam/his-sandbox/marketing/first-responder/documents/hfr-helmets-morning-pride-1971-user-guide.pdf",
+   "source_date": "Rev. March 2018",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Honeywell user guide for its Morning Pride firefighter helmets certified to NFPA 1971: labels, fit, inspection, cleaning and retirement."
+  },
+  {
+   "slug": "msa-g1-fire-service-scba-regulator-hose-notice",
+   "unit_types": [
+    "fire-engine",
+    "ladder-truck",
+    "rescue-truck"
+   ],
+   "component": "SCBA",
+   "maker": "MSA",
+   "models": "Fire Service G1 SCBA second stage regulator hose",
+   "resource_kind": "service_bulletin",
+   "title": "MSA user safety notice PS22007-01, G1 regulator hose inspection, copy posted by the Safety Equipment Institute",
+   "source_url": "https://www.seinet.org/sites/default/files/2022-02/MSA_G1%20Regulator%20Hose%20Inspection_User%20Notice_20220203_English%20.pdf",
+   "source_date": "February 3, 2022",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "MSA safety notice telling users of its Fire Service G1 SCBA to inspect the second stage regulator hose and remove units with bulging hoses. This copy is posted by the Safety Equipment Institute."
   }
  ]
 }
