@@ -22430,6 +22430,54 @@
    "checked_on": "2026-12-26",
    "source_status": "read",
    "note": "Stoughton repair document filed with NHTSA for Ag Hopper trailers built November 2009 through December 2011, reinforcing the structure between the upper coupler and the front hopper. Its VIN plate figure shows the model year code, build date, order number, unit number and model."
+  },
+  {
+   "slug": "kia-niro-hev-emergency-rescue-guide-usa",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Kia",
+   "models": "Niro hybrid (HEV), US edition, model years not stated",
+   "resource_kind": "manual",
+   "title": "Kia emergency rescue guide manual: Niro hybrid, US edition (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2010/11/KIA-Niro-Emergency_Rescue_Guide_Manual_DE_HEV_USA.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Kia rescue guide for the Niro hybrid with its 240 V lithium-ion polymer battery under the rear seat, disabling steps, airbag layout, fire and towing guidance. One section says HEV/PHEV while the rest covers only the hybrid, so this row is for the hybrid. No date or model years are printed."
+  },
+  {
+   "slug": "cadillac-elr-2014-emergency-response-guide",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Cadillac (General Motors)",
+   "models": "ELR (2014), extended range electric vehicle",
+   "resource_kind": "manual",
+   "title": "Cadillac ELR 2014 first responder guide (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2010/11/2014-Cadillac-ELR-Emergency-Response-Guide-ERG.pdf",
+   "source_date": "2013",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "GM first responder guide for the 2014 Cadillac ELR, an extended range electric car with a 360 V battery in the center tunnel and under the rear seat, with disabling steps, no-cut areas and fire guidance. It has no towing section."
+  },
+  {
+   "slug": "tesla-model-s-2021-emergency-response-guide",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "component": "Emergency response guide",
+   "maker": "Tesla",
+   "models": "Model S (2021 and later)",
+   "resource_kind": "manual",
+   "title": "Tesla Model S emergency response guide, 2021 and later (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/2021-model-s-emergency-response-guide/download",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26",
+   "source_status": "read",
+   "note": "Tesla emergency response guide (TESLA-202101-001, version 01) for the 2021 and later Model S, with the 400 V floor battery, First Responder Loop, no-cut zones, fire water needs and towing rules. No publication date is printed."
   }
  ]
 }

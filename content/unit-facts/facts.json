@@ -22766,6 +22766,51 @@
    "source_url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10205080-9999.pdf",
    "source_date": "09/06/2012",
    "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "kia-niro-hev-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Kia",
+   "model": "Niro hybrid (HEV), US edition, model years not stated",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Kia's Niro hybrid rescue guide says the 240 V battery sits under the rear seat; to disable, turn the car off, keep the Smart Key at least 2 m away, disconnect the 12 V negative terminal behind the rear seat and pull the safety plug under the rear seat, then wait 5 minutes for the capacitors to discharge.",
+   "source_label": "Kia Niro hybrid rescue guide (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2010/11/KIA-Niro-Emergency_Rescue_Guide_Manual_DE_HEV_USA.pdf",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "cadillac-elr-2014-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Cadillac (General Motors)",
+   "model": "ELR (2014), extended range electric vehicle",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "GM's 2014 Cadillac ELR guide says to press the Power button off, then double-cut the 12 V positive cable at the yellow First Responder tag behind the left rear closeout panel in the rear compartment and wait 1 minute for airbag reserve energy to drain; the 360 V battery runs down the center tunnel and under the rear seat.",
+   "source_label": "Cadillac ELR 2014 guide (Boron Extrication copy)",
+   "source_url": "https://www.boronextrication.com/wp-content/uploads/sites/20/2010/11/2014-Cadillac-ELR-Emergency-Response-Guide-ERG.pdf",
+   "source_date": "2013",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "slug": "tesla-model-s-2021-disable",
+   "unit_types": [
+    "electric-vehicle"
+   ],
+   "builder": "Tesla",
+   "model": "Model S (2021 and later)",
+   "model_years": null,
+   "kind": "handling",
+   "fact": "Tesla's guide for the 2021 and later Model S says to open the hood, remove the access panel and double-cut the First Responder Loop on the driver side, then allow 2 minutes for high voltage to de-energize; a battery fire can take 3,000 to 8,000 gallons of water, and the car is towed with all four wheels off the ground.",
+   "source_label": "Tesla Model S 2021 ERG (Massachusetts copy)",
+   "source_url": "https://www.mass.gov/doc/2021-model-s-emergency-response-guide/download",
+   "source_date": "Undated",
+   "checked_on": "2026-12-26"
   }
  ]
 }
